@@ -84,6 +84,32 @@
    "trail"
   ]
  },
+ "backspace": {
+  "set": "core",
+  "title": "Backspace",
+  "depicts": "Delete key",
+  "use": "Delete backwards",
+  "tags": [
+   "backspace",
+   "delete",
+   "erase",
+   "keyboard",
+   "remove"
+  ]
+ },
+ "baseline": {
+  "set": "core",
+  "title": "Baseline",
+  "depicts": "Letter A on a baseline",
+  "use": "Text baseline",
+  "tags": [
+   "baseline",
+   "text",
+   "typography",
+   "letter",
+   "align"
+  ]
+ },
  "battery-charging": {
   "set": "core",
   "title": "Battery charging",
@@ -126,6 +152,108 @@
    "warning"
   ]
  },
+ "battery-medium": {
+  "set": "core",
+  "title": "Battery medium",
+  "depicts": "Battery two thirds full",
+  "use": "Battery level",
+  "tags": [
+   "battery",
+   "medium",
+   "charge",
+   "power",
+   "level"
+  ]
+ },
+ "battery-plus": {
+  "set": "core",
+  "title": "Battery plus",
+  "depicts": "Battery with a plus",
+  "use": "Charging / add power",
+  "tags": [
+   "battery",
+   "plus",
+   "charge",
+   "power"
+  ]
+ },
+ "battery-warning": {
+  "set": "core",
+  "title": "Battery warning",
+  "depicts": "Battery with an exclamation mark",
+  "use": "Battery problem",
+  "tags": [
+   "battery",
+   "warning",
+   "alert",
+   "low",
+   "power"
+  ]
+ },
+ "bell-check": {
+  "set": "core",
+  "title": "Bell check",
+  "depicts": "Bell with a check",
+  "use": "Notifications read",
+  "tags": [
+   "bell",
+   "notification",
+   "check",
+   "read",
+   "done"
+  ]
+ },
+ "bell-minus": {
+  "set": "core",
+  "title": "Bell minus",
+  "depicts": "Bell with a minus",
+  "use": "Remove a notification",
+  "tags": [
+   "bell",
+   "notification",
+   "remove",
+   "unsubscribe"
+  ]
+ },
+ "bell-plus": {
+  "set": "core",
+  "title": "Bell plus",
+  "depicts": "Bell with a plus",
+  "use": "Add a notification",
+  "tags": [
+   "bell",
+   "notification",
+   "add",
+   "subscribe",
+   "alert"
+  ]
+ },
+ "bell-ringing": {
+  "set": "core",
+  "title": "Bell ringing",
+  "depicts": "Bell with motion arcs",
+  "use": "Active alert",
+  "tags": [
+   "bell",
+   "ringing",
+   "notification",
+   "alert",
+   "alarm"
+  ]
+ },
+ "bell-z": {
+  "set": "core",
+  "title": "Bell snooze",
+  "depicts": "Bell with a Z",
+  "use": "Snoozed notifications",
+  "tags": [
+   "bell",
+   "snooze",
+   "sleep",
+   "notification",
+   "mute"
+  ]
+ },
  "block": {
   "set": "core",
   "title": "Block",
@@ -138,6 +266,19 @@
    "prohibited",
    "stop",
    "deny"
+  ]
+ },
+ "blocks": {
+  "set": "core",
+  "title": "Blocks",
+  "depicts": "Three stacked blocks",
+  "use": "Components / building blocks",
+  "tags": [
+   "blocks",
+   "components",
+   "modules",
+   "build",
+   "stack"
   ]
  },
  "bluetooth": {
@@ -206,6 +347,109 @@
    "event",
    "month",
    "planner"
+  ]
+ },
+ "calendar-clock": {
+  "set": "core",
+  "title": "Calendar clock",
+  "depicts": "Calendar with a clock",
+  "use": "Scheduled time",
+  "tags": [
+   "calendar",
+   "clock",
+   "time",
+   "schedule",
+   "reminder"
+  ]
+ },
+ "calendar-cog": {
+  "set": "core",
+  "title": "Calendar settings",
+  "depicts": "Calendar with a gear",
+  "use": "Calendar settings",
+  "tags": [
+   "calendar",
+   "settings",
+   "gear",
+   "preferences"
+  ]
+ },
+ "calendar-dot": {
+  "set": "core",
+  "title": "Calendar dot",
+  "depicts": "Calendar with one marked day",
+  "use": "Selected date",
+  "tags": [
+   "calendar",
+   "date",
+   "today",
+   "selected",
+   "day"
+  ]
+ },
+ "calendar-heart": {
+  "set": "core",
+  "title": "Calendar heart",
+  "depicts": "Calendar with a heart",
+  "use": "Favourite date / anniversary",
+  "tags": [
+   "calendar",
+   "heart",
+   "favorite",
+   "date",
+   "event"
+  ]
+ },
+ "calendar-minus": {
+  "set": "core",
+  "title": "Calendar minus",
+  "depicts": "Calendar with a minus",
+  "use": "Remove event",
+  "tags": [
+   "calendar",
+   "minus",
+   "remove",
+   "event",
+   "date"
+  ]
+ },
+ "calendar-search": {
+  "set": "core",
+  "title": "Calendar search",
+  "depicts": "Calendar with a magnifier",
+  "use": "Find a date",
+  "tags": [
+   "calendar",
+   "search",
+   "find",
+   "date",
+   "event"
+  ]
+ },
+ "calendar-star": {
+  "set": "core",
+  "title": "Calendar star",
+  "depicts": "Calendar with a star",
+  "use": "Important date",
+  "tags": [
+   "calendar",
+   "star",
+   "important",
+   "event",
+   "highlight"
+  ]
+ },
+ "calendar-x": {
+  "set": "core",
+  "title": "Calendar x",
+  "depicts": "Calendar with a cross",
+  "use": "Cancel event",
+  "tags": [
+   "calendar",
+   "cancel",
+   "delete",
+   "event",
+   "date"
   ]
  },
  "call-incoming": {
@@ -372,6 +616,19 @@
    "team"
   ]
  },
+ "checkered": {
+  "set": "core",
+  "title": "Checkered",
+  "depicts": "Checkerboard",
+  "use": "Pattern / finish",
+  "tags": [
+   "checkered",
+   "checkerboard",
+   "pattern",
+   "grid",
+   "finish"
+  ]
+ },
  "checklist": {
   "set": "core",
   "title": "Checklist",
@@ -424,6 +681,32 @@
    "hour",
    "watch",
    "schedule"
+  ]
+ },
+ "clock-check": {
+  "set": "core",
+  "title": "Clock check",
+  "depicts": "Clock with a check",
+  "use": "On time / done",
+  "tags": [
+   "clock",
+   "time",
+   "check",
+   "done",
+   "on time"
+  ]
+ },
+ "clock-plus": {
+  "set": "core",
+  "title": "Clock plus",
+  "depicts": "Clock with a plus",
+  "use": "Add time",
+  "tags": [
+   "clock",
+   "time",
+   "add",
+   "extend",
+   "plus"
   ]
  },
  "cloud": {
@@ -572,6 +855,57 @@
    "clone"
   ]
  },
+ "copy-check": {
+  "set": "core",
+  "title": "Copy check",
+  "depicts": "Two documents with a check",
+  "use": "Copied",
+  "tags": [
+   "copy",
+   "copied",
+   "check",
+   "duplicate",
+   "done"
+  ]
+ },
+ "copy-minus": {
+  "set": "core",
+  "title": "Copy minus",
+  "depicts": "Two documents with a minus",
+  "use": "Remove copy",
+  "tags": [
+   "copy",
+   "minus",
+   "remove",
+   "duplicate"
+  ]
+ },
+ "copy-plus": {
+  "set": "core",
+  "title": "Copy plus",
+  "depicts": "Two documents with a plus",
+  "use": "Add copy",
+  "tags": [
+   "copy",
+   "plus",
+   "add",
+   "duplicate",
+   "new"
+  ]
+ },
+ "copy-x": {
+  "set": "core",
+  "title": "Copy x",
+  "depicts": "Two documents with a cross",
+  "use": "Discard copy",
+  "tags": [
+   "copy",
+   "delete",
+   "discard",
+   "duplicate",
+   "cancel"
+  ]
+ },
  "cpu": {
   "set": "core",
   "title": "Cpu",
@@ -584,6 +918,19 @@
    "hardware",
    "computer",
    "performance"
+  ]
+ },
+ "creative-commons": {
+  "set": "core",
+  "title": "Creative Commons",
+  "depicts": "Circle with CC",
+  "use": "Open licence",
+  "tags": [
+   "creative commons",
+   "license",
+   "cc",
+   "copyright",
+   "open"
   ]
  },
  "crop": {
@@ -612,6 +959,19 @@
    "vip",
    "owner",
    "pro"
+  ]
+ },
+ "cursor-text": {
+  "set": "core",
+  "title": "Text cursor",
+  "depicts": "I-beam cursor",
+  "use": "Text input",
+  "tags": [
+   "cursor",
+   "text",
+   "i-beam",
+   "input",
+   "caret"
   ]
  },
  "cut": {
@@ -729,6 +1089,19 @@
    "write",
    "modify",
    "change"
+  ]
+ },
+ "elevator": {
+  "set": "core",
+  "title": "Elevator",
+  "depicts": "Lift door with up and down arrows",
+  "use": "Elevator / lift",
+  "tags": [
+   "elevator",
+   "lift",
+   "up",
+   "down",
+   "floor"
   ]
  },
  "eraser": {
@@ -1015,6 +1388,18 @@
    "popular"
   ]
  },
+ "fire-extinguisher": {
+  "set": "core",
+  "title": "Fire extinguisher",
+  "depicts": "Fire extinguisher",
+  "use": "Fire safety",
+  "tags": [
+   "fire extinguisher",
+   "fire",
+   "safety",
+   "emergency"
+  ]
+ },
  "flag": {
   "set": "core",
   "title": "Flag",
@@ -1118,6 +1503,32 @@
    "analytics"
   ]
  },
+ "funnel-x": {
+  "set": "core",
+  "title": "Clear filter",
+  "depicts": "Funnel with a cross",
+  "use": "Clear filters",
+  "tags": [
+   "filter",
+   "funnel",
+   "clear",
+   "reset",
+   "remove"
+  ]
+ },
+ "galaxy": {
+  "set": "core",
+  "title": "Galaxy",
+  "depicts": "Spiral galaxy",
+  "use": "Space / universe",
+  "tags": [
+   "galaxy",
+   "space",
+   "universe",
+   "spiral",
+   "stars"
+  ]
+ },
  "gallery": {
   "set": "core",
   "title": "Gallery",
@@ -1143,6 +1554,19 @@
    "performance",
    "dashboard",
    "dial"
+  ]
+ },
+ "gavel": {
+  "set": "core",
+  "title": "Gavel",
+  "depicts": "Judge's gavel and block",
+  "use": "Law / auction",
+  "tags": [
+   "gavel",
+   "law",
+   "judge",
+   "auction",
+   "legal"
   ]
  },
  "grid-view": {
@@ -1182,6 +1606,19 @@
    "hash",
    "channel",
    "topic"
+  ]
+ },
+ "heading": {
+  "set": "core",
+  "title": "Heading",
+  "depicts": "Letter H",
+  "use": "Heading text",
+  "tags": [
+   "heading",
+   "h",
+   "title",
+   "text",
+   "typography"
   ]
  },
  "headphones": {
@@ -1259,6 +1696,19 @@
    "time",
    "loading",
    "sand timer"
+  ]
+ },
+ "hourglass-high": {
+  "set": "core",
+  "title": "Hourglass full",
+  "depicts": "Hourglass with sand on top",
+  "use": "Time remaining",
+  "tags": [
+   "hourglass",
+   "time",
+   "start",
+   "remaining",
+   "wait"
   ]
  },
  "humidity": {
@@ -1431,6 +1881,44 @@
    "sustainable"
   ]
  },
+ "lego": {
+  "set": "core",
+  "title": "Building brick",
+  "depicts": "Toy brick with two studs",
+  "use": "Building / components",
+  "tags": [
+   "brick",
+   "lego",
+   "toy",
+   "block",
+   "build"
+  ]
+ },
+ "letter-spacing": {
+  "set": "core",
+  "title": "Letter spacing",
+  "depicts": "Letter A over a double arrow",
+  "use": "Tracking / letter spacing",
+  "tags": [
+   "letter spacing",
+   "tracking",
+   "kerning",
+   "typography"
+  ]
+ },
+ "lifebuoy": {
+  "set": "core",
+  "title": "Lifebuoy",
+  "depicts": "Ring buoy",
+  "use": "Support / help",
+  "tags": [
+   "lifebuoy",
+   "help",
+   "support",
+   "rescue",
+   "safety"
+  ]
+ },
  "lightbulb": {
   "set": "core",
   "title": "Lightbulb",
@@ -1470,6 +1958,18 @@
    "favorite"
   ]
  },
+ "line-height": {
+  "set": "core",
+  "title": "Line height",
+  "depicts": "Lines with a vertical double arrow",
+  "use": "Line spacing",
+  "tags": [
+   "line height",
+   "leading",
+   "spacing",
+   "typography"
+  ]
+ },
  "link": {
   "set": "core",
   "title": "Link",
@@ -1493,6 +1993,32 @@
    "bulleted",
    "text",
    "editor"
+  ]
+ },
+ "list-numbers": {
+  "set": "core",
+  "title": "Numbered list",
+  "depicts": "List with numbers",
+  "use": "Ordered list",
+  "tags": [
+   "list",
+   "numbers",
+   "ordered",
+   "numbered",
+   "text"
+  ]
+ },
+ "list-tree": {
+  "set": "core",
+  "title": "List tree",
+  "depicts": "Nested list",
+  "use": "Hierarchy / outline",
+  "tags": [
+   "list",
+   "tree",
+   "hierarchy",
+   "nested",
+   "outline"
   ]
  },
  "list-view": {
@@ -1663,6 +2189,19 @@
    "loud"
   ]
  },
+ "metronome": {
+  "set": "core",
+  "title": "Metronome",
+  "depicts": "Metronome with pendulum",
+  "use": "Tempo / rhythm",
+  "tags": [
+   "metronome",
+   "tempo",
+   "rhythm",
+   "music",
+   "beat"
+  ]
+ },
  "mic-off": {
   "set": "core",
   "title": "Mic off",
@@ -1687,6 +2226,19 @@
    "record",
    "voice",
    "audio"
+  ]
+ },
+ "monitor-play": {
+  "set": "core",
+  "title": "Monitor play",
+  "depicts": "Screen with a play button",
+  "use": "Watch video",
+  "tags": [
+   "monitor",
+   "video",
+   "play",
+   "screen",
+   "stream"
   ]
  },
  "moon": {
@@ -1960,6 +2512,44 @@
    "overlay"
   ]
  },
+ "pilcrow": {
+  "set": "core",
+  "title": "Pilcrow",
+  "depicts": "Paragraph mark",
+  "use": "Paragraph",
+  "tags": [
+   "pilcrow",
+   "paragraph",
+   "text",
+   "formatting"
+  ]
+ },
+ "pilcrow-left": {
+  "set": "core",
+  "title": "Paragraph left",
+  "depicts": "Paragraph mark with a left arrow",
+  "use": "Right-to-left paragraph",
+  "tags": [
+   "pilcrow",
+   "paragraph",
+   "rtl",
+   "direction",
+   "left"
+  ]
+ },
+ "pilcrow-right": {
+  "set": "core",
+  "title": "Paragraph right",
+  "depicts": "Paragraph mark with a right arrow",
+  "use": "Left-to-right paragraph",
+  "tags": [
+   "pilcrow",
+   "paragraph",
+   "ltr",
+   "direction",
+   "right"
+  ]
+ },
  "pin": {
   "set": "core",
   "title": "Pin",
@@ -1997,6 +2587,19 @@
    "connect",
    "integration",
    "electricity"
+  ]
+ },
+ "pointer": {
+  "set": "core",
+  "title": "Pointer",
+  "depicts": "Hand with pointing finger",
+  "use": "Click / select",
+  "tags": [
+   "pointer",
+   "hand",
+   "click",
+   "tap",
+   "cursor"
   ]
  },
  "power": {
@@ -2140,6 +2743,19 @@
    "rotate"
   ]
  },
+ "regex": {
+  "set": "core",
+  "title": "Regex",
+  "depicts": "Asterisk and a dot",
+  "use": "Regular expression",
+  "tags": [
+   "regex",
+   "regular expression",
+   "pattern",
+   "search",
+   "code"
+  ]
+ },
  "repeat": {
   "set": "core",
   "title": "Repeat",
@@ -2192,6 +2808,19 @@
    "summary"
   ]
  },
+ "robot": {
+  "set": "core",
+  "title": "Robot",
+  "depicts": "Robot head",
+  "use": "Bot / automation",
+  "tags": [
+   "robot",
+   "bot",
+   "ai",
+   "automation",
+   "assistant"
+  ]
+ },
  "rocket": {
   "set": "core",
   "title": "Rocket",
@@ -2216,6 +2845,19 @@
    "image",
    "edit",
    "arrow"
+  ]
+ },
+ "rotate-3d": {
+  "set": "core",
+  "title": "Rotate 3D",
+  "depicts": "Cube with a rotation arrow",
+  "use": "Rotate in 3D",
+  "tags": [
+   "rotate",
+   "3d",
+   "cube",
+   "orbit",
+   "turn"
   ]
  },
  "router": {
@@ -2270,6 +2912,19 @@
    "capture"
   ]
  },
+ "scan-eye": {
+  "set": "core",
+  "title": "Scan eye",
+  "depicts": "Eye inside scan brackets",
+  "use": "Visual scan / preview",
+  "tags": [
+   "scan",
+   "eye",
+   "view",
+   "preview",
+   "detect"
+  ]
+ },
  "scatter-plot": {
   "set": "core",
   "title": "Scatter plot",
@@ -2281,6 +2936,19 @@
    "data",
    "correlation",
    "analytics"
+  ]
+ },
+ "scribble": {
+  "set": "core",
+  "title": "Scribble",
+  "depicts": "Back-and-forth scribble",
+  "use": "Freehand drawing",
+  "tags": [
+   "scribble",
+   "draw",
+   "freehand",
+   "sketch",
+   "doodle"
   ]
  },
  "search": {
@@ -2306,6 +2974,32 @@
    "message",
    "submit",
    "mail"
+  ]
+ },
+ "separator-horizontal": {
+  "set": "core",
+  "title": "Separator horizontal",
+  "depicts": "Line with arrows pointing away",
+  "use": "Split / spacing",
+  "tags": [
+   "separator",
+   "divider",
+   "split",
+   "horizontal",
+   "spacing"
+  ]
+ },
+ "separator-vertical": {
+  "set": "core",
+  "title": "Separator vertical",
+  "depicts": "Vertical line with arrows pointing away",
+  "use": "Split / spacing",
+  "tags": [
+   "separator",
+   "divider",
+   "split",
+   "vertical",
+   "spacing"
   ]
  },
  "server": {
@@ -2500,6 +3194,44 @@
    "winter"
   ]
  },
+ "sofa": {
+  "set": "core",
+  "title": "Sofa",
+  "depicts": "Couch",
+  "use": "Living room / furniture",
+  "tags": [
+   "sofa",
+   "couch",
+   "furniture",
+   "living room",
+   "lounge"
+  ]
+ },
+ "solar-panel": {
+  "set": "core",
+  "title": "Solar panel",
+  "depicts": "Solar panel on a stand",
+  "use": "Solar energy",
+  "tags": [
+   "solar",
+   "panel",
+   "energy",
+   "renewable",
+   "power"
+  ]
+ },
+ "space": {
+  "set": "core",
+  "title": "Space",
+  "depicts": "Space bar symbol",
+  "use": "Space character",
+  "tags": [
+   "space",
+   "spacebar",
+   "keyboard",
+   "blank"
+  ]
+ },
  "sparkle": {
   "set": "core",
   "title": "Sparkle",
@@ -2525,6 +3257,18 @@
    "sound",
    "loudspeaker",
    "music"
+  ]
+ },
+ "spiral": {
+  "set": "core",
+  "title": "Spiral",
+  "depicts": "Spiral",
+  "use": "Hypnotic / swirl",
+  "tags": [
+   "spiral",
+   "swirl",
+   "twist",
+   "loop"
   ]
  },
  "split-view": {
@@ -2592,6 +3336,32 @@
    "race"
   ]
  },
+ "strikethrough": {
+  "set": "core",
+  "title": "Strikethrough",
+  "depicts": "Letter S struck through",
+  "use": "Strikethrough text",
+  "tags": [
+   "strikethrough",
+   "strike",
+   "text",
+   "formatting",
+   "delete"
+  ]
+ },
+ "subscript": {
+  "set": "core",
+  "title": "Subscript",
+  "depicts": "Letter x with a lowered 2",
+  "use": "Subscript",
+  "tags": [
+   "subscript",
+   "text",
+   "formatting",
+   "chemistry",
+   "index"
+  ]
+ },
  "sum": {
   "set": "core",
   "title": "Sum",
@@ -2616,6 +3386,19 @@
    "sunny",
    "day",
    "brightness"
+  ]
+ },
+ "superscript": {
+  "set": "core",
+  "title": "Superscript",
+  "depicts": "Letter x with a raised 2",
+  "use": "Superscript",
+  "tags": [
+   "superscript",
+   "text",
+   "formatting",
+   "exponent",
+   "power"
   ]
  },
  "sync": {
@@ -2747,6 +3530,19 @@
    "editor"
   ]
  },
+ "text-wrap": {
+  "set": "core",
+  "title": "Text wrap",
+  "depicts": "Lines with a wrapping arrow",
+  "use": "Wrap text",
+  "tags": [
+   "text wrap",
+   "wrap",
+   "line break",
+   "text",
+   "formatting"
+  ]
+ },
  "thumbs-down": {
   "set": "core",
   "title": "Thumbs down",
@@ -2786,6 +3582,19 @@
    "alarm"
   ]
  },
+ "tip-jar": {
+  "set": "core",
+  "title": "Tip jar",
+  "depicts": "Jar with a heart and a coin above",
+  "use": "Tips / gratuity",
+  "tags": [
+   "tip",
+   "jar",
+   "gratuity",
+   "coin",
+   "donation"
+  ]
+ },
  "toggle-off": {
   "set": "core",
   "title": "Toggle off",
@@ -2810,6 +3619,19 @@
    "on",
    "setting",
    "enable"
+  ]
+ },
+ "toilet-paper": {
+  "set": "core",
+  "title": "Toilet paper",
+  "depicts": "Roll of toilet paper",
+  "use": "Restroom / supplies",
+  "tags": [
+   "toilet paper",
+   "roll",
+   "restroom",
+   "bathroom",
+   "tissue"
   ]
  },
  "trash": {
@@ -3029,6 +3851,19 @@
    "minus"
   ]
  },
+ "user-search": {
+  "set": "core",
+  "title": "User search",
+  "depicts": "Person with a magnifier",
+  "use": "Find people",
+  "tags": [
+   "user",
+   "search",
+   "find",
+   "person",
+   "people"
+  ]
+ },
  "user-settings": {
   "set": "core",
   "title": "User settings",
@@ -3040,6 +3875,32 @@
    "account",
    "gear",
    "profile"
+  ]
+ },
+ "user-shield": {
+  "set": "core",
+  "title": "User shield",
+  "depicts": "Person with a shield",
+  "use": "Account security / admin",
+  "tags": [
+   "user",
+   "shield",
+   "security",
+   "admin",
+   "protected"
+  ]
+ },
+ "user-star": {
+  "set": "core",
+  "title": "User star",
+  "depicts": "Person with a star",
+  "use": "Favourite contact / VIP",
+  "tags": [
+   "user",
+   "star",
+   "favorite",
+   "vip",
+   "person"
   ]
  },
  "users-group": {
@@ -3066,6 +3927,19 @@
    "check",
    "approved",
    "trusted"
+  ]
+ },
+ "vibrate": {
+  "set": "core",
+  "title": "Vibrate",
+  "depicts": "Phone with vibration marks",
+  "use": "Vibrate mode",
+  "tags": [
+   "vibrate",
+   "phone",
+   "silent",
+   "mode",
+   "buzz"
   ]
  },
  "video": {
@@ -3157,6 +4031,19 @@
    "loud"
   ]
  },
+ "wallpaper": {
+  "set": "core",
+  "title": "Wallpaper",
+  "depicts": "Screen with a landscape",
+  "use": "Background image",
+  "tags": [
+   "wallpaper",
+   "background",
+   "desktop",
+   "image",
+   "screen"
+  ]
+ },
  "water-drop": {
   "set": "core",
   "title": "Water drop",
@@ -3168,6 +4055,19 @@
    "liquid",
    "rain",
    "hydration"
+  ]
+ },
+ "wave": {
+  "set": "core",
+  "title": "Waves",
+  "depicts": "Two wavy lines",
+  "use": "Water / sea",
+  "tags": [
+   "wave",
+   "water",
+   "sea",
+   "ocean",
+   "flow"
   ]
  },
  "webcam": {
@@ -3194,6 +4094,19 @@
    "internet",
    "network",
    "connection"
+  ]
+ },
+ "wifi-low": {
+  "set": "core",
+  "title": "Wi-Fi low",
+  "depicts": "Wi-Fi with one bar",
+  "use": "Weak signal",
+  "tags": [
+   "wifi",
+   "signal",
+   "weak",
+   "low",
+   "network"
   ]
  },
  "wifi-off": {
@@ -3233,6 +4146,19 @@
    "app",
    "screen",
    "interface"
+  ]
+ },
+ "wrench": {
+  "set": "core",
+  "title": "Wrench",
+  "depicts": "Spanner",
+  "use": "Tools / maintenance",
+  "tags": [
+   "wrench",
+   "spanner",
+   "tool",
+   "repair",
+   "maintenance"
   ]
  },
  "zoom-in": {
@@ -12307,6 +13233,19 @@
    "done"
   ]
  },
+ "checks": {
+  "set": "primitives",
+  "title": "Checks",
+  "depicts": "Two check marks",
+  "use": "Read / all done",
+  "tags": [
+   "check",
+   "double",
+   "read",
+   "done",
+   "delivered"
+  ]
+ },
  "chevron-down": {
   "set": "primitives",
   "title": "Chevron down",
@@ -12477,6 +13416,19 @@
    "result"
   ]
  },
+ "exclamation-mark": {
+  "set": "primitives",
+  "title": "Exclamation mark",
+  "depicts": "Exclamation mark",
+  "use": "Attention",
+  "tags": [
+   "exclamation",
+   "warning",
+   "attention",
+   "important",
+   "mark"
+  ]
+ },
  "exit-fullscreen": {
   "set": "primitives",
   "title": "Exit fullscreen",
@@ -12537,6 +13489,19 @@
    "apps",
    "menu",
    "launcher"
+  ]
+ },
+ "grip-horizontal": {
+  "set": "primitives",
+  "title": "Grip horizontal",
+  "depicts": "Two rows of dots",
+  "use": "Drag handle",
+  "tags": [
+   "grip",
+   "drag",
+   "handle",
+   "move",
+   "reorder"
   ]
  },
  "info": {
@@ -12760,6 +13725,19 @@
    "expand"
   ]
  },
+ "question-mark": {
+  "set": "primitives",
+  "title": "Question mark",
+  "depicts": "Question mark",
+  "use": "Help / unknown",
+  "tags": [
+   "question",
+   "help",
+   "unknown",
+   "faq",
+   "mark"
+  ]
+ },
  "record": {
   "set": "primitives",
   "title": "Record",
@@ -12834,6 +13812,18 @@
    "arrange"
   ]
  },
+ "sort-ascending": {
+  "set": "primitives",
+  "title": "Sort ascending",
+  "depicts": "Bars of increasing length with an up arrow",
+  "use": "Sort ascending",
+  "tags": [
+   "sort",
+   "ascending",
+   "order",
+   "up"
+  ]
+ },
  "square": {
   "set": "primitives",
   "title": "Square",
@@ -12858,6 +13848,18 @@
    "square"
   ]
  },
+ "tilde": {
+  "set": "primitives",
+  "title": "Tilde",
+  "depicts": "Tilde",
+  "use": "Approximately",
+  "tags": [
+   "tilde",
+   "approximately",
+   "wave",
+   "about"
+  ]
+ },
  "triangle": {
   "set": "primitives",
   "title": "Triangle",
@@ -12880,6 +13882,19 @@
    "alert",
    "caution",
    "triangle"
+  ]
+ },
+ "wave-sine": {
+  "set": "primitives",
+  "title": "Sine wave",
+  "depicts": "One period of a sine wave",
+  "use": "Signal / frequency",
+  "tags": [
+   "sine",
+   "wave",
+   "signal",
+   "frequency",
+   "oscillation"
   ]
  },
  "x": {
