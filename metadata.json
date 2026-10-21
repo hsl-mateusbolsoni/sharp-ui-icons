@@ -81,6 +81,19 @@
    "ring"
   ]
  },
+ "alarm-smoke": {
+  "set": "core",
+  "title": "Smoke alarm",
+  "depicts": "Smoke detector with rising smoke",
+  "use": "Smoke / fire alarm",
+  "tags": [
+   "smoke",
+   "alarm",
+   "detector",
+   "fire",
+   "safety"
+  ]
+ },
  "alien": {
   "set": "core",
   "title": "Alien",
@@ -140,6 +153,19 @@
    "top",
    "layout",
    "arrange"
+  ]
+ },
+ "antenna": {
+  "set": "core",
+  "title": "Antenna",
+  "depicts": "Mast broadcasting signal waves",
+  "use": "Signal / broadcast",
+  "tags": [
+   "antenna",
+   "signal",
+   "broadcast",
+   "radio",
+   "tower"
   ]
  },
  "aperture": {
@@ -221,6 +247,19 @@
    "chop",
    "wood",
    "weapon"
+  ]
+ },
+ "baby-carriage": {
+  "set": "core",
+  "title": "Baby carriage",
+  "depicts": "Pram with a hood",
+  "use": "Baby / family",
+  "tags": [
+   "baby",
+   "pram",
+   "stroller",
+   "carriage",
+   "family"
   ]
  },
  "backspace": {
@@ -445,6 +484,19 @@
    "mute"
   ]
  },
+ "binary": {
+  "set": "core",
+  "title": "Binary",
+  "depicts": "Ones and zeros",
+  "use": "Binary / code",
+  "tags": [
+   "binary",
+   "code",
+   "data",
+   "bits",
+   "digital"
+  ]
+ },
  "biohazard": {
   "set": "core",
   "title": "Biohazard",
@@ -469,6 +521,19 @@
    "nature",
    "sparrow",
    "tweet"
+  ]
+ },
+ "blender": {
+  "set": "core",
+  "title": "Blender",
+  "depicts": "Blender jar on its base",
+  "use": "Kitchen / smoothie",
+  "tags": [
+   "blender",
+   "kitchen",
+   "appliance",
+   "smoothie",
+   "mix"
   ]
  },
  "block": {
@@ -509,6 +574,32 @@
    "connection",
    "pairing",
    "device"
+  ]
+ },
+ "bluetooth-connected": {
+  "set": "core",
+  "title": "Bluetooth connected",
+  "depicts": "Bluetooth rune between two dots",
+  "use": "Bluetooth paired",
+  "tags": [
+   "bluetooth",
+   "connected",
+   "paired",
+   "wireless",
+   "device"
+  ]
+ },
+ "bluetooth-x": {
+  "set": "core",
+  "title": "Bluetooth x",
+  "depicts": "Bluetooth rune with a cross",
+  "use": "Bluetooth off / failed",
+  "tags": [
+   "bluetooth",
+   "disconnected",
+   "off",
+   "x",
+   "wireless"
   ]
  },
  "bold": {
@@ -589,6 +680,19 @@
    "library"
   ]
  },
+ "broom": {
+  "set": "core",
+  "title": "Broom",
+  "depicts": "Broom",
+  "use": "Clean / clear",
+  "tags": [
+   "broom",
+   "clean",
+   "sweep",
+   "clear",
+   "housekeeping"
+  ]
+ },
  "bug": {
   "set": "core",
   "title": "Bug",
@@ -601,6 +705,19 @@
    "debug",
    "issue",
    "insect"
+  ]
+ },
+ "bulldozer": {
+  "set": "core",
+  "title": "Bulldozer",
+  "depicts": "Bulldozer with a blade",
+  "use": "Construction",
+  "tags": [
+   "bulldozer",
+   "construction",
+   "excavation",
+   "vehicle",
+   "building"
   ]
  },
  "butterfly": {
@@ -876,6 +993,32 @@
    "accessibility",
    "video",
    "transcript"
+  ]
+ },
+ "car-battery": {
+  "set": "core",
+  "title": "Car battery",
+  "depicts": "Battery block with terminals",
+  "use": "Battery / electrical",
+  "tags": [
+   "battery",
+   "car",
+   "electrical",
+   "power",
+   "terminal"
+  ]
+ },
+ "caravan": {
+  "set": "core",
+  "title": "Caravan",
+  "depicts": "Towed caravan trailer",
+  "use": "Camping / road trip",
+  "tags": [
+   "caravan",
+   "trailer",
+   "camping",
+   "travel",
+   "road trip"
   ]
  },
  "carousel": {
@@ -1156,6 +1299,19 @@
    "religion",
    "worship",
    "building"
+  ]
+ },
+ "cigarette": {
+  "set": "core",
+  "title": "Cigarette",
+  "depicts": "Lit cigarette with smoke",
+  "use": "Smoking area",
+  "tags": [
+   "cigarette",
+   "smoking",
+   "tobacco",
+   "smoke",
+   "area"
   ]
  },
  "clipboard-check": {
@@ -1604,6 +1760,19 @@
    "cookies"
   ]
  },
+ "cooking-pot": {
+  "set": "core",
+  "title": "Cooking pot",
+  "depicts": "Pot with a lid",
+  "use": "Cooking / recipe",
+  "tags": [
+   "pot",
+   "cooking",
+   "kitchen",
+   "recipe",
+   "stew"
+  ]
+ },
  "copy": {
   "set": "core",
   "title": "Copy",
@@ -1970,6 +2139,19 @@
    "chance"
   ]
  },
+ "disc": {
+  "set": "core",
+  "title": "Disc",
+  "depicts": "Compact disc",
+  "use": "CD / media",
+  "tags": [
+   "disc",
+   "cd",
+   "dvd",
+   "media",
+   "music"
+  ]
+ },
  "document-scan": {
   "set": "core",
   "title": "Document scan",
@@ -1994,6 +2176,19 @@
    "animal",
    "puppy",
    "canine"
+  ]
+ },
+ "door-open": {
+  "set": "core",
+  "title": "Door open",
+  "depicts": "Open door in its frame",
+  "use": "Exit / enter",
+  "tags": [
+   "door",
+   "open",
+   "exit",
+   "enter",
+   "room"
   ]
  },
  "download": {
@@ -2086,6 +2281,19 @@
    "floor"
   ]
  },
+ "engine": {
+  "set": "core",
+  "title": "Engine",
+  "depicts": "Engine block",
+  "use": "Engine / motor",
+  "tags": [
+   "engine",
+   "motor",
+   "car",
+   "mechanic",
+   "power"
+  ]
+ },
  "eraser": {
   "set": "core",
   "title": "Eraser",
@@ -2162,6 +2370,32 @@
    "biometric",
    "unlock",
    "scan"
+  ]
+ },
+ "factory": {
+  "set": "core",
+  "title": "Factory",
+  "depicts": "Factory with a sawtooth roof and a chimney",
+  "use": "Industry / manufacturing",
+  "tags": [
+   "factory",
+   "industry",
+   "manufacturing",
+   "plant",
+   "production"
+  ]
+ },
+ "fan": {
+  "set": "core",
+  "title": "Fan",
+  "depicts": "Desk fan",
+  "use": "Cooling / ventilation",
+  "tags": [
+   "fan",
+   "cooling",
+   "air",
+   "ventilation",
+   "climate"
   ]
  },
  "favorite": {
@@ -3070,6 +3304,19 @@
    "x"
   ]
  },
+ "goggles": {
+  "set": "core",
+  "title": "Goggles",
+  "depicts": "Safety goggles",
+  "use": "Eye protection / lab",
+  "tags": [
+   "goggles",
+   "safety",
+   "lab",
+   "eyes",
+   "protection"
+  ]
+ },
  "golf": {
   "set": "core",
   "title": "Golf",
@@ -3081,6 +3328,19 @@
    "hole",
    "sport",
    "course"
+  ]
+ },
+ "gpu": {
+  "set": "core",
+  "title": "GPU",
+  "depicts": "Graphics card with two fans",
+  "use": "Graphics / compute",
+  "tags": [
+   "gpu",
+   "graphics",
+   "card",
+   "hardware",
+   "compute"
   ]
  },
  "grid-3x3": {
@@ -3120,6 +3380,19 @@
    "instrument",
    "acoustic",
    "band"
+  ]
+ },
+ "hamburger": {
+  "set": "core",
+  "title": "Hamburger",
+  "depicts": "Burger with buns and a patty",
+  "use": "Fast food",
+  "tags": [
+   "hamburger",
+   "burger",
+   "food",
+   "fast food",
+   "restaurant"
   ]
  },
  "hammer": {
@@ -3172,6 +3445,19 @@
    "storage",
    "hdd",
    "data"
+  ]
+ },
+ "hard-hat": {
+  "set": "core",
+  "title": "Hard hat",
+  "depicts": "Safety helmet with a brim",
+  "use": "Construction / safety",
+  "tags": [
+   "hard hat",
+   "helmet",
+   "construction",
+   "safety",
+   "worker"
   ]
  },
  "hashtag": {
@@ -3237,6 +3523,19 @@
    "music",
    "listen",
    "sound"
+  ]
+ },
+ "heart-handshake": {
+  "set": "core",
+  "title": "Heart handshake",
+  "depicts": "Heart with joined hands",
+  "use": "Care / volunteering",
+  "tags": [
+   "heart",
+   "handshake",
+   "care",
+   "charity",
+   "volunteer"
   ]
  },
  "heart-minus": {
@@ -3524,6 +3823,19 @@
    "computer"
   ]
  },
+ "keyhole": {
+  "set": "core",
+  "title": "Keyhole",
+  "depicts": "Keyhole in a circle",
+  "use": "Locked / private",
+  "tags": [
+   "keyhole",
+   "lock",
+   "private",
+   "secure",
+   "access"
+  ]
+ },
  "lasso": {
   "set": "core",
   "title": "Lasso",
@@ -3601,6 +3913,19 @@
    "green",
    "plant",
    "sustainable"
+  ]
+ },
+ "lectern": {
+  "set": "core",
+  "title": "Lectern",
+  "depicts": "Speaker's lectern",
+  "use": "Speech / presentation",
+  "tags": [
+   "lectern",
+   "podium",
+   "speech",
+   "presentation",
+   "talk"
   ]
  },
  "lego": {
@@ -4093,6 +4418,19 @@
    "new"
   ]
  },
+ "martini": {
+  "set": "core",
+  "title": "Martini",
+  "depicts": "Cocktail glass with an olive",
+  "use": "Bar / cocktails",
+  "tags": [
+   "martini",
+   "cocktail",
+   "bar",
+   "drink",
+   "nightlife"
+  ]
+ },
  "measure": {
   "set": "core",
   "title": "Measure",
@@ -4234,6 +4572,19 @@
    "night",
    "sleep",
    "dark"
+  ]
+ },
+ "moped": {
+  "set": "core",
+  "title": "Moped",
+  "depicts": "Scooter-style moped",
+  "use": "Scooter / delivery",
+  "tags": [
+   "moped",
+   "scooter",
+   "vespa",
+   "delivery",
+   "vehicle"
   ]
  },
  "mosque": {
@@ -4457,6 +4808,19 @@
    "shopping"
   ]
  },
+ "parachute": {
+  "set": "core",
+  "title": "Parachute",
+  "depicts": "Parachute with a crate",
+  "use": "Airdrop / delivery",
+  "tags": [
+   "parachute",
+   "airdrop",
+   "skydiving",
+   "delivery",
+   "drop"
+  ]
+ },
  "park": {
   "set": "core",
   "title": "Park",
@@ -4647,6 +5011,32 @@
    "call",
    "handset",
    "telephone"
+  ]
+ },
+ "phone-pause": {
+  "set": "core",
+  "title": "Phone pause",
+  "depicts": "Handset with pause bars",
+  "use": "Call on hold",
+  "tags": [
+   "phone",
+   "call",
+   "hold",
+   "pause",
+   "wait"
+  ]
+ },
+ "phone-plus": {
+  "set": "core",
+  "title": "Phone plus",
+  "depicts": "Handset with a plus",
+  "use": "Add call / new contact",
+  "tags": [
+   "phone",
+   "call",
+   "add",
+   "plus",
+   "contact"
   ]
  },
  "piano": {
@@ -5049,6 +5439,19 @@
    "pride"
   ]
  },
+ "receipt-euro": {
+  "set": "core",
+  "title": "Receipt euro",
+  "depicts": "Receipt with a euro sign",
+  "use": "Invoice in euros",
+  "tags": [
+   "receipt",
+   "euro",
+   "invoice",
+   "bill",
+   "payment"
+  ]
+ },
  "redo": {
   "set": "core",
   "title": "Redo",
@@ -5322,6 +5725,19 @@
    "analytics"
   ]
  },
+ "screen-share": {
+  "set": "core",
+  "title": "Screen share",
+  "depicts": "Monitor with an up arrow",
+  "use": "Share screen",
+  "tags": [
+   "screen",
+   "share",
+   "present",
+   "monitor",
+   "cast"
+  ]
+ },
  "scribble": {
   "set": "core",
   "title": "Scribble",
@@ -5410,6 +5826,19 @@
    "data center",
    "backend",
    "rack"
+  ]
+ },
+ "server-cog": {
+  "set": "core",
+  "title": "Server cog",
+  "depicts": "Server with a gear",
+  "use": "Server settings",
+  "tags": [
+   "server",
+   "settings",
+   "gear",
+   "config",
+   "infrastructure"
   ]
  },
  "session": {
@@ -5526,6 +5955,32 @@
    "tool"
   ]
  },
+ "shredder": {
+  "set": "core",
+  "title": "Shredder",
+  "depicts": "Paper shredder cutting a sheet",
+  "use": "Shred / destroy",
+  "tags": [
+   "shredder",
+   "destroy",
+   "paper",
+   "delete",
+   "office"
+  ]
+ },
+ "shrimp": {
+  "set": "core",
+  "title": "Shrimp",
+  "depicts": "Curled shrimp",
+  "use": "Seafood / allergen",
+  "tags": [
+   "shrimp",
+   "seafood",
+   "prawn",
+   "allergen",
+   "food"
+  ]
+ },
  "shuffle": {
   "set": "core",
   "title": "Shuffle",
@@ -5578,6 +6033,32 @@
    "reception"
   ]
  },
+ "siren": {
+  "set": "core",
+  "title": "Siren",
+  "depicts": "Emergency siren light",
+  "use": "Alert / emergency",
+  "tags": [
+   "siren",
+   "alarm",
+   "emergency",
+   "alert",
+   "police"
+  ]
+ },
+ "skull": {
+  "set": "core",
+  "title": "Skull",
+  "depicts": "Skull",
+  "use": "Danger / poison",
+  "tags": [
+   "skull",
+   "danger",
+   "poison",
+   "death",
+   "toxic"
+  ]
+ },
  "smartphone": {
   "set": "core",
   "title": "Smartphone",
@@ -5615,6 +6096,19 @@
    "cold",
    "freeze",
    "winter"
+  ]
+ },
+ "sock": {
+  "set": "core",
+  "title": "Sock",
+  "depicts": "Sock",
+  "use": "Clothing / laundry",
+  "tags": [
+   "sock",
+   "clothing",
+   "laundry",
+   "apparel",
+   "feet"
   ]
  },
  "sofa": {
@@ -6019,6 +6513,32 @@
    "navigation"
   ]
  },
+ "tag-plus": {
+  "set": "core",
+  "title": "Tag plus",
+  "depicts": "Price tag with a plus",
+  "use": "Add tag / label",
+  "tags": [
+   "tag",
+   "label",
+   "add",
+   "plus",
+   "price"
+  ]
+ },
+ "tags": {
+  "set": "core",
+  "title": "Tags",
+  "depicts": "Two stacked price tags",
+  "use": "Labels / categories",
+  "tags": [
+   "tags",
+   "labels",
+   "categories",
+   "price",
+   "organize"
+  ]
+ },
  "target": {
   "set": "core",
   "title": "Target",
@@ -6214,6 +6734,19 @@
    "enable"
   ]
  },
+ "toilet": {
+  "set": "core",
+  "title": "Toilet",
+  "depicts": "Toilet seen from the side",
+  "use": "Restroom",
+  "tags": [
+   "toilet",
+   "restroom",
+   "wc",
+   "bathroom",
+   "lavatory"
+  ]
+ },
  "toilet-paper": {
   "set": "core",
   "title": "Toilet paper",
@@ -6227,6 +6760,19 @@
    "tissue"
   ]
  },
+ "toolbox": {
+  "set": "core",
+  "title": "Toolbox",
+  "depicts": "Toolbox with a handle",
+  "use": "Tools / utilities",
+  "tags": [
+   "toolbox",
+   "tools",
+   "utilities",
+   "repair",
+   "kit"
+  ]
+ },
  "tornado": {
   "set": "core",
   "title": "Tornado",
@@ -6238,6 +6784,19 @@
    "wind",
    "twister",
    "weather"
+  ]
+ },
+ "tractor": {
+  "set": "core",
+  "title": "Tractor",
+  "depicts": "Farm tractor",
+  "use": "Farming / agriculture",
+  "tags": [
+   "tractor",
+   "farm",
+   "agriculture",
+   "vehicle",
+   "rural"
   ]
  },
  "trademark": {
@@ -6717,6 +7276,19 @@
    "frame"
   ]
  },
+ "virus": {
+  "set": "core",
+  "title": "Virus",
+  "depicts": "Virus particle with spikes",
+  "use": "Infection / malware",
+  "tags": [
+   "virus",
+   "infection",
+   "germ",
+   "malware",
+   "disease"
+  ]
+ },
  "visibility": {
   "set": "core",
   "title": "Visibility",
@@ -6804,6 +7376,19 @@
    "desktop",
    "image",
    "screen"
+  ]
+ },
+ "washing-machine": {
+  "set": "core",
+  "title": "Washing machine",
+  "depicts": "Front-loading washing machine",
+  "use": "Laundry",
+  "tags": [
+   "washing machine",
+   "laundry",
+   "washer",
+   "appliance",
+   "clean"
   ]
  },
  "water-drop": {
@@ -17009,6 +17594,19 @@
    "five",
    "polygon",
    "geometry"
+  ]
+ },
+ "pi": {
+  "set": "primitives",
+  "title": "Pi",
+  "depicts": "Greek letter pi",
+  "use": "Pi / math constant",
+  "tags": [
+   "pi",
+   "math",
+   "constant",
+   "greek",
+   "circle"
   ]
  },
  "play": {
