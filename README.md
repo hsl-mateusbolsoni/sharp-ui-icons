@@ -2,7 +2,7 @@
 
 ![Sharp UI Icons in outline, filled and duotone](previews/banner.svg)
 
-A free icon set for interfaces: **1,077 icons, each in three styles** (outline, filled and duotone). It has a core UI set plus nine industry sets.
+A free icon set for interfaces: **1,150 icons, each in three styles** (outline, filled and duotone). It has a core UI set plus nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke, square ends and sharp corners. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -10,7 +10,7 @@ Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke, square ends and sha
 
 | Set | Icons | Preview |
 |---|---|---|
-| Core | 322 | [core](previews/core.svg) |
+| Core | 393 | [core](previews/core.svg) |
 | Healthcare | 75 | [healthcare](previews/healthcare.svg) |
 | Logistics | 75 | [logistics](previews/logistics.svg) |
 | Finance | 75 | [finance](previews/finance.svg) |
@@ -20,7 +20,7 @@ Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke, square ends and sha
 | Transportation | 75 | [transportation](previews/transportation.svg) |
 | Groceries | 75 | [groceries](previews/groceries.svg) |
 | Tourism | 75 | [tourism](previews/tourism.svg) |
-| Primitives (arrows, chevrons, check, media controls…) | 80 | [primitives](previews/primitives.svg) |
+| Primitives (arrows, chevrons, check, media controls…) | 82 | [primitives](previews/primitives.svg) |
 
 The industry sets cover the actions and states products in each field actually show (`prescription-refill`, `shipment-delayed`, `card-freeze`), as well as the classic objects.
 

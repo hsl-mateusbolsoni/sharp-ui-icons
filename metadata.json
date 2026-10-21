@@ -14,6 +14,19 @@
    "signal"
   ]
  },
+ "ad": {
+  "set": "core",
+  "title": "Ad",
+  "depicts": "Letters AD in a frame",
+  "use": "Advertisement",
+  "tags": [
+   "ad",
+   "advertisement",
+   "sponsored",
+   "promo",
+   "marketing"
+  ]
+ },
  "address-book": {
   "set": "core",
   "title": "Address book",
@@ -42,6 +55,54 @@
    "ring"
   ]
  },
+ "align-bottom": {
+  "set": "core",
+  "title": "Align bottom",
+  "depicts": "Two blocks standing on a bottom line",
+  "use": "Align to bottom",
+  "tags": [
+   "align",
+   "bottom",
+   "layout",
+   "arrange"
+  ]
+ },
+ "align-center-horizontal": {
+  "set": "core",
+  "title": "Align middle",
+  "depicts": "Two blocks centred on a horizontal line",
+  "use": "Align vertical centres",
+  "tags": [
+   "align",
+   "center",
+   "middle",
+   "layout"
+  ]
+ },
+ "align-center-vertical": {
+  "set": "core",
+  "title": "Align centre",
+  "depicts": "Two blocks centred on a vertical line",
+  "use": "Align horizontal centres",
+  "tags": [
+   "align",
+   "center",
+   "layout",
+   "arrange"
+  ]
+ },
+ "align-top": {
+  "set": "core",
+  "title": "Align top",
+  "depicts": "Two blocks hanging from a top line",
+  "use": "Align to top",
+  "tags": [
+   "align",
+   "top",
+   "layout",
+   "arrange"
+  ]
+ },
  "archive": {
   "set": "core",
   "title": "Archive",
@@ -54,6 +115,19 @@
    "store",
    "file away",
    "backup"
+  ]
+ },
+ "article": {
+  "set": "core",
+  "title": "Article",
+  "depicts": "Page with a title block and text lines",
+  "use": "Article / blog post",
+  "tags": [
+   "article",
+   "post",
+   "blog",
+   "news",
+   "content"
   ]
  },
  "attachment": {
@@ -95,6 +169,19 @@
    "erase",
    "keyboard",
    "remove"
+  ]
+ },
+ "barrel": {
+  "set": "core",
+  "title": "Barrel",
+  "depicts": "Wooden barrel with hoops",
+  "use": "Storage / cask",
+  "tags": [
+   "barrel",
+   "cask",
+   "storage",
+   "keg",
+   "container"
   ]
  },
  "baseline": {
@@ -308,6 +395,19 @@
    "typography"
   ]
  },
+ "bomb": {
+  "set": "core",
+  "title": "Bomb",
+  "depicts": "Round bomb with a fuse",
+  "use": "Explode / destroy",
+  "tags": [
+   "bomb",
+   "explode",
+   "destroy",
+   "danger",
+   "boom"
+  ]
+ },
  "bookmark": {
   "set": "core",
   "title": "Bookmark",
@@ -319,6 +419,44 @@
    "ribbon",
    "read later",
    "favorite"
+  ]
+ },
+ "bookmark-minus": {
+  "set": "core",
+  "title": "Bookmark minus",
+  "depicts": "Bookmark with a minus",
+  "use": "Remove bookmark",
+  "tags": [
+   "bookmark",
+   "remove",
+   "unsave",
+   "minus"
+  ]
+ },
+ "bookmark-plus": {
+  "set": "core",
+  "title": "Bookmark plus",
+  "depicts": "Bookmark with a plus",
+  "use": "Save to bookmarks",
+  "tags": [
+   "bookmark",
+   "add",
+   "save",
+   "plus",
+   "favorite"
+  ]
+ },
+ "bookmarks": {
+  "set": "core",
+  "title": "Bookmarks",
+  "depicts": "Two stacked bookmarks",
+  "use": "Saved items",
+  "tags": [
+   "bookmarks",
+   "saved",
+   "collection",
+   "favorites",
+   "library"
   ]
  },
  "bug": {
@@ -561,6 +699,19 @@
    "statistics"
   ]
  },
+ "chart-donut": {
+  "set": "core",
+  "title": "Donut chart",
+  "depicts": "Ring chart with a segment",
+  "use": "Proportions",
+  "tags": [
+   "chart",
+   "donut",
+   "ring",
+   "proportion",
+   "analytics"
+  ]
+ },
  "chart-line": {
   "set": "core",
   "title": "Chart line",
@@ -657,6 +808,18 @@
    "complete"
   ]
  },
+ "clipboard-copy": {
+  "set": "core",
+  "title": "Clipboard copy",
+  "depicts": "Clipboard with a left arrow",
+  "use": "Copy to clipboard",
+  "tags": [
+   "clipboard",
+   "copy",
+   "paste",
+   "duplicate"
+  ]
+ },
  "clipboard-list": {
   "set": "core",
   "title": "Clipboard list",
@@ -668,6 +831,32 @@
    "notes",
    "tasks",
    "inventory"
+  ]
+ },
+ "clipboard-plus": {
+  "set": "core",
+  "title": "Clipboard plus",
+  "depicts": "Clipboard with a plus",
+  "use": "Add to clipboard / new entry",
+  "tags": [
+   "clipboard",
+   "add",
+   "plus",
+   "new",
+   "task"
+  ]
+ },
+ "clipboard-x": {
+  "set": "core",
+  "title": "Clipboard x",
+  "depicts": "Clipboard with a cross",
+  "use": "Clear clipboard",
+  "tags": [
+   "clipboard",
+   "clear",
+   "remove",
+   "delete",
+   "cancel"
   ]
  },
  "clock": {
@@ -827,6 +1016,19 @@
    "message",
    "feedback",
    "plus"
+  ]
+ },
+ "confetti": {
+  "set": "core",
+  "title": "Confetti",
+  "depicts": "Party cone with confetti",
+  "use": "Celebrate",
+  "tags": [
+   "confetti",
+   "celebrate",
+   "party",
+   "success",
+   "popper"
   ]
  },
  "contact-card": {
@@ -1024,6 +1226,58 @@
    "data",
    "server",
    "records"
+  ]
+ },
+ "database-minus": {
+  "set": "core",
+  "title": "Database minus",
+  "depicts": "Database with a minus",
+  "use": "Remove database / record",
+  "tags": [
+   "database",
+   "remove",
+   "minus",
+   "storage",
+   "record"
+  ]
+ },
+ "database-plus": {
+  "set": "core",
+  "title": "Database plus",
+  "depicts": "Database with a plus",
+  "use": "Add database / record",
+  "tags": [
+   "database",
+   "add",
+   "plus",
+   "storage",
+   "record"
+  ]
+ },
+ "database-search": {
+  "set": "core",
+  "title": "Database search",
+  "depicts": "Database with a magnifier",
+  "use": "Query data",
+  "tags": [
+   "database",
+   "search",
+   "query",
+   "find",
+   "data"
+  ]
+ },
+ "database-x": {
+  "set": "core",
+  "title": "Database x",
+  "depicts": "Database with a cross",
+  "use": "Database error / delete",
+  "tags": [
+   "database",
+   "delete",
+   "error",
+   "storage",
+   "x"
   ]
  },
  "desktop": {
@@ -1233,6 +1487,32 @@
    "developer"
   ]
  },
+ "file-diff": {
+  "set": "core",
+  "title": "File diff",
+  "depicts": "Document with a plus over a minus",
+  "use": "Compare versions",
+  "tags": [
+   "diff",
+   "compare",
+   "changes",
+   "file",
+   "version"
+  ]
+ },
+ "file-digit": {
+  "set": "core",
+  "title": "File digit",
+  "depicts": "Document with 0 and 1",
+  "use": "Binary / numeric file",
+  "tags": [
+   "file",
+   "binary",
+   "digit",
+   "number",
+   "data"
+  ]
+ },
  "file-export": {
   "set": "core",
   "title": "File export",
@@ -1311,6 +1591,45 @@
    "lookup"
   ]
  },
+ "file-signal": {
+  "set": "core",
+  "title": "File signal",
+  "depicts": "Document with signal bars",
+  "use": "Data feed / signal file",
+  "tags": [
+   "file",
+   "signal",
+   "feed",
+   "data",
+   "bars"
+  ]
+ },
+ "file-stack": {
+  "set": "core",
+  "title": "File stack",
+  "depicts": "Stacked documents",
+  "use": "Multiple files",
+  "tags": [
+   "files",
+   "stack",
+   "documents",
+   "multiple",
+   "batch"
+  ]
+ },
+ "file-symlink": {
+  "set": "core",
+  "title": "File symlink",
+  "depicts": "Document with a curved arrow",
+  "use": "Shortcut / linked file",
+  "tags": [
+   "file",
+   "symlink",
+   "shortcut",
+   "link",
+   "alias"
+  ]
+ },
  "file-text": {
   "set": "core",
   "title": "File text",
@@ -1335,6 +1654,19 @@
    "movie",
    "mp4",
    "media"
+  ]
+ },
+ "file-x": {
+  "set": "core",
+  "title": "File x",
+  "depicts": "Document with a cross",
+  "use": "Delete file",
+  "tags": [
+   "file",
+   "delete",
+   "remove",
+   "document",
+   "cancel"
   ]
  },
  "file-zip": {
@@ -1425,6 +1757,32 @@
    "beam"
   ]
  },
+ "flip-horizontal": {
+  "set": "core",
+  "title": "Flip horizontal",
+  "depicts": "Two triangles mirrored across a dashed line",
+  "use": "Flip horizontally",
+  "tags": [
+   "flip",
+   "mirror",
+   "horizontal",
+   "reflect",
+   "transform"
+  ]
+ },
+ "flip-vertical": {
+  "set": "core",
+  "title": "Flip vertical",
+  "depicts": "Two triangles mirrored across a dashed line",
+  "use": "Flip vertically",
+  "tags": [
+   "flip",
+   "mirror",
+   "vertical",
+   "reflect",
+   "transform"
+  ]
+ },
  "folder": {
   "set": "core",
   "title": "Folder",
@@ -1450,6 +1808,84 @@
    "directory"
   ]
  },
+ "folder-check": {
+  "set": "core",
+  "title": "Folder check",
+  "depicts": "Folder with a check",
+  "use": "Folder synced / done",
+  "tags": [
+   "folder",
+   "check",
+   "done",
+   "synced",
+   "verified"
+  ]
+ },
+ "folder-code": {
+  "set": "core",
+  "title": "Folder code",
+  "depicts": "Folder with code brackets",
+  "use": "Project / source folder",
+  "tags": [
+   "folder",
+   "code",
+   "project",
+   "source",
+   "repository"
+  ]
+ },
+ "folder-cog": {
+  "set": "core",
+  "title": "Folder settings",
+  "depicts": "Folder with a gear",
+  "use": "Folder settings",
+  "tags": [
+   "folder",
+   "settings",
+   "gear",
+   "config",
+   "preferences"
+  ]
+ },
+ "folder-down": {
+  "set": "core",
+  "title": "Folder down",
+  "depicts": "Folder with a down arrow",
+  "use": "Download to folder",
+  "tags": [
+   "folder",
+   "download",
+   "down",
+   "save",
+   "import"
+  ]
+ },
+ "folder-heart": {
+  "set": "core",
+  "title": "Folder heart",
+  "depicts": "Folder with a heart",
+  "use": "Favourite folder",
+  "tags": [
+   "folder",
+   "heart",
+   "favorite",
+   "love",
+   "saved"
+  ]
+ },
+ "folder-lock": {
+  "set": "core",
+  "title": "Folder lock",
+  "depicts": "Folder with a padlock",
+  "use": "Private folder",
+  "tags": [
+   "folder",
+   "lock",
+   "private",
+   "secure",
+   "protected"
+  ]
+ },
  "folder-open": {
   "set": "core",
   "title": "Folder open",
@@ -1463,6 +1899,31 @@
    "browse"
   ]
  },
+ "folder-remove": {
+  "set": "core",
+  "title": "Folder remove",
+  "depicts": "Folder with a minus",
+  "use": "Remove folder",
+  "tags": [
+   "folder",
+   "remove",
+   "minus",
+   "delete"
+  ]
+ },
+ "folder-search": {
+  "set": "core",
+  "title": "Folder search",
+  "depicts": "Folder with a magnifier",
+  "use": "Search folder",
+  "tags": [
+   "folder",
+   "search",
+   "find",
+   "browse",
+   "lookup"
+  ]
+ },
  "folder-shared": {
   "set": "core",
   "title": "Folder shared",
@@ -1474,6 +1935,71 @@
    "team",
    "collaboration",
    "people"
+  ]
+ },
+ "folder-star": {
+  "set": "core",
+  "title": "Folder star",
+  "depicts": "Folder with a star",
+  "use": "Starred folder",
+  "tags": [
+   "folder",
+   "star",
+   "favorite",
+   "important",
+   "pinned"
+  ]
+ },
+ "folder-symlink": {
+  "set": "core",
+  "title": "Folder symlink",
+  "depicts": "Folder with a curved arrow",
+  "use": "Shortcut / linked folder",
+  "tags": [
+   "folder",
+   "symlink",
+   "shortcut",
+   "link",
+   "alias"
+  ]
+ },
+ "folder-up": {
+  "set": "core",
+  "title": "Folder up",
+  "depicts": "Folder with an up arrow",
+  "use": "Upload folder",
+  "tags": [
+   "folder",
+   "upload",
+   "up",
+   "export",
+   "parent"
+  ]
+ },
+ "folder-x": {
+  "set": "core",
+  "title": "Folder x",
+  "depicts": "Folder with a cross",
+  "use": "Delete folder",
+  "tags": [
+   "folder",
+   "delete",
+   "remove",
+   "cancel",
+   "x"
+  ]
+ },
+ "folders": {
+  "set": "core",
+  "title": "Folders",
+  "depicts": "Two stacked folders",
+  "use": "Folder collection",
+  "tags": [
+   "folders",
+   "collection",
+   "directories",
+   "files",
+   "group"
   ]
  },
  "forward": {
@@ -1569,6 +2095,136 @@
    "legal"
   ]
  },
+ "gif": {
+  "set": "core",
+  "title": "GIF",
+  "depicts": "Letters GIF in a frame",
+  "use": "Animated image",
+  "tags": [
+   "gif",
+   "animation",
+   "image",
+   "format",
+   "meme"
+  ]
+ },
+ "git-branch": {
+  "set": "core",
+  "title": "Git branch",
+  "depicts": "Line with a branch to a second node",
+  "use": "Branch",
+  "tags": [
+   "git",
+   "branch",
+   "version",
+   "fork",
+   "code"
+  ]
+ },
+ "git-commit": {
+  "set": "core",
+  "title": "Git commit",
+  "depicts": "Line through a node",
+  "use": "Commit",
+  "tags": [
+   "git",
+   "commit",
+   "version",
+   "node",
+   "history"
+  ]
+ },
+ "git-compare": {
+  "set": "core",
+  "title": "Git compare",
+  "depicts": "Two nodes with opposing arrows",
+  "use": "Compare branches",
+  "tags": [
+   "git",
+   "compare",
+   "diff",
+   "branches",
+   "code"
+  ]
+ },
+ "git-fork": {
+  "set": "core",
+  "title": "Git fork",
+  "depicts": "Two nodes joining into one",
+  "use": "Fork a repository",
+  "tags": [
+   "git",
+   "fork",
+   "repository",
+   "copy",
+   "code"
+  ]
+ },
+ "git-merge": {
+  "set": "core",
+  "title": "Git merge",
+  "depicts": "Line merging into a node",
+  "use": "Merge",
+  "tags": [
+   "git",
+   "merge",
+   "combine",
+   "version",
+   "code"
+  ]
+ },
+ "git-pull-request": {
+  "set": "core",
+  "title": "Pull request",
+  "depicts": "Branch with an arrow back",
+  "use": "Pull request",
+  "tags": [
+   "git",
+   "pull request",
+   "merge",
+   "review",
+   "code"
+  ]
+ },
+ "git-pull-request-closed": {
+  "set": "core",
+  "title": "Pull request closed",
+  "depicts": "Branch ending in a cross",
+  "use": "Closed pull request",
+  "tags": [
+   "git",
+   "pull request",
+   "closed",
+   "rejected",
+   "code"
+  ]
+ },
+ "git-pull-request-draft": {
+  "set": "core",
+  "title": "Pull request draft",
+  "depicts": "Branch with dotted line",
+  "use": "Draft pull request",
+  "tags": [
+   "git",
+   "pull request",
+   "draft",
+   "wip",
+   "code"
+  ]
+ },
+ "grid-3x3": {
+  "set": "core",
+  "title": "Grid 3×3",
+  "depicts": "Square divided into nine cells",
+  "use": "Grid / layout guide",
+  "tags": [
+   "grid",
+   "3x3",
+   "layout",
+   "cells",
+   "guide"
+  ]
+ },
  "grid-view": {
   "set": "core",
   "title": "Grid view",
@@ -1580,6 +2236,19 @@
    "layout",
    "tiles",
    "apps"
+  ]
+ },
+ "hammer": {
+  "set": "core",
+  "title": "Hammer",
+  "depicts": "Hammer",
+  "use": "Build / fix",
+  "tags": [
+   "hammer",
+   "build",
+   "tool",
+   "fix",
+   "construct"
   ]
  },
  "hard-drive": {
@@ -1828,6 +2497,19 @@
    "computer"
   ]
  },
+ "lasso": {
+  "set": "core",
+  "title": "Lasso",
+  "depicts": "Rope loop with a knot",
+  "use": "Lasso select",
+  "tags": [
+   "lasso",
+   "select",
+   "selection",
+   "freeform",
+   "loop"
+  ]
+ },
  "layers": {
   "set": "core",
   "title": "Layers",
@@ -1852,6 +2534,19 @@
    "grid",
    "split",
    "view"
+  ]
+ },
+ "layout-list": {
+  "set": "core",
+  "title": "Layout list",
+  "depicts": "Two thumbnails with text lines",
+  "use": "List layout",
+  "tags": [
+   "layout",
+   "list",
+   "view",
+   "rows",
+   "thumbnails"
   ]
  },
  "layout-rows": {
@@ -2384,6 +3079,32 @@
    "art"
   ]
  },
+ "paint-bucket": {
+  "set": "core",
+  "title": "Paint bucket",
+  "depicts": "Tipped bucket pouring paint",
+  "use": "Fill colour",
+  "tags": [
+   "paint",
+   "bucket",
+   "fill",
+   "color",
+   "tool"
+  ]
+ },
+ "paint-roller": {
+  "set": "core",
+  "title": "Paint roller",
+  "depicts": "Paint roller",
+  "use": "Paint / apply style",
+  "tags": [
+   "paint",
+   "roller",
+   "decorate",
+   "style",
+   "tool"
+  ]
+ },
  "panel-bottom": {
   "set": "core",
   "title": "Panel bottom",
@@ -2448,6 +3169,19 @@
    "edit"
   ]
  },
+ "pencil-ruler": {
+  "set": "core",
+  "title": "Pencil ruler",
+  "depicts": "Pencil crossing a ruler",
+  "use": "Design tools",
+  "tags": [
+   "pencil",
+   "ruler",
+   "design",
+   "measure",
+   "draw"
+  ]
+ },
  "pending": {
   "set": "core",
   "title": "Pending",
@@ -2459,6 +3193,18 @@
    "in progress",
    "status",
    "dots"
+  ]
+ },
+ "pentagram": {
+  "set": "core",
+  "title": "Pentagram",
+  "depicts": "Five-pointed star drawn in one line",
+  "use": "Star symbol",
+  "tags": [
+   "pentagram",
+   "star",
+   "symbol",
+   "five"
   ]
  },
  "percent": {
@@ -2563,6 +3309,19 @@
    "fix"
   ]
  },
+ "placeholder": {
+  "set": "core",
+  "title": "Placeholder",
+  "depicts": "Square with a diagonal",
+  "use": "Empty slot / placeholder",
+  "tags": [
+   "placeholder",
+   "empty",
+   "slot",
+   "image",
+   "frame"
+  ]
+ },
  "playlist": {
   "set": "core",
   "title": "Playlist",
@@ -2600,6 +3359,19 @@
    "click",
    "tap",
    "cursor"
+  ]
+ },
+ "polygon": {
+  "set": "core",
+  "title": "Polygon",
+  "depicts": "Polygon with vertex handles",
+  "use": "Polygon tool",
+  "tags": [
+   "polygon",
+   "shape",
+   "vertices",
+   "tool",
+   "draw"
   ]
  },
  "power": {
@@ -2963,6 +3735,19 @@
    "look up"
   ]
  },
+ "section": {
+  "set": "core",
+  "title": "Section",
+  "depicts": "Block between two dotted rules",
+  "use": "Page section",
+  "tags": [
+   "section",
+   "block",
+   "layout",
+   "page",
+   "divider"
+  ]
+ },
  "send": {
   "set": "core",
   "title": "Send",
@@ -3053,6 +3838,19 @@
    "configuration"
   ]
  },
+ "shapes": {
+  "set": "core",
+  "title": "Shapes",
+  "depicts": "Triangle, square and circle",
+  "use": "Shape tool / assets",
+  "tags": [
+   "shapes",
+   "triangle",
+   "square",
+   "circle",
+   "geometry"
+  ]
+ },
  "share": {
   "set": "core",
   "title": "Share",
@@ -3101,6 +3899,19 @@
    "secure",
    "verified",
    "protected"
+  ]
+ },
+ "shovel": {
+  "set": "core",
+  "title": "Shovel",
+  "depicts": "Shovel",
+  "use": "Dig / garden",
+  "tags": [
+   "shovel",
+   "dig",
+   "garden",
+   "spade",
+   "tool"
   ]
  },
  "shuffle": {
@@ -3295,6 +4106,32 @@
    "excel",
    "grid",
    "data"
+  ]
+ },
+ "stack-minus": {
+  "set": "core",
+  "title": "Stack minus",
+  "depicts": "Layers with a minus",
+  "use": "Remove layer",
+  "tags": [
+   "stack",
+   "layers",
+   "remove",
+   "minus",
+   "delete"
+  ]
+ },
+ "stack-plus": {
+  "set": "core",
+  "title": "Stack plus",
+  "depicts": "Layers with a plus",
+  "use": "Add layer",
+  "tags": [
+   "stack",
+   "layers",
+   "add",
+   "plus",
+   "new"
   ]
  },
  "star-half": {
@@ -3672,6 +4509,19 @@
    "growth"
   ]
  },
+ "trending-up-down": {
+  "set": "core",
+  "title": "Trending up down",
+  "depicts": "Rising line with a falling branch",
+  "use": "Volatility / mixed trend",
+  "tags": [
+   "trend",
+   "up",
+   "down",
+   "volatility",
+   "analytics"
+  ]
+ },
  "tv": {
   "set": "core",
   "title": "Tv",
@@ -3838,6 +4688,19 @@
    "circle"
   ]
  },
+ "user-key": {
+  "set": "core",
+  "title": "User key",
+  "depicts": "Person with a key",
+  "use": "Access credentials",
+  "tags": [
+   "user",
+   "key",
+   "access",
+   "credentials",
+   "permission"
+  ]
+ },
  "user-remove": {
   "set": "core",
   "title": "User remove",
@@ -3916,6 +4779,19 @@
    "members"
   ]
  },
+ "vector": {
+  "set": "core",
+  "title": "Vector",
+  "depicts": "Curve with anchor points and a handle",
+  "use": "Pen / vector tool",
+  "tags": [
+   "vector",
+   "bezier",
+   "pen tool",
+   "path",
+   "anchor"
+  ]
+ },
  "verified": {
   "set": "core",
   "title": "Verified",
@@ -3979,6 +4855,19 @@
    "camera",
    "disabled",
    "mute"
+  ]
+ },
+ "vignette": {
+  "set": "core",
+  "title": "Vignette",
+  "depicts": "Frame with a clear oval centre",
+  "use": "Vignette effect",
+  "tags": [
+   "vignette",
+   "photo",
+   "effect",
+   "filter",
+   "frame"
   ]
  },
  "visibility": {
@@ -4083,6 +4972,19 @@
    "device"
   ]
  },
+ "webhook": {
+  "set": "core",
+  "title": "Webhook",
+  "depicts": "Three linked hooks",
+  "use": "Webhook / integration",
+  "tags": [
+   "webhook",
+   "integration",
+   "api",
+   "callback",
+   "automation"
+  ]
+ },
  "wifi": {
   "set": "core",
   "title": "Wifi",
@@ -4159,6 +5061,19 @@
    "tool",
    "repair",
    "maintenance"
+  ]
+ },
+ "yarn": {
+  "set": "core",
+  "title": "Yarn",
+  "depicts": "Ball of yarn with a loose thread",
+  "use": "Craft / knitting",
+  "tags": [
+   "yarn",
+   "knitting",
+   "craft",
+   "wool",
+   "thread"
   ]
  },
  "zoom-in": {
@@ -13145,6 +14060,19 @@
    "footnote"
   ]
  },
+ "brackets-angle": {
+  "set": "primitives",
+  "title": "Angle brackets",
+  "depicts": "Pair of angle brackets",
+  "use": "Markup / tags",
+  "tags": [
+   "brackets",
+   "angle",
+   "html",
+   "markup",
+   "code"
+  ]
+ },
  "caret-down": {
   "set": "primitives",
   "title": "Caret down",
@@ -13736,6 +14664,19 @@
    "unknown",
    "faq",
    "mark"
+  ]
+ },
+ "radical": {
+  "set": "primitives",
+  "title": "Radical",
+  "depicts": "Square root sign",
+  "use": "Square root / math",
+  "tags": [
+   "radical",
+   "square root",
+   "math",
+   "root",
+   "formula"
   ]
  },
  "record": {
