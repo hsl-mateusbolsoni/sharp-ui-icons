@@ -1,4 +1,17 @@
 {
+ "acorn": {
+  "set": "core",
+  "title": "Acorn",
+  "depicts": "Acorn with its cap",
+  "use": "Autumn / nature",
+  "tags": [
+   "acorn",
+   "nut",
+   "oak",
+   "autumn",
+   "nature"
+  ]
+ },
  "activity": {
   "set": "core",
   "title": "Activity",
@@ -41,6 +54,19 @@
    "list"
   ]
  },
+ "air-traffic-control": {
+  "set": "core",
+  "title": "Air traffic control",
+  "depicts": "Control tower",
+  "use": "Airport / control tower",
+  "tags": [
+   "tower",
+   "airport",
+   "control",
+   "aviation",
+   "atc"
+  ]
+ },
  "alarm": {
   "set": "core",
   "title": "Alarm",
@@ -53,6 +79,19 @@
    "reminder",
    "time",
    "ring"
+  ]
+ },
+ "alien": {
+  "set": "core",
+  "title": "Alien",
+  "depicts": "Alien head with slanted eyes",
+  "use": "Space / unknown",
+  "tags": [
+   "alien",
+   "ufo",
+   "space",
+   "extraterrestrial",
+   "unknown"
   ]
  },
  "align-bottom": {
@@ -277,6 +316,19 @@
    "power"
   ]
  },
+ "beer": {
+  "set": "core",
+  "title": "Beer",
+  "depicts": "Beer mug with foam",
+  "use": "Bar / drinks",
+  "tags": [
+   "beer",
+   "mug",
+   "bar",
+   "drink",
+   "pub"
+  ]
+ },
  "bell-check": {
   "set": "core",
   "title": "Bell check",
@@ -339,6 +391,19 @@
    "sleep",
    "notification",
    "mute"
+  ]
+ },
+ "bird": {
+  "set": "core",
+  "title": "Bird",
+  "depicts": "Small bird standing",
+  "use": "Nature / birdwatching",
+  "tags": [
+   "bird",
+   "animal",
+   "nature",
+   "sparrow",
+   "tweet"
   ]
  },
  "block": {
@@ -471,6 +536,45 @@
    "debug",
    "issue",
    "insect"
+  ]
+ },
+ "butterfly": {
+  "set": "core",
+  "title": "Butterfly",
+  "depicts": "Butterfly with a separate head and tail",
+  "use": "Nature / transformation",
+  "tags": [
+   "butterfly",
+   "insect",
+   "nature",
+   "spring",
+   "wings"
+  ]
+ },
+ "cactus": {
+  "set": "core",
+  "title": "Cactus",
+  "depicts": "Saguaro cactus with two arms",
+  "use": "Desert / plant",
+  "tags": [
+   "cactus",
+   "desert",
+   "plant",
+   "succulent",
+   "nature"
+  ]
+ },
+ "cake": {
+  "set": "core",
+  "title": "Cake",
+  "depicts": "Layer cake with three candles",
+  "use": "Birthday / celebration",
+  "tags": [
+   "cake",
+   "birthday",
+   "party",
+   "dessert",
+   "celebration"
   ]
  },
  "calendar": {
@@ -628,6 +732,45 @@
    "phone",
    "dial",
    "handset"
+  ]
+ },
+ "campfire": {
+  "set": "core",
+  "title": "Campfire",
+  "depicts": "Flame over crossed logs",
+  "use": "Camping / fire",
+  "tags": [
+   "campfire",
+   "camping",
+   "fire",
+   "outdoors",
+   "bonfire"
+  ]
+ },
+ "candy": {
+  "set": "core",
+  "title": "Candy",
+  "depicts": "Wrapped sweet",
+  "use": "Sweets / treats",
+  "tags": [
+   "candy",
+   "sweet",
+   "treat",
+   "wrapper",
+   "snack"
+  ]
+ },
+ "cannabis": {
+  "set": "core",
+  "title": "Cannabis",
+  "depicts": "Cannabis leaf",
+  "use": "Cannabis / CBD",
+  "tags": [
+   "cannabis",
+   "leaf",
+   "hemp",
+   "cbd",
+   "plant"
   ]
  },
  "captions": {
@@ -794,6 +937,32 @@
    "checkbox"
   ]
  },
+ "chef-hat": {
+  "set": "core",
+  "title": "Chef hat",
+  "depicts": "Chef toque",
+  "use": "Cooking / recipes",
+  "tags": [
+   "chef",
+   "hat",
+   "cooking",
+   "kitchen",
+   "recipe"
+  ]
+ },
+ "church": {
+  "set": "core",
+  "title": "Church",
+  "depicts": "Church with a steeple and cross",
+  "use": "Place of worship",
+  "tags": [
+   "church",
+   "chapel",
+   "religion",
+   "worship",
+   "building"
+  ]
+ },
  "clipboard-check": {
   "set": "core",
   "title": "Clipboard check",
@@ -911,6 +1080,32 @@
    "weather"
   ]
  },
+ "cloud-check": {
+  "set": "core",
+  "title": "Cloud check",
+  "depicts": "Cloud with a check",
+  "use": "Synced / saved to cloud",
+  "tags": [
+   "cloud",
+   "check",
+   "synced",
+   "saved",
+   "done"
+  ]
+ },
+ "cloud-cog": {
+  "set": "core",
+  "title": "Cloud cog",
+  "depicts": "Cloud with a gear",
+  "use": "Cloud settings",
+  "tags": [
+   "cloud",
+   "settings",
+   "gear",
+   "config",
+   "server"
+  ]
+ },
  "cloud-download": {
   "set": "core",
   "title": "Cloud download",
@@ -922,6 +1117,45 @@
    "storage",
    "backup",
    "sync"
+  ]
+ },
+ "cloud-fog": {
+  "set": "core",
+  "title": "Cloud fog",
+  "depicts": "Cloud above fog lines",
+  "use": "Fog / mist",
+  "tags": [
+   "cloud",
+   "fog",
+   "mist",
+   "weather",
+   "haze"
+  ]
+ },
+ "cloud-lightning": {
+  "set": "core",
+  "title": "Cloud lightning",
+  "depicts": "Cloud with a lightning bolt",
+  "use": "Thunderstorm",
+  "tags": [
+   "cloud",
+   "lightning",
+   "storm",
+   "thunder",
+   "weather"
+  ]
+ },
+ "cloud-moon": {
+  "set": "core",
+  "title": "Cloud moon",
+  "depicts": "Moon behind a cloud",
+  "use": "Cloudy night",
+  "tags": [
+   "cloud",
+   "moon",
+   "night",
+   "weather",
+   "partly cloudy"
   ]
  },
  "cloud-off": {
@@ -950,6 +1184,19 @@
    "shower"
   ]
  },
+ "cloud-snow": {
+  "set": "core",
+  "title": "Cloud snow",
+  "depicts": "Cloud with snow",
+  "use": "Snow",
+  "tags": [
+   "cloud",
+   "snow",
+   "weather",
+   "winter",
+   "cold"
+  ]
+ },
  "cloud-upload": {
   "set": "core",
   "title": "Cloud upload",
@@ -961,6 +1208,32 @@
    "storage",
    "backup",
    "sync"
+  ]
+ },
+ "cloud-x": {
+  "set": "core",
+  "title": "Cloud x",
+  "depicts": "Cloud with a cross",
+  "use": "Sync failed / cloud error",
+  "tags": [
+   "cloud",
+   "error",
+   "failed",
+   "x",
+   "offline"
+  ]
+ },
+ "clover": {
+  "set": "core",
+  "title": "Clover",
+  "depicts": "Four-leaf clover",
+  "use": "Luck",
+  "tags": [
+   "clover",
+   "luck",
+   "four leaf",
+   "shamrock",
+   "nature"
   ]
  },
  "code": {
@@ -1043,6 +1316,19 @@
    "vcard",
    "person",
    "id"
+  ]
+ },
+ "cookie": {
+  "set": "core",
+  "title": "Cookie",
+  "depicts": "Cookie with a bite and chips",
+  "use": "Cookies / snacks",
+  "tags": [
+   "cookie",
+   "biscuit",
+   "snack",
+   "dessert",
+   "cookies"
   ]
  },
  "copy": {
@@ -1319,6 +1605,19 @@
    "arrow down"
   ]
  },
+ "droplets": {
+  "set": "core",
+  "title": "Droplets",
+  "depicts": "Two water drops",
+  "use": "Water / liquids",
+  "tags": [
+   "droplets",
+   "water",
+   "rain",
+   "liquid",
+   "drops"
+  ]
+ },
  "duplicate-file": {
   "set": "core",
   "title": "Duplicate file",
@@ -1345,6 +1644,19 @@
    "change"
   ]
  },
+ "egg-fried": {
+  "set": "core",
+  "title": "Fried egg",
+  "depicts": "Fried egg",
+  "use": "Breakfast / cooking",
+  "tags": [
+   "egg",
+   "fried",
+   "breakfast",
+   "cooking",
+   "food"
+  ]
+ },
  "elevator": {
   "set": "core",
   "title": "Elevator",
@@ -1369,6 +1681,32 @@
    "delete",
    "clear",
    "rubber"
+  ]
+ },
+ "escalator-down": {
+  "set": "core",
+  "title": "Escalator down",
+  "depicts": "Escalator with a down arrow",
+  "use": "Escalator going down",
+  "tags": [
+   "escalator",
+   "down",
+   "stairs",
+   "mall",
+   "transit"
+  ]
+ },
+ "escalator-up": {
+  "set": "core",
+  "title": "Escalator up",
+  "depicts": "Escalator with an up arrow",
+  "use": "Escalator going up",
+  "tags": [
+   "escalator",
+   "up",
+   "stairs",
+   "mall",
+   "transit"
   ]
  },
  "external-link": {
@@ -1420,6 +1758,19 @@
    "star",
    "rating",
    "bookmark"
+  ]
+ },
+ "feather": {
+  "set": "core",
+  "title": "Feather",
+  "depicts": "Quill feather",
+  "use": "Write / lightweight",
+  "tags": [
+   "feather",
+   "quill",
+   "light",
+   "write",
+   "bird"
   ]
  },
  "file": {
@@ -1781,6 +2132,19 @@
    "vertical",
    "reflect",
    "transform"
+  ]
+ },
+ "flower": {
+  "set": "core",
+  "title": "Flower",
+  "depicts": "Five-petal flower on a stem",
+  "use": "Nature / garden",
+  "tags": [
+   "flower",
+   "nature",
+   "garden",
+   "bloom",
+   "spring"
   ]
  },
  "folder": {
@@ -2212,6 +2576,19 @@
    "code"
   ]
  },
+ "globe-x": {
+  "set": "core",
+  "title": "Globe x",
+  "depicts": "Globe with a cross",
+  "use": "Offline / no internet",
+  "tags": [
+   "globe",
+   "offline",
+   "internet",
+   "error",
+   "x"
+  ]
+ },
  "grid-3x3": {
   "set": "core",
   "title": "Grid 3×3",
@@ -2275,6 +2652,19 @@
    "hash",
    "channel",
    "topic"
+  ]
+ },
+ "haze": {
+  "set": "core",
+  "title": "Haze",
+  "depicts": "Sun above broken haze lines",
+  "use": "Haze / mist",
+  "tags": [
+   "haze",
+   "mist",
+   "smog",
+   "weather",
+   "sun"
   ]
  },
  "heading": {
@@ -2391,6 +2781,19 @@
    "weather",
    "drop",
    "percent"
+  ]
+ },
+ "ice-cream": {
+  "set": "core",
+  "title": "Ice cream",
+  "depicts": "Ice-cream bar on a stick",
+  "use": "Dessert / summer",
+  "tags": [
+   "ice cream",
+   "popsicle",
+   "dessert",
+   "summer",
+   "sweet"
   ]
  },
  "image": {
@@ -2627,6 +3030,19 @@
    "light"
   ]
  },
+ "lighthouse": {
+  "set": "core",
+  "title": "Lighthouse",
+  "depicts": "Lighthouse with light rays",
+  "use": "Guidance / coast",
+  "tags": [
+   "lighthouse",
+   "coast",
+   "beacon",
+   "guide",
+   "sea"
+  ]
+ },
  "lightning": {
   "set": "core",
   "title": "Lightning",
@@ -2792,6 +3208,19 @@
    "arrow"
   ]
  },
+ "lollipop": {
+  "set": "core",
+  "title": "Lollipop",
+  "depicts": "Lollipop with a spiral",
+  "use": "Sweets / candy",
+  "tags": [
+   "lollipop",
+   "candy",
+   "sweet",
+   "sucker",
+   "treat"
+  ]
+ },
  "magic-wand": {
   "set": "core",
   "title": "Magic wand",
@@ -2845,6 +3274,110 @@
    "travel"
   ]
  },
+ "map-minus": {
+  "set": "core",
+  "title": "Map minus",
+  "depicts": "Folded map with a minus",
+  "use": "Remove map",
+  "tags": [
+   "map",
+   "remove",
+   "minus",
+   "route",
+   "delete"
+  ]
+ },
+ "map-pin-check": {
+  "set": "core",
+  "title": "Map pin check",
+  "depicts": "Location pin with a check",
+  "use": "Location confirmed",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "check",
+   "confirmed"
+  ]
+ },
+ "map-pin-minus": {
+  "set": "core",
+  "title": "Map pin minus",
+  "depicts": "Location pin with a minus",
+  "use": "Remove location",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "remove",
+   "minus"
+  ]
+ },
+ "map-pin-plus": {
+  "set": "core",
+  "title": "Map pin plus",
+  "depicts": "Location pin with a plus",
+  "use": "Add location",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "add",
+   "plus"
+  ]
+ },
+ "map-pin-search": {
+  "set": "core",
+  "title": "Map pin search",
+  "depicts": "Location pin with a magnifier",
+  "use": "Find a place",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "search",
+   "find"
+  ]
+ },
+ "map-pin-x": {
+  "set": "core",
+  "title": "Map pin x",
+  "depicts": "Location pin with a cross",
+  "use": "Remove pin / location error",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "remove",
+   "x"
+  ]
+ },
+ "map-pinned": {
+  "set": "core",
+  "title": "Map pinned",
+  "depicts": "Folded map with a pin above",
+  "use": "Pinned place",
+  "tags": [
+   "map",
+   "pin",
+   "pinned",
+   "place",
+   "location"
+  ]
+ },
+ "map-plus": {
+  "set": "core",
+  "title": "Map plus",
+  "depicts": "Folded map with a plus",
+  "use": "Add map / new route",
+  "tags": [
+   "map",
+   "add",
+   "plus",
+   "route",
+   "new"
+  ]
+ },
  "measure": {
   "set": "core",
   "title": "Measure",
@@ -2882,6 +3415,19 @@
    "marketing",
    "broadcast",
    "loud"
+  ]
+ },
+ "meteor": {
+  "set": "core",
+  "title": "Meteor",
+  "depicts": "Ball with three trails",
+  "use": "Meteor / shooting star",
+  "tags": [
+   "meteor",
+   "comet",
+   "space",
+   "shooting star",
+   "fast"
   ]
  },
  "metronome": {
@@ -2923,6 +3469,19 @@
    "audio"
   ]
  },
+ "microwave": {
+  "set": "core",
+  "title": "Microwave",
+  "depicts": "Microwave oven",
+  "use": "Microwave / reheat",
+  "tags": [
+   "microwave",
+   "oven",
+   "kitchen",
+   "heat",
+   "appliance"
+  ]
+ },
  "monitor-play": {
   "set": "core",
   "title": "Monitor play",
@@ -2947,6 +3506,19 @@
    "dark mode",
    "sleep",
    "crescent"
+  ]
+ },
+ "moon-stars": {
+  "set": "core",
+  "title": "Moon stars",
+  "depicts": "Crescent moon with two stars",
+  "use": "Night / sleep",
+  "tags": [
+   "moon",
+   "stars",
+   "night",
+   "sleep",
+   "dark"
   ]
  },
  "mouse": {
@@ -3040,6 +3612,32 @@
    "silent"
   ]
  },
+ "nut": {
+  "set": "core",
+  "title": "Nut",
+  "depicts": "Peanut in its shell",
+  "use": "Nuts / allergen",
+  "tags": [
+   "nut",
+   "peanut",
+   "allergen",
+   "snack",
+   "food"
+  ]
+ },
+ "orbit": {
+  "set": "core",
+  "title": "Orbit",
+  "depicts": "Planet with an orbit and two moons",
+  "use": "Orbit / space",
+  "tags": [
+   "orbit",
+   "planet",
+   "space",
+   "satellite",
+   "astronomy"
+  ]
+ },
  "outbox": {
   "set": "core",
   "title": "Outbox",
@@ -3118,6 +3716,32 @@
    "view"
   ]
  },
+ "paper-bag": {
+  "set": "core",
+  "title": "Paper bag",
+  "depicts": "Paper bag with a folded top",
+  "use": "Takeaway / groceries",
+  "tags": [
+   "bag",
+   "paper",
+   "takeaway",
+   "groceries",
+   "shopping"
+  ]
+ },
+ "park": {
+  "set": "core",
+  "title": "Park",
+  "depicts": "Tree beside a bench",
+  "use": "Park / green space",
+  "tags": [
+   "park",
+   "tree",
+   "bench",
+   "garden",
+   "outdoors"
+  ]
+ },
  "password": {
   "set": "core",
   "title": "Password",
@@ -3141,6 +3765,19 @@
    "clipboard",
    "insert",
    "edit"
+  ]
+ },
+ "paw-print": {
+  "set": "core",
+  "title": "Paw print",
+  "depicts": "Paw print with four toes",
+  "use": "Pets / animal",
+  "tags": [
+   "paw",
+   "pet",
+   "animal",
+   "dog",
+   "cat"
   ]
  },
  "pen": {
@@ -3207,6 +3844,19 @@
    "five"
   ]
  },
+ "pepper": {
+  "set": "core",
+  "title": "Pepper",
+  "depicts": "Chili pepper",
+  "use": "Spicy",
+  "tags": [
+   "pepper",
+   "chili",
+   "spicy",
+   "hot",
+   "vegetable"
+  ]
+ },
  "percent": {
   "set": "core",
   "title": "Percent",
@@ -3243,6 +3893,19 @@
    "call",
    "handset",
    "telephone"
+  ]
+ },
+ "picnic-table": {
+  "set": "core",
+  "title": "Picnic table",
+  "depicts": "Picnic table with two benches",
+  "use": "Picnic area",
+  "tags": [
+   "picnic",
+   "table",
+   "park",
+   "outdoors",
+   "bench"
   ]
  },
  "picture-in-picture": {
@@ -3309,6 +3972,19 @@
    "fix"
   ]
  },
+ "pizza": {
+  "set": "core",
+  "title": "Pizza",
+  "depicts": "Pizza with one slice pulled out",
+  "use": "Pizza / food delivery",
+  "tags": [
+   "pizza",
+   "slice",
+   "food",
+   "delivery",
+   "italian"
+  ]
+ },
  "placeholder": {
   "set": "core",
   "title": "Placeholder",
@@ -3320,6 +3996,19 @@
    "slot",
    "image",
    "frame"
+  ]
+ },
+ "planet": {
+  "set": "core",
+  "title": "Planet",
+  "depicts": "Ringed planet",
+  "use": "Space / world",
+  "tags": [
+   "planet",
+   "saturn",
+   "space",
+   "ring",
+   "astronomy"
   ]
  },
  "playlist": {
@@ -3372,6 +4061,19 @@
    "vertices",
    "tool",
    "draw"
+  ]
+ },
+ "popcorn": {
+  "set": "core",
+  "title": "Popcorn",
+  "depicts": "Striped popcorn bucket",
+  "use": "Cinema / snacks",
+  "tags": [
+   "popcorn",
+   "cinema",
+   "movie",
+   "snack",
+   "theater"
   ]
  },
  "power": {
@@ -3463,6 +4165,32 @@
    "text"
   ]
  },
+ "rabbit": {
+  "set": "core",
+  "title": "Rabbit",
+  "depicts": "Rabbit head with long ears",
+  "use": "Animal / fast",
+  "tags": [
+   "rabbit",
+   "bunny",
+   "animal",
+   "easter",
+   "fast"
+  ]
+ },
+ "radar": {
+  "set": "core",
+  "title": "Radar",
+  "depicts": "Radar screen with a sweep and blips",
+  "use": "Scan / nearby",
+  "tags": [
+   "radar",
+   "scan",
+   "nearby",
+   "detect",
+   "sonar"
+  ]
+ },
  "radio": {
   "set": "core",
   "title": "Radio",
@@ -3487,6 +4215,19 @@
    "select",
    "choice",
    "form"
+  ]
+ },
+ "rainbow": {
+  "set": "core",
+  "title": "Rainbow",
+  "depicts": "Three nested arcs",
+  "use": "Rainbow / clear after rain",
+  "tags": [
+   "rainbow",
+   "weather",
+   "arc",
+   "colors",
+   "pride"
   ]
  },
  "redo": {
@@ -3656,6 +4397,32 @@
    "subscribe",
    "blog",
    "news"
+  ]
+ },
+ "salad": {
+  "set": "core",
+  "title": "Salad",
+  "depicts": "Bowl of salad leaves",
+  "use": "Salad / healthy food",
+  "tags": [
+   "salad",
+   "bowl",
+   "healthy",
+   "vegetables",
+   "food"
+  ]
+ },
+ "satellite": {
+  "set": "core",
+  "title": "Satellite",
+  "depicts": "Satellite with two solar panels",
+  "use": "Satellite / signal",
+  "tags": [
+   "satellite",
+   "space",
+   "signal",
+   "orbit",
+   "gps"
   ]
  },
  "save": {
@@ -4031,6 +4798,19 @@
    "power"
   ]
  },
+ "soup": {
+  "set": "core",
+  "title": "Soup",
+  "depicts": "Steaming bowl",
+  "use": "Soup / hot food",
+  "tags": [
+   "soup",
+   "bowl",
+   "hot",
+   "food",
+   "meal"
+  ]
+ },
  "space": {
   "set": "core",
   "title": "Space",
@@ -4134,6 +4914,19 @@
    "new"
   ]
  },
+ "stairs": {
+  "set": "core",
+  "title": "Stairs",
+  "depicts": "Staircase",
+  "use": "Stairs / steps",
+  "tags": [
+   "stairs",
+   "steps",
+   "staircase",
+   "floor",
+   "up"
+  ]
+ },
  "star-half": {
   "set": "core",
   "title": "Star half",
@@ -4223,6 +5016,46 @@
    "sunny",
    "day",
    "brightness"
+  ]
+ },
+ "sun-dim": {
+  "set": "core",
+  "title": "Sun dim",
+  "depicts": "Sun with dotted rays",
+  "use": "Low brightness",
+  "tags": [
+   "sun",
+   "brightness",
+   "dim",
+   "low",
+   "display"
+  ]
+ },
+ "sun-moon": {
+  "set": "core",
+  "title": "Sun moon",
+  "depicts": "Sun and crescent moon",
+  "use": "Light / dark mode",
+  "tags": [
+   "sun",
+   "moon",
+   "theme",
+   "day",
+   "night",
+   "appearance"
+  ]
+ },
+ "sunrise": {
+  "set": "core",
+  "title": "Sunrise",
+  "depicts": "Sun on the horizon with an up arrow",
+  "use": "Sunrise / morning",
+  "tags": [
+   "sunrise",
+   "morning",
+   "dawn",
+   "sun",
+   "horizon"
   ]
  },
  "superscript": {
@@ -4380,6 +5213,19 @@
    "formatting"
   ]
  },
+ "theater": {
+  "set": "core",
+  "title": "Theater",
+  "depicts": "Comedy and tragedy masks",
+  "use": "Theatre / performing arts",
+  "tags": [
+   "theater",
+   "masks",
+   "drama",
+   "performance",
+   "arts"
+  ]
+ },
  "thumbs-down": {
   "set": "core",
   "title": "Thumbs down",
@@ -4471,6 +5317,19 @@
    "tissue"
   ]
  },
+ "tornado": {
+  "set": "core",
+  "title": "Tornado",
+  "depicts": "Funnel of stacked lines",
+  "use": "Tornado / severe weather",
+  "tags": [
+   "tornado",
+   "storm",
+   "wind",
+   "twister",
+   "weather"
+  ]
+ },
  "trash": {
   "set": "core",
   "title": "Trash",
@@ -4481,6 +5340,45 @@
    "delete",
    "bin",
    "remove"
+  ]
+ },
+ "tree": {
+  "set": "core",
+  "title": "Tree",
+  "depicts": "Round tree with a branching trunk",
+  "use": "Nature / tree",
+  "tags": [
+   "tree",
+   "nature",
+   "park",
+   "forest",
+   "plant"
+  ]
+ },
+ "tree-pine": {
+  "set": "core",
+  "title": "Tree pine",
+  "depicts": "Pine tree in three tiers",
+  "use": "Forest / conifer",
+  "tags": [
+   "tree",
+   "pine",
+   "conifer",
+   "forest",
+   "christmas"
+  ]
+ },
+ "trees": {
+  "set": "core",
+  "title": "Trees",
+  "depicts": "Two trees",
+  "use": "Forest / woods",
+  "tags": [
+   "trees",
+   "forest",
+   "woods",
+   "nature",
+   "park"
   ]
  },
  "trend-down": {
@@ -5035,6 +5933,19 @@
    "weather",
    "air",
    "gust"
+  ]
+ },
+ "windmill": {
+  "set": "core",
+  "title": "Windmill",
+  "depicts": "Windmill with four sails",
+  "use": "Windmill / energy",
+  "tags": [
+   "windmill",
+   "wind",
+   "farm",
+   "energy",
+   "mill"
   ]
  },
  "window": {
