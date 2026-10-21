@@ -197,6 +197,19 @@
    "trail"
   ]
  },
+ "axe": {
+  "set": "core",
+  "title": "Axe",
+  "depicts": "Axe",
+  "use": "Chop / tool",
+  "tags": [
+   "axe",
+   "tool",
+   "chop",
+   "wood",
+   "weapon"
+  ]
+ },
  "backspace": {
   "set": "core",
   "title": "Backspace",
@@ -208,6 +221,19 @@
    "erase",
    "keyboard",
    "remove"
+  ]
+ },
+ "barbell": {
+  "set": "core",
+  "title": "Barbell",
+  "depicts": "Barbell with plates",
+  "use": "Weightlifting / gym",
+  "tags": [
+   "barbell",
+   "gym",
+   "weights",
+   "fitness",
+   "strength"
   ]
  },
  "barrel": {
@@ -391,6 +417,19 @@
    "sleep",
    "notification",
    "mute"
+  ]
+ },
+ "biohazard": {
+  "set": "core",
+  "title": "Biohazard",
+  "depicts": "Biohazard symbol",
+  "use": "Biological hazard",
+  "tags": [
+   "biohazard",
+   "danger",
+   "hazard",
+   "toxic",
+   "warning"
   ]
  },
  "bird": {
@@ -950,6 +989,71 @@
    "recipe"
   ]
  },
+ "chess-bishop": {
+  "set": "core",
+  "title": "Chess bishop",
+  "depicts": "Chess bishop",
+  "use": "Chess / strategy",
+  "tags": [
+   "chess",
+   "bishop",
+   "strategy",
+   "game",
+   "piece"
+  ]
+ },
+ "chess-king": {
+  "set": "core",
+  "title": "Chess king",
+  "depicts": "Chess king",
+  "use": "Chess / leader",
+  "tags": [
+   "chess",
+   "king",
+   "leader",
+   "strategy",
+   "game"
+  ]
+ },
+ "chess-knight": {
+  "set": "core",
+  "title": "Chess knight",
+  "depicts": "Chess knight",
+  "use": "Chess / move",
+  "tags": [
+   "chess",
+   "knight",
+   "horse",
+   "strategy",
+   "game"
+  ]
+ },
+ "chess-queen": {
+  "set": "core",
+  "title": "Chess queen",
+  "depicts": "Chess queen",
+  "use": "Chess / power",
+  "tags": [
+   "chess",
+   "queen",
+   "power",
+   "strategy",
+   "game"
+  ]
+ },
+ "chess-rook": {
+  "set": "core",
+  "title": "Chess rook",
+  "depicts": "Chess rook",
+  "use": "Chess / strategy",
+  "tags": [
+   "chess",
+   "rook",
+   "castle",
+   "strategy",
+   "game"
+  ]
+ },
  "church": {
   "set": "core",
   "title": "Church",
@@ -1236,6 +1340,19 @@
    "nature"
   ]
  },
+ "club": {
+  "set": "core",
+  "title": "Club",
+  "depicts": "Club card suit",
+  "use": "Cards / casino",
+  "tags": [
+   "club",
+   "cards",
+   "suit",
+   "casino",
+   "poker"
+  ]
+ },
  "code": {
   "set": "core",
   "title": "Code",
@@ -1394,6 +1511,32 @@
    "cancel"
   ]
  },
+ "copyleft": {
+  "set": "core",
+  "title": "Copyleft",
+  "depicts": "Reversed C in a circle",
+  "use": "Copyleft / open license",
+  "tags": [
+   "copyleft",
+   "open",
+   "license",
+   "gpl",
+   "rights"
+  ]
+ },
+ "copyright": {
+  "set": "core",
+  "title": "Copyright",
+  "depicts": "C in a circle",
+  "use": "Copyright",
+  "tags": [
+   "copyright",
+   "rights",
+   "legal",
+   "license",
+   "c"
+  ]
+ },
  "cpu": {
   "set": "core",
   "title": "Cpu",
@@ -1419,6 +1562,19 @@
    "cc",
    "copyright",
    "open"
+  ]
+ },
+ "cricket": {
+  "set": "core",
+  "title": "Cricket",
+  "depicts": "Cricket bat and ball",
+  "use": "Cricket",
+  "tags": [
+   "cricket",
+   "bat",
+   "ball",
+   "sport",
+   "game"
   ]
  },
  "crop": {
@@ -1447,6 +1603,19 @@
    "vip",
    "owner",
    "pro"
+  ]
+ },
+ "cube": {
+  "set": "core",
+  "title": "Cube",
+  "depicts": "Cube",
+  "use": "3D object / box",
+  "tags": [
+   "cube",
+   "3d",
+   "box",
+   "shape",
+   "geometry"
   ]
  },
  "cursor-text": {
@@ -1486,6 +1655,58 @@
    "home",
    "widgets",
    "tiles"
+  ]
+ },
+ "dashed-check": {
+  "set": "core",
+  "title": "Dashed check",
+  "depicts": "Dashed square with a check",
+  "use": "Select / confirm selection",
+  "tags": [
+   "dashed",
+   "select",
+   "check",
+   "selection",
+   "done"
+  ]
+ },
+ "dashed-plus": {
+  "set": "core",
+  "title": "Dashed plus",
+  "depicts": "Dashed square with a plus",
+  "use": "Add to selection",
+  "tags": [
+   "dashed",
+   "select",
+   "add",
+   "plus",
+   "new"
+  ]
+ },
+ "dashed-top-solid": {
+  "set": "core",
+  "title": "Dashed top solid",
+  "depicts": "Dashed square with a solid top edge",
+  "use": "Top border / header",
+  "tags": [
+   "dashed",
+   "border",
+   "top",
+   "edge",
+   "layout"
+  ]
+ },
+ "dashed-x": {
+  "set": "core",
+  "title": "Dashed x",
+  "depicts": "Dashed square with a cross",
+  "use": "Clear selection",
+  "tags": [
+   "dashed",
+   "select",
+   "remove",
+   "x",
+   "clear"
   ]
  },
  "data-export": {
@@ -1580,6 +1801,19 @@
    "pc"
   ]
  },
+ "dice": {
+  "set": "core",
+  "title": "Dice",
+  "depicts": "Die showing five",
+  "use": "Random / board games",
+  "tags": [
+   "dice",
+   "die",
+   "random",
+   "game",
+   "chance"
+  ]
+ },
  "document-scan": {
   "set": "core",
   "title": "Document scan",
@@ -1616,6 +1850,19 @@
    "rain",
    "liquid",
    "drops"
+  ]
+ },
+ "dumbbell": {
+  "set": "core",
+  "title": "Dumbbell",
+  "depicts": "Dumbbell on a diagonal",
+  "use": "Fitness / workout",
+  "tags": [
+   "dumbbell",
+   "fitness",
+   "gym",
+   "workout",
+   "weights"
   ]
  },
  "duplicate-file": {
@@ -2459,6 +2706,58 @@
    "legal"
   ]
  },
+ "gender-female": {
+  "set": "core",
+  "title": "Female",
+  "depicts": "Female symbol",
+  "use": "Female / woman",
+  "tags": [
+   "female",
+   "gender",
+   "woman",
+   "venus",
+   "sex"
+  ]
+ },
+ "gender-male": {
+  "set": "core",
+  "title": "Male",
+  "depicts": "Male symbol",
+  "use": "Male / man",
+  "tags": [
+   "male",
+   "gender",
+   "man",
+   "mars",
+   "sex"
+  ]
+ },
+ "gender-transgender": {
+  "set": "core",
+  "title": "Transgender",
+  "depicts": "Transgender symbol",
+  "use": "Transgender",
+  "tags": [
+   "transgender",
+   "gender",
+   "trans",
+   "lgbtq",
+   "identity"
+  ]
+ },
+ "ghost": {
+  "set": "core",
+  "title": "Ghost",
+  "depicts": "Ghost",
+  "use": "Halloween / hidden",
+  "tags": [
+   "ghost",
+   "halloween",
+   "spooky",
+   "hidden",
+   "boo"
+  ]
+ },
  "gif": {
   "set": "core",
   "title": "GIF",
@@ -2589,6 +2888,19 @@
    "x"
   ]
  },
+ "golf": {
+  "set": "core",
+  "title": "Golf",
+  "depicts": "Golf flag on the green",
+  "use": "Golf",
+  "tags": [
+   "golf",
+   "flag",
+   "hole",
+   "sport",
+   "course"
+  ]
+ },
  "grid-3x3": {
   "set": "core",
   "title": "Grid 3×3",
@@ -2667,6 +2979,19 @@
    "sun"
   ]
  },
+ "hd": {
+  "set": "core",
+  "title": "HD",
+  "depicts": "Letters HD in a frame",
+  "use": "High definition",
+  "tags": [
+   "hd",
+   "video",
+   "quality",
+   "resolution",
+   "high definition"
+  ]
+ },
  "heading": {
   "set": "core",
   "title": "Heading",
@@ -2691,6 +3016,45 @@
    "music",
    "listen",
    "sound"
+  ]
+ },
+ "heart-minus": {
+  "set": "core",
+  "title": "Heart minus",
+  "depicts": "Heart with a minus",
+  "use": "Remove from favourites",
+  "tags": [
+   "heart",
+   "favorite",
+   "remove",
+   "minus",
+   "unlike"
+  ]
+ },
+ "heart-plus": {
+  "set": "core",
+  "title": "Heart plus",
+  "depicts": "Heart with a plus",
+  "use": "Add to favourites",
+  "tags": [
+   "heart",
+   "favorite",
+   "add",
+   "plus",
+   "like"
+  ]
+ },
+ "heart-x": {
+  "set": "core",
+  "title": "Heart x",
+  "depicts": "Heart with a cross",
+  "use": "Unfavourite",
+  "tags": [
+   "heart",
+   "favorite",
+   "remove",
+   "x",
+   "unlike"
   ]
  },
  "help": {
@@ -2859,6 +3223,19 @@
    "font",
    "editor",
    "typography"
+  ]
+ },
+ "joystick": {
+  "set": "core",
+  "title": "Joystick",
+  "depicts": "Joystick",
+  "use": "Gaming / controls",
+  "tags": [
+   "joystick",
+   "gaming",
+   "controller",
+   "arcade",
+   "game"
   ]
  },
  "kanban": {
@@ -3780,6 +4157,19 @@
    "cat"
   ]
  },
+ "peace": {
+  "set": "core",
+  "title": "Peace",
+  "depicts": "Peace sign",
+  "use": "Peace",
+  "tags": [
+   "peace",
+   "symbol",
+   "harmony",
+   "love",
+   "calm"
+  ]
+ },
  "pen": {
   "set": "core",
   "title": "Pen",
@@ -3883,6 +4273,19 @@
    "key"
   ]
  },
+ "perspective": {
+  "set": "core",
+  "title": "Perspective",
+  "depicts": "Square in perspective",
+  "use": "Perspective / skew",
+  "tags": [
+   "perspective",
+   "skew",
+   "distort",
+   "transform",
+   "3d"
+  ]
+ },
  "phone": {
   "set": "core",
   "title": "Phone",
@@ -3893,6 +4296,19 @@
    "call",
    "handset",
    "telephone"
+  ]
+ },
+ "piano": {
+  "set": "core",
+  "title": "Piano",
+  "depicts": "Piano keys",
+  "use": "Music / keyboard",
+  "tags": [
+   "piano",
+   "keys",
+   "music",
+   "keyboard",
+   "instrument"
   ]
  },
  "picnic-table": {
@@ -3972,6 +4388,19 @@
    "fix"
   ]
  },
+ "ping-pong": {
+  "set": "core",
+  "title": "Ping pong",
+  "depicts": "Table tennis paddle and ball",
+  "use": "Table tennis",
+  "tags": [
+   "ping pong",
+   "table tennis",
+   "paddle",
+   "ball",
+   "sport"
+  ]
+ },
  "pizza": {
   "set": "core",
   "title": "Pizza",
@@ -4048,6 +4477,19 @@
    "click",
    "tap",
    "cursor"
+  ]
+ },
+ "poker-chip": {
+  "set": "core",
+  "title": "Poker chip",
+  "depicts": "Poker chip",
+  "use": "Casino / bet",
+  "tags": [
+   "poker",
+   "chip",
+   "casino",
+   "bet",
+   "gamble"
   ]
  },
  "polygon": {
@@ -4139,6 +4581,19 @@
    "add-on"
   ]
  },
+ "pyramid": {
+  "set": "core",
+  "title": "Pyramid",
+  "depicts": "Pyramid",
+  "use": "3D pyramid",
+  "tags": [
+   "pyramid",
+   "3d",
+   "shape",
+   "geometry",
+   "egypt"
+  ]
+ },
  "qr-code": {
   "set": "core",
   "title": "Qr code",
@@ -4215,6 +4670,19 @@
    "select",
    "choice",
    "form"
+  ]
+ },
+ "radioactive": {
+  "set": "core",
+  "title": "Radioactive",
+  "depicts": "Radiation trefoil",
+  "use": "Radiation hazard",
+  "tags": [
+   "radioactive",
+   "radiation",
+   "nuclear",
+   "hazard",
+   "warning"
   ]
  },
  "rainbow": {
@@ -4823,6 +5291,19 @@
    "blank"
   ]
  },
+ "spade": {
+  "set": "core",
+  "title": "Spade",
+  "depicts": "Spade card suit",
+  "use": "Cards / casino",
+  "tags": [
+   "spade",
+   "cards",
+   "suit",
+   "casino",
+   "poker"
+  ]
+ },
  "sparkle": {
   "set": "core",
   "title": "Sparkle",
@@ -4848,6 +5329,19 @@
    "sound",
    "loudspeaker",
    "music"
+  ]
+ },
+ "sphere": {
+  "set": "core",
+  "title": "Sphere",
+  "depicts": "Ball with an equator",
+  "use": "3D sphere",
+  "tags": [
+   "sphere",
+   "ball",
+   "3d",
+   "globe",
+   "geometry"
   ]
  },
  "spiral": {
@@ -5069,6 +5563,32 @@
    "formatting",
    "exponent",
    "power"
+  ]
+ },
+ "sword": {
+  "set": "core",
+  "title": "Sword",
+  "depicts": "Sword",
+  "use": "Battle / attack",
+  "tags": [
+   "sword",
+   "weapon",
+   "battle",
+   "attack",
+   "game"
+  ]
+ },
+ "swords": {
+  "set": "core",
+  "title": "Swords",
+  "depicts": "Two crossed swords",
+  "use": "Battle / versus",
+  "tags": [
+   "swords",
+   "battle",
+   "fight",
+   "versus",
+   "game"
   ]
  },
  "sync": {
@@ -5330,6 +5850,19 @@
    "weather"
   ]
  },
+ "trademark": {
+  "set": "core",
+  "title": "Trademark",
+  "depicts": "Letters TM",
+  "use": "Trademark",
+  "tags": [
+   "trademark",
+   "tm",
+   "brand",
+   "legal",
+   "mark"
+  ]
+ },
  "trash": {
   "set": "core",
   "title": "Trash",
@@ -5340,6 +5873,19 @@
    "delete",
    "bin",
    "remove"
+  ]
+ },
+ "treasure-chest": {
+  "set": "core",
+  "title": "Treasure chest",
+  "depicts": "Treasure chest",
+  "use": "Rewards / loot",
+  "tags": [
+   "treasure",
+   "chest",
+   "reward",
+   "loot",
+   "game"
   ]
  },
  "tree": {
@@ -5805,6 +6351,19 @@
    "audio"
   ]
  },
+ "volleyball": {
+  "set": "core",
+  "title": "Volleyball",
+  "depicts": "Volleyball",
+  "use": "Volleyball",
+  "tags": [
+   "volleyball",
+   "ball",
+   "sport",
+   "beach",
+   "game"
+  ]
+ },
  "volume": {
   "set": "core",
   "title": "Volume",
@@ -5985,6 +6544,175 @@
    "craft",
    "wool",
    "thread"
+  ]
+ },
+ "yin-yang": {
+  "set": "core",
+  "title": "Yin yang",
+  "depicts": "Yin and yang",
+  "use": "Balance / harmony",
+  "tags": [
+   "yin yang",
+   "balance",
+   "harmony",
+   "tao",
+   "symbol"
+  ]
+ },
+ "zodiac-aquarius": {
+  "set": "core",
+  "title": "Aquarius",
+  "depicts": "Aquarius zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "aquarius",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-aries": {
+  "set": "core",
+  "title": "Aries",
+  "depicts": "Aries zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "aries",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-cancer": {
+  "set": "core",
+  "title": "Cancer",
+  "depicts": "Cancer zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "cancer",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-capricorn": {
+  "set": "core",
+  "title": "Capricorn",
+  "depicts": "Capricorn zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "capricorn",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-gemini": {
+  "set": "core",
+  "title": "Gemini",
+  "depicts": "Gemini zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "gemini",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-leo": {
+  "set": "core",
+  "title": "Leo",
+  "depicts": "Leo zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "leo",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-libra": {
+  "set": "core",
+  "title": "Libra",
+  "depicts": "Libra zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "libra",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-pisces": {
+  "set": "core",
+  "title": "Pisces",
+  "depicts": "Pisces zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "pisces",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-sagittarius": {
+  "set": "core",
+  "title": "Sagittarius",
+  "depicts": "Sagittarius zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "sagittarius",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-scorpio": {
+  "set": "core",
+  "title": "Scorpio",
+  "depicts": "Scorpio zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "scorpio",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-taurus": {
+  "set": "core",
+  "title": "Taurus",
+  "depicts": "Taurus zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "taurus",
+   "astrology",
+   "horoscope",
+   "star sign"
+  ]
+ },
+ "zodiac-virgo": {
+  "set": "core",
+  "title": "Virgo",
+  "depicts": "Virgo zodiac sign",
+  "use": "Horoscope / astrology",
+  "tags": [
+   "zodiac",
+   "virgo",
+   "astrology",
+   "horoscope",
+   "star sign"
   ]
  },
  "zoom-in": {
@@ -15206,6 +15934,19 @@
    "minimize"
   ]
  },
+ "command": {
+  "set": "primitives",
+  "title": "Command",
+  "depicts": "Command key symbol",
+  "use": "Keyboard shortcut",
+  "tags": [
+   "command",
+   "cmd",
+   "mac",
+   "shortcut",
+   "keyboard"
+  ]
+ },
  "divide": {
   "set": "primitives",
   "title": "Divide",
@@ -15341,6 +16082,19 @@
    "handle",
    "move",
    "reorder"
+  ]
+ },
+ "hexagon": {
+  "set": "primitives",
+  "title": "Hexagon",
+  "depicts": "Hexagon",
+  "use": "Shape / hexagon",
+  "tags": [
+   "hexagon",
+   "shape",
+   "six",
+   "polygon",
+   "geometry"
   ]
  },
  "info": {
@@ -15504,6 +16258,19 @@
    "position"
   ]
  },
+ "octagon": {
+  "set": "primitives",
+  "title": "Octagon",
+  "depicts": "Octagon",
+  "use": "Shape / stop",
+  "tags": [
+   "octagon",
+   "shape",
+   "eight",
+   "stop",
+   "geometry"
+  ]
+ },
  "pause": {
   "set": "primitives",
   "title": "Pause",
@@ -15514,6 +16281,19 @@
    "media",
    "player",
    "stop"
+  ]
+ },
+ "pentagon": {
+  "set": "primitives",
+  "title": "Pentagon",
+  "depicts": "Pentagon",
+  "use": "Shape / pentagon",
+  "tags": [
+   "pentagon",
+   "shape",
+   "five",
+   "polygon",
+   "geometry"
   ]
  },
  "play": {
@@ -15550,6 +16330,19 @@
    "circle",
    "add",
    "new"
+  ]
+ },
+ "plus-minus": {
+  "set": "primitives",
+  "title": "Plus minus",
+  "depicts": "Plus over a minus",
+  "use": "Tolerance / plus or minus",
+  "tags": [
+   "plus",
+   "minus",
+   "tolerance",
+   "math",
+   "approximately"
   ]
  },
  "plus-square": {
@@ -15600,6 +16393,19 @@
    "media",
    "recording",
    "dot"
+  ]
+ },
+ "rectangle": {
+  "set": "primitives",
+  "title": "Rectangle",
+  "depicts": "Wide rectangle",
+  "use": "Shape / rectangle",
+  "tags": [
+   "rectangle",
+   "shape",
+   "box",
+   "frame",
+   "geometry"
   ]
  },
  "rewind": {
