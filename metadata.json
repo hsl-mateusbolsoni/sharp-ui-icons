@@ -142,6 +142,19 @@
    "arrange"
   ]
  },
+ "aperture": {
+  "set": "core",
+  "title": "Aperture",
+  "depicts": "Camera iris",
+  "use": "Aperture / lens",
+  "tags": [
+   "aperture",
+   "iris",
+   "lens",
+   "camera",
+   "photo"
+  ]
+ },
  "archive": {
   "set": "core",
   "title": "Archive",
@@ -260,6 +273,19 @@
    "typography",
    "letter",
    "align"
+  ]
+ },
+ "bath": {
+  "set": "core",
+  "title": "Bath",
+  "depicts": "Bathtub with a tap",
+  "use": "Bathroom",
+  "tags": [
+   "bath",
+   "bathtub",
+   "bathroom",
+   "wash",
+   "hotel"
   ]
  },
  "battery-charging": {
@@ -773,6 +799,32 @@
    "handset"
   ]
  },
+ "camera-plus": {
+  "set": "core",
+  "title": "Camera plus",
+  "depicts": "Camera with a plus",
+  "use": "Add photo",
+  "tags": [
+   "camera",
+   "photo",
+   "add",
+   "plus",
+   "capture"
+  ]
+ },
+ "camera-rotate": {
+  "set": "core",
+  "title": "Camera rotate",
+  "depicts": "Camera with turning arrows",
+  "use": "Switch camera",
+  "tags": [
+   "camera",
+   "rotate",
+   "switch",
+   "selfie",
+   "flip"
+  ]
+ },
  "campfire": {
   "set": "core",
   "title": "Campfire",
@@ -839,6 +891,19 @@
    "cards"
   ]
  },
+ "cassette-tape": {
+  "set": "core",
+  "title": "Cassette tape",
+  "depicts": "Cassette tape",
+  "use": "Mixtape / audio",
+  "tags": [
+   "cassette",
+   "tape",
+   "audio",
+   "music",
+   "retro"
+  ]
+ },
  "cast": {
   "set": "core",
   "title": "Cast",
@@ -851,6 +916,32 @@
    "tv",
    "airplay",
    "broadcast"
+  ]
+ },
+ "cat": {
+  "set": "core",
+  "title": "Cat",
+  "depicts": "Cat face",
+  "use": "Pets / cat",
+  "tags": [
+   "cat",
+   "pet",
+   "animal",
+   "kitten",
+   "feline"
+  ]
+ },
+ "chalkboard-teacher": {
+  "set": "core",
+  "title": "Chalkboard teacher",
+  "depicts": "Teacher in front of a chalkboard",
+  "use": "Teaching / presentation",
+  "tags": [
+   "teacher",
+   "chalkboard",
+   "presentation",
+   "class",
+   "lecture"
   ]
  },
  "chart-area": {
@@ -1408,6 +1499,58 @@
    "plus"
   ]
  },
+ "comment-check": {
+  "set": "core",
+  "title": "Comment check",
+  "depicts": "Speech bubble with a check",
+  "use": "Resolved comment",
+  "tags": [
+   "comment",
+   "message",
+   "check",
+   "resolved",
+   "chat"
+  ]
+ },
+ "comment-code": {
+  "set": "core",
+  "title": "Comment code",
+  "depicts": "Speech bubble with code brackets",
+  "use": "Code comment / snippet",
+  "tags": [
+   "comment",
+   "message",
+   "code",
+   "snippet",
+   "developer"
+  ]
+ },
+ "comment-heart": {
+  "set": "core",
+  "title": "Comment heart",
+  "depicts": "Speech bubble with a heart",
+  "use": "Loved comment / reaction",
+  "tags": [
+   "comment",
+   "message",
+   "heart",
+   "love",
+   "reaction"
+  ]
+ },
+ "comment-x": {
+  "set": "core",
+  "title": "Comment x",
+  "depicts": "Speech bubble with a cross",
+  "use": "Delete comment",
+  "tags": [
+   "comment",
+   "message",
+   "delete",
+   "x",
+   "chat"
+  ]
+ },
  "confetti": {
   "set": "core",
   "title": "Confetti",
@@ -1433,6 +1576,19 @@
    "vcard",
    "person",
    "id"
+  ]
+ },
+ "contrast": {
+  "set": "core",
+  "title": "Contrast",
+  "depicts": "Circle half filled",
+  "use": "Contrast / theme",
+  "tags": [
+   "contrast",
+   "theme",
+   "dark",
+   "light",
+   "display"
   ]
  },
  "cookie": {
@@ -1827,6 +1983,19 @@
    "digitize"
   ]
  },
+ "dog": {
+  "set": "core",
+  "title": "Dog",
+  "depicts": "Dog face with floppy ears",
+  "use": "Pets / dog",
+  "tags": [
+   "dog",
+   "pet",
+   "animal",
+   "puppy",
+   "canine"
+  ]
+ },
  "download": {
   "set": "core",
   "title": "Download",
@@ -2018,6 +2187,19 @@
    "light",
    "write",
    "bird"
+  ]
+ },
+ "fence": {
+  "set": "core",
+  "title": "Fence",
+  "depicts": "Picket fence",
+  "use": "Fence / boundary",
+  "tags": [
+   "fence",
+   "boundary",
+   "garden",
+   "property",
+   "yard"
   ]
  },
  "file": {
@@ -2927,6 +3109,19 @@
    "apps"
   ]
  },
+ "guitar": {
+  "set": "core",
+  "title": "Guitar",
+  "depicts": "Acoustic guitar",
+  "use": "Music / instrument",
+  "tags": [
+   "guitar",
+   "music",
+   "instrument",
+   "acoustic",
+   "band"
+  ]
+ },
  "hammer": {
   "set": "core",
   "title": "Hammer",
@@ -2938,6 +3133,32 @@
    "tool",
    "fix",
    "construct"
+  ]
+ },
+ "hand-fist": {
+  "set": "core",
+  "title": "Hand fist",
+  "depicts": "Clenched fist",
+  "use": "Power / solidarity",
+  "tags": [
+   "fist",
+   "hand",
+   "power",
+   "solidarity",
+   "strength"
+  ]
+ },
+ "hand-grab": {
+  "set": "core",
+  "title": "Hand grab",
+  "depicts": "Open hand",
+  "use": "Grab / drag",
+  "tags": [
+   "hand",
+   "grab",
+   "drag",
+   "move",
+   "hold"
   ]
  },
  "hard-drive": {
@@ -3108,6 +3329,19 @@
    "main"
   ]
  },
+ "horse": {
+  "set": "core",
+  "title": "Horse",
+  "depicts": "Horse head in profile",
+  "use": "Horse / equestrian",
+  "tags": [
+   "horse",
+   "animal",
+   "equestrian",
+   "farm",
+   "riding"
+  ]
+ },
  "hourglass": {
   "set": "core",
   "title": "Hourglass",
@@ -3132,6 +3366,19 @@
    "start",
    "remaining",
    "wait"
+  ]
+ },
+ "hourglass-low": {
+  "set": "core",
+  "title": "Hourglass low",
+  "depicts": "Hourglass with sand at the bottom",
+  "use": "Time running out",
+  "tags": [
+   "hourglass",
+   "time",
+   "waiting",
+   "low",
+   "timer"
   ]
  },
  "humidity": {
@@ -3367,6 +3614,32 @@
    "toy",
    "block",
    "build"
+  ]
+ },
+ "lens-concave": {
+  "set": "core",
+  "title": "Lens concave",
+  "depicts": "Concave lens",
+  "use": "Optics / diverging lens",
+  "tags": [
+   "lens",
+   "concave",
+   "optics",
+   "diverging",
+   "physics"
+  ]
+ },
+ "lens-convex": {
+  "set": "core",
+  "title": "Lens convex",
+  "depicts": "Convex lens",
+  "use": "Optics / magnifying lens",
+  "tags": [
+   "lens",
+   "convex",
+   "optics",
+   "magnify",
+   "physics"
   ]
  },
  "letter-spacing": {
@@ -3624,6 +3897,32 @@
    "message"
   ]
  },
+ "mail-check": {
+  "set": "core",
+  "title": "Mail check",
+  "depicts": "Envelope with a check",
+  "use": "Email sent / verified",
+  "tags": [
+   "mail",
+   "email",
+   "check",
+   "sent",
+   "verified"
+  ]
+ },
+ "mail-minus": {
+  "set": "core",
+  "title": "Mail minus",
+  "depicts": "Envelope with a minus",
+  "use": "Remove email",
+  "tags": [
+   "mail",
+   "email",
+   "remove",
+   "minus",
+   "unsubscribe"
+  ]
+ },
  "mail-open": {
   "set": "core",
   "title": "Mail open",
@@ -3636,6 +3935,45 @@
    "read",
    "envelope",
    "letter"
+  ]
+ },
+ "mail-plus": {
+  "set": "core",
+  "title": "Mail plus",
+  "depicts": "Envelope with a plus",
+  "use": "New email",
+  "tags": [
+   "mail",
+   "email",
+   "new",
+   "compose",
+   "plus"
+  ]
+ },
+ "mail-search": {
+  "set": "core",
+  "title": "Mail search",
+  "depicts": "Envelope with a magnifier",
+  "use": "Search email",
+  "tags": [
+   "mail",
+   "email",
+   "search",
+   "find",
+   "inbox"
+  ]
+ },
+ "mail-x": {
+  "set": "core",
+  "title": "Mail x",
+  "depicts": "Envelope with a cross",
+  "use": "Email failed / delete",
+  "tags": [
+   "mail",
+   "email",
+   "delete",
+   "failed",
+   "x"
   ]
  },
  "map": {
@@ -3896,6 +4234,19 @@
    "night",
    "sleep",
    "dark"
+  ]
+ },
+ "mosque": {
+  "set": "core",
+  "title": "Mosque",
+  "depicts": "Domed mosque with a minaret",
+  "use": "Place of worship",
+  "tags": [
+   "mosque",
+   "islam",
+   "religion",
+   "worship",
+   "building"
   ]
  },
  "mouse": {
@@ -4750,6 +5101,19 @@
    "arrows"
   ]
  },
+ "repeat-once": {
+  "set": "core",
+  "title": "Repeat once",
+  "depicts": "Looping arrows with a 1",
+  "use": "Repeat one track",
+  "tags": [
+   "repeat",
+   "once",
+   "loop",
+   "music",
+   "playlist"
+  ]
+ },
  "reply": {
   "set": "core",
   "title": "Reply",
@@ -4813,6 +5177,19 @@
    "startup",
    "boost",
    "fast"
+  ]
+ },
+ "rocking-chair": {
+  "set": "core",
+  "title": "Rocking chair",
+  "depicts": "Rocking chair",
+  "use": "Relax / furniture",
+  "tags": [
+   "rocking chair",
+   "chair",
+   "relax",
+   "furniture",
+   "home"
   ]
  },
  "rotate": {
@@ -5759,6 +6136,19 @@
    "feedback"
   ]
  },
+ "thumbs-up": {
+  "set": "core",
+  "title": "Thumbs up",
+  "depicts": "Thumb pointing up",
+  "use": "Like / approve",
+  "tags": [
+   "thumbs up",
+   "like",
+   "approve",
+   "good",
+   "vote"
+  ]
+ },
  "timeline": {
   "set": "core",
   "title": "Timeline",
@@ -6210,6 +6600,19 @@
    "person"
   ]
  },
+ "user-x": {
+  "set": "core",
+  "title": "User x",
+  "depicts": "Person with a cross",
+  "use": "Remove / block user",
+  "tags": [
+   "user",
+   "remove",
+   "block",
+   "x",
+   "delete"
+  ]
+ },
  "users-group": {
   "set": "core",
   "title": "Users group",
@@ -6375,6 +6778,19 @@
    "speaker",
    "audio",
    "loud"
+  ]
+ },
+ "wall": {
+  "set": "core",
+  "title": "Wall",
+  "depicts": "Brick wall",
+  "use": "Wall / firewall",
+  "tags": [
+   "wall",
+   "brick",
+   "firewall",
+   "barrier",
+   "build"
   ]
  },
  "wallpaper": {
@@ -15511,6 +15927,84 @@
    "circle"
   ]
  },
+ "ampersand": {
+  "set": "primitives",
+  "title": "Ampersand",
+  "depicts": "Ampersand",
+  "use": "And",
+  "tags": [
+   "ampersand",
+   "and",
+   "symbol",
+   "text",
+   "join"
+  ]
+ },
+ "arrow-big-down": {
+  "set": "primitives",
+  "title": "Arrow big down",
+  "depicts": "Bold block arrow down",
+  "use": "Direction / down",
+  "tags": [
+   "arrow",
+   "big",
+   "down",
+   "direction",
+   "bold"
+  ]
+ },
+ "arrow-big-left": {
+  "set": "primitives",
+  "title": "Arrow big left",
+  "depicts": "Bold block arrow left",
+  "use": "Direction / left",
+  "tags": [
+   "arrow",
+   "big",
+   "left",
+   "direction",
+   "bold"
+  ]
+ },
+ "arrow-big-right": {
+  "set": "primitives",
+  "title": "Arrow big right",
+  "depicts": "Bold block arrow right",
+  "use": "Direction / right",
+  "tags": [
+   "arrow",
+   "big",
+   "right",
+   "direction",
+   "bold"
+  ]
+ },
+ "arrow-big-up": {
+  "set": "primitives",
+  "title": "Arrow big up",
+  "depicts": "Bold block arrow up",
+  "use": "Direction / up",
+  "tags": [
+   "arrow",
+   "big",
+   "up",
+   "direction",
+   "bold"
+  ]
+ },
+ "arrow-corner-down-left": {
+  "set": "primitives",
+  "title": "Arrow corner down left",
+  "depicts": "Arrow going down, then turning left",
+  "use": "Turn left",
+  "tags": [
+   "arrow",
+   "corner",
+   "turn",
+   "down",
+   "left"
+  ]
+ },
  "arrow-corner-down-right": {
   "set": "primitives",
   "title": "Arrow corner down right",
@@ -15522,6 +16016,84 @@
    "down",
    "right",
    "turn"
+  ]
+ },
+ "arrow-corner-left-down": {
+  "set": "primitives",
+  "title": "Arrow corner left down",
+  "depicts": "Arrow going left, then turning down",
+  "use": "Turn down",
+  "tags": [
+   "arrow",
+   "corner",
+   "turn",
+   "left",
+   "down"
+  ]
+ },
+ "arrow-corner-left-up": {
+  "set": "primitives",
+  "title": "Arrow corner left up",
+  "depicts": "Arrow going left, then turning up",
+  "use": "Turn up",
+  "tags": [
+   "arrow",
+   "corner",
+   "turn",
+   "left",
+   "up"
+  ]
+ },
+ "arrow-corner-right-down": {
+  "set": "primitives",
+  "title": "Arrow corner right down",
+  "depicts": "Arrow going right, then turning down",
+  "use": "Turn down",
+  "tags": [
+   "arrow",
+   "corner",
+   "turn",
+   "right",
+   "down"
+  ]
+ },
+ "arrow-corner-right-up": {
+  "set": "primitives",
+  "title": "Arrow corner right up",
+  "depicts": "Arrow going right, then turning up",
+  "use": "Turn up",
+  "tags": [
+   "arrow",
+   "corner",
+   "turn",
+   "right",
+   "up"
+  ]
+ },
+ "arrow-corner-up-left": {
+  "set": "primitives",
+  "title": "Arrow corner up left",
+  "depicts": "Arrow going up, then turning left",
+  "use": "Turn left",
+  "tags": [
+   "arrow",
+   "corner",
+   "turn",
+   "up",
+   "left"
+  ]
+ },
+ "arrow-corner-up-right": {
+  "set": "primitives",
+  "title": "Arrow corner up right",
+  "depicts": "Arrow going up, then turning right",
+  "use": "Turn right",
+  "tags": [
+   "arrow",
+   "corner",
+   "turn",
+   "up",
+   "right"
   ]
  },
  "arrow-down": {
@@ -15661,6 +16233,19 @@
    "external"
   ]
  },
+ "arrows-down-up": {
+  "set": "primitives",
+  "title": "Arrows down up",
+  "depicts": "A down arrow beside an up arrow",
+  "use": "Swap / sort order",
+  "tags": [
+   "arrows",
+   "swap",
+   "sort",
+   "up",
+   "down"
+  ]
+ },
  "arrows-left-right": {
   "set": "primitives",
   "title": "Arrows left right",
@@ -15672,6 +16257,19 @@
    "swap",
    "resize",
    "left right"
+  ]
+ },
+ "arrows-split": {
+  "set": "primitives",
+  "title": "Arrows split",
+  "depicts": "One arrow splitting into two",
+  "use": "Split / fork",
+  "tags": [
+   "arrows",
+   "split",
+   "fork",
+   "branch",
+   "divide"
   ]
  },
  "arrows-up-down": {
@@ -15697,6 +16295,19 @@
    "required",
    "star",
    "footnote"
+  ]
+ },
+ "braces": {
+  "set": "primitives",
+  "title": "Braces",
+  "depicts": "Curly braces",
+  "use": "Code / object",
+  "tags": [
+   "braces",
+   "curly",
+   "code",
+   "json",
+   "object"
   ]
  },
  "brackets-angle": {
@@ -15759,6 +16370,19 @@
    "up",
    "triangle",
    "collapse"
+  ]
+ },
+ "caret-up-down": {
+  "set": "primitives",
+  "title": "Caret up down",
+  "depicts": "Triangles pointing up and down",
+  "use": "Select / sort toggle",
+  "tags": [
+   "caret",
+   "select",
+   "sort",
+   "up",
+   "down"
   ]
  },
  "check": {
@@ -15984,6 +16608,32 @@
    "move"
   ]
  },
+ "eject": {
+  "set": "primitives",
+  "title": "Eject",
+  "depicts": "Triangle over a bar",
+  "use": "Eject media",
+  "tags": [
+   "eject",
+   "media",
+   "remove",
+   "disc",
+   "usb"
+  ]
+ },
+ "equal-not": {
+  "set": "primitives",
+  "title": "Not equal",
+  "depicts": "Equals sign with a slash",
+  "use": "Not equal",
+  "tags": [
+   "not equal",
+   "unequal",
+   "math",
+   "compare",
+   "different"
+  ]
+ },
  "equals": {
   "set": "primitives",
   "title": "Equals",
@@ -16058,6 +16708,19 @@
    "screen"
   ]
  },
+ "function": {
+  "set": "primitives",
+  "title": "Function",
+  "depicts": "Function sign ƒ",
+  "use": "Function / formula",
+  "tags": [
+   "function",
+   "formula",
+   "math",
+   "f",
+   "calculate"
+  ]
+ },
  "grid-dots": {
   "set": "primitives",
   "title": "Grid dots",
@@ -16097,6 +16760,19 @@
    "geometry"
   ]
  },
+ "infinity": {
+  "set": "primitives",
+  "title": "Infinity",
+  "depicts": "Infinity sign",
+  "use": "Unlimited / loop",
+  "tags": [
+   "infinity",
+   "unlimited",
+   "forever",
+   "loop",
+   "math"
+  ]
+ },
  "info": {
   "set": "primitives",
   "title": "Info",
@@ -16108,6 +16784,19 @@
    "about",
    "help",
    "circle"
+  ]
+ },
+ "lambda": {
+  "set": "primitives",
+  "title": "Lambda",
+  "depicts": "Greek letter lambda",
+  "use": "Function / serverless",
+  "tags": [
+   "lambda",
+   "function",
+   "greek",
+   "math",
+   "serverless"
   ]
  },
  "math-operators": {
@@ -16269,6 +16958,32 @@
    "eight",
    "stop",
    "geometry"
+  ]
+ },
+ "omega": {
+  "set": "primitives",
+  "title": "Omega",
+  "depicts": "Greek letter omega",
+  "use": "Ohm / last",
+  "tags": [
+   "omega",
+   "ohm",
+   "greek",
+   "math",
+   "resistance"
+  ]
+ },
+ "parentheses": {
+  "set": "primitives",
+  "title": "Parentheses",
+  "depicts": "Round brackets",
+  "use": "Group / expression",
+  "tags": [
+   "parentheses",
+   "brackets",
+   "group",
+   "math",
+   "code"
   ]
  },
  "pause": {
@@ -16482,6 +17197,19 @@
    "up"
   ]
  },
+ "sort-descending": {
+  "set": "primitives",
+  "title": "Sort descending",
+  "depicts": "Bars of decreasing length with a down arrow",
+  "use": "Sort descending",
+  "tags": [
+   "sort",
+   "descending",
+   "order",
+   "down",
+   "list"
+  ]
+ },
  "square": {
   "set": "primitives",
   "title": "Square",
@@ -16528,6 +17256,19 @@
    "shape",
    "delta",
    "geometry"
+  ]
+ },
+ "variable": {
+  "set": "primitives",
+  "title": "Variable",
+  "depicts": "An x in parentheses",
+  "use": "Variable",
+  "tags": [
+   "variable",
+   "x",
+   "math",
+   "code",
+   "parameter"
   ]
  },
  "warning": {
