@@ -433,6 +433,32 @@
    "done"
   ]
  },
+ "bell-clock": {
+  "set": "core",
+  "title": "Bell clock",
+  "depicts": "Bell with a clock",
+  "use": "Scheduled reminder",
+  "tags": [
+   "bell",
+   "reminder",
+   "scheduled",
+   "clock",
+   "snooze"
+  ]
+ },
+ "bell-cog": {
+  "set": "core",
+  "title": "Bell settings",
+  "depicts": "Bell with a gear",
+  "use": "Notification settings",
+  "tags": [
+   "bell",
+   "notification",
+   "settings",
+   "gear",
+   "preferences"
+  ]
+ },
  "bell-minus": {
   "set": "core",
   "title": "Bell minus",
@@ -469,6 +495,19 @@
    "notification",
    "alert",
    "alarm"
+  ]
+ },
+ "bell-x": {
+  "set": "core",
+  "title": "Bell x",
+  "depicts": "Bell with a cross",
+  "use": "Dismiss notification",
+  "tags": [
+   "bell",
+   "notification",
+   "dismiss",
+   "clear",
+   "x"
   ]
  },
  "bell-z": {
@@ -629,6 +668,32 @@
    "boom"
   ]
  },
+ "book-check": {
+  "set": "core",
+  "title": "Book check",
+  "depicts": "Book with a check",
+  "use": "Finished reading",
+  "tags": [
+   "book",
+   "read",
+   "finished",
+   "check",
+   "done"
+  ]
+ },
+ "book-lock": {
+  "set": "core",
+  "title": "Book lock",
+  "depicts": "Book with a padlock",
+  "use": "Locked content",
+  "tags": [
+   "book",
+   "lock",
+   "locked",
+   "private",
+   "premium"
+  ]
+ },
  "bookmark": {
   "set": "core",
   "title": "Bookmark",
@@ -639,6 +704,19 @@
    "save",
    "ribbon",
    "read later",
+   "favorite"
+  ]
+ },
+ "bookmark-check": {
+  "set": "core",
+  "title": "Bookmark check",
+  "depicts": "Bookmark with a check",
+  "use": "Saved",
+  "tags": [
+   "bookmark",
+   "saved",
+   "check",
+   "done",
    "favorite"
   ]
  },
@@ -665,6 +743,19 @@
    "save",
    "plus",
    "favorite"
+  ]
+ },
+ "bookmark-x": {
+  "set": "core",
+  "title": "Bookmark x",
+  "depicts": "Bookmark with a cross",
+  "use": "Remove bookmark",
+  "tags": [
+   "bookmark",
+   "remove",
+   "unsave",
+   "x",
+   "delete"
   ]
  },
  "bookmarks": {
@@ -773,6 +864,32 @@
    "planner"
   ]
  },
+ "calendar-alert": {
+  "set": "core",
+  "title": "Calendar alert",
+  "depicts": "Calendar with an exclamation",
+  "use": "Event conflict / due",
+  "tags": [
+   "calendar",
+   "alert",
+   "conflict",
+   "due",
+   "warning"
+  ]
+ },
+ "calendar-check": {
+  "set": "core",
+  "title": "Calendar check",
+  "depicts": "Calendar with a check",
+  "use": "Event confirmed",
+  "tags": [
+   "calendar",
+   "check",
+   "confirmed",
+   "event",
+   "done"
+  ]
+ },
  "calendar-clock": {
   "set": "core",
   "title": "Calendar clock",
@@ -835,6 +952,19 @@
    "remove",
    "event",
    "date"
+  ]
+ },
+ "calendar-plus": {
+  "set": "core",
+  "title": "Calendar plus",
+  "depicts": "Calendar with a plus",
+  "use": "Add event",
+  "tags": [
+   "calendar",
+   "add",
+   "event",
+   "new",
+   "plus"
   ]
  },
  "calendar-search": {
@@ -914,6 +1044,19 @@
    "phone",
    "dial",
    "handset"
+  ]
+ },
+ "camera-off": {
+  "set": "core",
+  "title": "Camera off",
+  "depicts": "Camera with a slash",
+  "use": "Camera off",
+  "tags": [
+   "camera",
+   "off",
+   "disabled",
+   "privacy",
+   "photo"
   ]
  },
  "camera-plus": {
@@ -1328,6 +1471,19 @@
    "complete"
   ]
  },
+ "clipboard-clock": {
+  "set": "core",
+  "title": "Clipboard clock",
+  "depicts": "Clipboard with a clock",
+  "use": "Pending task / timesheet",
+  "tags": [
+   "clipboard",
+   "clock",
+   "pending",
+   "task",
+   "timesheet"
+  ]
+ },
  "clipboard-copy": {
   "set": "core",
   "title": "Clipboard copy",
@@ -1351,6 +1507,19 @@
    "notes",
    "tasks",
    "inventory"
+  ]
+ },
+ "clipboard-minus": {
+  "set": "core",
+  "title": "Clipboard minus",
+  "depicts": "Clipboard with a minus",
+  "use": "Remove from list",
+  "tags": [
+   "clipboard",
+   "remove",
+   "minus",
+   "list",
+   "delete"
   ]
  },
  "clipboard-plus": {
@@ -1392,6 +1561,19 @@
    "schedule"
   ]
  },
+ "clock-alert": {
+  "set": "core",
+  "title": "Clock alert",
+  "depicts": "Clock with an exclamation",
+  "use": "Overdue",
+  "tags": [
+   "clock",
+   "time",
+   "overdue",
+   "late",
+   "alert"
+  ]
+ },
  "clock-check": {
   "set": "core",
   "title": "Clock check",
@@ -1403,6 +1585,19 @@
    "check",
    "done",
    "on time"
+  ]
+ },
+ "clock-minus": {
+  "set": "core",
+  "title": "Clock minus",
+  "depicts": "Clock with a minus",
+  "use": "Reduce time",
+  "tags": [
+   "clock",
+   "time",
+   "reduce",
+   "minus",
+   "shorten"
   ]
  },
  "clock-plus": {
@@ -1418,6 +1613,19 @@
    "plus"
   ]
  },
+ "clock-x": {
+  "set": "core",
+  "title": "Clock x",
+  "depicts": "Clock with a cross",
+  "use": "Expired / cancelled time",
+  "tags": [
+   "clock",
+   "time",
+   "expired",
+   "cancel",
+   "x"
+  ]
+ },
  "cloud": {
   "set": "core",
   "title": "Cloud",
@@ -1429,6 +1637,19 @@
    "online",
    "sync",
    "weather"
+  ]
+ },
+ "cloud-alert": {
+  "set": "core",
+  "title": "Cloud alert",
+  "depicts": "Cloud with an exclamation",
+  "use": "Cloud warning",
+  "tags": [
+   "cloud",
+   "alert",
+   "warning",
+   "error",
+   "storage"
   ]
  },
  "cloud-check": {
@@ -1496,6 +1717,19 @@
    "weather"
   ]
  },
+ "cloud-lock": {
+  "set": "core",
+  "title": "Cloud lock",
+  "depicts": "Cloud with a padlock",
+  "use": "Secure cloud",
+  "tags": [
+   "cloud",
+   "lock",
+   "secure",
+   "private",
+   "storage"
+  ]
+ },
  "cloud-moon": {
   "set": "core",
   "title": "Cloud moon",
@@ -1522,6 +1756,19 @@
    "no connection"
   ]
  },
+ "cloud-plus": {
+  "set": "core",
+  "title": "Cloud plus",
+  "depicts": "Cloud with a plus",
+  "use": "Add to cloud",
+  "tags": [
+   "cloud",
+   "add",
+   "plus",
+   "new",
+   "storage"
+  ]
+ },
  "cloud-rain": {
   "set": "core",
   "title": "Cloud rain",
@@ -1533,6 +1780,19 @@
    "weather",
    "forecast",
    "shower"
+  ]
+ },
+ "cloud-search": {
+  "set": "core",
+  "title": "Cloud search",
+  "depicts": "Cloud with a magnifier",
+  "use": "Search cloud",
+  "tags": [
+   "cloud",
+   "search",
+   "find",
+   "storage",
+   "files"
   ]
  },
  "cloud-snow": {
@@ -2060,6 +2320,45 @@
    "records"
   ]
  },
+ "database-check": {
+  "set": "core",
+  "title": "Database check",
+  "depicts": "Database with a check",
+  "use": "Data verified / synced",
+  "tags": [
+   "database",
+   "check",
+   "verified",
+   "synced",
+   "data"
+  ]
+ },
+ "database-cog": {
+  "set": "core",
+  "title": "Database settings",
+  "depicts": "Database with a gear",
+  "use": "Database settings",
+  "tags": [
+   "database",
+   "settings",
+   "gear",
+   "config",
+   "data"
+  ]
+ },
+ "database-lock": {
+  "set": "core",
+  "title": "Database lock",
+  "depicts": "Database with a padlock",
+  "use": "Secure data",
+  "tags": [
+   "database",
+   "lock",
+   "secure",
+   "encrypted",
+   "data"
+  ]
+ },
  "database-minus": {
   "set": "core",
   "title": "Database minus",
@@ -2462,6 +2761,19 @@
    "plus"
   ]
  },
+ "file-alert": {
+  "set": "core",
+  "title": "File alert",
+  "depicts": "Document with an exclamation",
+  "use": "File error / warning",
+  "tags": [
+   "file",
+   "alert",
+   "warning",
+   "error",
+   "problem"
+  ]
+ },
  "file-audio": {
   "set": "core",
   "title": "File audio",
@@ -2488,6 +2800,19 @@
    "done"
   ]
  },
+ "file-clock": {
+  "set": "core",
+  "title": "File clock",
+  "depicts": "Document with a clock",
+  "use": "Recent / pending file",
+  "tags": [
+   "file",
+   "clock",
+   "recent",
+   "pending",
+   "history"
+  ]
+ },
  "file-code": {
   "set": "core",
   "title": "File code",
@@ -2499,6 +2824,19 @@
    "html",
    "script",
    "developer"
+  ]
+ },
+ "file-cog": {
+  "set": "core",
+  "title": "File settings",
+  "depicts": "Document with a gear",
+  "use": "File settings",
+  "tags": [
+   "file",
+   "settings",
+   "gear",
+   "config",
+   "preferences"
   ]
  },
  "file-diff": {
@@ -2538,6 +2876,19 @@
    "send",
    "document",
    "arrow"
+  ]
+ },
+ "file-heart": {
+  "set": "core",
+  "title": "File heart",
+  "depicts": "Document with a heart",
+  "use": "Favourite file",
+  "tags": [
+   "file",
+   "heart",
+   "favorite",
+   "like",
+   "saved"
   ]
  },
  "file-image": {
@@ -2629,6 +2980,19 @@
    "documents",
    "multiple",
    "batch"
+  ]
+ },
+ "file-star": {
+  "set": "core",
+  "title": "File star",
+  "depicts": "Document with a star",
+  "use": "Starred file",
+  "tags": [
+   "file",
+   "star",
+   "favorite",
+   "starred",
+   "important"
   ]
  },
  "file-symlink": {
@@ -2835,6 +3199,19 @@
    "directory"
   ]
  },
+ "folder-alert": {
+  "set": "core",
+  "title": "Folder alert",
+  "depicts": "Folder with an exclamation",
+  "use": "Folder warning",
+  "tags": [
+   "folder",
+   "alert",
+   "warning",
+   "error",
+   "problem"
+  ]
+ },
  "folder-check": {
   "set": "core",
   "title": "Folder check",
@@ -2846,6 +3223,19 @@
    "done",
    "synced",
    "verified"
+  ]
+ },
+ "folder-clock": {
+  "set": "core",
+  "title": "Folder clock",
+  "depicts": "Folder with a clock",
+  "use": "Recent folder",
+  "tags": [
+   "folder",
+   "clock",
+   "recent",
+   "history",
+   "pending"
   ]
  },
  "folder-code": {
@@ -3291,6 +3681,32 @@
    "code"
   ]
  },
+ "globe-check": {
+  "set": "core",
+  "title": "Globe check",
+  "depicts": "Globe with a check",
+  "use": "Online / connected",
+  "tags": [
+   "globe",
+   "online",
+   "connected",
+   "check",
+   "internet"
+  ]
+ },
+ "globe-lock": {
+  "set": "core",
+  "title": "Globe lock",
+  "depicts": "Globe with a padlock",
+  "use": "Secure connection / VPN",
+  "tags": [
+   "globe",
+   "lock",
+   "secure",
+   "vpn",
+   "internet"
+  ]
+ },
  "globe-x": {
   "set": "core",
   "title": "Globe x",
@@ -3525,6 +3941,19 @@
    "sound"
   ]
  },
+ "heart-check": {
+  "set": "core",
+  "title": "Heart check",
+  "depicts": "Heart with a check",
+  "use": "Liked / favourited",
+  "tags": [
+   "heart",
+   "favorite",
+   "liked",
+   "check",
+   "saved"
+  ]
+ },
  "heart-handshake": {
   "set": "core",
   "title": "Heart handshake",
@@ -3628,6 +4057,45 @@
    "main"
   ]
  },
+ "home-cog": {
+  "set": "core",
+  "title": "Home settings",
+  "depicts": "House with a gear",
+  "use": "Home automation / settings",
+  "tags": [
+   "home",
+   "house",
+   "settings",
+   "smart home",
+   "gear"
+  ]
+ },
+ "home-heart": {
+  "set": "core",
+  "title": "Home heart",
+  "depicts": "House with a heart",
+  "use": "Favourite home / care",
+  "tags": [
+   "home",
+   "house",
+   "heart",
+   "favorite",
+   "care"
+  ]
+ },
+ "home-lock": {
+  "set": "core",
+  "title": "Home lock",
+  "depicts": "House with a padlock",
+  "use": "Home security",
+  "tags": [
+   "home",
+   "house",
+   "lock",
+   "security",
+   "private"
+  ]
+ },
  "horse": {
   "set": "core",
   "title": "Horse",
@@ -3716,6 +4184,45 @@
    "picture",
    "photo",
    "landscape"
+  ]
+ },
+ "image-minus": {
+  "set": "core",
+  "title": "Image minus",
+  "depicts": "Picture with a minus",
+  "use": "Remove image",
+  "tags": [
+   "image",
+   "photo",
+   "remove",
+   "minus",
+   "delete"
+  ]
+ },
+ "image-off": {
+  "set": "core",
+  "title": "Image off",
+  "depicts": "Picture with a slash",
+  "use": "No image / hidden",
+  "tags": [
+   "image",
+   "photo",
+   "off",
+   "hidden",
+   "missing"
+  ]
+ },
+ "image-plus": {
+  "set": "core",
+  "title": "Image plus",
+  "depicts": "Picture with a plus",
+  "use": "Add image",
+  "tags": [
+   "image",
+   "photo",
+   "add",
+   "upload",
+   "plus"
   ]
  },
  "inbox": {
@@ -3808,6 +4315,19 @@
    "access",
    "password",
    "unlock"
+  ]
+ },
+ "key-plus": {
+  "set": "core",
+  "title": "Key plus",
+  "depicts": "Key with a plus",
+  "use": "Add key / credential",
+  "tags": [
+   "key",
+   "add",
+   "credential",
+   "access",
+   "plus"
   ]
  },
  "keyboard": {
@@ -4068,6 +4588,19 @@
    "hyperlink"
   ]
  },
+ "link-plus": {
+  "set": "core",
+  "title": "Link plus",
+  "depicts": "Chain link with a plus",
+  "use": "Add link",
+  "tags": [
+   "link",
+   "add",
+   "url",
+   "plus",
+   "chain"
+  ]
+ },
  "list-bulleted": {
   "set": "core",
   "title": "List bulleted",
@@ -4157,6 +4690,19 @@
    "private"
   ]
  },
+ "lock-check": {
+  "set": "core",
+  "title": "Lock check",
+  "depicts": "Padlock with a check",
+  "use": "Secured / verified",
+  "tags": [
+   "lock",
+   "secure",
+   "verified",
+   "check",
+   "safe"
+  ]
+ },
  "login": {
   "set": "core",
   "title": "Login",
@@ -4222,6 +4768,19 @@
    "message"
   ]
  },
+ "mail-alert": {
+  "set": "core",
+  "title": "Mail alert",
+  "depicts": "Envelope with an exclamation",
+  "use": "Email warning / spam",
+  "tags": [
+   "mail",
+   "email",
+   "warning",
+   "spam",
+   "alert"
+  ]
+ },
  "mail-check": {
   "set": "core",
   "title": "Mail check",
@@ -4233,6 +4792,45 @@
    "check",
    "sent",
    "verified"
+  ]
+ },
+ "mail-clock": {
+  "set": "core",
+  "title": "Mail clock",
+  "depicts": "Envelope with a clock",
+  "use": "Scheduled email",
+  "tags": [
+   "mail",
+   "email",
+   "scheduled",
+   "later",
+   "clock"
+  ]
+ },
+ "mail-heart": {
+  "set": "core",
+  "title": "Mail heart",
+  "depicts": "Envelope with a heart",
+  "use": "Love letter / favourite",
+  "tags": [
+   "mail",
+   "email",
+   "heart",
+   "love",
+   "favorite"
+  ]
+ },
+ "mail-lock": {
+  "set": "core",
+  "title": "Mail lock",
+  "depicts": "Envelope with a padlock",
+  "use": "Encrypted email",
+  "tags": [
+   "mail",
+   "email",
+   "encrypted",
+   "secure",
+   "lock"
   ]
  },
  "mail-minus": {
@@ -4288,6 +4886,19 @@
    "inbox"
   ]
  },
+ "mail-star": {
+  "set": "core",
+  "title": "Mail star",
+  "depicts": "Envelope with a star",
+  "use": "Starred email",
+  "tags": [
+   "mail",
+   "email",
+   "starred",
+   "important",
+   "star"
+  ]
+ },
  "mail-x": {
   "set": "core",
   "title": "Mail x",
@@ -4340,6 +4951,19 @@
    "confirmed"
   ]
  },
+ "map-pin-heart": {
+  "set": "core",
+  "title": "Map pin heart",
+  "depicts": "Location pin with a heart",
+  "use": "Favourite place",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "favorite",
+   "heart"
+  ]
+ },
  "map-pin-minus": {
   "set": "core",
   "title": "Map pin minus",
@@ -4351,6 +4975,19 @@
    "location",
    "remove",
    "minus"
+  ]
+ },
+ "map-pin-off": {
+  "set": "core",
+  "title": "Map pin off",
+  "depicts": "Location pin with a slash",
+  "use": "Location off",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "off",
+   "disabled"
   ]
  },
  "map-pin-plus": {
@@ -4377,6 +5014,19 @@
    "location",
    "search",
    "find"
+  ]
+ },
+ "map-pin-star": {
+  "set": "core",
+  "title": "Map pin star",
+  "depicts": "Location pin with a star",
+  "use": "Saved place",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "saved",
+   "star"
   ]
  },
  "map-pin-x": {
@@ -5011,6 +5661,32 @@
    "call",
    "handset",
    "telephone"
+  ]
+ },
+ "phone-check": {
+  "set": "core",
+  "title": "Phone check",
+  "depicts": "Handset with a check",
+  "use": "Call verified / answered",
+  "tags": [
+   "phone",
+   "call",
+   "check",
+   "verified",
+   "answered"
+  ]
+ },
+ "phone-off": {
+  "set": "core",
+  "title": "Phone off",
+  "depicts": "Handset with a slash",
+  "use": "Call ended / no calls",
+  "tags": [
+   "phone",
+   "off",
+   "call",
+   "mute",
+   "disabled"
   ]
  },
  "phone-pause": {
@@ -5841,6 +6517,32 @@
    "infrastructure"
   ]
  },
+ "server-plus": {
+  "set": "core",
+  "title": "Server plus",
+  "depicts": "Server with a plus",
+  "use": "Add server",
+  "tags": [
+   "server",
+   "add",
+   "plus",
+   "new",
+   "infrastructure"
+  ]
+ },
+ "server-x": {
+  "set": "core",
+  "title": "Server x",
+  "depicts": "Server with a cross",
+  "use": "Server down / remove",
+  "tags": [
+   "server",
+   "down",
+   "remove",
+   "error",
+   "x"
+  ]
+ },
  "session": {
   "set": "core",
   "title": "Session",
@@ -5940,6 +6642,45 @@
    "secure",
    "verified",
    "protected"
+  ]
+ },
+ "shield-lock": {
+  "set": "core",
+  "title": "Shield lock",
+  "depicts": "Shield with a padlock",
+  "use": "Security / encryption",
+  "tags": [
+   "shield",
+   "lock",
+   "security",
+   "encryption",
+   "privacy"
+  ]
+ },
+ "shield-plus": {
+  "set": "core",
+  "title": "Shield plus",
+  "depicts": "Shield with a plus",
+  "use": "Add protection / insurance",
+  "tags": [
+   "shield",
+   "protection",
+   "add",
+   "plus",
+   "insurance"
+  ]
+ },
+ "shield-x": {
+  "set": "core",
+  "title": "Shield x",
+  "depicts": "Shield with a cross",
+  "use": "Unprotected / blocked",
+  "tags": [
+   "shield",
+   "unprotected",
+   "blocked",
+   "security",
+   "x"
   ]
  },
  "shovel": {
@@ -6513,6 +7254,19 @@
    "navigation"
   ]
  },
+ "tag-minus": {
+  "set": "core",
+  "title": "Tag minus",
+  "depicts": "Price tag with a minus",
+  "use": "Remove tag",
+  "tags": [
+   "tag",
+   "label",
+   "remove",
+   "minus",
+   "price"
+  ]
+ },
  "tag-plus": {
   "set": "core",
   "title": "Tag plus",
@@ -6524,6 +7278,19 @@
    "add",
    "plus",
    "price"
+  ]
+ },
+ "tag-x": {
+  "set": "core",
+  "title": "Tag x",
+  "depicts": "Price tag with a cross",
+  "use": "Delete tag",
+  "tags": [
+   "tag",
+   "label",
+   "delete",
+   "x",
+   "remove"
   ]
  },
  "tags": {
@@ -7081,6 +7848,32 @@
    "circle"
   ]
  },
+ "user-clock": {
+  "set": "core",
+  "title": "User clock",
+  "depicts": "Person with a clock",
+  "use": "Pending user / availability",
+  "tags": [
+   "user",
+   "clock",
+   "pending",
+   "availability",
+   "shift"
+  ]
+ },
+ "user-heart": {
+  "set": "core",
+  "title": "User heart",
+  "depicts": "Person with a heart",
+  "use": "Favourite contact / follow",
+  "tags": [
+   "user",
+   "heart",
+   "favorite",
+   "follow",
+   "like"
+  ]
+ },
  "user-key": {
   "set": "core",
   "title": "User key",
@@ -7092,6 +7885,19 @@
    "access",
    "credentials",
    "permission"
+  ]
+ },
+ "user-lock": {
+  "set": "core",
+  "title": "User lock",
+  "depicts": "Person with a padlock",
+  "use": "Locked account",
+  "tags": [
+   "user",
+   "lock",
+   "locked",
+   "private",
+   "account"
   ]
  },
  "user-remove": {
@@ -7261,6 +8067,19 @@
    "camera",
    "disabled",
    "mute"
+  ]
+ },
+ "video-plus": {
+  "set": "core",
+  "title": "Video plus",
+  "depicts": "Video camera with a plus",
+  "use": "New video / add video",
+  "tags": [
+   "video",
+   "add",
+   "new",
+   "record",
+   "plus"
   ]
  },
  "vignette": {
@@ -7454,6 +8273,19 @@
    "internet",
    "network",
    "connection"
+  ]
+ },
+ "wifi-lock": {
+  "set": "core",
+  "title": "Wi-Fi lock",
+  "depicts": "Wi-Fi signal with a padlock",
+  "use": "Secured network",
+  "tags": [
+   "wifi",
+   "lock",
+   "secure",
+   "password",
+   "network"
   ]
  },
  "wifi-low": {
