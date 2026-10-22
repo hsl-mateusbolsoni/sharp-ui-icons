@@ -628,6 +628,19 @@
    "device"
   ]
  },
+ "bluetooth-search": {
+  "set": "core",
+  "title": "Bluetooth search",
+  "depicts": "Bluetooth rune with signal arcs",
+  "use": "Searching for devices",
+  "tags": [
+   "bluetooth",
+   "search",
+   "pairing",
+   "scan",
+   "wireless"
+  ]
+ },
  "bluetooth-x": {
   "set": "core",
   "title": "Bluetooth x",
@@ -681,6 +694,19 @@
    "done"
   ]
  },
+ "book-heart": {
+  "set": "core",
+  "title": "Book heart",
+  "depicts": "Book with a heart",
+  "use": "Favourite book",
+  "tags": [
+   "book",
+   "favorite",
+   "heart",
+   "library",
+   "love"
+  ]
+ },
  "book-lock": {
   "set": "core",
   "title": "Book lock",
@@ -692,6 +718,58 @@
    "locked",
    "private",
    "premium"
+  ]
+ },
+ "book-minus": {
+  "set": "core",
+  "title": "Book minus",
+  "depicts": "Book with a minus",
+  "use": "Remove from library",
+  "tags": [
+   "book",
+   "remove",
+   "library",
+   "minus",
+   "reading list"
+  ]
+ },
+ "book-plus": {
+  "set": "core",
+  "title": "Book plus",
+  "depicts": "Book with a plus",
+  "use": "Add to library",
+  "tags": [
+   "book",
+   "add",
+   "library",
+   "plus",
+   "reading list"
+  ]
+ },
+ "book-search": {
+  "set": "core",
+  "title": "Book search",
+  "depicts": "Book with a magnifier",
+  "use": "Search library",
+  "tags": [
+   "book",
+   "search",
+   "library",
+   "find",
+   "catalogue"
+  ]
+ },
+ "book-x": {
+  "set": "core",
+  "title": "Book x",
+  "depicts": "Book with a cross",
+  "use": "Unavailable book",
+  "tags": [
+   "book",
+   "unavailable",
+   "delete",
+   "x",
+   "library"
   ]
  },
  "bookmark": {
@@ -926,6 +1004,19 @@
    "today",
    "selected",
    "day"
+  ]
+ },
+ "calendar-edit": {
+  "set": "core",
+  "title": "Calendar edit",
+  "depicts": "Calendar with a pencil",
+  "use": "Edit event",
+  "tags": [
+   "calendar",
+   "edit",
+   "event",
+   "reschedule",
+   "pencil"
   ]
  },
  "calendar-heart": {
@@ -1496,6 +1587,19 @@
    "duplicate"
   ]
  },
+ "clipboard-edit": {
+  "set": "core",
+  "title": "Clipboard edit",
+  "depicts": "Clipboard with a pencil",
+  "use": "Edit form / notes",
+  "tags": [
+   "clipboard",
+   "edit",
+   "form",
+   "notes",
+   "pencil"
+  ]
+ },
  "clipboard-list": {
   "set": "core",
   "title": "Clipboard list",
@@ -1533,6 +1637,19 @@
    "plus",
    "new",
    "task"
+  ]
+ },
+ "clipboard-search": {
+  "set": "core",
+  "title": "Clipboard search",
+  "depicts": "Clipboard with a magnifier",
+  "use": "Review / audit",
+  "tags": [
+   "clipboard",
+   "search",
+   "review",
+   "audit",
+   "inspect"
   ]
  },
  "clipboard-x": {
@@ -1730,6 +1847,19 @@
    "storage"
   ]
  },
+ "cloud-minus": {
+  "set": "core",
+  "title": "Cloud minus",
+  "depicts": "Cloud with a minus",
+  "use": "Remove from cloud",
+  "tags": [
+   "cloud",
+   "remove",
+   "minus",
+   "delete",
+   "storage"
+  ]
+ },
  "cloud-moon": {
   "set": "core",
   "title": "Cloud moon",
@@ -1915,6 +2045,19 @@
    "plus"
   ]
  },
+ "comment-alert": {
+  "set": "core",
+  "title": "Comment alert",
+  "depicts": "Speech bubble with an exclamation",
+  "use": "Flagged message",
+  "tags": [
+   "comment",
+   "message",
+   "alert",
+   "flagged",
+   "report"
+  ]
+ },
  "comment-check": {
   "set": "core",
   "title": "Comment check",
@@ -1952,6 +2095,58 @@
    "heart",
    "love",
    "reaction"
+  ]
+ },
+ "comment-lock": {
+  "set": "core",
+  "title": "Comment lock",
+  "depicts": "Speech bubble with a padlock",
+  "use": "Private message",
+  "tags": [
+   "comment",
+   "message",
+   "private",
+   "encrypted",
+   "lock"
+  ]
+ },
+ "comment-minus": {
+  "set": "core",
+  "title": "Comment minus",
+  "depicts": "Speech bubble with a minus",
+  "use": "Remove comment",
+  "tags": [
+   "comment",
+   "message",
+   "remove",
+   "minus",
+   "chat"
+  ]
+ },
+ "comment-search": {
+  "set": "core",
+  "title": "Comment search",
+  "depicts": "Speech bubble with a magnifier",
+  "use": "Search messages",
+  "tags": [
+   "comment",
+   "message",
+   "search",
+   "find",
+   "chat"
+  ]
+ },
+ "comment-star": {
+  "set": "core",
+  "title": "Comment star",
+  "depicts": "Speech bubble with a star",
+  "use": "Starred message / review",
+  "tags": [
+   "comment",
+   "message",
+   "star",
+   "review",
+   "rating"
   ]
  },
  "comment-x": {
@@ -2320,6 +2515,19 @@
    "records"
   ]
  },
+ "database-alert": {
+  "set": "core",
+  "title": "Database alert",
+  "depicts": "Database with an exclamation",
+  "use": "Data warning",
+  "tags": [
+   "database",
+   "alert",
+   "warning",
+   "error",
+   "data"
+  ]
+ },
  "database-check": {
   "set": "core",
   "title": "Database check",
@@ -2330,6 +2538,19 @@
    "check",
    "verified",
    "synced",
+   "data"
+  ]
+ },
+ "database-clock": {
+  "set": "core",
+  "title": "Database clock",
+  "depicts": "Database with a clock",
+  "use": "Backup / history",
+  "tags": [
+   "database",
+   "backup",
+   "history",
+   "clock",
    "data"
   ]
  },
@@ -2423,6 +2644,71 @@
    "screen",
    "display",
    "pc"
+  ]
+ },
+ "desktop-check": {
+  "set": "core",
+  "title": "Desktop check",
+  "depicts": "Monitor with a check",
+  "use": "Device verified",
+  "tags": [
+   "desktop",
+   "monitor",
+   "check",
+   "verified",
+   "computer"
+  ]
+ },
+ "desktop-cog": {
+  "set": "core",
+  "title": "Desktop settings",
+  "depicts": "Monitor with a gear",
+  "use": "Display / system settings",
+  "tags": [
+   "desktop",
+   "monitor",
+   "settings",
+   "gear",
+   "computer"
+  ]
+ },
+ "desktop-lock": {
+  "set": "core",
+  "title": "Desktop lock",
+  "depicts": "Monitor with a padlock",
+  "use": "Lock screen",
+  "tags": [
+   "desktop",
+   "monitor",
+   "lock",
+   "screen",
+   "computer"
+  ]
+ },
+ "desktop-off": {
+  "set": "core",
+  "title": "Desktop off",
+  "depicts": "Monitor with a slash",
+  "use": "Display off",
+  "tags": [
+   "desktop",
+   "monitor",
+   "off",
+   "screen",
+   "computer"
+  ]
+ },
+ "desktop-x": {
+  "set": "core",
+  "title": "Desktop x",
+  "depicts": "Monitor with a cross",
+  "use": "Device error / disconnected",
+  "tags": [
+   "desktop",
+   "monitor",
+   "error",
+   "x",
+   "computer"
   ]
  },
  "dice": {
@@ -2865,6 +3151,19 @@
    "data"
   ]
  },
+ "file-edit": {
+  "set": "core",
+  "title": "File edit",
+  "depicts": "Document with a pencil",
+  "use": "Edit file",
+  "tags": [
+   "file",
+   "edit",
+   "document",
+   "write",
+   "pencil"
+  ]
+ },
  "file-export": {
   "set": "core",
   "title": "File export",
@@ -3122,6 +3421,19 @@
    "milestone"
   ]
  },
+ "flag-off": {
+  "set": "core",
+  "title": "Flag off",
+  "depicts": "Flag with a slash",
+  "use": "Unflag / no report",
+  "tags": [
+   "flag",
+   "off",
+   "unflag",
+   "report",
+   "disabled"
+  ]
+ },
  "flashlight": {
   "set": "core",
   "title": "Flashlight",
@@ -3275,6 +3587,19 @@
    "down",
    "save",
    "import"
+  ]
+ },
+ "folder-edit": {
+  "set": "core",
+  "title": "Folder edit",
+  "depicts": "Folder with a pencil",
+  "use": "Rename folder",
+  "tags": [
+   "folder",
+   "edit",
+   "rename",
+   "pencil",
+   "directory"
   ]
  },
  "folder-heart": {
@@ -4096,6 +4421,19 @@
    "private"
   ]
  },
+ "home-search": {
+  "set": "core",
+  "title": "Home search",
+  "depicts": "House with a magnifier",
+  "use": "Find a home",
+  "tags": [
+   "home",
+   "house",
+   "search",
+   "property",
+   "find"
+  ]
+ },
  "horse": {
   "set": "core",
   "title": "Horse",
@@ -4703,6 +5041,32 @@
    "safe"
   ]
  },
+ "lock-clock": {
+  "set": "core",
+  "title": "Lock clock",
+  "depicts": "Padlock with a clock",
+  "use": "Timed lock / auto-lock",
+  "tags": [
+   "lock",
+   "timer",
+   "auto-lock",
+   "clock",
+   "security"
+  ]
+ },
+ "lock-x": {
+  "set": "core",
+  "title": "Lock x",
+  "depicts": "Padlock with a cross",
+  "use": "Access denied",
+  "tags": [
+   "lock",
+   "denied",
+   "blocked",
+   "x",
+   "security"
+  ]
+ },
  "login": {
   "set": "core",
   "title": "Login",
@@ -4805,6 +5169,19 @@
    "scheduled",
    "later",
    "clock"
+  ]
+ },
+ "mail-cog": {
+  "set": "core",
+  "title": "Mail settings",
+  "depicts": "Envelope with a gear",
+  "use": "Email settings",
+  "tags": [
+   "mail",
+   "email",
+   "settings",
+   "gear",
+   "preferences"
   ]
  },
  "mail-heart": {
@@ -6504,6 +6881,32 @@
    "rack"
   ]
  },
+ "server-alert": {
+  "set": "core",
+  "title": "Server alert",
+  "depicts": "Server with an exclamation",
+  "use": "Server warning",
+  "tags": [
+   "server",
+   "alert",
+   "warning",
+   "incident",
+   "infrastructure"
+  ]
+ },
+ "server-check": {
+  "set": "core",
+  "title": "Server check",
+  "depicts": "Server with a check",
+  "use": "Server healthy",
+  "tags": [
+   "server",
+   "healthy",
+   "online",
+   "check",
+   "infrastructure"
+  ]
+ },
  "server-cog": {
   "set": "core",
   "title": "Server cog",
@@ -6514,6 +6917,19 @@
    "settings",
    "gear",
    "config",
+   "infrastructure"
+  ]
+ },
+ "server-lock": {
+  "set": "core",
+  "title": "Server lock",
+  "depicts": "Server with a padlock",
+  "use": "Secure server",
+  "tags": [
+   "server",
+   "lock",
+   "secure",
+   "private",
    "infrastructure"
   ]
  },
@@ -6655,6 +7071,19 @@
    "security",
    "encryption",
    "privacy"
+  ]
+ },
+ "shield-minus": {
+  "set": "core",
+  "title": "Shield minus",
+  "depicts": "Shield with a minus",
+  "use": "Reduced protection",
+  "tags": [
+   "shield",
+   "remove",
+   "minus",
+   "security",
+   "protection"
   ]
  },
  "shield-plus": {
@@ -6811,6 +7240,19 @@
    "phone",
    "device",
    "cellphone"
+  ]
+ },
+ "smartphone-lock": {
+  "set": "core",
+  "title": "Smartphone lock",
+  "depicts": "Phone with a padlock",
+  "use": "Phone lock",
+  "tags": [
+   "smartphone",
+   "phone",
+   "lock",
+   "mobile",
+   "security"
   ]
  },
  "smartwatch": {
@@ -7822,6 +8264,19 @@
    "new"
   ]
  },
+ "user-alert": {
+  "set": "core",
+  "title": "User alert",
+  "depicts": "Person with an exclamation",
+  "use": "Account warning",
+  "tags": [
+   "user",
+   "alert",
+   "warning",
+   "account",
+   "problem"
+  ]
+ },
  "user-check": {
   "set": "core",
   "title": "User check",
@@ -7859,6 +8314,19 @@
    "pending",
    "availability",
    "shift"
+  ]
+ },
+ "user-edit": {
+  "set": "core",
+  "title": "User edit",
+  "depicts": "Person with a pencil",
+  "use": "Edit profile",
+  "tags": [
+   "user",
+   "edit",
+   "profile",
+   "account",
+   "pencil"
   ]
  },
  "user-heart": {
@@ -8273,6 +8741,19 @@
    "internet",
    "network",
    "connection"
+  ]
+ },
+ "wifi-alert": {
+  "set": "core",
+  "title": "Wi-Fi alert",
+  "depicts": "Wi-Fi signal with an exclamation",
+  "use": "Network problem",
+  "tags": [
+   "wifi",
+   "alert",
+   "network",
+   "problem",
+   "warning"
   ]
  },
  "wifi-lock": {
