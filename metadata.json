@@ -9526,7 +9526,7 @@
  "medication-schedule": {
   "set": "healthcare",
   "title": "Medication schedule",
-  "depicts": "Pill organizer with a clock",
+  "depicts": "Pill with a clock",
   "use": "Dose reminders",
   "tags": [
    "medication schedule",
@@ -10123,7 +10123,7 @@
  "cold-chain": {
   "set": "logistics",
   "title": "Cold chain",
-  "depicts": "Box with a thermometer",
+  "depicts": "Truck with a snowflake",
   "use": "Temperature-controlled",
   "tags": [
    "cold chain",
@@ -10356,7 +10356,7 @@
  "fleet": {
   "set": "logistics",
   "title": "Fleet",
-  "depicts": "Two trucks, staggered",
+  "depicts": "Two trucks, one behind the other",
   "use": "Fleet management",
   "tags": [
    "fleet",
@@ -10486,7 +10486,7 @@
  "load-truck": {
   "set": "logistics",
   "title": "Load truck",
-  "depicts": "Truck with a box going in",
+  "depicts": "Open truck with a box going in",
   "use": "Loading",
   "tags": [
    "load truck",
@@ -11994,7 +11994,7 @@
  "back-in-stock": {
   "set": "commerce",
   "title": "Back in stock",
-  "depicts": "Shelf with a bell",
+  "depicts": "Box with a bell",
   "use": "Restock alert",
   "tags": [
    "back in stock",
@@ -12150,7 +12150,7 @@
  "checkout": {
   "set": "commerce",
   "title": "Checkout",
-  "depicts": "Cart with a card",
+  "depicts": "Shopping cart with a check",
   "use": "Checkout",
   "tags": [
    "checkout",
@@ -12566,7 +12566,7 @@
  "pickup-in-store": {
   "set": "commerce",
   "title": "Pickup in store",
-  "depicts": "Storefront with a bag",
+  "depicts": "Storefront with a check",
   "use": "Click & collect",
   "tags": [
    "pickup",
@@ -12670,7 +12670,7 @@
  "product-question": {
   "set": "commerce",
   "title": "Product question",
-  "depicts": "Box with a question bubble",
+  "depicts": "Box with a question mark",
   "use": "Ask a question",
   "tags": [
    "product question",
@@ -13696,7 +13696,7 @@
  "rubric": {
   "set": "education",
   "title": "Rubric",
-  "depicts": "Grid with a check",
+  "depicts": "Scoring grid with rating dots",
   "use": "Grading rubric",
   "tags": [
    "rubric",
@@ -13826,7 +13826,7 @@
  "study-group": {
   "set": "education",
   "title": "Study group",
-  "depicts": "Three busts around a book",
+  "depicts": "Two people over an open book",
   "use": "Groups",
   "tags": [
    "study group",
@@ -14125,7 +14125,7 @@
  "contract": {
   "set": "people-hr",
   "title": "Contract",
-  "depicts": "Document with a pen nib",
+  "depicts": "Document with a signature",
   "use": "Employment contract",
   "tags": [
    "contract",
@@ -14359,7 +14359,7 @@
  "job-posting": {
   "set": "people-hr",
   "title": "Job posting",
-  "depicts": "Briefcase with a megaphone",
+  "depicts": "Briefcase with a plus",
   "use": "Open roles",
   "tags": [
    "job posting",
@@ -15087,7 +15087,7 @@
  "car-rental": {
   "set": "transportation",
   "title": "Car rental",
-  "depicts": "Car with a key tag",
+  "depicts": "Car above its key",
   "use": "Rent a car",
   "tags": [
    "car rental",
@@ -15386,7 +15386,7 @@
  "park-and-ride": {
   "set": "transportation",
   "title": "Park and ride",
-  "depicts": "P with a bus",
+  "depicts": "Bus with a P",
   "use": "Park & ride",
   "tags": [
    "park and ride",
@@ -15451,7 +15451,7 @@
  "platform-change": {
   "set": "transportation",
   "title": "Platform change",
-  "depicts": "Train with swap arrows",
+  "depicts": "Train beside swap arrows",
   "use": "Platform change",
   "tags": [
    "platform change",
@@ -15464,7 +15464,7 @@
  "quiet-zone": {
   "set": "transportation",
   "title": "Quiet zone",
-  "depicts": "Seat with a crossed-out sound",
+  "depicts": "Seat with a muted speaker",
   "use": "Quiet car",
   "tags": [
    "quiet zone",
@@ -15711,7 +15711,7 @@
  "toll": {
   "set": "transportation",
   "title": "Toll",
-  "depicts": "Gate arm with a coin",
+  "depicts": "Barrier arm with a coin",
   "use": "Tolls",
   "tags": [
    "toll",
@@ -16046,7 +16046,7 @@
  "curbside": {
   "set": "groceries",
   "title": "Curbside",
-  "depicts": "Car with a bag",
+  "depicts": "Car with a shopping bag below",
   "use": "Curbside pickup",
   "tags": [
    "curbside pickup",
@@ -16305,7 +16305,7 @@
  "low-sugar": {
   "set": "groceries",
   "title": "Low sugar",
-  "depicts": "Sugar cube with a down arrow",
+  "depicts": "Box with a down arrow",
   "use": "Low sugar",
   "tags": [
    "low sugar",
@@ -16494,7 +16494,7 @@
  "picker-assigned": {
   "set": "groceries",
   "title": "Picker assigned",
-  "depicts": "Bust with a basket",
+  "depicts": "Person with a basket",
   "use": "Picker assigned",
   "tags": [
    "picker",
@@ -16763,7 +16763,7 @@
  "unit-price": {
   "set": "groceries",
   "title": "Unit price",
-  "depicts": "Tag with \"/kg\"",
+  "depicts": "Price tag beside a kettlebell",
   "use": "Price per unit",
   "tags": [
    "unit price",
@@ -16789,7 +16789,7 @@
  "weekly-deals": {
   "set": "groceries",
   "title": "Weekly deals",
-  "depicts": "Tag with a calendar",
+  "depicts": "Calendar with a percent sign",
   "use": "Weekly deals",
   "tags": [
    "weekly deals",
@@ -19243,6 +19243,474 @@
    "square",
    "close",
    "cancel"
+  ]
+ },
+ "smartphone-check": {
+  "set": "core",
+  "title": "Smartphone check",
+  "depicts": "Phone with a check",
+  "use": "Device verified",
+  "tags": [
+   "smartphone",
+   "phone",
+   "check",
+   "verified",
+   "mobile"
+  ]
+ },
+ "smartphone-x": {
+  "set": "core",
+  "title": "Smartphone x",
+  "depicts": "Phone with a cross",
+  "use": "Device error / disconnected",
+  "tags": [
+   "smartphone",
+   "phone",
+   "error",
+   "x",
+   "mobile"
+  ]
+ },
+ "smartphone-plus": {
+  "set": "core",
+  "title": "Smartphone plus",
+  "depicts": "Phone with a plus",
+  "use": "Add device",
+  "tags": [
+   "smartphone",
+   "phone",
+   "add",
+   "device",
+   "mobile"
+  ]
+ },
+ "smartphone-alert": {
+  "set": "core",
+  "title": "Smartphone alert",
+  "depicts": "Phone with an exclamation",
+  "use": "Device warning",
+  "tags": [
+   "smartphone",
+   "phone",
+   "alert",
+   "warning",
+   "mobile"
+  ]
+ },
+ "smartphone-cog": {
+  "set": "core",
+  "title": "Smartphone settings",
+  "depicts": "Phone with a gear",
+  "use": "Device settings",
+  "tags": [
+   "smartphone",
+   "phone",
+   "settings",
+   "gear",
+   "mobile"
+  ]
+ },
+ "smartphone-off": {
+  "set": "core",
+  "title": "Smartphone off",
+  "depicts": "Phone with a slash",
+  "use": "Device off / airplane mode",
+  "tags": [
+   "smartphone",
+   "phone",
+   "off",
+   "disabled",
+   "mobile"
+  ]
+ },
+ "desktop-alert": {
+  "set": "core",
+  "title": "Desktop alert",
+  "depicts": "Monitor with an exclamation",
+  "use": "System warning",
+  "tags": [
+   "desktop",
+   "monitor",
+   "alert",
+   "warning",
+   "computer"
+  ]
+ },
+ "camera-cog": {
+  "set": "core",
+  "title": "Camera settings",
+  "depicts": "Camera with a gear",
+  "use": "Camera settings",
+  "tags": [
+   "camera",
+   "photo",
+   "settings",
+   "gear",
+   "preferences"
+  ]
+ },
+ "image-check": {
+  "set": "core",
+  "title": "Image check",
+  "depicts": "Picture with a check",
+  "use": "Image approved / selected",
+  "tags": [
+   "image",
+   "photo",
+   "check",
+   "approved",
+   "selected"
+  ]
+ },
+ "image-search": {
+  "set": "core",
+  "title": "Image search",
+  "depicts": "Picture with a magnifier",
+  "use": "Search images",
+  "tags": [
+   "image",
+   "photo",
+   "search",
+   "find",
+   "gallery"
+  ]
+ },
+ "image-heart": {
+  "set": "core",
+  "title": "Image heart",
+  "depicts": "Picture with a heart",
+  "use": "Favourite photo",
+  "tags": [
+   "image",
+   "photo",
+   "favorite",
+   "heart",
+   "like"
+  ]
+ },
+ "image-edit": {
+  "set": "core",
+  "title": "Image edit",
+  "depicts": "Picture with a pencil",
+  "use": "Edit image",
+  "tags": [
+   "image",
+   "photo",
+   "edit",
+   "retouch",
+   "pencil"
+  ]
+ },
+ "image-down": {
+  "set": "core",
+  "title": "Image down",
+  "depicts": "Picture with a down arrow",
+  "use": "Save / download image",
+  "tags": [
+   "image",
+   "photo",
+   "download",
+   "save",
+   "down"
+  ]
+ },
+ "map-pin-alert": {
+  "set": "core",
+  "title": "Map pin alert",
+  "depicts": "Location pin with an exclamation",
+  "use": "Location problem / hazard",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "alert",
+   "hazard"
+  ]
+ },
+ "map-pin-clock": {
+  "set": "core",
+  "title": "Map pin clock",
+  "depicts": "Location pin with a clock",
+  "use": "Arrival time / opening hours",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "time",
+   "eta"
+  ]
+ },
+ "map-pin-edit": {
+  "set": "core",
+  "title": "Map pin edit",
+  "depicts": "Location pin with a pencil",
+  "use": "Edit address",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "edit",
+   "address"
+  ]
+ },
+ "star-plus": {
+  "set": "core",
+  "title": "Star plus",
+  "depicts": "Star with a plus",
+  "use": "Add to favourites",
+  "tags": [
+   "star",
+   "favorite",
+   "add",
+   "plus",
+   "rate"
+  ]
+ },
+ "star-minus": {
+  "set": "core",
+  "title": "Star minus",
+  "depicts": "Star with a minus",
+  "use": "Remove from favourites",
+  "tags": [
+   "star",
+   "favorite",
+   "remove",
+   "minus",
+   "unstar"
+  ]
+ },
+ "star-check": {
+  "set": "core",
+  "title": "Star check",
+  "depicts": "Star with a check",
+  "use": "Starred / rated",
+  "tags": [
+   "star",
+   "favorite",
+   "starred",
+   "check",
+   "rated"
+  ]
+ },
+ "star-x": {
+  "set": "core",
+  "title": "Star x",
+  "depicts": "Star with a cross",
+  "use": "Unstar",
+  "tags": [
+   "star",
+   "favorite",
+   "unstar",
+   "x",
+   "remove"
+  ]
+ },
+ "home-plus": {
+  "set": "core",
+  "title": "Home plus",
+  "depicts": "House with a plus",
+  "use": "Add property / add home",
+  "tags": [
+   "home",
+   "house",
+   "add",
+   "property",
+   "plus"
+  ]
+ },
+ "home-check": {
+  "set": "core",
+  "title": "Home check",
+  "depicts": "House with a check",
+  "use": "Arrived home / home secured",
+  "tags": [
+   "home",
+   "house",
+   "check",
+   "arrived",
+   "verified"
+  ]
+ },
+ "comment-edit": {
+  "set": "core",
+  "title": "Comment edit",
+  "depicts": "Speech bubble with a pencil",
+  "use": "Edit message / compose",
+  "tags": [
+   "comment",
+   "message",
+   "edit",
+   "compose",
+   "chat"
+  ]
+ },
+ "comment-clock": {
+  "set": "core",
+  "title": "Comment clock",
+  "depicts": "Speech bubble with a clock",
+  "use": "Pending reply / scheduled message",
+  "tags": [
+   "comment",
+   "message",
+   "pending",
+   "scheduled",
+   "clock"
+  ]
+ },
+ "mail-edit": {
+  "set": "core",
+  "title": "Mail edit",
+  "depicts": "Envelope with a pencil",
+  "use": "Compose email",
+  "tags": [
+   "mail",
+   "email",
+   "compose",
+   "write",
+   "edit"
+  ]
+ },
+ "database-edit": {
+  "set": "core",
+  "title": "Database edit",
+  "depicts": "Database with a pencil",
+  "use": "Edit records",
+  "tags": [
+   "database",
+   "edit",
+   "records",
+   "data",
+   "pencil"
+  ]
+ },
+ "cloud-clock": {
+  "set": "core",
+  "title": "Cloud clock",
+  "depicts": "Cloud with a clock",
+  "use": "Scheduled sync / backup",
+  "tags": [
+   "cloud",
+   "sync",
+   "scheduled",
+   "backup",
+   "clock"
+  ]
+ },
+ "server-minus": {
+  "set": "core",
+  "title": "Server minus",
+  "depicts": "Server with a minus",
+  "use": "Remove server",
+  "tags": [
+   "server",
+   "remove",
+   "minus",
+   "decommission",
+   "infrastructure"
+  ]
+ },
+ "server-search": {
+  "set": "core",
+  "title": "Server search",
+  "depicts": "Server with a magnifier",
+  "use": "Find server / monitoring",
+  "tags": [
+   "server",
+   "search",
+   "monitoring",
+   "find",
+   "infrastructure"
+  ]
+ },
+ "key-x": {
+  "set": "core",
+  "title": "Key x",
+  "depicts": "Key with a cross",
+  "use": "Revoke key / access",
+  "tags": [
+   "key",
+   "revoke",
+   "access",
+   "credential",
+   "x"
+  ]
+ },
+ "key-check": {
+  "set": "core",
+  "title": "Key check",
+  "depicts": "Key with a check",
+  "use": "Access granted",
+  "tags": [
+   "key",
+   "access",
+   "granted",
+   "credential",
+   "check"
+  ]
+ },
+ "wifi-check": {
+  "set": "core",
+  "title": "Wi-Fi check",
+  "depicts": "Wi-Fi signal with a check",
+  "use": "Connected",
+  "tags": [
+   "wifi",
+   "connected",
+   "network",
+   "online",
+   "check"
+  ]
+ },
+ "globe-search": {
+  "set": "core",
+  "title": "Globe search",
+  "depicts": "Globe with a magnifier",
+  "use": "Search the web",
+  "tags": [
+   "globe",
+   "search",
+   "web",
+   "internet",
+   "browse"
+  ]
+ },
+ "tag-check": {
+  "set": "core",
+  "title": "Tag check",
+  "depicts": "Price tag with a check",
+  "use": "Tag applied / price confirmed",
+  "tags": [
+   "tag",
+   "label",
+   "check",
+   "applied",
+   "price"
+  ]
+ },
+ "tag-search": {
+  "set": "core",
+  "title": "Tag search",
+  "depicts": "Price tag with a magnifier",
+  "use": "Search by tag",
+  "tags": [
+   "tag",
+   "label",
+   "search",
+   "filter",
+   "find"
+  ]
+ },
+ "book-clock": {
+  "set": "core",
+  "title": "Book clock",
+  "depicts": "Book with a clock",
+  "use": "Loan due / reading time",
+  "tags": [
+   "book",
+   "due",
+   "loan",
+   "reading time",
+   "clock"
   ]
  }
 }
