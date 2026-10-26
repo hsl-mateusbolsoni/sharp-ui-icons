@@ -10129,8 +10129,8 @@
    "cold chain",
    "refrigerated",
    "temperature",
-   "thermometer",
-   "box"
+   "truck",
+   "snowflake"
   ]
  },
  "container": {
@@ -12572,7 +12572,7 @@
    "pickup",
    "in store",
    "click and collect",
-   "bag",
+   "ready",
    "store"
   ]
  },
@@ -14132,7 +14132,7 @@
    "agreement",
    "signature",
    "document",
-   "pen"
+   "sign"
   ]
  },
  "cover-letter": {
@@ -14365,7 +14365,7 @@
    "job posting",
    "vacancy",
    "hiring",
-   "megaphone",
+   "new job",
    "opening"
   ]
  },
