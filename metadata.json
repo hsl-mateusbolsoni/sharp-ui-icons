@@ -19712,5 +19712,330 @@
    "reading time",
    "clock"
   ]
+ },
+ "home-alert": {
+  "set": "core",
+  "title": "Home alert",
+  "depicts": "House with an exclamation",
+  "use": "Home alarm / problem at home",
+  "tags": [
+   "home",
+   "house",
+   "alarm",
+   "alert",
+   "warning"
+  ]
+ },
+ "bookmark-clock": {
+  "set": "core",
+  "title": "Bookmark clock",
+  "depicts": "Bookmark with a clock",
+  "use": "Read later",
+  "tags": [
+   "bookmark",
+   "read later",
+   "saved",
+   "clock",
+   "later"
+  ]
+ },
+ "globe-cog": {
+  "set": "core",
+  "title": "Globe settings",
+  "depicts": "Globe with a gear",
+  "use": "Language / region settings",
+  "tags": [
+   "globe",
+   "language",
+   "region",
+   "settings",
+   "gear"
+  ]
+ },
+ "wifi-search": {
+  "set": "core",
+  "title": "Wi-Fi search",
+  "depicts": "Wi-Fi signal with a magnifier",
+  "use": "Scan for networks",
+  "tags": [
+   "wifi",
+   "network",
+   "scan",
+   "search",
+   "find"
+  ]
+ },
+ "lock-alert": {
+  "set": "core",
+  "title": "Lock alert",
+  "depicts": "Padlock with an exclamation",
+  "use": "Security alert",
+  "tags": [
+   "lock",
+   "security",
+   "alert",
+   "warning",
+   "breach"
+  ]
+ },
+ "key-minus": {
+  "set": "core",
+  "title": "Key minus",
+  "depicts": "Key with a minus",
+  "use": "Remove key / credential",
+  "tags": [
+   "key",
+   "remove",
+   "credential",
+   "access",
+   "minus"
+  ]
+ },
+ "key-clock": {
+  "set": "core",
+  "title": "Key clock",
+  "depicts": "Key with a clock",
+  "use": "Temporary access",
+  "tags": [
+   "key",
+   "temporary",
+   "access",
+   "expiry",
+   "clock"
+  ]
+ },
+ "link-check": {
+  "set": "core",
+  "title": "Link check",
+  "depicts": "Chain link with a check",
+  "use": "Link verified / copied",
+  "tags": [
+   "link",
+   "verified",
+   "copied",
+   "url",
+   "check"
+  ]
+ },
+ "camera-lock": {
+  "set": "core",
+  "title": "Camera lock",
+  "depicts": "Camera with a padlock",
+  "use": "Camera privacy",
+  "tags": [
+   "camera",
+   "privacy",
+   "lock",
+   "secure",
+   "photo"
+  ]
+ },
+ "camera-clock": {
+  "set": "core",
+  "title": "Camera timer",
+  "depicts": "Camera with a clock",
+  "use": "Self-timer",
+  "tags": [
+   "camera",
+   "timer",
+   "self-timer",
+   "clock",
+   "photo"
+  ]
+ },
+ "video-clock": {
+  "set": "core",
+  "title": "Video clock",
+  "depicts": "Video camera with a clock",
+  "use": "Scheduled call / recording",
+  "tags": [
+   "video",
+   "scheduled",
+   "meeting",
+   "recording",
+   "clock"
+  ]
+ },
+ "video-cog": {
+  "set": "core",
+  "title": "Video settings",
+  "depicts": "Video camera with a gear",
+  "use": "Video / camera settings",
+  "tags": [
+   "video",
+   "settings",
+   "camera",
+   "gear",
+   "call"
+  ]
+ },
+ "phone-clock": {
+  "set": "core",
+  "title": "Phone clock",
+  "depicts": "Handset with a clock",
+  "use": "Call history / recent calls",
+  "tags": [
+   "phone",
+   "call",
+   "history",
+   "recent",
+   "clock"
+  ]
+ },
+ "smartphone-search": {
+  "set": "core",
+  "title": "Smartphone search",
+  "depicts": "Phone with a magnifier",
+  "use": "Find my device",
+  "tags": [
+   "smartphone",
+   "phone",
+   "find",
+   "search",
+   "device"
+  ]
+ },
+ "smartphone-clock": {
+  "set": "core",
+  "title": "Smartphone clock",
+  "depicts": "Phone with a clock",
+  "use": "Screen time",
+  "tags": [
+   "smartphone",
+   "phone",
+   "screen time",
+   "usage",
+   "clock"
+  ]
+ },
+ "bluetooth-check": {
+  "set": "core",
+  "title": "Bluetooth check",
+  "depicts": "Bluetooth rune with a check",
+  "use": "Paired / connected",
+  "tags": [
+   "bluetooth",
+   "paired",
+   "connected",
+   "check",
+   "wireless"
+  ]
+ },
+ "trash-clock": {
+  "set": "core",
+  "title": "Trash clock",
+  "depicts": "Bin with a clock",
+  "use": "Auto-delete / scheduled delete",
+  "tags": [
+   "trash",
+   "delete",
+   "auto-delete",
+   "scheduled",
+   "clock"
+  ]
+ },
+ "server-clock": {
+  "set": "core",
+  "title": "Server clock",
+  "depicts": "Server with a clock",
+  "use": "Uptime / scheduled job",
+  "tags": [
+   "server",
+   "uptime",
+   "cron",
+   "scheduled",
+   "clock"
+  ]
+ },
+ "calendar-lock": {
+  "set": "core",
+  "title": "Calendar lock",
+  "depicts": "Calendar with a padlock",
+  "use": "Private event",
+  "tags": [
+   "calendar",
+   "private",
+   "event",
+   "lock",
+   "busy"
+  ]
+ },
+ "clipboard-alert": {
+  "set": "core",
+  "title": "Clipboard alert",
+  "depicts": "Clipboard with an exclamation",
+  "use": "Issue / incident report",
+  "tags": [
+   "clipboard",
+   "alert",
+   "issue",
+   "report",
+   "warning"
+  ]
+ },
+ "book-edit": {
+  "set": "core",
+  "title": "Book edit",
+  "depicts": "Book with a pencil",
+  "use": "Write / edit a book",
+  "tags": [
+   "book",
+   "edit",
+   "write",
+   "author",
+   "pencil"
+  ]
+ },
+ "image-lock": {
+  "set": "core",
+  "title": "Image lock",
+  "depicts": "Picture with a padlock",
+  "use": "Private photo",
+  "tags": [
+   "image",
+   "photo",
+   "private",
+   "lock",
+   "hidden"
+  ]
+ },
+ "image-up": {
+  "set": "core",
+  "title": "Image up",
+  "depicts": "Picture with an up arrow",
+  "use": "Upload image",
+  "tags": [
+   "image",
+   "photo",
+   "upload",
+   "up",
+   "share"
+  ]
+ },
+ "comment-cog": {
+  "set": "core",
+  "title": "Comment settings",
+  "depicts": "Speech bubble with a gear",
+  "use": "Chat / notification settings",
+  "tags": [
+   "comment",
+   "chat",
+   "settings",
+   "gear",
+   "message"
+  ]
+ },
+ "clock-cog": {
+  "set": "core",
+  "title": "Clock settings",
+  "depicts": "Clock with a gear",
+  "use": "Time settings",
+  "tags": [
+   "clock",
+   "time",
+   "settings",
+   "gear",
+   "preferences"
+  ]
  }
 }
