@@ -20037,5 +20037,213 @@
    "gear",
    "preferences"
   ]
+ },
+ "users-group-check": {
+  "set": "core",
+  "title": "Group check",
+  "depicts": "Two people with a check",
+  "use": "Team verified / all present",
+  "tags": [
+   "team",
+   "group",
+   "users",
+   "verified",
+   "check"
+  ]
+ },
+ "users-group-minus": {
+  "set": "core",
+  "title": "Group minus",
+  "depicts": "Two people with a minus",
+  "use": "Leave group / remove members",
+  "tags": [
+   "team",
+   "group",
+   "users",
+   "leave",
+   "remove"
+  ]
+ },
+ "users-group-cog": {
+  "set": "core",
+  "title": "Group settings",
+  "depicts": "Two people with a gear",
+  "use": "Team settings",
+  "tags": [
+   "team",
+   "group",
+   "users",
+   "settings",
+   "gear"
+  ]
+ },
+ "users-group-lock": {
+  "set": "core",
+  "title": "Group lock",
+  "depicts": "Two people with a padlock",
+  "use": "Private group",
+  "tags": [
+   "team",
+   "group",
+   "users",
+   "private",
+   "lock"
+  ]
+ },
+ "print-check": {
+  "set": "core",
+  "title": "Print check",
+  "depicts": "Printer with a check on the sheet",
+  "use": "Printed / print done",
+  "tags": [
+   "print",
+   "printer",
+   "done",
+   "printed",
+   "check"
+  ]
+ },
+ "print-alert": {
+  "set": "core",
+  "title": "Print alert",
+  "depicts": "Printer with an exclamation on the sheet",
+  "use": "Printer error",
+  "tags": [
+   "print",
+   "printer",
+   "error",
+   "jam",
+   "alert"
+  ]
+ },
+ "archive-up": {
+  "set": "core",
+  "title": "Unarchive",
+  "depicts": "Archive box with an up arrow inside",
+  "use": "Unarchive / restore",
+  "tags": [
+   "archive",
+   "unarchive",
+   "restore",
+   "up",
+   "box"
+  ]
+ },
+ "inbox-check": {
+  "set": "core",
+  "title": "Inbox check",
+  "depicts": "Tray with a check",
+  "use": "Inbox zero / all read",
+  "tags": [
+   "inbox",
+   "done",
+   "read",
+   "zero",
+   "check"
+  ]
+ },
+ "inbox-alert": {
+  "set": "core",
+  "title": "Inbox alert",
+  "depicts": "Tray with an exclamation",
+  "use": "Inbox full / needs attention",
+  "tags": [
+   "inbox",
+   "alert",
+   "full",
+   "warning",
+   "attention"
+  ]
+ },
+ "inbox-search": {
+  "set": "core",
+  "title": "Inbox search",
+  "depicts": "Tray with a magnifier",
+  "use": "Search the inbox",
+  "tags": [
+   "inbox",
+   "search",
+   "find",
+   "messages",
+   "filter"
+  ]
+ },
+ "microphone-check": {
+  "set": "core",
+  "title": "Microphone check",
+  "depicts": "Microphone with a check",
+  "use": "Mic test passed / mic on",
+  "tags": [
+   "microphone",
+   "mic",
+   "test",
+   "audio",
+   "check"
+  ]
+ },
+ "microphone-cog": {
+  "set": "core",
+  "title": "Microphone settings",
+  "depicts": "Microphone with a gear",
+  "use": "Audio input settings",
+  "tags": [
+   "microphone",
+   "mic",
+   "settings",
+   "audio",
+   "gear"
+  ]
+ },
+ "headphones-off": {
+  "set": "core",
+  "title": "Headphones off",
+  "depicts": "Headphones with a slash",
+  "use": "Audio off / disconnected",
+  "tags": [
+   "headphones",
+   "off",
+   "audio",
+   "disconnected",
+   "listen"
+  ]
+ },
+ "video-lock": {
+  "set": "core",
+  "title": "Video lock",
+  "depicts": "Video camera with a padlock",
+  "use": "Private meeting / locked call",
+  "tags": [
+   "video",
+   "private",
+   "meeting",
+   "lock",
+   "call"
+  ]
+ },
+ "clipboard-lock": {
+  "set": "core",
+  "title": "Clipboard lock",
+  "depicts": "Clipboard with a padlock",
+  "use": "Confidential report",
+  "tags": [
+   "clipboard",
+   "confidential",
+   "private",
+   "lock",
+   "report"
+  ]
+ },
+ "trash-up": {
+  "set": "core",
+  "title": "Restore from trash",
+  "depicts": "Bin with an up arrow",
+  "use": "Restore deleted item",
+  "tags": [
+   "trash",
+   "restore",
+   "undelete",
+   "recover",
+   "up"
+  ]
  }
 }
