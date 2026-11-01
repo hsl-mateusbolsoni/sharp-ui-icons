@@ -20245,5 +20245,213 @@
    "recover",
    "up"
   ]
+ },
+ "users-group-search": {
+  "set": "core",
+  "title": "Group search",
+  "depicts": "Two people with a magnifier",
+  "use": "Find a team / search members",
+  "tags": [
+   "team",
+   "group",
+   "users",
+   "search",
+   "find"
+  ]
+ },
+ "users-group-alert": {
+  "set": "core",
+  "title": "Group alert",
+  "depicts": "Two people with an exclamation",
+  "use": "Team issue / group warning",
+  "tags": [
+   "team",
+   "group",
+   "users",
+   "alert",
+   "warning"
+  ]
+ },
+ "users-group-clock": {
+  "set": "core",
+  "title": "Group clock",
+  "depicts": "Two people with a clock",
+  "use": "Team schedule / shift",
+  "tags": [
+   "team",
+   "group",
+   "users",
+   "schedule",
+   "clock"
+  ]
+ },
+ "camera-check": {
+  "set": "core",
+  "title": "Camera check",
+  "depicts": "Camera with a check",
+  "use": "Photo taken / camera ready",
+  "tags": [
+   "camera",
+   "photo",
+   "ready",
+   "done",
+   "check"
+  ]
+ },
+ "camera-alert": {
+  "set": "core",
+  "title": "Camera alert",
+  "depicts": "Camera with an exclamation",
+  "use": "Camera error",
+  "tags": [
+   "camera",
+   "error",
+   "problem",
+   "alert",
+   "photo"
+  ]
+ },
+ "video-check": {
+  "set": "core",
+  "title": "Video check",
+  "depicts": "Video camera with a check",
+  "use": "Camera on / call joined",
+  "tags": [
+   "video",
+   "camera",
+   "joined",
+   "on",
+   "check"
+  ]
+ },
+ "video-alert": {
+  "set": "core",
+  "title": "Video alert",
+  "depicts": "Video camera with an exclamation",
+  "use": "Poor connection / video error",
+  "tags": [
+   "video",
+   "error",
+   "connection",
+   "alert",
+   "call"
+  ]
+ },
+ "phone-lock": {
+  "set": "core",
+  "title": "Phone lock",
+  "depicts": "Handset with a padlock",
+  "use": "Encrypted / private call",
+  "tags": [
+   "phone",
+   "call",
+   "encrypted",
+   "private",
+   "lock"
+  ]
+ },
+ "phone-alert": {
+  "set": "core",
+  "title": "Phone alert",
+  "depicts": "Handset with an exclamation",
+  "use": "Urgent call / call problem",
+  "tags": [
+   "phone",
+   "call",
+   "urgent",
+   "alert",
+   "problem"
+  ]
+ },
+ "phone-cog": {
+  "set": "core",
+  "title": "Phone settings",
+  "depicts": "Handset with a gear",
+  "use": "Call settings",
+  "tags": [
+   "phone",
+   "call",
+   "settings",
+   "gear",
+   "preferences"
+  ]
+ },
+ "link-clock": {
+  "set": "core",
+  "title": "Link clock",
+  "depicts": "Chain link with a clock",
+  "use": "Expiring link",
+  "tags": [
+   "link",
+   "expiring",
+   "temporary",
+   "clock",
+   "url"
+  ]
+ },
+ "link-alert": {
+  "set": "core",
+  "title": "Link alert",
+  "depicts": "Chain link with an exclamation",
+  "use": "Broken link",
+  "tags": [
+   "link",
+   "broken",
+   "error",
+   "alert",
+   "url"
+  ]
+ },
+ "image-alert": {
+  "set": "core",
+  "title": "Image alert",
+  "depicts": "Picture with an exclamation",
+  "use": "Image failed to load",
+  "tags": [
+   "image",
+   "photo",
+   "broken",
+   "error",
+   "alert"
+  ]
+ },
+ "image-clock": {
+  "set": "core",
+  "title": "Image clock",
+  "depicts": "Picture with a clock",
+  "use": "Scheduled post / recent photos",
+  "tags": [
+   "image",
+   "photo",
+   "scheduled",
+   "recent",
+   "clock"
+  ]
+ },
+ "globe-alert": {
+  "set": "core",
+  "title": "Globe alert",
+  "depicts": "Globe with an exclamation",
+  "use": "Network / connection problem",
+  "tags": [
+   "globe",
+   "network",
+   "offline",
+   "alert",
+   "internet"
+  ]
+ },
+ "shield-search": {
+  "set": "core",
+  "title": "Shield search",
+  "depicts": "Shield with a magnifier",
+  "use": "Security scan",
+  "tags": [
+   "shield",
+   "security",
+   "scan",
+   "search",
+   "audit"
+  ]
  }
 }
