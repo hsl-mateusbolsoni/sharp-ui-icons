@@ -20453,5 +20453,174 @@
    "search",
    "audit"
   ]
+ },
+ "ai-chat": {
+  "set": "core",
+  "title": "AI chat",
+  "depicts": "Speech bubble with a sparkle",
+  "use": "AI assistant / chat with AI",
+  "tags": [
+   "ai",
+   "assistant",
+   "chat",
+   "copilot",
+   "sparkle"
+  ]
+ },
+ "ai-summary": {
+  "set": "core",
+  "title": "AI summary",
+  "depicts": "Text lines with a sparkle",
+  "use": "Summarise with AI",
+  "tags": [
+   "ai",
+   "summary",
+   "summarize",
+   "tldr",
+   "text"
+  ]
+ },
+ "ai-search": {
+  "set": "core",
+  "title": "AI search",
+  "depicts": "Magnifier with a sparkle",
+  "use": "Ask AI / smart search",
+  "tags": [
+   "ai",
+   "search",
+   "ask",
+   "smart",
+   "sparkle"
+  ]
+ },
+ "ai-image": {
+  "set": "core",
+  "title": "AI image",
+  "depicts": "Picture with a sparkle",
+  "use": "Generate an image with AI",
+  "tags": [
+   "ai",
+   "image",
+   "generate",
+   "picture",
+   "sparkle"
+  ]
+ },
+ "emoji": {
+  "set": "core",
+  "title": "Emoji",
+  "depicts": "Smiling face",
+  "use": "Emoji picker / mood",
+  "tags": [
+   "emoji",
+   "smile",
+   "face",
+   "happy",
+   "mood"
+  ]
+ },
+ "reaction": {
+  "set": "core",
+  "title": "Add reaction",
+  "depicts": "Smiling face with a plus",
+  "use": "Add a reaction",
+  "tags": [
+   "reaction",
+   "emoji",
+   "react",
+   "add",
+   "smile"
+  ]
+ },
+ "mention": {
+  "set": "core",
+  "title": "Mention",
+  "depicts": "At sign",
+  "use": "Mention someone / @",
+  "tags": [
+   "mention",
+   "at",
+   "tag",
+   "notify",
+   "email"
+  ]
+ },
+ "comment-off": {
+  "set": "core",
+  "title": "Comment off",
+  "depicts": "Speech bubble with a slash",
+  "use": "Mute a thread / comments off",
+  "tags": [
+   "comment",
+   "mute",
+   "off",
+   "disabled",
+   "thread"
+  ]
+ },
+ "read-receipt": {
+  "set": "core",
+  "title": "Read receipt",
+  "depicts": "Speech bubble with two checks",
+  "use": "Message read / seen",
+  "tags": [
+   "read",
+   "seen",
+   "receipt",
+   "message",
+   "checks"
+  ]
+ },
+ "voice-note": {
+  "set": "core",
+  "title": "Voice note",
+  "depicts": "Speech bubble with a sound wave",
+  "use": "Voice message",
+  "tags": [
+   "voice",
+   "audio",
+   "message",
+   "record",
+   "wave"
+  ]
+ },
+ "poll": {
+  "set": "core",
+  "title": "Poll",
+  "depicts": "Three result bars",
+  "use": "Poll / vote",
+  "tags": [
+   "poll",
+   "vote",
+   "survey",
+   "results",
+   "options"
+  ]
+ },
+ "user-online": {
+  "set": "core",
+  "title": "User online",
+  "depicts": "Person with a solid dot",
+  "use": "Online / available",
+  "tags": [
+   "user",
+   "online",
+   "available",
+   "presence",
+   "status"
+  ]
+ },
+ "user-away": {
+  "set": "core",
+  "title": "User away",
+  "depicts": "Person with a moon",
+  "use": "Away / idle",
+  "tags": [
+   "user",
+   "away",
+   "idle",
+   "presence",
+   "status"
+  ]
  }
 }
