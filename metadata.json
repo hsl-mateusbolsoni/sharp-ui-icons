@@ -20622,5 +20622,135 @@
    "presence",
    "status"
   ]
+ },
+ "user-switch": {
+  "set": "core",
+  "title": "Switch account",
+  "depicts": "Person with a two-way arrow",
+  "use": "Switch account / change user",
+  "tags": [
+   "user",
+   "switch",
+   "account",
+   "change",
+   "profile"
+  ]
+ },
+ "devices": {
+  "set": "core",
+  "title": "Devices",
+  "depicts": "Monitor with a phone in front",
+  "use": "Connected devices / responsive",
+  "tags": [
+   "devices",
+   "desktop",
+   "phone",
+   "responsive",
+   "sessions"
+  ]
+ },
+ "gem": {
+  "set": "core",
+  "title": "Gem",
+  "depicts": "Cut gemstone",
+  "use": "Premium / pro plan",
+  "tags": [
+   "gem",
+   "premium",
+   "pro",
+   "diamond",
+   "upgrade"
+  ]
+ },
+ "signpost": {
+  "set": "core",
+  "title": "Signpost",
+  "depicts": "Post with two direction boards",
+  "use": "Roadmap / directions",
+  "tags": [
+   "signpost",
+   "roadmap",
+   "direction",
+   "guide",
+   "milestone"
+  ]
+ },
+ "workflow": {
+  "set": "core",
+  "title": "Workflow",
+  "depicts": "Two boxes joined by an elbow line",
+  "use": "Workflow / automation",
+  "tags": [
+   "workflow",
+   "automation",
+   "flow",
+   "process",
+   "pipeline"
+  ]
+ },
+ "sync-off": {
+  "set": "core",
+  "title": "Sync off",
+  "depicts": "Two circular arrows with a slash",
+  "use": "Sync paused / not syncing",
+  "tags": [
+   "sync",
+   "off",
+   "paused",
+   "offline",
+   "disabled"
+  ]
+ },
+ "pin-off": {
+  "set": "core",
+  "title": "Unpin",
+  "depicts": "Push pin with a slash",
+  "use": "Unpin item",
+  "tags": [
+   "pin",
+   "unpin",
+   "off",
+   "remove",
+   "detach"
+  ]
+ },
+ "plug-off": {
+  "set": "core",
+  "title": "Disconnect",
+  "depicts": "Plug with a slash",
+  "use": "Integration disconnected / unplugged",
+  "tags": [
+   "plug",
+   "disconnect",
+   "off",
+   "integration",
+   "unplug"
+  ]
+ },
+ "emoji-sad": {
+  "set": "core",
+  "title": "Sad face",
+  "depicts": "Frowning face",
+  "use": "Negative feedback / rating",
+  "tags": [
+   "emoji",
+   "sad",
+   "unhappy",
+   "feedback",
+   "rating"
+  ]
+ },
+ "emoji-neutral": {
+  "set": "core",
+  "title": "Neutral face",
+  "depicts": "Face with a straight mouth",
+  "use": "Neutral feedback / rating",
+  "tags": [
+   "emoji",
+   "neutral",
+   "meh",
+   "feedback",
+   "rating"
+  ]
  }
 }
