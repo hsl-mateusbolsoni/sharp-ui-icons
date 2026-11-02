@@ -20843,5 +20843,83 @@
    "laptop",
    "record"
   ]
+ },
+ "cargo-van": {
+  "set": "logistics",
+  "title": "Cargo van",
+  "depicts": "Panel van, side view",
+  "use": "Van delivery / small loads",
+  "tags": [
+   "van",
+   "cargo",
+   "delivery",
+   "vehicle",
+   "courier"
+  ]
+ },
+ "platform-trolley": {
+  "set": "logistics",
+  "title": "Platform trolley",
+  "depicts": "Flat cart with a handle",
+  "use": "Warehouse cart / move goods",
+  "tags": [
+   "trolley",
+   "cart",
+   "warehouse",
+   "platform",
+   "move"
+  ]
+ },
+ "crate": {
+  "set": "logistics",
+  "title": "Crate",
+  "depicts": "Wooden crate with a brace",
+  "use": "Freight crate / bulk goods",
+  "tags": [
+   "crate",
+   "wooden",
+   "freight",
+   "box",
+   "cargo"
+  ]
+ },
+ "mailbox": {
+  "set": "logistics",
+  "title": "Mailbox",
+  "depicts": "Mailbox with a flag",
+  "use": "Mail delivery / letterbox",
+  "tags": [
+   "mailbox",
+   "mail",
+   "post",
+   "letterbox",
+   "delivery"
+  ]
+ },
+ "demurrage": {
+  "set": "logistics",
+  "title": "Demurrage",
+  "depicts": "Container with a clock",
+  "use": "Container storage time / demurrage",
+  "tags": [
+   "demurrage",
+   "container",
+   "storage",
+   "detention",
+   "clock"
+  ]
+ },
+ "carrier-rating": {
+  "set": "logistics",
+  "title": "Carrier rating",
+  "depicts": "Truck with a star",
+  "use": "Carrier rating / preferred carrier",
+  "tags": [
+   "carrier",
+   "rating",
+   "truck",
+   "review",
+   "star"
+  ]
  }
 }
