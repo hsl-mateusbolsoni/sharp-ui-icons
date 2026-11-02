@@ -20921,5 +20921,96 @@
    "review",
    "star"
   ]
+ },
+ "currency-pound": {
+  "set": "finance",
+  "title": "Pound",
+  "depicts": "Pound sign",
+  "use": "British pound / GBP",
+  "tags": [
+   "pound",
+   "gbp",
+   "sterling",
+   "currency",
+   "money"
+  ]
+ },
+ "currency-yen": {
+  "set": "finance",
+  "title": "Yen",
+  "depicts": "Yen sign",
+  "use": "Japanese yen / JPY",
+  "tags": [
+   "yen",
+   "jpy",
+   "yuan",
+   "currency",
+   "money"
+  ]
+ },
+ "currency-rupee": {
+  "set": "finance",
+  "title": "Rupee",
+  "depicts": "Rupee sign",
+  "use": "Indian rupee / INR",
+  "tags": [
+   "rupee",
+   "inr",
+   "india",
+   "currency",
+   "money"
+  ]
+ },
+ "currency-bitcoin": {
+  "set": "finance",
+  "title": "Bitcoin",
+  "depicts": "Bitcoin sign",
+  "use": "Bitcoin / crypto payment",
+  "tags": [
+   "bitcoin",
+   "btc",
+   "crypto",
+   "currency",
+   "money"
+  ]
+ },
+ "refinance": {
+  "set": "finance",
+  "title": "Refinance",
+  "depicts": "House inside two circular arrows",
+  "use": "Refinance / remortgage",
+  "tags": [
+   "refinance",
+   "mortgage",
+   "house",
+   "loan",
+   "renew"
+  ]
+ },
+ "instant-payment": {
+  "set": "finance",
+  "title": "Instant payment",
+  "depicts": "Coin with a lightning bolt",
+  "use": "Instant / real-time payment",
+  "tags": [
+   "instant",
+   "payment",
+   "fast",
+   "real-time",
+   "coin"
+  ]
+ },
+ "kyc": {
+  "set": "finance",
+  "title": "Identity verified",
+  "depicts": "ID card with a check",
+  "use": "KYC / identity verification",
+  "tags": [
+   "kyc",
+   "identity",
+   "verify",
+   "id",
+   "compliance"
+  ]
  }
 }
