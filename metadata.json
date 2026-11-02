@@ -21168,5 +21168,70 @@
    "science",
    "measure"
   ]
+ },
+ "career-ladder": {
+  "set": "people-hr",
+  "title": "Career ladder",
+  "depicts": "Ladder with an up arrow",
+  "use": "Career path / progression",
+  "tags": [
+   "career",
+   "ladder",
+   "progression",
+   "growth",
+   "path"
+  ]
+ },
+ "stamp": {
+  "set": "people-hr",
+  "title": "Stamp",
+  "depicts": "Rubber stamp",
+  "use": "Approve / sign off",
+  "tags": [
+   "stamp",
+   "approve",
+   "approval",
+   "sign off",
+   "official"
+  ]
+ },
+ "name-tag": {
+  "set": "people-hr",
+  "title": "Name tag",
+  "depicts": "Name tag sticker",
+  "use": "Name badge / introductions",
+  "tags": [
+   "name tag",
+   "badge",
+   "hello",
+   "introduce",
+   "event"
+  ]
+ },
+ "coffee": {
+  "set": "people-hr",
+  "title": "Coffee",
+  "depicts": "Mug with steam",
+  "use": "Coffee / break",
+  "tags": [
+   "coffee",
+   "mug",
+   "break",
+   "drink",
+   "cafe"
+  ]
+ },
+ "vesting": {
+  "set": "people-hr",
+  "title": "Vesting",
+  "depicts": "Pie chart with a clock",
+  "use": "Vesting schedule / equity",
+  "tags": [
+   "vesting",
+   "equity",
+   "shares",
+   "schedule",
+   "stock"
+  ]
  }
 }
