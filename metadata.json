@@ -21012,5 +21012,83 @@
    "id",
    "compliance"
   ]
+ },
+ "dress": {
+  "set": "commerce",
+  "title": "Dress",
+  "depicts": "Dress with straps",
+  "use": "Dresses / womenswear",
+  "tags": [
+   "dress",
+   "clothing",
+   "fashion",
+   "womenswear",
+   "apparel"
+  ]
+ },
+ "pants": {
+  "set": "commerce",
+  "title": "Pants",
+  "depicts": "Pair of trousers",
+  "use": "Pants / trousers / jeans",
+  "tags": [
+   "pants",
+   "trousers",
+   "jeans",
+   "clothing",
+   "apparel"
+  ]
+ },
+ "lipstick": {
+  "set": "commerce",
+  "title": "Lipstick",
+  "depicts": "Lipstick with its case",
+  "use": "Beauty / cosmetics",
+  "tags": [
+   "lipstick",
+   "beauty",
+   "cosmetics",
+   "makeup",
+   "lips"
+  ]
+ },
+ "ring": {
+  "set": "commerce",
+  "title": "Ring",
+  "depicts": "Ring with a gem",
+  "use": "Jewellery / engagement ring",
+  "tags": [
+   "ring",
+   "jewelry",
+   "jewellery",
+   "engagement",
+   "diamond"
+  ]
+ },
+ "resale": {
+  "set": "commerce",
+  "title": "Resale",
+  "depicts": "Price tag with a circular arrow",
+  "use": "Resale / pre-owned / second hand",
+  "tags": [
+   "resale",
+   "pre-owned",
+   "second hand",
+   "used",
+   "tag"
+  ]
+ },
+ "warranty": {
+  "set": "commerce",
+  "title": "Warranty",
+  "depicts": "Shopping bag with a shield",
+  "use": "Warranty / purchase protection",
+  "tags": [
+   "warranty",
+   "guarantee",
+   "protection",
+   "purchase",
+   "shield"
+  ]
  }
 }
