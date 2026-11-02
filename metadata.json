@@ -21090,5 +21090,83 @@
    "purchase",
    "shield"
   ]
+ },
+ "diploma": {
+  "set": "education",
+  "title": "Diploma",
+  "depicts": "Rolled diploma with a ribbon",
+  "use": "Graduation / qualification",
+  "tags": [
+   "diploma",
+   "graduation",
+   "degree",
+   "qualification",
+   "scroll"
+  ]
+ },
+ "stapler": {
+  "set": "education",
+  "title": "Stapler",
+  "depicts": "Stapler, side view",
+  "use": "Office / school supplies",
+  "tags": [
+   "stapler",
+   "staple",
+   "office",
+   "supplies",
+   "paper"
+  ]
+ },
+ "glue": {
+  "set": "education",
+  "title": "Glue",
+  "depicts": "Glue bottle with a nozzle",
+  "use": "Crafts / school supplies",
+  "tags": [
+   "glue",
+   "adhesive",
+   "crafts",
+   "school",
+   "supplies"
+  ]
+ },
+ "crayon": {
+  "set": "education",
+  "title": "Crayon",
+  "depicts": "Crayon with a wrapper",
+  "use": "Drawing / art class",
+  "tags": [
+   "crayon",
+   "drawing",
+   "art",
+   "color",
+   "kids"
+  ]
+ },
+ "whistle": {
+  "set": "education",
+  "title": "Whistle",
+  "depicts": "Coach whistle",
+  "use": "PE / sports / referee",
+  "tags": [
+   "whistle",
+   "coach",
+   "sports",
+   "pe",
+   "referee"
+  ]
+ },
+ "beaker": {
+  "set": "education",
+  "title": "Beaker",
+  "depicts": "Beaker with graduation marks",
+  "use": "Chemistry / lab class",
+  "tags": [
+   "beaker",
+   "chemistry",
+   "lab",
+   "science",
+   "measure"
+  ]
  }
 }
