@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ICONS = ROOT / "icons"
+ICONS = ROOT / "icons" / "sharp"   # previews show the default corner
 OUT = ROOT / "previews"
 SETS = ["core", "healthcare", "logistics", "finance", "commerce", "education",
         "people-hr", "transportation", "groceries", "tourism", "primitives"]

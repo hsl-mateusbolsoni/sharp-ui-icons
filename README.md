@@ -2,9 +2,9 @@
 
 ![Sharp UI Icons in outline, filled and duotone](previews/banner.svg)
 
-A free icon set for interfaces: **1,639 icons, each in three styles** (outline, filled and duotone). It has a core UI set plus nine industry sets.
+A free icon set for interfaces: **1,639 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus nine industry sets.
 
-Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke, square ends and sharp corners. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
+Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
 ## Sets
 
@@ -30,14 +30,24 @@ The industry sets cover the actions and states products in each field actually s
 - **Filled:** a solid silhouette, with interior detail cut out.
 - **Duotone:** the outline, plus the main shape tinted at 20% opacity.
 
+## Corners
+
+Every icon comes in three corner variants, each in all three styles:
+
+- **Sharp:** the default. Corners are crisp, and line ends are square.
+- **Soft:** corners and line ends rounded with a radius of 2.
+- **Round:** corners and line ends rounded with a radius of 4, for a friendlier look.
+
+Only the corners change. The drawing, the stroke weight and the 45° geometry stay the same, so the three variants can be swapped without moving anything.
+
 ## Usage
 
-Files are at `icons/<set>/<style>/<name>.svg`:
+Files are at `icons/<corner>/<set>/<style>/<name>.svg`:
 
 ```
-icons/healthcare/outline/stethoscope.svg
-icons/finance/filled/wallet.svg
-icons/core/duotone/calendar.svg
+icons/sharp/healthcare/outline/stethoscope.svg
+icons/soft/finance/filled/wallet.svg
+icons/round/core/duotone/calendar.svg
 ```
 
 Every SVG uses `fill="currentColor"`, so the icons take the surrounding text colour:
@@ -68,7 +78,7 @@ They are drawn for 24 px and stay crisp at 16, 20, 32 and 48 px. Strokes are alr
 
 ## Figma
 
-The same icons are available as a Figma library, with each icon a component set (Style = Outline / Filled / Duotone). The link will be added here once it's published to Figma Community.
+The same icons are available as a Figma library. Each icon is a component set whose Style property covers every combination: Outline, Filled and Duotone, plus Soft and Round versions of each. The link will be added here once it's published to Figma Community.
 
 ## License
 
