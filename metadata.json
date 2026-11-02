@@ -20752,5 +20752,96 @@
    "feedback",
    "rating"
   ]
+ },
+ "hospital": {
+  "set": "healthcare",
+  "title": "Hospital",
+  "depicts": "Building with a cross and a door",
+  "use": "Hospital / clinic",
+  "tags": [
+   "hospital",
+   "clinic",
+   "building",
+   "care",
+   "medical"
+  ]
+ },
+ "ambulance": {
+  "set": "healthcare",
+  "title": "Ambulance",
+  "depicts": "Van with a cross",
+  "use": "Ambulance / emergency transport",
+  "tags": [
+   "ambulance",
+   "emergency",
+   "van",
+   "transport",
+   "medical"
+  ]
+ },
+ "brain": {
+  "set": "healthcare",
+  "title": "Brain",
+  "depicts": "Two brain hemispheres",
+  "use": "Neurology / cognition",
+  "tags": [
+   "brain",
+   "neurology",
+   "mind",
+   "cognitive",
+   "organ"
+  ]
+ },
+ "kidney": {
+  "set": "healthcare",
+  "title": "Kidneys",
+  "depicts": "Pair of kidneys with ureters",
+  "use": "Nephrology / dialysis",
+  "tags": [
+   "kidney",
+   "nephrology",
+   "dialysis",
+   "renal",
+   "organ"
+  ]
+ },
+ "ear": {
+  "set": "healthcare",
+  "title": "Ear",
+  "depicts": "Ear",
+  "use": "Hearing / ENT",
+  "tags": [
+   "ear",
+   "hearing",
+   "ent",
+   "listen",
+   "audiology"
+  ]
+ },
+ "pill-bottle": {
+  "set": "healthcare",
+  "title": "Pill bottle",
+  "depicts": "Pill bottle with a cross",
+  "use": "Medication / prescription",
+  "tags": [
+   "pill",
+   "bottle",
+   "medication",
+   "prescription",
+   "pharmacy"
+  ]
+ },
+ "patient-portal": {
+  "set": "healthcare",
+  "title": "Patient portal",
+  "depicts": "Laptop with a cross on its screen",
+  "use": "Patient portal / online health record",
+  "tags": [
+   "portal",
+   "patient",
+   "online",
+   "laptop",
+   "record"
+  ]
  }
 }
