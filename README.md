@@ -2,7 +2,7 @@
 
 ![Sharp UI Icons in outline, filled and duotone](previews/banner.svg)
 
-A free icon set for interfaces: **1,628 icons, each in three styles** (outline, filled and duotone). It has a core UI set plus nine industry sets.
+A free icon set for interfaces: **1,634 icons, each in three styles** (outline, filled and duotone). It has a core UI set plus nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke, square ends and sharp corners. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -15,7 +15,7 @@ Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke, square ends and sha
 | Logistics | 81 | [logistics](previews/logistics.svg) |
 | Finance | 82 | [finance](previews/finance.svg) |
 | Commerce | 81 | [commerce](previews/commerce.svg) |
-| Education | 75 | [education](previews/education.svg) |
+| Education | 81 | [education](previews/education.svg) |
 | People & HR | 75 | [people-hr](previews/people-hr.svg) |
 | Transportation | 75 | [transportation](previews/transportation.svg) |
 | Groceries | 75 | [groceries](previews/groceries.svg) |
