@@ -21428,5 +21428,330 @@
    "hotel",
    "sleep"
   ]
+ },
+ "house": {
+  "set": "real-estate",
+  "title": "House",
+  "depicts": "Detached house with a chimney",
+  "use": "Property / home for sale",
+  "tags": [
+   "house",
+   "property",
+   "home",
+   "real estate",
+   "detached"
+  ]
+ },
+ "apartment-building": {
+  "set": "real-estate",
+  "title": "Apartment building",
+  "depicts": "Block of flats with a grid of windows",
+  "use": "Apartments / flats",
+  "tags": [
+   "apartment",
+   "flats",
+   "building",
+   "condo",
+   "residential"
+  ]
+ },
+ "high-rise": {
+  "set": "real-estate",
+  "title": "High-rise",
+  "depicts": "Tall tower beside a lower block",
+  "use": "High-rise / tower",
+  "tags": [
+   "high-rise",
+   "tower",
+   "skyscraper",
+   "building",
+   "city"
+  ]
+ },
+ "townhouse": {
+  "set": "real-estate",
+  "title": "Townhouse",
+  "depicts": "Row of three joined houses",
+  "use": "Townhouse / terraced",
+  "tags": [
+   "townhouse",
+   "terraced",
+   "row house",
+   "property",
+   "homes"
+  ]
+ },
+ "duplex": {
+  "set": "real-estate",
+  "title": "Duplex",
+  "depicts": "One house with two doors",
+  "use": "Duplex / semi-detached",
+  "tags": [
+   "duplex",
+   "semi-detached",
+   "two-family",
+   "property",
+   "house"
+  ]
+ },
+ "villa": {
+  "set": "real-estate",
+  "title": "Villa",
+  "depicts": "Flat-roofed house over a pool",
+  "use": "Villa / luxury home",
+  "tags": [
+   "villa",
+   "luxury",
+   "pool",
+   "modern house",
+   "property"
+  ]
+ },
+ "cabin": {
+  "set": "real-estate",
+  "title": "Cabin",
+  "depicts": "Log cabin",
+  "use": "Cabin / cottage",
+  "tags": [
+   "cabin",
+   "cottage",
+   "log",
+   "country",
+   "retreat"
+  ]
+ },
+ "land-plot": {
+  "set": "real-estate",
+  "title": "Land plot",
+  "depicts": "Plot of land with a flag",
+  "use": "Land / plot for sale",
+  "tags": [
+   "land",
+   "plot",
+   "lot",
+   "site",
+   "acreage"
+  ]
+ },
+ "new-build": {
+  "set": "real-estate",
+  "title": "New build",
+  "depicts": "House under a crane",
+  "use": "New construction / off-plan",
+  "tags": [
+   "new build",
+   "construction",
+   "off-plan",
+   "development",
+   "property"
+  ]
+ },
+ "listing": {
+  "set": "real-estate",
+  "title": "Listing",
+  "depicts": "Card with a house photo and text",
+  "use": "Property listing",
+  "tags": [
+   "listing",
+   "property",
+   "ad",
+   "details",
+   "real estate"
+  ]
+ },
+ "for-sale-sign": {
+  "set": "real-estate",
+  "title": "For sale sign",
+  "depicts": "Sign board with a house",
+  "use": "For sale",
+  "tags": [
+   "for sale",
+   "sign",
+   "listing",
+   "property",
+   "sell"
+  ]
+ },
+ "sold-sign": {
+  "set": "real-estate",
+  "title": "Sold sign",
+  "depicts": "Sign board with a check",
+  "use": "Sold",
+  "tags": [
+   "sold",
+   "sign",
+   "closed",
+   "property",
+   "sale"
+  ]
+ },
+ "for-rent-sign": {
+  "set": "real-estate",
+  "title": "For rent sign",
+  "depicts": "Sign board with a key",
+  "use": "For rent / to let",
+  "tags": [
+   "for rent",
+   "to let",
+   "sign",
+   "rental",
+   "property"
+  ]
+ },
+ "open-house": {
+  "set": "real-estate",
+  "title": "Open house",
+  "depicts": "House with its door open",
+  "use": "Open house / viewing day",
+  "tags": [
+   "open house",
+   "viewing",
+   "visit",
+   "property",
+   "tour"
+  ]
+ },
+ "virtual-tour": {
+  "set": "real-estate",
+  "title": "Virtual tour",
+  "depicts": "House inside a 360° arrow",
+  "use": "Virtual tour / 3D",
+  "tags": [
+   "virtual tour",
+   "360",
+   "3d",
+   "walkthrough",
+   "property"
+  ]
+ },
+ "floor-plan": {
+  "set": "real-estate",
+  "title": "Floor plan",
+  "depicts": "Plan of rooms",
+  "use": "Floor plan / layout",
+  "tags": [
+   "floor plan",
+   "layout",
+   "rooms",
+   "plan",
+   "property"
+  ]
+ },
+ "floor-area": {
+  "set": "real-estate",
+  "title": "Floor area",
+  "depicts": "Square with a corner-to-corner arrow",
+  "use": "Area / square metres",
+  "tags": [
+   "area",
+   "square meters",
+   "square feet",
+   "size",
+   "floor area"
+  ]
+ },
+ "price-reduced": {
+  "set": "real-estate",
+  "title": "Price reduced",
+  "depicts": "House with a down badge",
+  "use": "Price drop",
+  "tags": [
+   "price reduced",
+   "price drop",
+   "discount",
+   "property",
+   "listing"
+  ]
+ },
+ "new-listing": {
+  "set": "real-estate",
+  "title": "New listing",
+  "depicts": "House with a star badge",
+  "use": "New on the market",
+  "tags": [
+   "new listing",
+   "new",
+   "featured",
+   "property",
+   "listing"
+  ]
+ },
+ "map-listing": {
+  "set": "real-estate",
+  "title": "Map listing",
+  "depicts": "Map pin with a house",
+  "use": "Property on the map",
+  "tags": [
+   "map",
+   "pin",
+   "location",
+   "property",
+   "listing"
+  ]
+ },
+ "compare-homes": {
+  "set": "real-estate",
+  "title": "Compare homes",
+  "depicts": "Two houses with an arrow between",
+  "use": "Compare properties",
+  "tags": [
+   "compare",
+   "homes",
+   "side by side",
+   "property",
+   "versus"
+  ]
+ },
+ "neighborhood": {
+  "set": "real-estate",
+  "title": "Neighborhood",
+  "depicts": "Two houses side by side",
+  "use": "Neighbourhood / area",
+  "tags": [
+   "neighborhood",
+   "area",
+   "community",
+   "homes",
+   "local"
+  ]
+ },
+ "price-history": {
+  "set": "real-estate",
+  "title": "Price history",
+  "depicts": "House with a rising line chart",
+  "use": "Price trend / history",
+  "tags": [
+   "price history",
+   "trend",
+   "value",
+   "chart",
+   "property"
+  ]
+ },
+ "orientation": {
+  "set": "real-estate",
+  "title": "Orientation",
+  "depicts": "House with a north arrow",
+  "use": "Orientation / aspect",
+  "tags": [
+   "orientation",
+   "aspect",
+   "north",
+   "compass",
+   "sunlight"
+  ]
+ },
+ "energy-rating": {
+  "set": "real-estate",
+  "title": "Energy rating",
+  "depicts": "House with rating bars",
+  "use": "Energy rating / EPC",
+  "tags": [
+   "energy rating",
+   "epc",
+   "efficiency",
+   "property",
+   "label"
+  ]
  }
 }
