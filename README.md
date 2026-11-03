@@ -2,7 +2,7 @@
 
 ![Sharp UI Icons in outline, filled and duotone](previews/banner.svg)
 
-A free icon set for interfaces: **1,704 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus ten industry sets.
+A free icon set for interfaces: **1,729 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus ten industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -20,7 +20,7 @@ Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The
 | Transportation | 80 | [transportation](previews/transportation.svg) |
 | Groceries | 80 | [groceries](previews/groceries.svg) |
 | Tourism | 80 | [tourism](previews/tourism.svg) |
-| Real Estate | 50 | [real-estate](previews/real-estate.svg) |
+| Real Estate | 75 | [real-estate](previews/real-estate.svg) |
 | Primitives (arrows, chevrons, check, media controls…) | 114 | [primitives](previews/primitives.svg) |
 
 The industry sets cover the actions and states products in each field actually show (`prescription-refill`, `shipment-delayed`, `card-freeze`), as well as the classic objects.
