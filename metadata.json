@@ -21298,5 +21298,70 @@
    "car",
    "insurance"
   ]
+ },
+ "apple": {
+  "set": "groceries",
+  "title": "Apple",
+  "depicts": "Apple with a stem and a leaf",
+  "use": "Apple / fruit",
+  "tags": [
+   "apple",
+   "fruit",
+   "produce",
+   "healthy",
+   "snack"
+  ]
+ },
+ "corn": {
+  "set": "groceries",
+  "title": "Corn",
+  "depicts": "Corn cob in its husk",
+  "use": "Corn / vegetables",
+  "tags": [
+   "corn",
+   "maize",
+   "vegetable",
+   "produce",
+   "cob"
+  ]
+ },
+ "garlic": {
+  "set": "groceries",
+  "title": "Garlic",
+  "depicts": "Garlic bulb with cloves and roots",
+  "use": "Garlic / seasoning",
+  "tags": [
+   "garlic",
+   "vegetable",
+   "seasoning",
+   "produce",
+   "cooking"
+  ]
+ },
+ "canned-food": {
+  "set": "groceries",
+  "title": "Canned food",
+  "depicts": "Tin can with a label",
+  "use": "Canned goods / pantry aisle",
+  "tags": [
+   "canned food",
+   "tin",
+   "can",
+   "pantry",
+   "aisle"
+  ]
+ },
+ "spray-bottle": {
+  "set": "groceries",
+  "title": "Spray bottle",
+  "depicts": "Trigger spray bottle",
+  "use": "Household / cleaning aisle",
+  "tags": [
+   "spray bottle",
+   "cleaning",
+   "household",
+   "detergent",
+   "aisle"
+  ]
  }
 }
