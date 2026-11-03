@@ -21363,5 +21363,70 @@
    "detergent",
    "aisle"
   ]
+ },
+ "spa": {
+  "set": "tourism",
+  "title": "Spa",
+  "depicts": "Lotus flower",
+  "use": "Spa / wellness",
+  "tags": [
+   "spa",
+   "wellness",
+   "lotus",
+   "relax",
+   "massage"
+  ]
+ },
+ "crib": {
+  "set": "tourism",
+  "title": "Crib",
+  "depicts": "Baby cot with slats",
+  "use": "Cot on request / family room",
+  "tags": [
+   "crib",
+   "cot",
+   "baby",
+   "family",
+   "room"
+  ]
+ },
+ "roller-coaster": {
+  "set": "tourism",
+  "title": "Roller coaster",
+  "depicts": "Coaster hill with a cart",
+  "use": "Theme park",
+  "tags": [
+   "roller coaster",
+   "theme park",
+   "amusement",
+   "ride",
+   "fun"
+  ]
+ },
+ "aquarium": {
+  "set": "tourism",
+  "title": "Aquarium",
+  "depicts": "Fishbowl with a fish",
+  "use": "Aquarium / attraction",
+  "tags": [
+   "aquarium",
+   "fish",
+   "fishbowl",
+   "sea life",
+   "attraction"
+  ]
+ },
+ "do-not-disturb": {
+  "set": "tourism",
+  "title": "Do not disturb",
+  "depicts": "Door hanger with a moon",
+  "use": "Do not disturb / privacy",
+  "tags": [
+   "do not disturb",
+   "door hanger",
+   "privacy",
+   "hotel",
+   "sleep"
+  ]
  }
 }
