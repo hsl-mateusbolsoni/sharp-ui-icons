@@ -22078,5 +22078,330 @@
    "water",
    "gas"
   ]
+ },
+ "mortgage-calculator": {
+  "set": "real-estate",
+  "title": "Mortgage calculator",
+  "depicts": "Calculator with a house",
+  "use": "Mortgage calculator",
+  "tags": [
+   "mortgage calculator",
+   "repayments",
+   "loan",
+   "calculator",
+   "property"
+  ]
+ },
+ "make-offer": {
+  "set": "real-estate",
+  "title": "Make an offer",
+  "depicts": "Offer letter with a pen",
+  "use": "Make an offer",
+  "tags": [
+   "make offer",
+   "bid",
+   "offer",
+   "price",
+   "property"
+  ]
+ },
+ "offer-accepted": {
+  "set": "real-estate",
+  "title": "Offer accepted",
+  "depicts": "House with a check badge",
+  "use": "Offer accepted",
+  "tags": [
+   "offer accepted",
+   "accepted",
+   "deal",
+   "sale agreed",
+   "property"
+  ]
+ },
+ "offer-declined": {
+  "set": "real-estate",
+  "title": "Offer declined",
+  "depicts": "House with an x badge",
+  "use": "Offer declined",
+  "tags": [
+   "offer declined",
+   "rejected",
+   "declined",
+   "no deal",
+   "property"
+  ]
+ },
+ "deed": {
+  "set": "real-estate",
+  "title": "Deed",
+  "depicts": "Document with a house seal",
+  "use": "Title deed / ownership",
+  "tags": [
+   "deed",
+   "title",
+   "ownership",
+   "document",
+   "property"
+  ]
+ },
+ "valuation": {
+  "set": "real-estate",
+  "title": "Valuation",
+  "depicts": "House with a gauge",
+  "use": "Valuation / appraisal",
+  "tags": [
+   "valuation",
+   "appraisal",
+   "estimate",
+   "value",
+   "property"
+  ]
+ },
+ "property-tax": {
+  "set": "real-estate",
+  "title": "Property tax",
+  "depicts": "House with a percent badge",
+  "use": "Property tax",
+  "tags": [
+   "property tax",
+   "tax",
+   "council tax",
+   "rates",
+   "property"
+  ]
+ },
+ "closing-date": {
+  "set": "real-estate",
+  "title": "Closing date",
+  "depicts": "Calendar with a key",
+  "use": "Completion / closing date",
+  "tags": [
+   "closing date",
+   "completion",
+   "move-in date",
+   "calendar",
+   "keys"
+  ]
+ },
+ "escrow": {
+  "set": "real-estate",
+  "title": "Escrow",
+  "depicts": "Safe with a house badge",
+  "use": "Escrow / held funds",
+  "tags": [
+   "escrow",
+   "safe",
+   "deposit",
+   "held funds",
+   "property"
+  ]
+ },
+ "down-payment": {
+  "set": "real-estate",
+  "title": "Down payment",
+  "depicts": "House beside a stack of coins",
+  "use": "Down payment / deposit",
+  "tags": [
+   "down payment",
+   "deposit",
+   "savings",
+   "coins",
+   "property"
+  ]
+ },
+ "agent": {
+  "set": "real-estate",
+  "title": "Agent",
+  "depicts": "Person with a house badge",
+  "use": "Estate agent / realtor",
+  "tags": [
+   "agent",
+   "realtor",
+   "broker",
+   "estate agent",
+   "contact"
+  ]
+ },
+ "viewing": {
+  "set": "real-estate",
+  "title": "Viewing",
+  "depicts": "Calendar with a house",
+  "use": "Book a viewing",
+  "tags": [
+   "viewing",
+   "appointment",
+   "visit",
+   "calendar",
+   "property"
+  ]
+ },
+ "inspection": {
+  "set": "real-estate",
+  "title": "Inspection",
+  "depicts": "Clipboard with a house",
+  "use": "Survey / inspection",
+  "tags": [
+   "inspection",
+   "survey",
+   "report",
+   "checklist",
+   "property"
+  ]
+ },
+ "lease": {
+  "set": "real-estate",
+  "title": "Lease",
+  "depicts": "Document with a key",
+  "use": "Lease / tenancy agreement",
+  "tags": [
+   "lease",
+   "tenancy",
+   "agreement",
+   "rental",
+   "contract"
+  ]
+ },
+ "rent-due": {
+  "set": "real-estate",
+  "title": "Rent due",
+  "depicts": "House with a clock badge",
+  "use": "Rent due",
+  "tags": [
+   "rent due",
+   "rent",
+   "due",
+   "reminder",
+   "rental"
+  ]
+ },
+ "rent-payment": {
+  "set": "real-estate",
+  "title": "Rent payment",
+  "depicts": "House with a coin badge",
+  "use": "Pay rent",
+  "tags": [
+   "rent payment",
+   "pay rent",
+   "rent",
+   "payment",
+   "rental"
+  ]
+ },
+ "tenant": {
+  "set": "real-estate",
+  "title": "Tenant",
+  "depicts": "Person with a key badge",
+  "use": "Tenant / renter",
+  "tags": [
+   "tenant",
+   "renter",
+   "occupant",
+   "rental",
+   "person"
+  ]
+ },
+ "landlord": {
+  "set": "real-estate",
+  "title": "Landlord",
+  "depicts": "Person in front of a house",
+  "use": "Landlord / owner",
+  "tags": [
+   "landlord",
+   "owner",
+   "host",
+   "rental",
+   "property"
+  ]
+ },
+ "roommates": {
+  "set": "real-estate",
+  "title": "Roommates",
+  "depicts": "Two people under one roof",
+  "use": "Roommates / shared house",
+  "tags": [
+   "roommates",
+   "flatmates",
+   "shared",
+   "house share",
+   "rental"
+  ]
+ },
+ "move-in": {
+  "set": "real-estate",
+  "title": "Move in",
+  "depicts": "House with an arrow going in",
+  "use": "Move in",
+  "tags": [
+   "move in",
+   "moving",
+   "new home",
+   "arrow",
+   "property"
+  ]
+ },
+ "moving-boxes": {
+  "set": "real-estate",
+  "title": "Moving boxes",
+  "depicts": "Stacked moving boxes",
+  "use": "Moving / removals",
+  "tags": [
+   "moving",
+   "boxes",
+   "removals",
+   "packing",
+   "relocation"
+  ]
+ },
+ "maintenance-request": {
+  "set": "real-estate",
+  "title": "Maintenance request",
+  "depicts": "Request bubble with a wrench",
+  "use": "Repair / maintenance request",
+  "tags": [
+   "maintenance",
+   "repair",
+   "request",
+   "fix",
+   "rental"
+  ]
+ },
+ "house-rules": {
+  "set": "real-estate",
+  "title": "House rules",
+  "depicts": "Document with a house and rules",
+  "use": "House rules",
+  "tags": [
+   "house rules",
+   "rules",
+   "guidelines",
+   "policy",
+   "rental"
+  ]
+ },
+ "noise-complaint": {
+  "set": "real-estate",
+  "title": "Noise complaint",
+  "depicts": "House with sound waves",
+  "use": "Noise complaint",
+  "tags": [
+   "noise",
+   "complaint",
+   "neighbours",
+   "loud",
+   "rental"
+  ]
+ },
+ "hoa": {
+  "set": "real-estate",
+  "title": "HOA",
+  "depicts": "Row of roofs over two people",
+  "use": "Homeowners association",
+  "tags": [
+   "hoa",
+   "homeowners association",
+   "community",
+   "residents",
+   "committee"
+  ]
  }
 }
