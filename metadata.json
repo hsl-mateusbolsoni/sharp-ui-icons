@@ -21753,5 +21753,330 @@
    "property",
    "label"
   ]
+ },
+ "bedrooms": {
+  "set": "real-estate",
+  "title": "Bedrooms",
+  "depicts": "Bed with a pillow",
+  "use": "Bedrooms / sleeps",
+  "tags": [
+   "bedrooms",
+   "bed",
+   "sleep",
+   "room",
+   "property"
+  ]
+ },
+ "balcony": {
+  "set": "real-estate",
+  "title": "Balcony",
+  "depicts": "Glazed door over a balcony rail",
+  "use": "Balcony / terrace",
+  "tags": [
+   "balcony",
+   "terrace",
+   "outdoor",
+   "view",
+   "property"
+  ]
+ },
+ "garden": {
+  "set": "real-estate",
+  "title": "Garden",
+  "depicts": "House with a tree",
+  "use": "Garden / outdoor space",
+  "tags": [
+   "garden",
+   "yard",
+   "outdoor",
+   "tree",
+   "property"
+  ]
+ },
+ "fireplace": {
+  "set": "real-estate",
+  "title": "Fireplace",
+  "depicts": "Hearth with a flame",
+  "use": "Fireplace",
+  "tags": [
+   "fireplace",
+   "hearth",
+   "cosy",
+   "fire",
+   "feature"
+  ]
+ },
+ "radiator": {
+  "set": "real-estate",
+  "title": "Radiator",
+  "depicts": "Radiator panel with fins",
+  "use": "Heating",
+  "tags": [
+   "radiator",
+   "heating",
+   "warm",
+   "central heating",
+   "feature"
+  ]
+ },
+ "air-conditioner": {
+  "set": "real-estate",
+  "title": "Air conditioner",
+  "depicts": "Wall unit with air flow",
+  "use": "Air conditioning",
+  "tags": [
+   "air conditioning",
+   "ac",
+   "cooling",
+   "climate",
+   "feature"
+  ]
+ },
+ "dishwasher": {
+  "set": "real-estate",
+  "title": "Dishwasher",
+  "depicts": "Dishwasher with controls and a handle",
+  "use": "Dishwasher",
+  "tags": [
+   "dishwasher",
+   "kitchen",
+   "appliance",
+   "dishes",
+   "feature"
+  ]
+ },
+ "fridge": {
+  "set": "real-estate",
+  "title": "Fridge",
+  "depicts": "Two-door fridge",
+  "use": "Fridge / refrigerator",
+  "tags": [
+   "fridge",
+   "refrigerator",
+   "kitchen",
+   "appliance",
+   "feature"
+  ]
+ },
+ "stove": {
+  "set": "real-estate",
+  "title": "Stove",
+  "depicts": "Cooker with knobs and an oven door",
+  "use": "Stove / cooker",
+  "tags": [
+   "stove",
+   "cooker",
+   "oven",
+   "kitchen",
+   "feature"
+  ]
+ },
+ "furnished": {
+  "set": "real-estate",
+  "title": "Furnished",
+  "depicts": "Armchair and a floor lamp",
+  "use": "Furnished",
+  "tags": [
+   "furnished",
+   "furniture",
+   "armchair",
+   "lamp",
+   "interior"
+  ]
+ },
+ "storage-unit": {
+  "set": "real-estate",
+  "title": "Storage unit",
+  "depicts": "Locker with a roll-up door",
+  "use": "Storage / locker",
+  "tags": [
+   "storage",
+   "locker",
+   "self storage",
+   "unit",
+   "space"
+  ]
+ },
+ "basement": {
+  "set": "real-estate",
+  "title": "Basement",
+  "depicts": "House with a level below ground",
+  "use": "Basement / cellar",
+  "tags": [
+   "basement",
+   "cellar",
+   "lower level",
+   "underground",
+   "property"
+  ]
+ },
+ "attic": {
+  "set": "real-estate",
+  "title": "Attic",
+  "depicts": "Gable roof with a round window",
+  "use": "Attic / loft",
+  "tags": [
+   "attic",
+   "loft",
+   "roof",
+   "top floor",
+   "property"
+  ]
+ },
+ "floors": {
+  "set": "real-estate",
+  "title": "Floors",
+  "depicts": "Building with a level marker",
+  "use": "Floor / storey",
+  "tags": [
+   "floors",
+   "storey",
+   "level",
+   "building",
+   "property"
+  ]
+ },
+ "ceiling-height": {
+  "set": "real-estate",
+  "title": "Ceiling height",
+  "depicts": "Room with a vertical measure",
+  "use": "Ceiling height",
+  "tags": [
+   "ceiling height",
+   "height",
+   "room",
+   "measure",
+   "property"
+  ]
+ },
+ "window-view": {
+  "set": "real-estate",
+  "title": "Window view",
+  "depicts": "Window with a hill beyond",
+  "use": "View / outlook",
+  "tags": [
+   "view",
+   "window",
+   "outlook",
+   "scenery",
+   "property"
+  ]
+ },
+ "pet-friendly-home": {
+  "set": "real-estate",
+  "title": "Pet-friendly home",
+  "depicts": "House with a paw badge",
+  "use": "Pets allowed",
+  "tags": [
+   "pet friendly",
+   "pets allowed",
+   "dog",
+   "cat",
+   "property"
+  ]
+ },
+ "gated-community": {
+  "set": "real-estate",
+  "title": "Gated community",
+  "depicts": "Gate between two pillars",
+  "use": "Gated / secure community",
+  "tags": [
+   "gated",
+   "gate",
+   "secure",
+   "community",
+   "property"
+  ]
+ },
+ "intercom": {
+  "set": "real-estate",
+  "title": "Intercom",
+  "depicts": "Entry panel with a speaker and buttons",
+  "use": "Intercom / entry phone",
+  "tags": [
+   "intercom",
+   "entry phone",
+   "buzzer",
+   "door",
+   "building"
+  ]
+ },
+ "doorbell": {
+  "set": "real-estate",
+  "title": "Doorbell",
+  "depicts": "Bell push ringing",
+  "use": "Doorbell",
+  "tags": [
+   "doorbell",
+   "bell",
+   "ring",
+   "door",
+   "visitor"
+  ]
+ },
+ "lockbox": {
+  "set": "real-estate",
+  "title": "Lockbox",
+  "depicts": "Key safe with a keypad",
+  "use": "Key safe / self check-in",
+  "tags": [
+   "lockbox",
+   "key safe",
+   "keypad",
+   "self check-in",
+   "access"
+  ]
+ },
+ "keys": {
+  "set": "real-estate",
+  "title": "Keys",
+  "depicts": "Two keys on a ring",
+  "use": "Keys / handover",
+  "tags": [
+   "keys",
+   "key ring",
+   "handover",
+   "move in",
+   "property"
+  ]
+ },
+ "shed": {
+  "set": "real-estate",
+  "title": "Shed",
+  "depicts": "Gable shed with double doors",
+  "use": "Shed / outbuilding",
+  "tags": [
+   "shed",
+   "outbuilding",
+   "garden",
+   "storage",
+   "property"
+  ]
+ },
+ "renovation": {
+  "set": "real-estate",
+  "title": "Renovation",
+  "depicts": "House with a paint roller",
+  "use": "Renovation / fixer-upper",
+  "tags": [
+   "renovation",
+   "fixer-upper",
+   "refurbish",
+   "paint",
+   "property"
+  ]
+ },
+ "utilities": {
+  "set": "real-estate",
+  "title": "Utilities",
+  "depicts": "House with a bolt badge",
+  "use": "Utilities / bills included",
+  "tags": [
+   "utilities",
+   "bills",
+   "electricity",
+   "water",
+   "gas"
+  ]
  }
 }
