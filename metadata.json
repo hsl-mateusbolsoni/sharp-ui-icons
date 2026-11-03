@@ -21233,5 +21233,70 @@
    "schedule",
    "stock"
   ]
+ },
+ "number-plate": {
+  "set": "transportation",
+  "title": "Number plate",
+  "depicts": "Licence plate with a country strip",
+  "use": "Vehicle registration / plate",
+  "tags": [
+   "number plate",
+   "license plate",
+   "registration",
+   "vehicle",
+   "car"
+  ]
+ },
+ "speed-camera": {
+  "set": "transportation",
+  "title": "Speed camera",
+  "depicts": "Roadside camera on a pole with a flash",
+  "use": "Speed camera / enforcement",
+  "tags": [
+   "speed camera",
+   "camera",
+   "traffic",
+   "enforcement",
+   "radar"
+  ]
+ },
+ "gear-shift": {
+  "set": "transportation",
+  "title": "Gear shift",
+  "depicts": "Manual gearbox H pattern",
+  "use": "Gearbox / manual transmission",
+  "tags": [
+   "gear shift",
+   "gearbox",
+   "manual",
+   "transmission",
+   "stick"
+  ]
+ },
+ "battery-swap": {
+  "set": "transportation",
+  "title": "Battery swap",
+  "depicts": "Battery with swap arrows",
+  "use": "Battery swap station / EV",
+  "tags": [
+   "battery swap",
+   "battery",
+   "swap",
+   "ev",
+   "exchange"
+  ]
+ },
+ "car-crash": {
+  "set": "transportation",
+  "title": "Car crash",
+  "depicts": "Car with an impact burst",
+  "use": "Accident / collision",
+  "tags": [
+   "crash",
+   "accident",
+   "collision",
+   "car",
+   "insurance"
+  ]
  }
 }
