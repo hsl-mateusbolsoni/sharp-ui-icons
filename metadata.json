@@ -22403,5 +22403,330 @@
    "residents",
    "committee"
   ]
+ },
+ "wind-turbine": {
+  "set": "energy",
+  "title": "Wind turbine",
+  "depicts": "Three-bladed turbine on a tower",
+  "use": "Wind power",
+  "tags": [
+   "wind turbine",
+   "wind power",
+   "renewable",
+   "generation",
+   "energy"
+  ]
+ },
+ "offshore-wind": {
+  "set": "energy",
+  "title": "Offshore wind",
+  "depicts": "Turbine above the waves",
+  "use": "Offshore wind farm",
+  "tags": [
+   "offshore wind",
+   "wind farm",
+   "sea",
+   "renewable",
+   "energy"
+  ]
+ },
+ "solar-home": {
+  "set": "energy",
+  "title": "Solar home",
+  "depicts": "House with panels on the roof",
+  "use": "Home solar / rooftop panels",
+  "tags": [
+   "solar",
+   "rooftop",
+   "home",
+   "panels",
+   "renewable"
+  ]
+ },
+ "hydro-dam": {
+  "set": "energy",
+  "title": "Hydro power",
+  "depicts": "Water drop with a bolt",
+  "use": "Hydroelectric power",
+  "tags": [
+   "hydro",
+   "dam",
+   "hydroelectric",
+   "water power",
+   "reservoir"
+  ]
+ },
+ "power-plant": {
+  "set": "energy",
+  "title": "Power plant",
+  "depicts": "Factory with a bolt badge",
+  "use": "Power station",
+  "tags": [
+   "power plant",
+   "power station",
+   "generation",
+   "thermal",
+   "energy"
+  ]
+ },
+ "nuclear-plant": {
+  "set": "energy",
+  "title": "Nuclear plant",
+  "depicts": "Cooling tower with steam",
+  "use": "Nuclear / thermal power",
+  "tags": [
+   "nuclear",
+   "cooling tower",
+   "reactor",
+   "steam",
+   "power station"
+  ]
+ },
+ "pylon": {
+  "set": "energy",
+  "title": "Pylon",
+  "depicts": "Transmission tower",
+  "use": "Power lines / transmission",
+  "tags": [
+   "pylon",
+   "transmission",
+   "high voltage",
+   "tower",
+   "grid"
+  ]
+ },
+ "utility-pole": {
+  "set": "energy",
+  "title": "Utility pole",
+  "depicts": "Pole with crossarms and a transformer",
+  "use": "Distribution line",
+  "tags": [
+   "utility pole",
+   "power line",
+   "distribution",
+   "wires",
+   "grid"
+  ]
+ },
+ "substation": {
+  "set": "energy",
+  "title": "Substation",
+  "depicts": "Fence with a bolt",
+  "use": "Substation",
+  "tags": [
+   "substation",
+   "fence",
+   "high voltage",
+   "grid",
+   "danger"
+  ]
+ },
+ "transformer": {
+  "set": "energy",
+  "title": "Transformer",
+  "depicts": "Box with three bushings",
+  "use": "Transformer",
+  "tags": [
+   "transformer",
+   "voltage",
+   "bushing",
+   "grid",
+   "electrical"
+  ]
+ },
+ "power-grid": {
+  "set": "energy",
+  "title": "Power grid",
+  "depicts": "Square of nodes around a bolt",
+  "use": "Energy grid / network",
+  "tags": [
+   "grid",
+   "network",
+   "national grid",
+   "distribution",
+   "energy"
+  ]
+ },
+ "battery-storage": {
+  "set": "energy",
+  "title": "Battery storage",
+  "depicts": "Cabinet with a bolt",
+  "use": "Home or grid battery",
+  "tags": [
+   "battery storage",
+   "home battery",
+   "storage",
+   "powerwall",
+   "energy"
+  ]
+ },
+ "generator": {
+  "set": "energy",
+  "title": "Generator",
+  "depicts": "Generator on wheels with a bolt",
+  "use": "Backup generator",
+  "tags": [
+   "generator",
+   "backup",
+   "genset",
+   "engine",
+   "power"
+  ]
+ },
+ "geothermal": {
+  "set": "energy",
+  "title": "Geothermal",
+  "depicts": "Pipe in the ground with steam rising",
+  "use": "Geothermal energy",
+  "tags": [
+   "geothermal",
+   "ground heat",
+   "steam",
+   "renewable",
+   "energy"
+  ]
+ },
+ "biogas": {
+  "set": "energy",
+  "title": "Biogas",
+  "depicts": "Digester dome with a flame",
+  "use": "Biogas / biomass",
+  "tags": [
+   "biogas",
+   "biomass",
+   "digester",
+   "renewable",
+   "gas"
+  ]
+ },
+ "oil-well": {
+  "set": "energy",
+  "title": "Oil well",
+  "depicts": "Drilling derrick with a drop",
+  "use": "Oil extraction",
+  "tags": [
+   "oil well",
+   "derrick",
+   "extraction",
+   "petroleum",
+   "drilling"
+  ]
+ },
+ "oil-rig": {
+  "set": "energy",
+  "title": "Oil rig",
+  "depicts": "Offshore platform with a derrick",
+  "use": "Offshore drilling",
+  "tags": [
+   "oil rig",
+   "offshore",
+   "platform",
+   "drilling",
+   "petroleum"
+  ]
+ },
+ "oil-barrel": {
+  "set": "energy",
+  "title": "Oil barrel",
+  "depicts": "Steel drum with a drop",
+  "use": "Oil / barrel price",
+  "tags": [
+   "oil",
+   "barrel",
+   "drum",
+   "crude",
+   "petroleum"
+  ]
+ },
+ "pipeline": {
+  "set": "energy",
+  "title": "Pipeline",
+  "depicts": "Pipe with a valve wheel",
+  "use": "Pipeline / supply",
+  "tags": [
+   "pipeline",
+   "pipe",
+   "gas supply",
+   "valve",
+   "network"
+  ]
+ },
+ "gas-cylinder": {
+  "set": "energy",
+  "title": "Gas cylinder",
+  "depicts": "Cylinder with a valve and a flame",
+  "use": "Bottled gas / propane",
+  "tags": [
+   "gas cylinder",
+   "propane",
+   "lpg",
+   "bottled gas",
+   "tank"
+  ]
+ },
+ "coal": {
+  "set": "energy",
+  "title": "Coal",
+  "depicts": "Faceted lump of coal",
+  "use": "Coal / mining",
+  "tags": [
+   "coal",
+   "lump",
+   "mine",
+   "fossil fuel",
+   "mining"
+  ]
+ },
+ "hydrogen": {
+  "set": "energy",
+  "title": "Hydrogen",
+  "depicts": "Drop with an H",
+  "use": "Hydrogen fuel",
+  "tags": [
+   "hydrogen",
+   "h2",
+   "fuel",
+   "clean energy",
+   "gas"
+  ]
+ },
+ "green-energy": {
+  "set": "energy",
+  "title": "Green energy",
+  "depicts": "Leaf with a bolt",
+  "use": "Renewable tariff / green energy",
+  "tags": [
+   "green energy",
+   "renewable",
+   "clean",
+   "leaf",
+   "eco"
+  ]
+ },
+ "fuse": {
+  "set": "energy",
+  "title": "Fuse",
+  "depicts": "Cartridge fuse",
+  "use": "Fuse",
+  "tags": [
+   "fuse",
+   "circuit",
+   "electrical",
+   "protection",
+   "blown"
+  ]
+ },
+ "circuit-breaker": {
+  "set": "energy",
+  "title": "Circuit breaker",
+  "depicts": "Consumer unit with a row of breakers",
+  "use": "Breaker / consumer unit",
+  "tags": [
+   "circuit breaker",
+   "trip switch",
+   "fuse box",
+   "electrical",
+   "consumer unit"
+  ]
  }
 }

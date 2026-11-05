@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ICONS = ROOT / "icons" / "sharp"   # previews show the default corner
 OUT = ROOT / "previews"
 SETS = ["core", "healthcare", "logistics", "finance", "commerce", "education",
-        "people-hr", "transportation", "groceries", "tourism", "real-estate", "primitives"]
+        "people-hr", "transportation", "groceries", "tourism", "real-estate", "energy", "primitives"]
 INK = "#1c1c1c"
 
 
