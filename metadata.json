@@ -23053,5 +23053,330 @@
    "per day",
    "bill"
   ]
+ },
+ "boiler": {
+  "set": "energy",
+  "title": "Boiler",
+  "depicts": "Wall boiler with a flame and pipes",
+  "use": "Boiler / central heating",
+  "tags": [
+   "boiler",
+   "central heating",
+   "combi",
+   "gas boiler",
+   "heating"
+  ]
+ },
+ "heat-pump": {
+  "set": "energy",
+  "title": "Heat pump",
+  "depicts": "Outdoor unit with a fan",
+  "use": "Heat pump / air source",
+  "tags": [
+   "heat pump",
+   "air source",
+   "outdoor unit",
+   "heating",
+   "cooling"
+  ]
+ },
+ "water-heater": {
+  "set": "energy",
+  "title": "Water heater",
+  "depicts": "Tank with two pipes and a drop",
+  "use": "Hot water cylinder / heater",
+  "tags": [
+   "water heater",
+   "hot water",
+   "cylinder",
+   "tank",
+   "immersion"
+  ]
+ },
+ "gas-burner": {
+  "set": "energy",
+  "title": "Gas burner",
+  "depicts": "Burner head with a flame",
+  "use": "Gas hob / burner",
+  "tags": [
+   "gas burner",
+   "hob",
+   "burner",
+   "gas",
+   "cooking"
+  ]
+ },
+ "underfloor-heating": {
+  "set": "energy",
+  "title": "Underfloor heating",
+  "depicts": "Floor with a looped pipe and heat rising",
+  "use": "Underfloor heating",
+  "tags": [
+   "underfloor heating",
+   "floor heating",
+   "radiant",
+   "heating",
+   "pipes"
+  ]
+ },
+ "insulation": {
+  "set": "energy",
+  "title": "Insulation",
+  "depicts": "Insulation batt between two boards",
+  "use": "Insulation",
+  "tags": [
+   "insulation",
+   "loft",
+   "cavity wall",
+   "efficiency",
+   "thermal"
+  ]
+ },
+ "valve": {
+  "set": "energy",
+  "title": "Valve",
+  "depicts": "Valve symbol with a handle",
+  "use": "Valve / stopcock",
+  "tags": [
+   "valve",
+   "stopcock",
+   "shut-off",
+   "tap",
+   "pipe"
+  ]
+ },
+ "water-pump": {
+  "set": "energy",
+  "title": "Water pump",
+  "depicts": "Pump housing with an outlet and a drop",
+  "use": "Water pump",
+  "tags": [
+   "water pump",
+   "pump",
+   "pressure",
+   "booster",
+   "water"
+  ]
+ },
+ "pipe-joint": {
+  "set": "energy",
+  "title": "Pipe joint",
+  "depicts": "Elbow pipe with two collars",
+  "use": "Plumbing / pipe fitting",
+  "tags": [
+   "pipe",
+   "elbow",
+   "fitting",
+   "plumbing",
+   "joint"
+  ]
+ },
+ "faucet": {
+  "set": "energy",
+  "title": "Faucet",
+  "depicts": "Tap with a drop",
+  "use": "Tap / water supply",
+  "tags": [
+   "faucet",
+   "tap",
+   "water",
+   "sink",
+   "supply"
+  ]
+ },
+ "water-tower": {
+  "set": "energy",
+  "title": "Water tower",
+  "depicts": "Tank on four legs with a drop",
+  "use": "Water tower / supply",
+  "tags": [
+   "water tower",
+   "tank",
+   "supply",
+   "storage",
+   "water"
+  ]
+ },
+ "water-treatment": {
+  "set": "energy",
+  "title": "Water treatment",
+  "depicts": "Drop with a sparkle",
+  "use": "Water treatment / clean water",
+  "tags": [
+   "water treatment",
+   "clean water",
+   "purification",
+   "filtration",
+   "drinking water"
+  ]
+ },
+ "reservoir": {
+  "set": "energy",
+  "title": "Reservoir",
+  "depicts": "Basin with water",
+  "use": "Reservoir / water storage",
+  "tags": [
+   "reservoir",
+   "basin",
+   "storage",
+   "lake",
+   "water"
+  ]
+ },
+ "manhole": {
+  "set": "energy",
+  "title": "Manhole",
+  "depicts": "Round cover with bars",
+  "use": "Manhole / access cover",
+  "tags": [
+   "manhole",
+   "cover",
+   "sewer",
+   "access",
+   "drainage"
+  ]
+ },
+ "sewer-drain": {
+  "set": "energy",
+  "title": "Drain",
+  "depicts": "Grate with slots",
+  "use": "Drain / sewer",
+  "tags": [
+   "drain",
+   "sewer",
+   "grate",
+   "gully",
+   "drainage"
+  ]
+ },
+ "hydrant": {
+  "set": "energy",
+  "title": "Hydrant",
+  "depicts": "Fire hydrant",
+  "use": "Fire hydrant / water main",
+  "tags": [
+   "hydrant",
+   "fire hydrant",
+   "water main",
+   "fire",
+   "supply"
+  ]
+ },
+ "cable-reel": {
+  "set": "energy",
+  "title": "Cable reel",
+  "depicts": "Cable drum on a stand",
+  "use": "Cable reel / drum",
+  "tags": [
+   "cable reel",
+   "drum",
+   "cable",
+   "extension",
+   "site"
+  ]
+ },
+ "power-socket": {
+  "set": "energy",
+  "title": "Power socket",
+  "depicts": "Wall socket with two holes",
+  "use": "Socket / outlet",
+  "tags": [
+   "socket",
+   "outlet",
+   "power point",
+   "plug",
+   "electrical"
+  ]
+ },
+ "extension-lead": {
+  "set": "energy",
+  "title": "Extension lead",
+  "depicts": "Power strip with a cable",
+  "use": "Extension lead / power strip",
+  "tags": [
+   "extension lead",
+   "power strip",
+   "multi-plug",
+   "sockets",
+   "cable"
+  ]
+ },
+ "junction-box": {
+  "set": "energy",
+  "title": "Junction box",
+  "depicts": "Box with four wires and a bolt",
+  "use": "Junction box / wiring",
+  "tags": [
+   "junction box",
+   "wiring",
+   "connection",
+   "electrical",
+   "box"
+  ]
+ },
+ "meter-cabinet": {
+  "set": "energy",
+  "title": "Meter cabinet",
+  "depicts": "Two-door cabinet with a bolt",
+  "use": "Meter box / cabinet",
+  "tags": [
+   "meter cabinet",
+   "meter box",
+   "cabinet",
+   "utility box",
+   "outdoor"
+  ]
+ },
+ "engineer-visit": {
+  "set": "energy",
+  "title": "Engineer visit",
+  "depicts": "Person in a hard hat",
+  "use": "Engineer / technician visit",
+  "tags": [
+   "engineer",
+   "technician",
+   "visit",
+   "appointment",
+   "installer"
+  ]
+ },
+ "ev-wallbox": {
+  "set": "energy",
+  "title": "EV wallbox",
+  "depicts": "Wall charger with a cable and plug",
+  "use": "Home EV charger",
+  "tags": [
+   "ev charger",
+   "wallbox",
+   "home charging",
+   "electric vehicle",
+   "charge point"
+  ]
+ },
+ "light-switch": {
+  "set": "energy",
+  "title": "Light switch",
+  "depicts": "Plate with a rocker",
+  "use": "Light switch",
+  "tags": [
+   "light switch",
+   "switch",
+   "rocker",
+   "lighting",
+   "on off"
+  ]
+ },
+ "street-light": {
+  "set": "energy",
+  "title": "Street light",
+  "depicts": "Lamp post with a curved arm",
+  "use": "Street lighting",
+  "tags": [
+   "street light",
+   "lamp post",
+   "lighting",
+   "public lighting",
+   "road"
+  ]
  }
 }
