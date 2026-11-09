@@ -22728,5 +22728,330 @@
    "electrical",
    "consumer unit"
   ]
+ },
+ "electric-meter": {
+  "set": "energy",
+  "title": "Electric meter",
+  "depicts": "Meter with a display and a bolt",
+  "use": "Electricity meter",
+  "tags": [
+   "electric meter",
+   "electricity",
+   "meter",
+   "kwh",
+   "reading"
+  ]
+ },
+ "smart-meter": {
+  "set": "energy",
+  "title": "Smart meter",
+  "depicts": "Meter with a bolt and signal waves",
+  "use": "Smart meter",
+  "tags": [
+   "smart meter",
+   "connected",
+   "wireless",
+   "meter",
+   "in-home display"
+  ]
+ },
+ "gas-meter": {
+  "set": "energy",
+  "title": "Gas meter",
+  "depicts": "Meter with a display and a flame",
+  "use": "Gas meter",
+  "tags": [
+   "gas meter",
+   "gas",
+   "meter",
+   "reading",
+   "utility"
+  ]
+ },
+ "water-meter": {
+  "set": "energy",
+  "title": "Water meter",
+  "depicts": "Round meter on a pipe with a drop",
+  "use": "Water meter",
+  "tags": [
+   "water meter",
+   "water",
+   "meter",
+   "pipe",
+   "usage"
+  ]
+ },
+ "meter-reading": {
+  "set": "energy",
+  "title": "Meter reading",
+  "depicts": "Clipboard with a gauge",
+  "use": "Submit a meter reading",
+  "tags": [
+   "meter reading",
+   "reading",
+   "submit",
+   "gauge",
+   "record"
+  ]
+ },
+ "prepaid-meter": {
+  "set": "energy",
+  "title": "Prepaid meter",
+  "depicts": "Meter with a coin badge",
+  "use": "Prepayment / top-up meter",
+  "tags": [
+   "prepaid",
+   "prepayment",
+   "top up",
+   "pay as you go",
+   "meter"
+  ]
+ },
+ "usage-peak": {
+  "set": "energy",
+  "title": "Peak usage",
+  "depicts": "Line chart spiking under a bolt",
+  "use": "Peak demand / peak hours",
+  "tags": [
+   "peak",
+   "peak hours",
+   "demand",
+   "usage",
+   "spike"
+  ]
+ },
+ "off-peak": {
+  "set": "energy",
+  "title": "Off-peak",
+  "depicts": "Moon with a bolt badge",
+  "use": "Off-peak / night rate",
+  "tags": [
+   "off-peak",
+   "night rate",
+   "economy 7",
+   "cheap rate",
+   "tariff"
+  ]
+ },
+ "tariff": {
+  "set": "energy",
+  "title": "Tariff",
+  "depicts": "Price tag with a bolt",
+  "use": "Energy tariff / unit price",
+  "tags": [
+   "tariff",
+   "price",
+   "unit rate",
+   "plan",
+   "energy price"
+  ]
+ },
+ "energy-bill": {
+  "set": "energy",
+  "title": "Energy bill",
+  "depicts": "Document with a bolt",
+  "use": "Energy bill / statement",
+  "tags": [
+   "energy bill",
+   "bill",
+   "statement",
+   "invoice",
+   "utility bill"
+  ]
+ },
+ "bill-estimate": {
+  "set": "energy",
+  "title": "Estimated bill",
+  "depicts": "Document with an approximately sign",
+  "use": "Estimated bill",
+  "tags": [
+   "estimate",
+   "estimated bill",
+   "approximate",
+   "forecast",
+   "bill"
+  ]
+ },
+ "energy-saving": {
+  "set": "energy",
+  "title": "Energy saving",
+  "depicts": "Lightbulb with a leaf",
+  "use": "Save energy / reduce usage",
+  "tags": [
+   "energy saving",
+   "save energy",
+   "reduce",
+   "efficiency",
+   "lower usage"
+  ]
+ },
+ "usage-history": {
+  "set": "energy",
+  "title": "Usage history",
+  "depicts": "History arrow around a bolt",
+  "use": "Usage history",
+  "tags": [
+   "usage history",
+   "consumption",
+   "history",
+   "past usage",
+   "chart"
+  ]
+ },
+ "outage": {
+  "set": "energy",
+  "title": "Power outage",
+  "depicts": "Bolt struck through",
+  "use": "Power cut / outage",
+  "tags": [
+   "outage",
+   "power cut",
+   "blackout",
+   "no power",
+   "off"
+  ]
+ },
+ "power-restored": {
+  "set": "energy",
+  "title": "Power restored",
+  "depicts": "Bolt in a circle with a check badge",
+  "use": "Power restored",
+  "tags": [
+   "power restored",
+   "back on",
+   "fixed",
+   "resolved",
+   "power"
+  ]
+ },
+ "planned-outage": {
+  "set": "energy",
+  "title": "Planned outage",
+  "depicts": "Calendar with a bolt",
+  "use": "Planned / scheduled outage",
+  "tags": [
+   "planned outage",
+   "scheduled",
+   "maintenance",
+   "power cut",
+   "calendar"
+  ]
+ },
+ "outage-map": {
+  "set": "energy",
+  "title": "Outage map",
+  "depicts": "Map with a bolt in the pin",
+  "use": "Outage map",
+  "tags": [
+   "outage map",
+   "map",
+   "area",
+   "power cut",
+   "location"
+  ]
+ },
+ "leak-alert": {
+  "set": "energy",
+  "title": "Leak alert",
+  "depicts": "Drop with an alert badge",
+  "use": "Water leak alert",
+  "tags": [
+   "leak",
+   "water leak",
+   "alert",
+   "burst pipe",
+   "warning"
+  ]
+ },
+ "gas-leak": {
+  "set": "energy",
+  "title": "Gas leak",
+  "depicts": "Flame with an alert badge",
+  "use": "Gas leak / smell gas",
+  "tags": [
+   "gas leak",
+   "smell gas",
+   "emergency",
+   "alert",
+   "gas"
+  ]
+ },
+ "water-shutoff": {
+  "set": "energy",
+  "title": "Water shut-off",
+  "depicts": "Drop struck through",
+  "use": "Water off / supply interruption",
+  "tags": [
+   "water off",
+   "shut off",
+   "supply interruption",
+   "no water",
+   "stopcock"
+  ]
+ },
+ "carbon-footprint": {
+  "set": "energy",
+  "title": "Carbon footprint",
+  "depicts": "Footprint",
+  "use": "Carbon footprint / emissions",
+  "tags": [
+   "carbon footprint",
+   "co2",
+   "emissions",
+   "footprint",
+   "impact"
+  ]
+ },
+ "ev-tariff": {
+  "set": "energy",
+  "title": "EV tariff",
+  "depicts": "Plug with a coin badge",
+  "use": "EV charging tariff",
+  "tags": [
+   "ev tariff",
+   "electric vehicle",
+   "charging rate",
+   "plug",
+   "price"
+  ]
+ },
+ "sell-to-grid": {
+  "set": "energy",
+  "title": "Sell to grid",
+  "depicts": "House with a bolt and an arrow out",
+  "use": "Export / sell power to the grid",
+  "tags": [
+   "sell to grid",
+   "export",
+   "feed-in",
+   "smart export",
+   "solar"
+  ]
+ },
+ "supplier-switch": {
+  "set": "energy",
+  "title": "Switch supplier",
+  "depicts": "Two turning arrows around a bolt",
+  "use": "Switch energy supplier",
+  "tags": [
+   "switch supplier",
+   "switch",
+   "change provider",
+   "compare",
+   "move"
+  ]
+ },
+ "standing-charge": {
+  "set": "energy",
+  "title": "Standing charge",
+  "depicts": "Calendar with a coin badge",
+  "use": "Standing / daily charge",
+  "tags": [
+   "standing charge",
+   "daily charge",
+   "fixed fee",
+   "per day",
+   "bill"
+  ]
  }
 }
