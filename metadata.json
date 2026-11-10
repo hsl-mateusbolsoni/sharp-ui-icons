@@ -23703,5 +23703,330 @@
    "resolved",
    "compensation"
   ]
+ },
+ "legal-document": {
+  "set": "legal",
+  "title": "Legal document",
+  "depicts": "Document with a section sign",
+  "use": "Legal document",
+  "tags": [
+   "legal document",
+   "law",
+   "section",
+   "statute",
+   "paper"
+  ]
+ },
+ "agreement": {
+  "set": "legal",
+  "title": "Agreement",
+  "depicts": "Signed document with a check badge",
+  "use": "Agreement / signed by both parties",
+  "tags": [
+   "agreement",
+   "contract",
+   "signed",
+   "parties",
+   "deal"
+  ]
+ },
+ "nda": {
+  "set": "legal",
+  "title": "NDA",
+  "depicts": "Document with a padlock",
+  "use": "Non-disclosure agreement",
+  "tags": [
+   "nda",
+   "non-disclosure",
+   "confidential",
+   "locked",
+   "secret"
+  ]
+ },
+ "terms-of-service": {
+  "set": "legal",
+  "title": "Terms of service",
+  "depicts": "Web page with a check badge",
+  "use": "Terms of service / accept terms",
+  "tags": [
+   "terms",
+   "terms of service",
+   "tos",
+   "accept",
+   "conditions"
+  ]
+ },
+ "privacy-policy": {
+  "set": "legal",
+  "title": "Privacy policy",
+  "depicts": "Document with a shield badge",
+  "use": "Privacy policy",
+  "tags": [
+   "privacy policy",
+   "privacy",
+   "data protection",
+   "policy",
+   "gdpr"
+  ]
+ },
+ "affidavit": {
+  "set": "legal",
+  "title": "Affidavit",
+  "depicts": "Signed document with a seal",
+  "use": "Affidavit / sworn statement",
+  "tags": [
+   "affidavit",
+   "sworn statement",
+   "oath",
+   "declaration",
+   "statement"
+  ]
+ },
+ "power-of-attorney": {
+  "set": "legal",
+  "title": "Power of attorney",
+  "depicts": "Document with a person",
+  "use": "Power of attorney / proxy",
+  "tags": [
+   "power of attorney",
+   "proxy",
+   "representative",
+   "authority",
+   "delegate"
+  ]
+ },
+ "patent": {
+  "set": "legal",
+  "title": "Patent",
+  "depicts": "Document with a lightbulb",
+  "use": "Patent / invention",
+  "tags": [
+   "patent",
+   "invention",
+   "intellectual property",
+   "idea",
+   "ip"
+  ]
+ },
+ "permit": {
+  "set": "legal",
+  "title": "Permit",
+  "depicts": "Document with a circled check",
+  "use": "Permit / approval",
+  "tags": [
+   "permit",
+   "approval",
+   "authorised",
+   "licence",
+   "allowed"
+  ]
+ },
+ "clause": {
+  "set": "legal",
+  "title": "Clause",
+  "depicts": "Document with a section sign beside two lines",
+  "use": "Clause / section of a contract",
+  "tags": [
+   "clause",
+   "section",
+   "term",
+   "provision",
+   "paragraph"
+  ]
+ },
+ "amendment": {
+  "set": "legal",
+  "title": "Amendment",
+  "depicts": "Document with a line added with a plus",
+  "use": "Amendment / revision",
+  "tags": [
+   "amendment",
+   "revision",
+   "insert",
+   "change",
+   "addendum"
+  ]
+ },
+ "redline": {
+  "set": "legal",
+  "title": "Redline",
+  "depicts": "Document with a struck-through block",
+  "use": "Redline / tracked changes",
+  "tags": [
+   "redline",
+   "tracked changes",
+   "markup",
+   "revision",
+   "compare"
+  ]
+ },
+ "contract-renewal": {
+  "set": "legal",
+  "title": "Contract renewal",
+  "depicts": "Document with a refresh badge",
+  "use": "Contract renewal",
+  "tags": [
+   "renewal",
+   "renew",
+   "contract",
+   "extend",
+   "rollover"
+  ]
+ },
+ "contract-expired": {
+  "set": "legal",
+  "title": "Contract expired",
+  "depicts": "Document with an hourglass badge",
+  "use": "Contract expired / lapsed",
+  "tags": [
+   "expired",
+   "lapsed",
+   "contract",
+   "ended",
+   "out of date"
+  ]
+ },
+ "legal-hold": {
+  "set": "legal",
+  "title": "Legal hold",
+  "depicts": "Document with a pause badge",
+  "use": "Legal hold / preservation",
+  "tags": [
+   "legal hold",
+   "hold",
+   "preserve",
+   "litigation hold",
+   "freeze"
+  ]
+ },
+ "notary": {
+  "set": "legal",
+  "title": "Notary",
+  "depicts": "Scalloped seal",
+  "use": "Notary / notarised",
+  "tags": [
+   "notary",
+   "notarised",
+   "seal",
+   "certified",
+   "official"
+  ]
+ },
+ "registered-mark": {
+  "set": "legal",
+  "title": "Registered mark",
+  "depicts": "Circled R",
+  "use": "Registered trademark",
+  "tags": [
+   "registered",
+   "trademark",
+   "brand",
+   "r",
+   "ip"
+  ]
+ },
+ "license": {
+  "set": "legal",
+  "title": "Licence",
+  "depicts": "Certificate with a rosette",
+  "use": "Licence / certification",
+  "tags": [
+   "licence",
+   "license",
+   "certified",
+   "accredited",
+   "qualification"
+  ]
+ },
+ "last-will": {
+  "set": "legal",
+  "title": "Last will",
+  "depicts": "Open scroll with a wax seal",
+  "use": "Will / testament",
+  "tags": [
+   "will",
+   "testament",
+   "estate",
+   "inheritance",
+   "scroll"
+  ]
+ },
+ "compliance": {
+  "set": "legal",
+  "title": "Compliance",
+  "depicts": "Scales with a check badge",
+  "use": "Compliance / meets the rules",
+  "tags": [
+   "compliance",
+   "compliant",
+   "rules",
+   "audit",
+   "conformity"
+  ]
+ },
+ "regulation": {
+  "set": "legal",
+  "title": "Regulation",
+  "depicts": "Book with a section sign",
+  "use": "Regulation / rulebook",
+  "tags": [
+   "regulation",
+   "rules",
+   "code",
+   "rulebook",
+   "statute"
+  ]
+ },
+ "signature": {
+  "set": "legal",
+  "title": "Signature",
+  "depicts": "Looped signature on a line",
+  "use": "Signature",
+  "tags": [
+   "signature",
+   "sign",
+   "autograph",
+   "handwriting",
+   "signed"
+  ]
+ },
+ "e-signature": {
+  "set": "legal",
+  "title": "E-signature",
+  "depicts": "Looped signature on a phone",
+  "use": "Electronic signature",
+  "tags": [
+   "e-signature",
+   "esign",
+   "digital signature",
+   "sign online",
+   "sign on phone"
+  ]
+ },
+ "sign-here": {
+  "set": "legal",
+  "title": "Sign here",
+  "depicts": "Arrow down to a signing line",
+  "use": "Sign here",
+  "tags": [
+   "sign here",
+   "signature field",
+   "sign",
+   "pointer",
+   "x"
+  ]
+ },
+ "initials": {
+  "set": "legal",
+  "title": "Initials",
+  "depicts": "Short signature in a box",
+  "use": "Initials field",
+  "tags": [
+   "initials",
+   "initial here",
+   "sign",
+   "monogram",
+   "field"
+  ]
  }
 }
