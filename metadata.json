@@ -23378,5 +23378,330 @@
    "public lighting",
    "road"
   ]
+ },
+ "scales-of-justice": {
+  "set": "legal",
+  "title": "Scales of justice",
+  "depicts": "Balance scales",
+  "use": "Law / justice",
+  "tags": [
+   "scales",
+   "justice",
+   "law",
+   "balance",
+   "legal"
+  ]
+ },
+ "courthouse": {
+  "set": "legal",
+  "title": "Courthouse",
+  "depicts": "Columned building with the scales inside",
+  "use": "Court / courthouse",
+  "tags": [
+   "courthouse",
+   "court",
+   "law court",
+   "tribunal",
+   "building"
+  ]
+ },
+ "judge": {
+  "set": "legal",
+  "title": "Judge",
+  "depicts": "Judge behind the bench with a raised gavel",
+  "use": "Judge",
+  "tags": [
+   "judge",
+   "magistrate",
+   "court",
+   "bench",
+   "justice"
+  ]
+ },
+ "courtroom": {
+  "set": "legal",
+  "title": "Courtroom",
+  "depicts": "Judge at the bench with two counsel tables",
+  "use": "Courtroom / court session",
+  "tags": [
+   "courtroom",
+   "court",
+   "session",
+   "bench",
+   "trial"
+  ]
+ },
+ "lawyer": {
+  "set": "legal",
+  "title": "Lawyer",
+  "depicts": "Person in a tie",
+  "use": "Lawyer / attorney",
+  "tags": [
+   "lawyer",
+   "attorney",
+   "solicitor",
+   "counsel",
+   "advocate"
+  ]
+ },
+ "jury": {
+  "set": "legal",
+  "title": "Jury",
+  "depicts": "Three people in the jury box",
+  "use": "Jury",
+  "tags": [
+   "jury",
+   "jurors",
+   "panel",
+   "peers",
+   "trial"
+  ]
+ },
+ "witness": {
+  "set": "legal",
+  "title": "Witness",
+  "depicts": "Person with a speech bubble",
+  "use": "Witness",
+  "tags": [
+   "witness",
+   "testimony",
+   "statement",
+   "eyewitness",
+   "account"
+  ]
+ },
+ "defendant": {
+  "set": "legal",
+  "title": "Defendant",
+  "depicts": "Person behind the dock rail",
+  "use": "Defendant / the accused",
+  "tags": [
+   "defendant",
+   "accused",
+   "suspect",
+   "trial",
+   "charged"
+  ]
+ },
+ "verdict": {
+  "set": "legal",
+  "title": "Verdict",
+  "depicts": "Gavel striking the block",
+  "use": "Verdict / ruling",
+  "tags": [
+   "verdict",
+   "ruling",
+   "judgment",
+   "decision",
+   "gavel"
+  ]
+ },
+ "appeal": {
+  "set": "legal",
+  "title": "Appeal",
+  "depicts": "Scales with an up arrow",
+  "use": "Appeal",
+  "tags": [
+   "appeal",
+   "higher court",
+   "challenge",
+   "review",
+   "overturn"
+  ]
+ },
+ "hearing": {
+  "set": "legal",
+  "title": "Hearing",
+  "depicts": "Calendar with a gavel",
+  "use": "Court hearing / date",
+  "tags": [
+   "hearing",
+   "court date",
+   "session",
+   "schedule",
+   "listing"
+  ]
+ },
+ "testimony": {
+  "set": "legal",
+  "title": "Testimony",
+  "depicts": "Document with quote marks",
+  "use": "Testimony / statement",
+  "tags": [
+   "testimony",
+   "statement",
+   "deposition",
+   "quote",
+   "evidence"
+  ]
+ },
+ "evidence": {
+  "set": "legal",
+  "title": "Evidence",
+  "depicts": "Magnifier over a fingerprint",
+  "use": "Evidence",
+  "tags": [
+   "evidence",
+   "exhibit",
+   "proof",
+   "fingerprint",
+   "forensics"
+  ]
+ },
+ "case-file": {
+  "set": "legal",
+  "title": "Case file",
+  "depicts": "Folder with the scales",
+  "use": "Case file",
+  "tags": [
+   "case file",
+   "case",
+   "matter",
+   "dossier",
+   "folder"
+  ]
+ },
+ "docket": {
+  "set": "legal",
+  "title": "Docket",
+  "depicts": "Document with a numbered list",
+  "use": "Docket / case list",
+  "tags": [
+   "docket",
+   "case list",
+   "schedule",
+   "calendar",
+   "cause list"
+  ]
+ },
+ "subpoena": {
+  "set": "legal",
+  "title": "Subpoena",
+  "depicts": "Envelope with a wax seal",
+  "use": "Subpoena / summons",
+  "tags": [
+   "subpoena",
+   "summons",
+   "notice",
+   "order",
+   "letter"
+  ]
+ },
+ "warrant": {
+  "set": "legal",
+  "title": "Warrant",
+  "depicts": "Document with a police badge",
+  "use": "Warrant",
+  "tags": [
+   "warrant",
+   "arrest warrant",
+   "search warrant",
+   "order",
+   "authority"
+  ]
+ },
+ "handcuffs": {
+  "set": "legal",
+  "title": "Handcuffs",
+  "depicts": "Pair of handcuffs",
+  "use": "Arrest / custody",
+  "tags": [
+   "handcuffs",
+   "arrest",
+   "custody",
+   "police",
+   "detained"
+  ]
+ },
+ "police-badge": {
+  "set": "legal",
+  "title": "Police badge",
+  "depicts": "Shield with a star",
+  "use": "Police / law enforcement",
+  "tags": [
+   "police",
+   "badge",
+   "law enforcement",
+   "officer",
+   "sheriff"
+  ]
+ },
+ "prison": {
+  "set": "legal",
+  "title": "Prison",
+  "depicts": "Arched barred window",
+  "use": "Prison / jail",
+  "tags": [
+   "prison",
+   "jail",
+   "cell",
+   "bars",
+   "custody"
+  ]
+ },
+ "sentence": {
+  "set": "legal",
+  "title": "Sentence",
+  "depicts": "Arched barred window with a clock badge",
+  "use": "Sentence / time served",
+  "tags": [
+   "sentence",
+   "time served",
+   "term",
+   "prison",
+   "jail"
+  ]
+ },
+ "bail": {
+  "set": "legal",
+  "title": "Bail",
+  "depicts": "Open padlock with a coin badge",
+  "use": "Bail / release",
+  "tags": [
+   "bail",
+   "bond",
+   "release",
+   "surety",
+   "payment"
+  ]
+ },
+ "lawsuit": {
+  "set": "legal",
+  "title": "Lawsuit",
+  "depicts": "Document with the scales",
+  "use": "Lawsuit / claim",
+  "tags": [
+   "lawsuit",
+   "claim",
+   "litigation",
+   "sue",
+   "case"
+  ]
+ },
+ "mediation": {
+  "set": "legal",
+  "title": "Mediation",
+  "depicts": "Person between two speech bubbles",
+  "use": "Mediation / negotiation",
+  "tags": [
+   "mediation",
+   "negotiation",
+   "dialogue",
+   "resolution",
+   "talks"
+  ]
+ },
+ "settlement": {
+  "set": "legal",
+  "title": "Settlement",
+  "depicts": "Handshake with a check badge",
+  "use": "Settlement",
+  "tags": [
+   "settlement",
+   "agreement",
+   "deal",
+   "resolved",
+   "compensation"
+  ]
  }
 }
