@@ -25328,5 +25328,980 @@
    "ventilation",
    "air"
   ]
+ },
+ "hacker": {
+  "set": "cybersecurity",
+  "title": "Hacker",
+  "depicts": "Laptop with a skull on the screen",
+  "use": "Hacker / attacker",
+  "tags": [
+   "hacker",
+   "attacker",
+   "threat actor",
+   "cybercriminal",
+   "intruder"
+  ]
+ },
+ "phishing": {
+  "set": "cybersecurity",
+  "title": "Phishing",
+  "depicts": "Fish hook under an envelope",
+  "use": "Phishing / fake email",
+  "tags": [
+   "phishing",
+   "fake email",
+   "scam",
+   "lure",
+   "fraud"
+  ]
+ },
+ "social-engineering": {
+  "set": "cybersecurity",
+  "title": "Social engineering",
+  "depicts": "Speech bubble with a mask",
+  "use": "Social engineering / manipulation",
+  "tags": [
+   "social engineering",
+   "manipulation",
+   "pretexting",
+   "scam call",
+   "deception"
+  ]
+ },
+ "qr-scam": {
+  "set": "cybersecurity",
+  "title": "QR scam",
+  "depicts": "QR code with a hook in one corner",
+  "use": "QR code scam / quishing",
+  "tags": [
+   "qr scam",
+   "quishing",
+   "fake qr",
+   "scam",
+   "lure"
+  ]
+ },
+ "identity-theft": {
+  "set": "cybersecurity",
+  "title": "Identity theft",
+  "depicts": "Person in a domino mask",
+  "use": "Identity theft / impersonation",
+  "tags": [
+   "identity theft",
+   "impersonation",
+   "stolen identity",
+   "fraud",
+   "id"
+  ]
+ },
+ "deepfake": {
+  "set": "cybersecurity",
+  "title": "Deepfake",
+  "depicts": "Face half drawn as a wireframe",
+  "use": "Deepfake / synthetic media",
+  "tags": [
+   "deepfake",
+   "synthetic media",
+   "fake video",
+   "ai face",
+   "manipulated"
+  ]
+ },
+ "malware": {
+  "set": "cybersecurity",
+  "title": "Malware",
+  "depicts": "Window with a bug",
+  "use": "Malware / malicious software",
+  "tags": [
+   "malware",
+   "malicious software",
+   "infection",
+   "bug",
+   "threat"
+  ]
+ },
+ "spyware": {
+  "set": "cybersecurity",
+  "title": "Spyware",
+  "depicts": "Window with an eye",
+  "use": "Spyware / tracking software",
+  "tags": [
+   "spyware",
+   "tracking",
+   "surveillance",
+   "stalkerware",
+   "monitoring"
+  ]
+ },
+ "ransomware": {
+  "set": "cybersecurity",
+  "title": "Ransomware",
+  "depicts": "Padlock with a coin badge",
+  "use": "Ransomware / files held to ransom",
+  "tags": [
+   "ransomware",
+   "ransom",
+   "locked files",
+   "extortion",
+   "encrypted"
+  ]
+ },
+ "trojan": {
+  "set": "cybersecurity",
+  "title": "Trojan",
+  "depicts": "Horse on a wheeled stand",
+  "use": "Trojan / disguised malware",
+  "tags": [
+   "trojan",
+   "trojan horse",
+   "disguised",
+   "malware",
+   "payload"
+  ]
+ },
+ "worm": {
+  "set": "cybersecurity",
+  "title": "Worm",
+  "depicts": "Segmented worm",
+  "use": "Worm / self-spreading malware",
+  "tags": [
+   "worm",
+   "self-replicating",
+   "spreading",
+   "malware",
+   "network"
+  ]
+ },
+ "keylogger": {
+  "set": "cybersecurity",
+  "title": "Keylogger",
+  "depicts": "Keyboard with an eye",
+  "use": "Keylogger / keystroke capture",
+  "tags": [
+   "keylogger",
+   "keystrokes",
+   "capture",
+   "spyware",
+   "keyboard"
+  ]
+ },
+ "botnet": {
+  "set": "cybersecurity",
+  "title": "Botnet",
+  "depicts": "Robot head linked to three computers",
+  "use": "Botnet / zombie network",
+  "tags": [
+   "botnet",
+   "zombie network",
+   "bots",
+   "infected devices",
+   "command and control"
+  ]
+ },
+ "backdoor": {
+  "set": "cybersecurity",
+  "title": "Backdoor",
+  "depicts": "Shield with a door ajar",
+  "use": "Backdoor / hidden access",
+  "tags": [
+   "backdoor",
+   "hidden access",
+   "bypass",
+   "intrusion",
+   "entry"
+  ]
+ },
+ "bot-detected": {
+  "set": "cybersecurity",
+  "title": "Bot detected",
+  "depicts": "Robot with an alert badge",
+  "use": "Bot detected / automated traffic",
+  "tags": [
+   "bot",
+   "bot detected",
+   "automated",
+   "traffic",
+   "alert"
+  ]
+ },
+ "vulnerability": {
+  "set": "cybersecurity",
+  "title": "Vulnerability",
+  "depicts": "Shield with a crack",
+  "use": "Vulnerability / weakness",
+  "tags": [
+   "vulnerability",
+   "weakness",
+   "flaw",
+   "exposure",
+   "cve"
+  ]
+ },
+ "ddos": {
+  "set": "cybersecurity",
+  "title": "DDoS attack",
+  "depicts": "Arrows flooding a server",
+  "use": "DDoS / denial of service",
+  "tags": [
+   "ddos",
+   "denial of service",
+   "flood",
+   "traffic",
+   "outage"
+  ]
+ },
+ "data-breach": {
+  "set": "cybersecurity",
+  "title": "Data breach",
+  "depicts": "Database split by a crack",
+  "use": "Data breach / compromised data",
+  "tags": [
+   "data breach",
+   "breach",
+   "compromised",
+   "leak",
+   "database"
+  ]
+ },
+ "data-leak": {
+  "set": "cybersecurity",
+  "title": "Data leak",
+  "depicts": "Database with a drop falling",
+  "use": "Data leak / exposed data",
+  "tags": [
+   "data leak",
+   "leak",
+   "exposure",
+   "spill",
+   "database"
+  ]
+ },
+ "sql-injection": {
+  "set": "cybersecurity",
+  "title": "SQL injection",
+  "depicts": "Syringe in a database",
+  "use": "SQL injection / code injection",
+  "tags": [
+   "sql injection",
+   "injection",
+   "code injection",
+   "database",
+   "attack"
+  ]
+ },
+ "interception": {
+  "set": "cybersecurity",
+  "title": "Interception",
+  "depicts": "Eye on the line between two devices",
+  "use": "Interception / man in the middle",
+  "tags": [
+   "interception",
+   "man in the middle",
+   "eavesdropping",
+   "mitm",
+   "sniffing"
+  ]
+ },
+ "compromised-password": {
+  "set": "cybersecurity",
+  "title": "Compromised password",
+  "depicts": "Password field with an alert badge",
+  "use": "Compromised password / leaked credentials",
+  "tags": [
+   "compromised password",
+   "leaked password",
+   "breached",
+   "credentials",
+   "reset"
+  ]
+ },
+ "malicious-usb": {
+  "set": "cybersecurity",
+  "title": "Malicious USB",
+  "depicts": "USB stick with an alert badge",
+  "use": "Malicious USB / untrusted device",
+  "tags": [
+   "malicious usb",
+   "usb",
+   "untrusted device",
+   "removable media",
+   "drop attack"
+  ]
+ },
+ "spam-filter": {
+  "set": "cybersecurity",
+  "title": "Spam filter",
+  "depicts": "Envelope over a funnel",
+  "use": "Spam filter / junk mail",
+  "tags": [
+   "spam filter",
+   "spam",
+   "junk",
+   "filter",
+   "email"
+  ]
+ },
+ "dark-web": {
+  "set": "cybersecurity",
+  "title": "Dark web",
+  "depicts": "Globe with a moon badge",
+  "use": "Dark web / hidden services",
+  "tags": [
+   "dark web",
+   "hidden services",
+   "tor",
+   "underground",
+   "anonymous"
+  ]
+ },
+ "firewall": {
+  "set": "cybersecurity",
+  "title": "Firewall",
+  "depicts": "Brick wall with a flame",
+  "use": "Firewall / network barrier",
+  "tags": [
+   "firewall",
+   "network barrier",
+   "block",
+   "protection",
+   "traffic filter"
+  ]
+ },
+ "antivirus": {
+  "set": "cybersecurity",
+  "title": "Antivirus",
+  "depicts": "Shield with a bug",
+  "use": "Antivirus / malware protection",
+  "tags": [
+   "antivirus",
+   "malware protection",
+   "scan",
+   "protection",
+   "security software"
+  ]
+ },
+ "quarantine": {
+  "set": "cybersecurity",
+  "title": "Quarantine",
+  "depicts": "Bug locked in a box",
+  "use": "Quarantine / isolated threat",
+  "tags": [
+   "quarantine",
+   "isolate",
+   "contain",
+   "threat",
+   "sandbox"
+  ]
+ },
+ "blocked-site": {
+  "set": "cybersecurity",
+  "title": "Blocked site",
+  "depicts": "Window with a no-entry sign",
+  "use": "Blocked website / web filter",
+  "tags": [
+   "blocked site",
+   "web filter",
+   "blocked",
+   "restricted",
+   "content filter"
+  ]
+ },
+ "secure-browser": {
+  "set": "cybersecurity",
+  "title": "Secure browser",
+  "depicts": "Window with a shield badge",
+  "use": "Secure browsing / protected browser",
+  "tags": [
+   "secure browser",
+   "safe browsing",
+   "protected",
+   "web",
+   "shield"
+  ]
+ },
+ "session-timeout": {
+  "set": "cybersecurity",
+  "title": "Session timeout",
+  "depicts": "Window with a clock badge",
+  "use": "Session timeout / auto sign-out",
+  "tags": [
+   "session timeout",
+   "auto sign-out",
+   "idle",
+   "expired session",
+   "timer"
+  ]
+ },
+ "endpoint-protection": {
+  "set": "cybersecurity",
+  "title": "Endpoint protection",
+  "depicts": "Laptop with a shield badge",
+  "use": "Endpoint protection / device security",
+  "tags": [
+   "endpoint protection",
+   "device security",
+   "edr",
+   "laptop",
+   "protected"
+  ]
+ },
+ "network-security": {
+  "set": "cybersecurity",
+  "title": "Network security",
+  "depicts": "Shield with linked nodes",
+  "use": "Network security / protected network",
+  "tags": [
+   "network security",
+   "network",
+   "protected",
+   "nodes",
+   "infrastructure"
+  ]
+ },
+ "vpn": {
+  "set": "cybersecurity",
+  "title": "VPN",
+  "depicts": "Shield with a globe",
+  "use": "VPN / private connection",
+  "tags": [
+   "vpn",
+   "private network",
+   "tunnel",
+   "secure connection",
+   "anonymous"
+  ]
+ },
+ "cctv": {
+  "set": "cybersecurity",
+  "title": "CCTV",
+  "depicts": "Security camera on a wall bracket",
+  "use": "CCTV / video surveillance",
+  "tags": [
+   "cctv",
+   "security camera",
+   "surveillance",
+   "monitoring",
+   "video"
+  ]
+ },
+ "encryption": {
+  "set": "cybersecurity",
+  "title": "Encryption",
+  "depicts": "Padlock with code brackets",
+  "use": "Encryption / encrypted data",
+  "tags": [
+   "encryption",
+   "encrypted",
+   "cipher",
+   "secure",
+   "code"
+  ]
+ },
+ "decryption": {
+  "set": "cybersecurity",
+  "title": "Decryption",
+  "depicts": "Open padlock with code brackets",
+  "use": "Decryption / decrypted data",
+  "tags": [
+   "decryption",
+   "decrypted",
+   "unlock",
+   "plain text",
+   "code"
+  ]
+ },
+ "key-pair": {
+  "set": "cybersecurity",
+  "title": "Key pair",
+  "depicts": "Two crossed keys",
+  "use": "Key pair / public and private keys",
+  "tags": [
+   "key pair",
+   "public key",
+   "private key",
+   "cryptography",
+   "keys"
+  ]
+ },
+ "passkey": {
+  "set": "cybersecurity",
+  "title": "Passkey",
+  "depicts": "Key with a fingerprint in the bow",
+  "use": "Passkey / passwordless sign-in",
+  "tags": [
+   "passkey",
+   "passwordless",
+   "biometric",
+   "sign in",
+   "webauthn"
+  ]
+ },
+ "security-key": {
+  "set": "cybersecurity",
+  "title": "Security key",
+  "depicts": "Hardware key with a touch pad",
+  "use": "Security key / hardware token",
+  "tags": [
+   "security key",
+   "hardware token",
+   "fido",
+   "two-factor",
+   "usb key"
+  ]
+ },
+ "smart-card": {
+  "set": "cybersecurity",
+  "title": "Smart card",
+  "depicts": "Card with a chip",
+  "use": "Smart card / chip card access",
+  "tags": [
+   "smart card",
+   "chip card",
+   "access card",
+   "badge",
+   "credential"
+  ]
+ },
+ "access-control": {
+  "set": "cybersecurity",
+  "title": "Access control",
+  "depicts": "Door with a keypad",
+  "use": "Access control / door entry",
+  "tags": [
+   "access control",
+   "door entry",
+   "keypad",
+   "restricted area",
+   "entry"
+  ]
+ },
+ "single-sign-on": {
+  "set": "cybersecurity",
+  "title": "Single sign-on",
+  "depicts": "One key opening three apps",
+  "use": "Single sign-on / SSO",
+  "tags": [
+   "single sign-on",
+   "sso",
+   "one login",
+   "identity",
+   "apps"
+  ]
+ },
+ "ssl-certificate": {
+  "set": "cybersecurity",
+  "title": "SSL certificate",
+  "depicts": "Seal with a padlock and ribbons",
+  "use": "SSL certificate / trusted site",
+  "tags": [
+   "ssl certificate",
+   "tls",
+   "certificate",
+   "trusted",
+   "https"
+  ]
+ },
+ "secure-connection": {
+  "set": "cybersecurity",
+  "title": "Secure connection",
+  "depicts": "Address bar with a padlock",
+  "use": "Secure connection / HTTPS",
+  "tags": [
+   "secure connection",
+   "https",
+   "tls",
+   "address bar",
+   "encrypted"
+  ]
+ },
+ "otp-code": {
+  "set": "cybersecurity",
+  "title": "One-time code",
+  "depicts": "Phone with a code field",
+  "use": "One-time passcode / verification code",
+  "tags": [
+   "otp",
+   "one-time code",
+   "verification code",
+   "sms code",
+   "two-factor"
+  ]
+ },
+ "password-manager": {
+  "set": "cybersecurity",
+  "title": "Password manager",
+  "depicts": "Password field with a key",
+  "use": "Password manager / saved passwords",
+  "tags": [
+   "password manager",
+   "vault",
+   "saved passwords",
+   "credentials",
+   "keychain"
+  ]
+ },
+ "password-reset": {
+  "set": "cybersecurity",
+  "title": "Password reset",
+  "depicts": "Password field with a refresh badge",
+  "use": "Password reset / change password",
+  "tags": [
+   "password reset",
+   "change password",
+   "forgot password",
+   "reset",
+   "credentials"
+  ]
+ },
+ "password-strength": {
+  "set": "cybersecurity",
+  "title": "Password strength",
+  "depicts": "Password field over a strength meter",
+  "use": "Password strength / meter",
+  "tags": [
+   "password strength",
+   "strong password",
+   "meter",
+   "security",
+   "rating"
+  ]
+ },
+ "captcha": {
+  "set": "cybersecurity",
+  "title": "CAPTCHA",
+  "depicts": "Image grid with a check badge",
+  "use": "CAPTCHA / human verification",
+  "tags": [
+   "captcha",
+   "human check",
+   "verification",
+   "bot check",
+   "not a robot"
+  ]
+ },
+ "server-rack": {
+  "set": "cybersecurity",
+  "title": "Server rack",
+  "depicts": "Tall rack with four units",
+  "use": "Server rack / hosting",
+  "tags": [
+   "server rack",
+   "rack",
+   "hosting",
+   "hardware",
+   "infrastructure"
+  ]
+ },
+ "data-center": {
+  "set": "cybersecurity",
+  "title": "Data center",
+  "depicts": "Row of three server racks",
+  "use": "Data center / hosting facility",
+  "tags": [
+   "data center",
+   "hosting",
+   "facility",
+   "servers",
+   "cloud infrastructure"
+  ]
+ },
+ "virtual-machine": {
+  "set": "cybersecurity",
+  "title": "Virtual machine",
+  "depicts": "Screen inside a screen",
+  "use": "Virtual machine / VM",
+  "tags": [
+   "virtual machine",
+   "vm",
+   "virtualization",
+   "instance",
+   "emulator"
+  ]
+ },
+ "network-switch": {
+  "set": "cybersecurity",
+  "title": "Network switch",
+  "depicts": "Box with a row of ports",
+  "use": "Network switch / LAN",
+  "tags": [
+   "network switch",
+   "switch",
+   "lan",
+   "ports",
+   "networking"
+  ]
+ },
+ "ethernet": {
+  "set": "cybersecurity",
+  "title": "Ethernet",
+  "depicts": "Network plug on a cable",
+  "use": "Ethernet / wired connection",
+  "tags": [
+   "ethernet",
+   "lan cable",
+   "rj45",
+   "wired",
+   "network"
+  ]
+ },
+ "server-monitoring": {
+  "set": "cybersecurity",
+  "title": "Server monitoring",
+  "depicts": "Server with a pulse line",
+  "use": "Server monitoring / uptime",
+  "tags": [
+   "server monitoring",
+   "uptime",
+   "health",
+   "observability",
+   "status"
+  ]
+ },
+ "server-incident": {
+  "set": "cybersecurity",
+  "title": "Server incident",
+  "depicts": "Server with a siren on top",
+  "use": "Server incident / outage alert",
+  "tags": [
+   "incident",
+   "outage",
+   "server alert",
+   "downtime",
+   "on-call"
+  ]
+ },
+ "backup": {
+  "set": "cybersecurity",
+  "title": "Backup",
+  "depicts": "Hard drive with a refresh badge",
+  "use": "Backup / restore",
+  "tags": [
+   "backup",
+   "restore",
+   "copy",
+   "drive",
+   "recovery"
+  ]
+ },
+ "disaster-recovery": {
+  "set": "cybersecurity",
+  "title": "Disaster recovery",
+  "depicts": "Server with a ring buoy",
+  "use": "Disaster recovery / business continuity",
+  "tags": [
+   "disaster recovery",
+   "business continuity",
+   "failover",
+   "restore",
+   "resilience"
+  ]
+ },
+ "forensics": {
+  "set": "cybersecurity",
+  "title": "Forensics",
+  "depicts": "Magnifier over a hard drive",
+  "use": "Digital forensics / investigation",
+  "tags": [
+   "forensics",
+   "investigation",
+   "evidence",
+   "analysis",
+   "incident"
+  ]
+ },
+ "penetration-test": {
+  "set": "cybersecurity",
+  "title": "Penetration test",
+  "depicts": "Arrow passing through a shield",
+  "use": "Penetration test / ethical hacking",
+  "tags": [
+   "penetration test",
+   "pentest",
+   "ethical hacking",
+   "red team",
+   "assessment"
+  ]
+ },
+ "bug-bounty": {
+  "set": "cybersecurity",
+  "title": "Bug bounty",
+  "depicts": "Bug with a coin badge",
+  "use": "Bug bounty / vulnerability reward",
+  "tags": [
+   "bug bounty",
+   "reward",
+   "vulnerability report",
+   "researcher",
+   "disclosure"
+  ]
+ },
+ "brute-force": {
+  "set": "cybersecurity",
+  "title": "Brute force",
+  "depicts": "Hammer over a padlock",
+  "use": "Brute-force attack / password guessing",
+  "tags": [
+   "brute force",
+   "password guessing",
+   "attack",
+   "cracking",
+   "credential stuffing"
+  ]
+ },
+ "security-audit": {
+  "set": "cybersecurity",
+  "title": "Security audit",
+  "depicts": "Clipboard with a shield badge",
+  "use": "Security audit / assessment",
+  "tags": [
+   "security audit",
+   "assessment",
+   "review",
+   "checklist",
+   "compliance"
+  ]
+ },
+ "risk-level": {
+  "set": "cybersecurity",
+  "title": "Risk level",
+  "depicts": "Gauge with an alert badge",
+  "use": "Risk level / risk score",
+  "tags": [
+   "risk level",
+   "risk score",
+   "threat level",
+   "severity",
+   "meter"
+  ]
+ },
+ "threat-intel": {
+  "set": "cybersecurity",
+  "title": "Threat intelligence",
+  "depicts": "Globe with an eye badge",
+  "use": "Threat intelligence / threat feed",
+  "tags": [
+   "threat intelligence",
+   "threat feed",
+   "intel",
+   "monitoring",
+   "global threats"
+  ]
+ },
+ "security-logs": {
+  "set": "cybersecurity",
+  "title": "Security logs",
+  "depicts": "Log lines with a shield badge",
+  "use": "Security logs / event log",
+  "tags": [
+   "security logs",
+   "event log",
+   "siem",
+   "records",
+   "audit trail"
+  ]
+ },
+ "security-operations": {
+  "set": "cybersecurity",
+  "title": "Security operations",
+  "depicts": "Monitor with a shield",
+  "use": "Security operations centre / SOC",
+  "tags": [
+   "security operations",
+   "soc",
+   "monitoring",
+   "analyst",
+   "command centre"
+  ]
+ },
+ "security-policy": {
+  "set": "cybersecurity",
+  "title": "Security policy",
+  "depicts": "Book with a shield",
+  "use": "Security policy / handbook",
+  "tags": [
+   "security policy",
+   "policy",
+   "handbook",
+   "rules",
+   "governance"
+  ]
+ },
+ "security-training": {
+  "set": "cybersecurity",
+  "title": "Security training",
+  "depicts": "Mortarboard with a shield badge",
+  "use": "Security awareness training",
+  "tags": [
+   "security training",
+   "awareness",
+   "education",
+   "course",
+   "phishing test"
+  ]
+ },
+ "security-patch": {
+  "set": "cybersecurity",
+  "title": "Security patch",
+  "depicts": "Shield with a bandage",
+  "use": "Security patch / fix",
+  "tags": [
+   "security patch",
+   "patch",
+   "fix",
+   "hotfix",
+   "vulnerability fix"
+  ]
+ },
+ "secure-update": {
+  "set": "cybersecurity",
+  "title": "Secure update",
+  "depicts": "Shield with a down arrow badge",
+  "use": "Secure update / signed update",
+  "tags": [
+   "secure update",
+   "signed update",
+   "download",
+   "firmware",
+   "patch"
+  ]
+ },
+ "secure-code": {
+  "set": "cybersecurity",
+  "title": "Secure code",
+  "depicts": "Code brackets with a shield badge",
+  "use": "Secure code / code security",
+  "tags": [
+   "secure code",
+   "code security",
+   "appsec",
+   "devsecops",
+   "review"
+  ]
+ },
+ "api-key": {
+  "set": "cybersecurity",
+  "title": "API key",
+  "depicts": "Code brackets over a key",
+  "use": "API key / developer credential",
+  "tags": [
+   "api key",
+   "developer",
+   "credential",
+   "token",
+   "integration"
+  ]
+ },
+ "access-token": {
+  "set": "cybersecurity",
+  "title": "Access token",
+  "depicts": "Ticket with a keyhole",
+  "use": "Access token / session token",
+  "tags": [
+   "access token",
+   "token",
+   "session",
+   "bearer",
+   "credential"
+  ]
  }
 }
