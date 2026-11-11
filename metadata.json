@@ -24028,5 +24028,330 @@
    "monogram",
    "field"
   ]
+ },
+ "law-book": {
+  "set": "legal",
+  "title": "Law book",
+  "depicts": "Book with the scales",
+  "use": "Law book / legal code",
+  "tags": [
+   "law book",
+   "law",
+   "code",
+   "legal reference",
+   "statute book"
+  ]
+ },
+ "statute": {
+  "set": "legal",
+  "title": "Statute",
+  "depicts": "Arched tablet with a section sign",
+  "use": "Statute / written law",
+  "tags": [
+   "statute",
+   "act",
+   "law",
+   "legislation",
+   "tablet"
+  ]
+ },
+ "constitution": {
+  "set": "legal",
+  "title": "Constitution",
+  "depicts": "Charter scroll rolled at both sides",
+  "use": "Constitution / founding law",
+  "tags": [
+   "constitution",
+   "founding law",
+   "charter",
+   "rights",
+   "scroll"
+  ]
+ },
+ "legal-advice": {
+  "set": "legal",
+  "title": "Legal advice",
+  "depicts": "Speech bubble with a section sign",
+  "use": "Legal advice / ask a lawyer",
+  "tags": [
+   "legal advice",
+   "advice",
+   "counsel",
+   "ask a lawyer",
+   "guidance"
+  ]
+ },
+ "consultation": {
+  "set": "legal",
+  "title": "Consultation",
+  "depicts": "Two people with a speech bubble",
+  "use": "Consultation / client meeting",
+  "tags": [
+   "consultation",
+   "meeting",
+   "client meeting",
+   "appointment",
+   "interview"
+  ]
+ },
+ "retainer": {
+  "set": "legal",
+  "title": "Retainer",
+  "depicts": "Calendar with a coin badge",
+  "use": "Retainer / recurring fee",
+  "tags": [
+   "retainer",
+   "fee",
+   "monthly fee",
+   "advance",
+   "recurring"
+  ]
+ },
+ "billable-hours": {
+  "set": "legal",
+  "title": "Billable hours",
+  "depicts": "Clock with a coin badge",
+  "use": "Billable hours / time billing",
+  "tags": [
+   "billable hours",
+   "time billing",
+   "hourly rate",
+   "timesheet",
+   "hours"
+  ]
+ },
+ "legal-fees": {
+  "set": "legal",
+  "title": "Legal fees",
+  "depicts": "Banknote with a section sign",
+  "use": "Legal fees / costs",
+  "tags": [
+   "legal fees",
+   "fees",
+   "costs",
+   "payment",
+   "charges"
+  ]
+ },
+ "law-firm": {
+  "set": "legal",
+  "title": "Law firm",
+  "depicts": "Briefcase with the scales",
+  "use": "Law firm / legal practice",
+  "tags": [
+   "law firm",
+   "practice",
+   "attorneys",
+   "chambers",
+   "firm"
+  ]
+ },
+ "client-file": {
+  "set": "legal",
+  "title": "Client file",
+  "depicts": "Folder with a person",
+  "use": "Client file / client record",
+  "tags": [
+   "client file",
+   "client",
+   "record",
+   "matter",
+   "folder"
+  ]
+ },
+ "case-search": {
+  "set": "legal",
+  "title": "Case search",
+  "depicts": "Magnifier over a section sign",
+  "use": "Case search / find a law",
+  "tags": [
+   "case search",
+   "search",
+   "find",
+   "precedent",
+   "lookup"
+  ]
+ },
+ "legal-research": {
+  "set": "legal",
+  "title": "Legal research",
+  "depicts": "Open book with a section sign",
+  "use": "Legal research / case law",
+  "tags": [
+   "legal research",
+   "research",
+   "case law",
+   "study",
+   "open book"
+  ]
+ },
+ "gdpr": {
+  "set": "legal",
+  "title": "GDPR",
+  "depicts": "Shield with a ring of stars",
+  "use": "GDPR / data protection law",
+  "tags": [
+   "gdpr",
+   "data protection",
+   "privacy law",
+   "eu",
+   "regulation"
+  ]
+ },
+ "data-request": {
+  "set": "legal",
+  "title": "Data request",
+  "depicts": "Database with a question badge",
+  "use": "Data subject request / access request",
+  "tags": [
+   "data request",
+   "subject access request",
+   "dsar",
+   "personal data",
+   "request"
+  ]
+ },
+ "immigration": {
+  "set": "legal",
+  "title": "Immigration",
+  "depicts": "Passport with a check badge",
+  "use": "Immigration / visa status",
+  "tags": [
+   "immigration",
+   "visa",
+   "residency",
+   "citizenship",
+   "passport"
+  ]
+ },
+ "dispute": {
+  "set": "legal",
+  "title": "Dispute",
+  "depicts": "Two people with a bolt between them",
+  "use": "Dispute / conflict",
+  "tags": [
+   "dispute",
+   "conflict",
+   "disagreement",
+   "claim",
+   "argument"
+  ]
+ },
+ "arbitration": {
+  "set": "legal",
+  "title": "Arbitration",
+  "depicts": "Two people with the scales between them",
+  "use": "Arbitration / impartial ruling",
+  "tags": [
+   "arbitration",
+   "arbitrator",
+   "adjudication",
+   "resolution",
+   "tribunal"
+  ]
+ },
+ "injunction": {
+  "set": "legal",
+  "title": "Injunction",
+  "depicts": "Stop sign with a section sign",
+  "use": "Injunction / court order to stop",
+  "tags": [
+   "injunction",
+   "court order",
+   "restraining order",
+   "stop",
+   "prohibit"
+  ]
+ },
+ "cease-and-desist": {
+  "set": "legal",
+  "title": "Cease and desist",
+  "depicts": "Stop sign with a bar",
+  "use": "Cease and desist letter",
+  "tags": [
+   "cease and desist",
+   "stop",
+   "demand letter",
+   "warning",
+   "notice"
+  ]
+ },
+ "fine": {
+  "set": "legal",
+  "title": "Fine",
+  "depicts": "Banknote with an alert badge",
+  "use": "Fine / penalty",
+  "tags": [
+   "fine",
+   "penalty",
+   "charge",
+   "sanction",
+   "fee"
+  ]
+ },
+ "citation": {
+  "set": "legal",
+  "title": "Citation",
+  "depicts": "Quote marks over two lines",
+  "use": "Citation / case reference",
+  "tags": [
+   "citation",
+   "reference",
+   "case law",
+   "cite",
+   "quote"
+  ]
+ },
+ "divorce": {
+  "set": "legal",
+  "title": "Divorce",
+  "depicts": "Broken heart",
+  "use": "Divorce / separation",
+  "tags": [
+   "divorce",
+   "separation",
+   "split",
+   "family law",
+   "broken heart"
+  ]
+ },
+ "custody": {
+  "set": "legal",
+  "title": "Custody",
+  "depicts": "Adult and child",
+  "use": "Child custody / guardianship",
+  "tags": [
+   "custody",
+   "child custody",
+   "guardian",
+   "parent",
+   "child"
+  ]
+ },
+ "inheritance": {
+  "set": "legal",
+  "title": "Inheritance",
+  "depicts": "House with a down arrow badge",
+  "use": "Inheritance / estate passed down",
+  "tags": [
+   "inheritance",
+   "estate",
+   "bequest",
+   "heir",
+   "legacy"
+  ]
+ },
+ "trust-fund": {
+  "set": "legal",
+  "title": "Trust fund",
+  "depicts": "Safe with a shield badge",
+  "use": "Trust fund / assets held in trust",
+  "tags": [
+   "trust fund",
+   "trust",
+   "assets",
+   "trustee",
+   "protected"
+  ]
  }
 }
