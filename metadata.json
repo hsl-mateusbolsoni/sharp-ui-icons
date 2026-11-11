@@ -4086,7 +4086,7 @@
  },
  "grid-3x3": {
   "set": "core",
-  "title": "Grid 3×3",
+  "title": "Grid 3\u00d73",
   "depicts": "Square divided into nine cells",
   "use": "Grid / layout guide",
   "tags": [
@@ -9630,7 +9630,7 @@
  "pill": {
   "set": "healthcare",
   "title": "Pill",
-  "depicts": "Capsule at 45°, two halves",
+  "depicts": "Capsule at 45\u00b0, two halves",
   "use": "Medication",
   "tags": [
    "pill",
@@ -11240,7 +11240,7 @@
  "crypto": {
   "set": "finance",
   "title": "Crypto",
-  "depicts": "Nested 45° hexagon",
+  "depicts": "Nested 45\u00b0 hexagon",
   "use": "Crypto",
   "tags": [
    "crypto",
@@ -14165,7 +14165,7 @@
   "set": "people-hr",
   "title": "Cv",
   "depicts": "Document with a photo",
-  "use": "CV / résumé",
+  "use": "CV / r\u00e9sum\u00e9",
   "tags": [
    "cv",
    "resume",
@@ -17659,7 +17659,7 @@
  "translate": {
   "set": "tourism",
   "title": "Translate",
-  "depicts": "Two bubbles, \"A\" and \"文\"",
+  "depicts": "Two bubbles, \"A\" and \"\u6587\"",
   "use": "Translate",
   "tags": [
    "translate",
@@ -18609,7 +18609,7 @@
  "function": {
   "set": "primitives",
   "title": "Function",
-  "depicts": "Function sign ƒ",
+  "depicts": "Function sign \u0192",
   "use": "Function / formula",
   "tags": [
    "function",
@@ -21614,7 +21614,7 @@
  "virtual-tour": {
   "set": "real-estate",
   "title": "Virtual tour",
-  "depicts": "House inside a 360° arrow",
+  "depicts": "House inside a 360\u00b0 arrow",
   "use": "Virtual tour / 3D",
   "tags": [
    "virtual tour",
@@ -24352,6 +24352,981 @@
    "assets",
    "trustee",
    "protected"
+  ]
+ },
+ "excavator": {
+  "set": "construction",
+  "title": "Excavator",
+  "depicts": "Tracked digger with a boom and bucket",
+  "use": "Excavator / digging",
+  "tags": [
+   "excavator",
+   "digger",
+   "earthworks",
+   "machine",
+   "construction"
+  ]
+ },
+ "tower-crane": {
+  "set": "construction",
+  "title": "Tower crane",
+  "depicts": "Lattice mast with a jib and hook",
+  "use": "Tower crane / building site",
+  "tags": [
+   "tower crane",
+   "crane",
+   "building site",
+   "lifting",
+   "construction"
+  ]
+ },
+ "mobile-crane": {
+  "set": "construction",
+  "title": "Mobile crane",
+  "depicts": "Truck with a telescopic boom",
+  "use": "Mobile crane / lifting",
+  "tags": [
+   "mobile crane",
+   "crane truck",
+   "lifting",
+   "boom",
+   "vehicle"
+  ]
+ },
+ "concrete-mixer": {
+  "set": "construction",
+  "title": "Concrete mixer",
+  "depicts": "Tilted barrel drum on a post",
+  "use": "Concrete mixer / mixing",
+  "tags": [
+   "concrete mixer",
+   "cement mixer",
+   "mixing",
+   "drum",
+   "site"
+  ]
+ },
+ "mixer-truck": {
+  "set": "construction",
+  "title": "Mixer truck",
+  "depicts": "Truck with a rotating drum",
+  "use": "Concrete delivery / ready-mix",
+  "tags": [
+   "mixer truck",
+   "concrete truck",
+   "ready-mix",
+   "delivery",
+   "vehicle"
+  ]
+ },
+ "dump-truck": {
+  "set": "construction",
+  "title": "Dump truck",
+  "depicts": "Truck with a tipping bed",
+  "use": "Dump truck / haulage",
+  "tags": [
+   "dump truck",
+   "tipper",
+   "haulage",
+   "earth moving",
+   "vehicle"
+  ]
+ },
+ "road-roller": {
+  "set": "construction",
+  "title": "Road roller",
+  "depicts": "Steamroller with a big front drum",
+  "use": "Road roller / paving",
+  "tags": [
+   "road roller",
+   "roller",
+   "paving",
+   "asphalt",
+   "compactor"
+  ]
+ },
+ "cherry-picker": {
+  "set": "construction",
+  "title": "Cherry picker",
+  "depicts": "Vehicle with a boom and a basket",
+  "use": "Cherry picker / work at height",
+  "tags": [
+   "cherry picker",
+   "aerial lift",
+   "boom lift",
+   "work at height",
+   "access"
+  ]
+ },
+ "under-construction": {
+  "set": "construction",
+  "title": "Under construction",
+  "depicts": "Traffic cone with a shovel",
+  "use": "Under construction / work in progress",
+  "tags": [
+   "under construction",
+   "work in progress",
+   "coming soon",
+   "roadworks",
+   "site"
+  ]
+ },
+ "scaffolding": {
+  "set": "construction",
+  "title": "Scaffolding",
+  "depicts": "Poles with planks and braces",
+  "use": "Scaffolding / work at height",
+  "tags": [
+   "scaffolding",
+   "scaffold",
+   "platform",
+   "work at height",
+   "facade"
+  ]
+ },
+ "site-office": {
+  "set": "construction",
+  "title": "Site office",
+  "depicts": "Portable cabin with a door and window",
+  "use": "Site office / welfare cabin",
+  "tags": [
+   "site office",
+   "portacabin",
+   "cabin",
+   "welfare",
+   "site"
+  ]
+ },
+ "skip-bin": {
+  "set": "construction",
+  "title": "Skip",
+  "depicts": "Open skip with rubble",
+  "use": "Skip / waste removal",
+  "tags": [
+   "skip",
+   "dumpster",
+   "waste",
+   "rubble",
+   "removal"
+  ]
+ },
+ "site-light": {
+  "set": "construction",
+  "title": "Site light",
+  "depicts": "Floodlight panel on a mast",
+  "use": "Site lighting / floodlight",
+  "tags": [
+   "site light",
+   "floodlight",
+   "light tower",
+   "lighting",
+   "night work"
+  ]
+ },
+ "foundation": {
+  "set": "construction",
+  "title": "Foundation",
+  "depicts": "Slab with starter bars",
+  "use": "Foundation / groundworks",
+  "tags": [
+   "foundation",
+   "groundworks",
+   "slab",
+   "footing",
+   "base"
+  ]
+ },
+ "wrecking-ball": {
+  "set": "construction",
+  "title": "Wrecking ball",
+  "depicts": "Ball on a chain from an arm",
+  "use": "Demolition",
+  "tags": [
+   "wrecking ball",
+   "demolition",
+   "demolish",
+   "knock down",
+   "tear down"
+  ]
+ },
+ "crane-hook": {
+  "set": "construction",
+  "title": "Crane hook",
+  "depicts": "Pulley block with a hook",
+  "use": "Lift / hoist load",
+  "tags": [
+   "crane hook",
+   "hook",
+   "hoist",
+   "lift",
+   "load"
+  ]
+ },
+ "concrete-block": {
+  "set": "construction",
+  "title": "Concrete block",
+  "depicts": "Block with two hollow cores",
+  "use": "Concrete block / blockwork",
+  "tags": [
+   "concrete block",
+   "cinder block",
+   "breeze block",
+   "blockwork",
+   "masonry"
+  ]
+ },
+ "brick": {
+  "set": "construction",
+  "title": "Brick",
+  "depicts": "Three stacked bricks",
+  "use": "Bricks / materials",
+  "tags": [
+   "brick",
+   "bricks",
+   "masonry",
+   "materials",
+   "build"
+  ]
+ },
+ "i-beam": {
+  "set": "construction",
+  "title": "I-beam",
+  "depicts": "Steel beam in perspective",
+  "use": "Steel beam / structure",
+  "tags": [
+   "i-beam",
+   "steel beam",
+   "girder",
+   "structure",
+   "steel"
+  ]
+ },
+ "rebar": {
+  "set": "construction",
+  "title": "Rebar",
+  "depicts": "Three bars held by two ties",
+  "use": "Rebar / reinforcement",
+  "tags": [
+   "rebar",
+   "reinforcement",
+   "steel bars",
+   "concrete",
+   "materials"
+  ]
+ },
+ "timber": {
+  "set": "construction",
+  "title": "Timber",
+  "depicts": "Stacked log ends",
+  "use": "Timber / wood",
+  "tags": [
+   "timber",
+   "wood",
+   "lumber",
+   "logs",
+   "materials"
+  ]
+ },
+ "truss": {
+  "set": "construction",
+  "title": "Truss",
+  "depicts": "Triangular roof truss",
+  "use": "Roof truss / framing",
+  "tags": [
+   "truss",
+   "roof truss",
+   "framing",
+   "rafter",
+   "structure"
+  ]
+ },
+ "jackhammer": {
+  "set": "construction",
+  "title": "Jackhammer",
+  "depicts": "Pneumatic drill breaking ground",
+  "use": "Jackhammer / breaking",
+  "tags": [
+   "jackhammer",
+   "pneumatic drill",
+   "breaker",
+   "roadworks",
+   "demolition"
+  ]
+ },
+ "pickaxe": {
+  "set": "construction",
+  "title": "Pickaxe",
+  "depicts": "Pick with a curved head",
+  "use": "Pickaxe / digging",
+  "tags": [
+   "pickaxe",
+   "pick",
+   "digging",
+   "mining",
+   "tool"
+  ]
+ },
+ "wheelbarrow": {
+  "set": "construction",
+  "title": "Wheelbarrow",
+  "depicts": "Barrow with a wheel and handles",
+  "use": "Wheelbarrow / moving materials",
+  "tags": [
+   "wheelbarrow",
+   "barrow",
+   "materials",
+   "site",
+   "garden"
+  ]
+ },
+ "drill": {
+  "set": "construction",
+  "title": "Drill",
+  "depicts": "Cordless drill with a bit",
+  "use": "Drill / power tool",
+  "tags": [
+   "drill",
+   "power drill",
+   "cordless",
+   "power tool",
+   "diy"
+  ]
+ },
+ "circular-saw": {
+  "set": "construction",
+  "title": "Circular saw",
+  "depicts": "Toothed saw blade",
+  "use": "Circular saw / cutting",
+  "tags": [
+   "circular saw",
+   "saw blade",
+   "cutting",
+   "power tool",
+   "woodwork"
+  ]
+ },
+ "angle-grinder": {
+  "set": "construction",
+  "title": "Angle grinder",
+  "depicts": "Grinder with a disc and guard",
+  "use": "Angle grinder / cutting metal",
+  "tags": [
+   "angle grinder",
+   "grinder",
+   "cutting",
+   "metal",
+   "power tool"
+  ]
+ },
+ "sander": {
+  "set": "construction",
+  "title": "Sander",
+  "depicts": "Sander with a handle and a pad",
+  "use": "Sander / finishing",
+  "tags": [
+   "sander",
+   "sanding",
+   "finishing",
+   "power tool",
+   "woodwork"
+  ]
+ },
+ "multimeter": {
+  "set": "construction",
+  "title": "Multimeter",
+  "depicts": "Meter with a screen and a dial",
+  "use": "Multimeter / electrical test",
+  "tags": [
+   "multimeter",
+   "meter",
+   "electrical",
+   "voltage",
+   "test"
+  ]
+ },
+ "hand-saw": {
+  "set": "construction",
+  "title": "Hand saw",
+  "depicts": "Saw with a toothed blade and a handle",
+  "use": "Hand saw / cutting",
+  "tags": [
+   "hand saw",
+   "saw",
+   "cutting",
+   "woodwork",
+   "tool"
+  ]
+ },
+ "screwdriver": {
+  "set": "construction",
+  "title": "Screwdriver",
+  "depicts": "Screwdriver with a ribbed handle",
+  "use": "Screwdriver / assembly",
+  "tags": [
+   "screwdriver",
+   "screw",
+   "assembly",
+   "fix",
+   "tool"
+  ]
+ },
+ "chisel": {
+  "set": "construction",
+  "title": "Chisel",
+  "depicts": "Chisel with a wide flat blade",
+  "use": "Chisel / woodwork",
+  "tags": [
+   "chisel",
+   "carving",
+   "woodwork",
+   "joinery",
+   "tool"
+  ]
+ },
+ "spirit-level": {
+  "set": "construction",
+  "title": "Spirit level",
+  "depicts": "Level with a bubble vial",
+  "use": "Level / straight",
+  "tags": [
+   "spirit level",
+   "level",
+   "straight",
+   "align",
+   "tool"
+  ]
+ },
+ "tape-measure": {
+  "set": "construction",
+  "title": "Tape measure",
+  "depicts": "Tape case with the tape pulled out",
+  "use": "Tape measure / measuring",
+  "tags": [
+   "tape measure",
+   "measure",
+   "length",
+   "dimensions",
+   "tool"
+  ]
+ },
+ "pliers": {
+  "set": "construction",
+  "title": "Pliers",
+  "depicts": "Upright pliers with broad grips",
+  "use": "Pliers / grip",
+  "tags": [
+   "pliers",
+   "grip",
+   "electrician",
+   "pinch",
+   "tool"
+  ]
+ },
+ "trowel": {
+  "set": "construction",
+  "title": "Trowel",
+  "depicts": "Pointed trowel on the diagonal",
+  "use": "Trowel / bricklaying",
+  "tags": [
+   "trowel",
+   "bricklaying",
+   "plastering",
+   "mortar",
+   "tool"
+  ]
+ },
+ "sledgehammer": {
+  "set": "construction",
+  "title": "Sledgehammer",
+  "depicts": "Heavy hammer with a long handle",
+  "use": "Sledgehammer / demolition",
+  "tags": [
+   "sledgehammer",
+   "hammer",
+   "demolition",
+   "heavy",
+   "tool"
+  ]
+ },
+ "clamp": {
+  "set": "construction",
+  "title": "Clamp",
+  "depicts": "C-clamp with a screw",
+  "use": "Clamp / hold",
+  "tags": [
+   "clamp",
+   "c-clamp",
+   "hold",
+   "grip",
+   "woodwork"
+  ]
+ },
+ "utility-knife": {
+  "set": "construction",
+  "title": "Utility knife",
+  "depicts": "Cutter with a slide and a blade",
+  "use": "Utility knife / cutting",
+  "tags": [
+   "utility knife",
+   "box cutter",
+   "stanley knife",
+   "cutting",
+   "tool"
+  ]
+ },
+ "welding": {
+  "set": "construction",
+  "title": "Welding",
+  "depicts": "Welding torch with sparks",
+  "use": "Welding / metalwork",
+  "tags": [
+   "welding",
+   "welder",
+   "torch",
+   "metalwork",
+   "sparks"
+  ]
+ },
+ "nail": {
+  "set": "construction",
+  "title": "Nail",
+  "depicts": "Nail with a flat head",
+  "use": "Nail / fixing",
+  "tags": [
+   "nail",
+   "fixing",
+   "fastener",
+   "carpentry",
+   "hardware"
+  ]
+ },
+ "screw": {
+  "set": "construction",
+  "title": "Screw",
+  "depicts": "Screw with a slotted head and thread",
+  "use": "Screw / fixing",
+  "tags": [
+   "screw",
+   "fixing",
+   "fastener",
+   "thread",
+   "hardware"
+  ]
+ },
+ "bolt": {
+  "set": "construction",
+  "title": "Bolt",
+  "depicts": "Hex bolt with a nut",
+  "use": "Bolt / fixing",
+  "tags": [
+   "bolt",
+   "nut",
+   "fixing",
+   "fastener",
+   "hardware"
+  ]
+ },
+ "safety-vest": {
+  "set": "construction",
+  "title": "Safety vest",
+  "depicts": "Hi-vis vest with reflective stripes",
+  "use": "Hi-vis / PPE",
+  "tags": [
+   "safety vest",
+   "hi-vis",
+   "high visibility",
+   "ppe",
+   "reflective"
+  ]
+ },
+ "work-gloves": {
+  "set": "construction",
+  "title": "Work gloves",
+  "depicts": "Work glove with a cuff",
+  "use": "Gloves / PPE",
+  "tags": [
+   "work gloves",
+   "gloves",
+   "ppe",
+   "protection",
+   "hands"
+  ]
+ },
+ "safety-boots": {
+  "set": "construction",
+  "title": "Safety boots",
+  "depicts": "Work boot with a steel toe",
+  "use": "Safety boots / PPE",
+  "tags": [
+   "safety boots",
+   "boots",
+   "steel toe",
+   "ppe",
+   "footwear"
+  ]
+ },
+ "ear-defenders": {
+  "set": "construction",
+  "title": "Ear defenders",
+  "depicts": "Deep round cups on a flat band",
+  "use": "Hearing protection / PPE",
+  "tags": [
+   "ear defenders",
+   "ear muffs",
+   "hearing protection",
+   "ppe",
+   "noise"
+  ]
+ },
+ "ladder": {
+  "set": "construction",
+  "title": "Ladder",
+  "depicts": "Ladder with rungs",
+  "use": "Ladder / access",
+  "tags": [
+   "ladder",
+   "steps",
+   "access",
+   "climb",
+   "height"
+  ]
+ },
+ "theodolite": {
+  "set": "construction",
+  "title": "Theodolite",
+  "depicts": "Survey instrument on a tripod",
+  "use": "Site survey / setting out",
+  "tags": [
+   "theodolite",
+   "survey",
+   "surveyor",
+   "setting out",
+   "tripod"
+  ]
+ },
+ "blueprint": {
+  "set": "construction",
+  "title": "Blueprint",
+  "depicts": "Plan sheet with a roll",
+  "use": "Blueprint / drawings",
+  "tags": [
+   "blueprint",
+   "drawings",
+   "plan",
+   "architect",
+   "design"
+  ]
+ },
+ "site-plan": {
+  "set": "construction",
+  "title": "Site plan",
+  "depicts": "Plot with a building and two trees",
+  "use": "Site plan / plot layout",
+  "tags": [
+   "site plan",
+   "plot",
+   "layout",
+   "boundary",
+   "footprint"
+  ]
+ },
+ "cost-estimate": {
+  "set": "construction",
+  "title": "Cost estimate",
+  "depicts": "Blueprint with a coin badge",
+  "use": "Cost estimate / quote",
+  "tags": [
+   "cost estimate",
+   "quote",
+   "budget",
+   "pricing",
+   "tender"
+  ]
+ },
+ "change-order": {
+  "set": "construction",
+  "title": "Change order",
+  "depicts": "Blueprint with a refresh badge",
+  "use": "Change order / variation",
+  "tags": [
+   "change order",
+   "variation",
+   "revision",
+   "change",
+   "scope"
+  ]
+ },
+ "project-schedule": {
+  "set": "construction",
+  "title": "Project schedule",
+  "depicts": "Chart with staggered bars",
+  "use": "Project schedule / Gantt",
+  "tags": [
+   "project schedule",
+   "gantt",
+   "programme",
+   "timeline",
+   "plan"
+  ]
+ },
+ "site-diary": {
+  "set": "construction",
+  "title": "Site diary",
+  "depicts": "Book with a hard hat",
+  "use": "Site diary / daily log",
+  "tags": [
+   "site diary",
+   "daily log",
+   "logbook",
+   "record",
+   "journal"
+  ]
+ },
+ "snag-list": {
+  "set": "construction",
+  "title": "Snag list",
+  "depicts": "Clipboard with a cog badge",
+  "use": "Snag list / punch list",
+  "tags": [
+   "snag list",
+   "punch list",
+   "defects",
+   "to fix",
+   "checklist"
+  ]
+ },
+ "inspection-pass": {
+  "set": "construction",
+  "title": "Inspection passed",
+  "depicts": "Hard hat with a check badge",
+  "use": "Inspection passed / sign-off",
+  "tags": [
+   "inspection passed",
+   "sign-off",
+   "approved",
+   "compliant",
+   "pass"
+  ]
+ },
+ "inspection-fail": {
+  "set": "construction",
+  "title": "Inspection failed",
+  "depicts": "Hard hat with an x badge",
+  "use": "Inspection failed / rejected",
+  "tags": [
+   "inspection failed",
+   "rejected",
+   "non-compliant",
+   "fail",
+   "rework"
+  ]
+ },
+ "safety-incident": {
+  "set": "construction",
+  "title": "Safety incident",
+  "depicts": "Hard hat with an alert badge",
+  "use": "Safety incident / accident report",
+  "tags": [
+   "safety incident",
+   "accident",
+   "near miss",
+   "report",
+   "hazard"
+  ]
+ },
+ "progress-photo": {
+  "set": "construction",
+  "title": "Progress photo",
+  "depicts": "Photo of a crane over a building",
+  "use": "Progress photo / site update",
+  "tags": [
+   "progress photo",
+   "site photo",
+   "update",
+   "progress",
+   "record"
+  ]
+ },
+ "handover": {
+  "set": "construction",
+  "title": "Handover",
+  "depicts": "Key with a right arrow badge",
+  "use": "Handover / project completion",
+  "tags": [
+   "handover",
+   "completion",
+   "keys",
+   "hand over",
+   "finish"
+  ]
+ },
+ "crack": {
+  "set": "construction",
+  "title": "Crack",
+  "depicts": "Wall with a zigzag crack",
+  "use": "Crack / structural defect",
+  "tags": [
+   "crack",
+   "defect",
+   "damage",
+   "structural",
+   "repair"
+  ]
+ },
+ "topping-out": {
+  "set": "construction",
+  "title": "Topping out",
+  "depicts": "Building frame with a flag on top",
+  "use": "Topping out / milestone",
+  "tags": [
+   "topping out",
+   "milestone",
+   "structure",
+   "frame",
+   "celebration"
+  ]
+ },
+ "site-access": {
+  "set": "construction",
+  "title": "Site access",
+  "depicts": "Barrier arm on a post",
+  "use": "Site access / gate",
+  "tags": [
+   "site access",
+   "gate",
+   "barrier",
+   "entry",
+   "checkpoint"
+  ]
+ },
+ "material-delivery": {
+  "set": "construction",
+  "title": "Material delivery",
+  "depicts": "Flatbed truck with bricks",
+  "use": "Material delivery / supplies",
+  "tags": [
+   "material delivery",
+   "supplies",
+   "delivery",
+   "truck",
+   "materials"
+  ]
+ },
+ "plumbing": {
+  "set": "construction",
+  "title": "Plumbing",
+  "depicts": "Bent pipe with joints",
+  "use": "Plumbing / pipework",
+  "tags": [
+   "plumbing",
+   "plumber",
+   "pipe",
+   "pipework",
+   "water"
+  ]
+ },
+ "electrical-wiring": {
+  "set": "construction",
+  "title": "Electrical wiring",
+  "depicts": "Cable with a bolt",
+  "use": "Electrical work / wiring",
+  "tags": [
+   "electrical",
+   "electrician",
+   "wiring",
+   "cable",
+   "power"
+  ]
+ },
+ "carpentry": {
+  "set": "construction",
+  "title": "Carpentry",
+  "depicts": "Wooden plank with grain",
+  "use": "Carpentry / joinery",
+  "tags": [
+   "carpentry",
+   "carpenter",
+   "joinery",
+   "wood",
+   "plank"
+  ]
+ },
+ "roofing": {
+  "set": "construction",
+  "title": "Roofing",
+  "depicts": "Pitched roof with tile courses",
+  "use": "Roofing / roofer",
+  "tags": [
+   "roofing",
+   "roofer",
+   "roof",
+   "tiles",
+   "shingles"
+  ]
+ },
+ "tiling": {
+  "set": "construction",
+  "title": "Tiling",
+  "depicts": "Four tiles set on the diagonal",
+  "use": "Tiling / tiler",
+  "tags": [
+   "tiling",
+   "tiler",
+   "tiles",
+   "floor",
+   "bathroom"
+  ]
+ },
+ "plastering": {
+  "set": "construction",
+  "title": "Plastering",
+  "depicts": "Hawk with plaster and a float",
+  "use": "Plastering / rendering",
+  "tags": [
+   "plastering",
+   "plasterer",
+   "rendering",
+   "float",
+   "wall"
+  ]
+ },
+ "plumb-bob": {
+  "set": "construction",
+  "title": "Plumb bob",
+  "depicts": "Weight hanging on a string",
+  "use": "Plumb line / vertical",
+  "tags": [
+   "plumb bob",
+   "plumb line",
+   "vertical",
+   "masonry",
+   "level"
+  ]
+ },
+ "drywall": {
+  "set": "construction",
+  "title": "Drywall",
+  "depicts": "Board with screw points",
+  "use": "Drywall / partitions",
+  "tags": [
+   "drywall",
+   "plasterboard",
+   "partition",
+   "board",
+   "interior"
+  ]
+ },
+ "ductwork": {
+  "set": "construction",
+  "title": "Ductwork",
+  "depicts": "Duct elbow with flanges",
+  "use": "Ductwork / HVAC",
+  "tags": [
+   "ductwork",
+   "duct",
+   "hvac",
+   "ventilation",
+   "air"
   ]
  }
 }
