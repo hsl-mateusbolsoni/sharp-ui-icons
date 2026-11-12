@@ -27278,5 +27278,980 @@
    "house special",
    "star"
   ]
+ },
+ "service-booking": {
+  "set": "automotive",
+  "title": "Service booking",
+  "depicts": "Wrench with a clock badge",
+  "use": "Book a service / garage appointment",
+  "tags": [
+   "service booking",
+   "car service",
+   "garage appointment",
+   "maintenance",
+   "schedule"
+  ]
+ },
+ "repair-estimate": {
+  "set": "automotive",
+  "title": "Repair estimate",
+  "depicts": "Wrench with a coin badge",
+  "use": "Repair estimate / quote",
+  "tags": [
+   "repair estimate",
+   "quote",
+   "repair cost",
+   "garage",
+   "price"
+  ]
+ },
+ "vehicle-inspection": {
+  "set": "automotive",
+  "title": "Vehicle inspection",
+  "depicts": "Car with a check badge",
+  "use": "Vehicle inspection / MOT pass",
+  "tags": [
+   "vehicle inspection",
+   "mot",
+   "roadworthy",
+   "safety check",
+   "passed"
+  ]
+ },
+ "roadside-assistance": {
+  "set": "automotive",
+  "title": "Roadside assistance",
+  "depicts": "Car with an alert badge",
+  "use": "Breakdown / roadside assistance",
+  "tags": [
+   "roadside assistance",
+   "breakdown",
+   "recovery",
+   "help",
+   "stranded"
+  ]
+ },
+ "battery-check": {
+  "set": "automotive",
+  "title": "Battery check",
+  "depicts": "Car battery with a check badge",
+  "use": "Battery test / battery health",
+  "tags": [
+   "battery check",
+   "battery test",
+   "battery health",
+   "car battery",
+   "service"
+  ]
+ },
+ "jump-start": {
+  "set": "automotive",
+  "title": "Jump start",
+  "depicts": "Car battery with a bolt badge",
+  "use": "Jump start / flat battery",
+  "tags": [
+   "jump start",
+   "flat battery",
+   "jumper cables",
+   "boost",
+   "breakdown"
+  ]
+ },
+ "tire-change": {
+  "set": "automotive",
+  "title": "Tire change",
+  "depicts": "Wheel with a refresh badge",
+  "use": "Tire change / new tyres",
+  "tags": [
+   "tire change",
+   "tyre change",
+   "new tires",
+   "wheel",
+   "fitting"
+  ]
+ },
+ "brake-check": {
+  "set": "automotive",
+  "title": "Brake check",
+  "depicts": "Brake disc with a check badge",
+  "use": "Brake check / brake service",
+  "tags": [
+   "brake check",
+   "brakes",
+   "brake disc",
+   "pads",
+   "safety"
+  ]
+ },
+ "wheel-alignment": {
+  "set": "automotive",
+  "title": "Wheel alignment",
+  "depicts": "Two front wheels toed in on an axle",
+  "use": "Wheel alignment / tracking",
+  "tags": [
+   "wheel alignment",
+   "tracking",
+   "axle",
+   "steering",
+   "tyres"
+  ]
+ },
+ "diagnostic": {
+  "set": "automotive",
+  "title": "Diagnostic",
+  "depicts": "Scan tablet with a pulse line",
+  "use": "Diagnostics / OBD scan",
+  "tags": [
+   "diagnostic",
+   "obd",
+   "scan tool",
+   "fault codes",
+   "computer check"
+  ]
+ },
+ "car-lift": {
+  "set": "automotive",
+  "title": "Car lift",
+  "depicts": "Car on a scissor lift",
+  "use": "Car lift / workshop bay",
+  "tags": [
+   "car lift",
+   "hoist",
+   "workshop",
+   "garage bay",
+   "raise"
+  ]
+ },
+ "car-jack": {
+  "set": "automotive",
+  "title": "Car jack",
+  "depicts": "Scissor jack",
+  "use": "Car jack / lift the car",
+  "tags": [
+   "car jack",
+   "jack",
+   "lift",
+   "flat tire",
+   "tool"
+  ]
+ },
+ "mechanic": {
+  "set": "automotive",
+  "title": "Mechanic",
+  "depicts": "Figure in a cap with a wrench",
+  "use": "Mechanic / technician",
+  "tags": [
+   "mechanic",
+   "technician",
+   "garage",
+   "repair",
+   "staff"
+  ]
+ },
+ "torque-wrench": {
+  "set": "automotive",
+  "title": "Torque wrench",
+  "depicts": "Long wrench with a socket head",
+  "use": "Torque wrench / tighten",
+  "tags": [
+   "torque wrench",
+   "wrench",
+   "tighten",
+   "wheel nuts",
+   "tool"
+  ]
+ },
+ "socket-set": {
+  "set": "automotive",
+  "title": "Socket set",
+  "depicts": "Case of sockets",
+  "use": "Socket set / tool kit",
+  "tags": [
+   "socket set",
+   "sockets",
+   "tool kit",
+   "ratchet",
+   "workshop"
+  ]
+ },
+ "spark-plug": {
+  "set": "automotive",
+  "title": "Spark plug",
+  "depicts": "Spark plug",
+  "use": "Spark plug / ignition",
+  "tags": [
+   "spark plug",
+   "ignition",
+   "engine",
+   "part",
+   "service"
+  ]
+ },
+ "oil-change": {
+  "set": "automotive",
+  "title": "Oil change",
+  "depicts": "Oil can with a refresh badge",
+  "use": "Oil change / engine oil",
+  "tags": [
+   "oil change",
+   "engine oil",
+   "lubricant",
+   "service",
+   "oil can"
+  ]
+ },
+ "oil-filter": {
+  "set": "automotive",
+  "title": "Oil filter",
+  "depicts": "Ribbed filter canister",
+  "use": "Oil filter / part",
+  "tags": [
+   "oil filter",
+   "filter",
+   "engine",
+   "part",
+   "service"
+  ]
+ },
+ "air-filter": {
+  "set": "automotive",
+  "title": "Air filter",
+  "depicts": "Pleated panel filter",
+  "use": "Air filter / part",
+  "tags": [
+   "air filter",
+   "filter",
+   "cabin filter",
+   "engine",
+   "part"
+  ]
+ },
+ "coolant": {
+  "set": "automotive",
+  "title": "Coolant",
+  "depicts": "Bottle with a thermometer badge",
+  "use": "Coolant / antifreeze",
+  "tags": [
+   "coolant",
+   "antifreeze",
+   "radiator",
+   "engine temperature",
+   "fluid"
+  ]
+ },
+ "wiper-blade": {
+  "set": "automotive",
+  "title": "Wiper blade",
+  "depicts": "Windscreen with a wiper",
+  "use": "Wipers / wiper blade",
+  "tags": [
+   "wiper blade",
+   "wipers",
+   "windscreen",
+   "rain",
+   "part"
+  ]
+ },
+ "windshield-repair": {
+  "set": "automotive",
+  "title": "Windshield repair",
+  "depicts": "Windscreen with a crack",
+  "use": "Windscreen repair / chip",
+  "tags": [
+   "windshield repair",
+   "windscreen",
+   "crack",
+   "chip",
+   "glass"
+  ]
+ },
+ "detailing": {
+  "set": "automotive",
+  "title": "Detailing",
+  "depicts": "Car with two sparkles",
+  "use": "Car detailing / valet",
+  "tags": [
+   "detailing",
+   "valet",
+   "car cleaning",
+   "polish",
+   "shine"
+  ]
+ },
+ "service-history": {
+  "set": "automotive",
+  "title": "Service history",
+  "depicts": "Book with a wrench",
+  "use": "Service history / logbook",
+  "tags": [
+   "service history",
+   "logbook",
+   "maintenance record",
+   "service book",
+   "records"
+  ]
+ },
+ "parts-order": {
+  "set": "automotive",
+  "title": "Parts order",
+  "depicts": "Box with a cog badge",
+  "use": "Order parts / spare parts",
+  "tags": [
+   "parts order",
+   "spare parts",
+   "car parts",
+   "order",
+   "supplies"
+  ]
+ },
+ "check-engine": {
+  "set": "automotive",
+  "title": "Check engine",
+  "depicts": "Engine with an alert badge",
+  "use": "Check engine light / engine fault",
+  "tags": [
+   "check engine",
+   "engine light",
+   "engine fault",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "oil-pressure-light": {
+  "set": "automotive",
+  "title": "Oil pressure light",
+  "depicts": "Oil can with a drip",
+  "use": "Oil pressure warning light",
+  "tags": [
+   "oil pressure",
+   "oil light",
+   "low oil",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "traction-control": {
+  "set": "automotive",
+  "title": "Traction control",
+  "depicts": "Car with skid marks",
+  "use": "Traction control / skid warning",
+  "tags": [
+   "traction control",
+   "skid",
+   "esp",
+   "stability",
+   "dashboard"
+  ]
+ },
+ "coolant-temp-light": {
+  "set": "automotive",
+  "title": "Coolant temperature light",
+  "depicts": "Thermometer over waves",
+  "use": "Engine temperature warning light",
+  "tags": [
+   "coolant temperature",
+   "overheating",
+   "engine temperature",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "brake-warning": {
+  "set": "automotive",
+  "title": "Brake warning",
+  "depicts": "Ringed circle with an exclamation mark",
+  "use": "Brake warning light",
+  "tags": [
+   "brake warning",
+   "brake light",
+   "brake fault",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "parking-brake-light": {
+  "set": "automotive",
+  "title": "Parking brake light",
+  "depicts": "Ringed circle with a P",
+  "use": "Parking brake / handbrake on",
+  "tags": [
+   "parking brake",
+   "handbrake",
+   "brake on",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "car-seat": {
+  "set": "automotive",
+  "title": "Car seat",
+  "depicts": "Seat in profile",
+  "use": "Car seat / seating",
+  "tags": [
+   "car seat",
+   "seat",
+   "seating",
+   "interior",
+   "driver seat"
+  ]
+ },
+ "seatbelt-light": {
+  "set": "automotive",
+  "title": "Seatbelt light",
+  "depicts": "Seat with a belt across it",
+  "use": "Seatbelt reminder",
+  "tags": [
+   "seatbelt",
+   "belt reminder",
+   "buckle up",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "airbag-light": {
+  "set": "automotive",
+  "title": "Airbag light",
+  "depicts": "Seat facing an inflated airbag",
+  "use": "Airbag warning light",
+  "tags": [
+   "airbag",
+   "srs",
+   "airbag fault",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "low-fuel-light": {
+  "set": "automotive",
+  "title": "Low fuel light",
+  "depicts": "Gauge with the needle on empty",
+  "use": "Low fuel / fuel gauge",
+  "tags": [
+   "low fuel",
+   "fuel gauge",
+   "empty",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "tire-pressure-light": {
+  "set": "automotive",
+  "title": "Tire pressure light",
+  "depicts": "Tire section with an exclamation mark",
+  "use": "Tire pressure warning (TPMS)",
+  "tags": [
+   "tire pressure",
+   "tpms",
+   "low pressure",
+   "warning light",
+   "dashboard"
+  ]
+ },
+ "hazard-lights": {
+  "set": "automotive",
+  "title": "Hazard lights",
+  "depicts": "Triangle inside a triangle",
+  "use": "Hazard lights / warning flashers",
+  "tags": [
+   "hazard lights",
+   "hazards",
+   "flashers",
+   "emergency",
+   "dashboard"
+  ]
+ },
+ "high-beam": {
+  "set": "automotive",
+  "title": "High beam",
+  "depicts": "Headlamp with straight beams",
+  "use": "High beam / main beam",
+  "tags": [
+   "high beam",
+   "main beam",
+   "headlights",
+   "lights",
+   "dashboard"
+  ]
+ },
+ "low-beam": {
+  "set": "automotive",
+  "title": "Low beam",
+  "depicts": "Headlamp with dipped beams",
+  "use": "Low beam / dipped headlights",
+  "tags": [
+   "low beam",
+   "dipped beam",
+   "headlights",
+   "lights",
+   "dashboard"
+  ]
+ },
+ "odometer": {
+  "set": "automotive",
+  "title": "Odometer",
+  "depicts": "Gauge over a mileage counter",
+  "use": "Odometer / mileage",
+  "tags": [
+   "odometer",
+   "mileage",
+   "distance",
+   "speedometer",
+   "dashboard"
+  ]
+ },
+ "cruise-control": {
+  "set": "automotive",
+  "title": "Cruise control",
+  "depicts": "Gauge with a right arrow badge",
+  "use": "Cruise control / set speed",
+  "tags": [
+   "cruise control",
+   "set speed",
+   "speed limiter",
+   "driver assist",
+   "dashboard"
+  ]
+ },
+ "seatbelt": {
+  "set": "automotive",
+  "title": "Seatbelt",
+  "depicts": "Belt latch in a buckle",
+  "use": "Seatbelt / buckle",
+  "tags": [
+   "seatbelt",
+   "buckle",
+   "belt",
+   "safety",
+   "interior"
+  ]
+ },
+ "child-seat": {
+  "set": "automotive",
+  "title": "Child seat",
+  "depicts": "Child seat with a child's head",
+  "use": "Child car seat / infant carrier",
+  "tags": [
+   "child seat",
+   "infant carrier",
+   "baby seat",
+   "car seat",
+   "family"
+  ]
+ },
+ "horn": {
+  "set": "automotive",
+  "title": "Horn",
+  "depicts": "Steering wheel with sound lines",
+  "use": "Horn / honk",
+  "tags": [
+   "horn",
+   "honk",
+   "beep",
+   "sound",
+   "car"
+  ]
+ },
+ "side-mirror": {
+  "set": "automotive",
+  "title": "Side mirror",
+  "depicts": "Wing mirror on its mount",
+  "use": "Side mirror / wing mirror",
+  "tags": [
+   "side mirror",
+   "wing mirror",
+   "mirror",
+   "blind spot",
+   "car"
+  ]
+ },
+ "car-door": {
+  "set": "automotive",
+  "title": "Car door",
+  "depicts": "Door with a window and a handle",
+  "use": "Car door / doors",
+  "tags": [
+   "car door",
+   "door",
+   "unlock",
+   "entry",
+   "car"
+  ]
+ },
+ "trunk": {
+  "set": "automotive",
+  "title": "Trunk",
+  "depicts": "Car with its boot open",
+  "use": "Trunk / boot",
+  "tags": [
+   "trunk",
+   "boot",
+   "luggage space",
+   "tailgate",
+   "car"
+  ]
+ },
+ "hood-open": {
+  "set": "automotive",
+  "title": "Hood open",
+  "depicts": "Car with its bonnet open",
+  "use": "Hood / bonnet open",
+  "tags": [
+   "hood",
+   "bonnet",
+   "engine bay",
+   "open",
+   "car"
+  ]
+ },
+ "parking-sensor": {
+  "set": "automotive",
+  "title": "Parking sensor",
+  "depicts": "Car with sensor arcs behind",
+  "use": "Parking sensors / park assist",
+  "tags": [
+   "parking sensor",
+   "park assist",
+   "proximity",
+   "reversing",
+   "car"
+  ]
+ },
+ "rear-camera": {
+  "set": "automotive",
+  "title": "Rear camera",
+  "depicts": "Screen with parking guide lines",
+  "use": "Rear-view camera / reversing camera",
+  "tags": [
+   "rear camera",
+   "reversing camera",
+   "backup camera",
+   "parking",
+   "screen"
+  ]
+ },
+ "car-loan": {
+  "set": "automotive",
+  "title": "Car loan",
+  "depicts": "Car with a coin badge",
+  "use": "Car finance / car loan",
+  "tags": [
+   "car loan",
+   "car finance",
+   "payments",
+   "credit",
+   "buy"
+  ]
+ },
+ "car-insurance": {
+  "set": "automotive",
+  "title": "Car insurance",
+  "depicts": "Car with a shield badge",
+  "use": "Car insurance / cover",
+  "tags": [
+   "car insurance",
+   "motor insurance",
+   "cover",
+   "policy",
+   "protection"
+  ]
+ },
+ "trade-in": {
+  "set": "automotive",
+  "title": "Trade-in",
+  "depicts": "Car with a refresh badge",
+  "use": "Trade in / part exchange",
+  "tags": [
+   "trade-in",
+   "part exchange",
+   "swap",
+   "sell car",
+   "upgrade"
+  ]
+ },
+ "car-lease": {
+  "set": "automotive",
+  "title": "Car lease",
+  "depicts": "Car with a clock badge",
+  "use": "Car lease / subscription",
+  "tags": [
+   "car lease",
+   "leasing",
+   "subscription",
+   "contract hire",
+   "monthly"
+  ]
+ },
+ "car-valuation": {
+  "set": "automotive",
+  "title": "Car valuation",
+  "depicts": "Car with an up arrow badge",
+  "use": "Car valuation / what is it worth",
+  "tags": [
+   "car valuation",
+   "value",
+   "appraisal",
+   "price check",
+   "worth"
+  ]
+ },
+ "car-review": {
+  "set": "automotive",
+  "title": "Car review",
+  "depicts": "Car with a star badge",
+  "use": "Car reviews / ratings",
+  "tags": [
+   "car review",
+   "rating",
+   "review",
+   "favourite car",
+   "star"
+  ]
+ },
+ "test-drive": {
+  "set": "automotive",
+  "title": "Test drive",
+  "depicts": "Car with a right arrow badge",
+  "use": "Book a test drive",
+  "tags": [
+   "test drive",
+   "try",
+   "drive",
+   "dealer",
+   "book"
+  ]
+ },
+ "electric-car": {
+  "set": "automotive",
+  "title": "Electric car",
+  "depicts": "Car with a bolt badge",
+  "use": "Electric vehicle / EV",
+  "tags": [
+   "electric car",
+   "ev",
+   "electric vehicle",
+   "battery",
+   "zero emission"
+  ]
+ },
+ "hybrid-car": {
+  "set": "automotive",
+  "title": "Hybrid car",
+  "depicts": "Car with a drop and a bolt",
+  "use": "Hybrid vehicle",
+  "tags": [
+   "hybrid",
+   "hybrid car",
+   "phev",
+   "fuel and electric",
+   "efficient"
+  ]
+ },
+ "car-for-sale": {
+  "set": "automotive",
+  "title": "Car for sale",
+  "depicts": "Car with a price tag",
+  "use": "Car for sale / listing",
+  "tags": [
+   "car for sale",
+   "listing",
+   "used car",
+   "price",
+   "sell"
+  ]
+ },
+ "dealership": {
+  "set": "automotive",
+  "title": "Dealership",
+  "depicts": "Showroom with a car",
+  "use": "Car dealership / showroom",
+  "tags": [
+   "dealership",
+   "showroom",
+   "car dealer",
+   "garage",
+   "buy"
+  ]
+ },
+ "vehicle-history": {
+  "set": "automotive",
+  "title": "Vehicle history",
+  "depicts": "Report with a car",
+  "use": "Vehicle history check / report",
+  "tags": [
+   "vehicle history",
+   "history check",
+   "car report",
+   "previous owners",
+   "records"
+  ]
+ },
+ "car-registration": {
+  "set": "automotive",
+  "title": "Car registration",
+  "depicts": "Card with a car",
+  "use": "Registration / logbook",
+  "tags": [
+   "car registration",
+   "logbook",
+   "v5",
+   "ownership",
+   "document"
+  ]
+ },
+ "vin": {
+  "set": "automotive",
+  "title": "VIN",
+  "depicts": "Plate with a car and lines",
+  "use": "Vehicle identification number",
+  "tags": [
+   "vin",
+   "chassis number",
+   "vehicle id",
+   "plate",
+   "identify"
+  ]
+ },
+ "car-warranty": {
+  "set": "automotive",
+  "title": "Car warranty",
+  "depicts": "Shield with a car",
+  "use": "Car warranty / guarantee",
+  "tags": [
+   "car warranty",
+   "warranty",
+   "guarantee",
+   "cover",
+   "protection"
+  ]
+ },
+ "car-compare": {
+  "set": "automotive",
+  "title": "Car compare",
+  "depicts": "A car outline in front of a car silhouette",
+  "use": "Compare cars",
+  "tags": [
+   "car compare",
+   "compare",
+   "versus",
+   "side by side",
+   "choose"
+  ]
+ },
+ "keyless-entry": {
+  "set": "automotive",
+  "title": "Keyless entry",
+  "depicts": "Key fob sending a signal",
+  "use": "Keyless entry / remote unlock",
+  "tags": [
+   "keyless entry",
+   "key fob",
+   "remote unlock",
+   "proximity key",
+   "signal"
+  ]
+ },
+ "sedan": {
+  "set": "automotive",
+  "title": "Sedan",
+  "depicts": "Long three-box car",
+  "use": "Sedan / saloon",
+  "tags": [
+   "sedan",
+   "saloon",
+   "car",
+   "body type",
+   "four-door"
+  ]
+ },
+ "hatchback": {
+  "set": "automotive",
+  "title": "Hatchback",
+  "depicts": "Car with a steep back",
+  "use": "Hatchback",
+  "tags": [
+   "hatchback",
+   "hatch",
+   "compact car",
+   "body type",
+   "city car"
+  ]
+ },
+ "suv": {
+  "set": "automotive",
+  "title": "SUV",
+  "depicts": "Tall boxy car",
+  "use": "SUV / 4x4",
+  "tags": [
+   "suv",
+   "4x4",
+   "crossover",
+   "body type",
+   "off-road"
+  ]
+ },
+ "pickup-truck": {
+  "set": "automotive",
+  "title": "Pickup truck",
+  "depicts": "Cab with an open bed",
+  "use": "Pickup truck",
+  "tags": [
+   "pickup truck",
+   "pickup",
+   "truck",
+   "body type",
+   "ute"
+  ]
+ },
+ "convertible": {
+  "set": "automotive",
+  "title": "Convertible",
+  "depicts": "Open-top car with a windscreen",
+  "use": "Convertible / cabriolet",
+  "tags": [
+   "convertible",
+   "cabriolet",
+   "open top",
+   "body type",
+   "roadster"
+  ]
+ },
+ "sports-car": {
+  "set": "automotive",
+  "title": "Sports car",
+  "depicts": "Low wedge-shaped car",
+  "use": "Sports car / performance",
+  "tags": [
+   "sports car",
+   "supercar",
+   "performance",
+   "body type",
+   "coupe"
+  ]
+ },
+ "minivan": {
+  "set": "automotive",
+  "title": "Minivan",
+  "depicts": "One-box van with three windows",
+  "use": "Minivan / MPV",
+  "tags": [
+   "minivan",
+   "mpv",
+   "people carrier",
+   "body type",
+   "family car"
+  ]
+ },
+ "classic-car": {
+  "set": "automotive",
+  "title": "Classic car",
+  "depicts": "Rounded vintage car",
+  "use": "Classic car / vintage",
+  "tags": [
+   "classic car",
+   "vintage",
+   "retro",
+   "body type",
+   "beetle"
+  ]
  }
 }
