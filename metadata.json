@@ -29229,5 +29229,980 @@
    "watch",
    "broadcast"
   ]
+ },
+ "smart-bulb": {
+  "set": "smart-home",
+  "title": "Smart bulb",
+  "depicts": "Light bulb with signal arcs",
+  "use": "Smart light / connected bulb",
+  "tags": [
+   "smart bulb",
+   "smart light",
+   "connected lighting",
+   "lamp",
+   "iot"
+  ]
+ },
+ "smart-lamp": {
+  "set": "smart-home",
+  "title": "Smart lamp",
+  "depicts": "Desk lamp",
+  "use": "Smart lamp / table light",
+  "tags": [
+   "smart lamp",
+   "desk lamp",
+   "table lamp",
+   "reading light",
+   "lighting"
+  ]
+ },
+ "light-strip": {
+  "set": "smart-home",
+  "title": "Light strip",
+  "depicts": "LED strip with rays",
+  "use": "Light strip / LED tape",
+  "tags": [
+   "light strip",
+   "led strip",
+   "ambient light",
+   "tape light",
+   "lighting"
+  ]
+ },
+ "smart-plug": {
+  "set": "smart-home",
+  "title": "Smart plug",
+  "depicts": "Plug with signal arcs",
+  "use": "Smart plug / connected socket",
+  "tags": [
+   "smart plug",
+   "connected socket",
+   "outlet",
+   "power",
+   "iot"
+  ]
+ },
+ "smart-switch": {
+  "set": "smart-home",
+  "title": "Smart switch",
+  "depicts": "Wall switch with signal arcs",
+  "use": "Smart switch / connected switch",
+  "tags": [
+   "smart switch",
+   "wall switch",
+   "light switch",
+   "connected",
+   "iot"
+  ]
+ },
+ "dimmer": {
+  "set": "smart-home",
+  "title": "Dimmer",
+  "depicts": "Plate with a slider",
+  "use": "Dimmer / brightness",
+  "tags": [
+   "dimmer",
+   "brightness",
+   "slider",
+   "light level",
+   "lighting"
+  ]
+ },
+ "ceiling-fan": {
+  "set": "smart-home",
+  "title": "Ceiling fan",
+  "depicts": "Fan hanging from the ceiling",
+  "use": "Ceiling fan",
+  "tags": [
+   "ceiling fan",
+   "fan",
+   "cooling",
+   "airflow",
+   "climate"
+  ]
+ },
+ "thermostat": {
+  "set": "smart-home",
+  "title": "Thermostat",
+  "depicts": "Round dial with a scale",
+  "use": "Thermostat / heating control",
+  "tags": [
+   "thermostat",
+   "heating",
+   "temperature",
+   "climate",
+   "nest"
+  ]
+ },
+ "radiator-valve": {
+  "set": "smart-home",
+  "title": "Radiator valve",
+  "depicts": "Valve head on a pipe",
+  "use": "Smart radiator valve / TRV",
+  "tags": [
+   "radiator valve",
+   "trv",
+   "heating",
+   "room temperature",
+   "climate"
+  ]
+ },
+ "space-heater": {
+  "set": "smart-home",
+  "title": "Space heater",
+  "depicts": "Oil heater on wheels with heat rising",
+  "use": "Space heater / portable heat",
+  "tags": [
+   "space heater",
+   "fan heater",
+   "portable heater",
+   "heating",
+   "climate"
+  ]
+ },
+ "air-purifier": {
+  "set": "smart-home",
+  "title": "Air purifier",
+  "depicts": "Tower with a leaf on the front",
+  "use": "Air purifier / clean air",
+  "tags": [
+   "air purifier",
+   "clean air",
+   "filter",
+   "air quality",
+   "climate"
+  ]
+ },
+ "humidifier": {
+  "set": "smart-home",
+  "title": "Humidifier",
+  "depicts": "Vessel with rising mist",
+  "use": "Humidifier / moisture",
+  "tags": [
+   "humidifier",
+   "mist",
+   "moisture",
+   "humidity",
+   "climate"
+  ]
+ },
+ "smart-blinds": {
+  "set": "smart-home",
+  "title": "Smart blinds",
+  "depicts": "Window with slats and a cord",
+  "use": "Smart blinds / shades",
+  "tags": [
+   "smart blinds",
+   "shades",
+   "window blinds",
+   "privacy",
+   "daylight"
+  ]
+ },
+ "smart-curtains": {
+  "set": "smart-home",
+  "title": "Smart curtains",
+  "depicts": "Curtains drawn on a rail",
+  "use": "Smart curtains / drapes",
+  "tags": [
+   "smart curtains",
+   "drapes",
+   "curtain motor",
+   "privacy",
+   "daylight"
+  ]
+ },
+ "robot-vacuum": {
+  "set": "smart-home",
+  "title": "Robot vacuum",
+  "depicts": "Round robot from above",
+  "use": "Robot vacuum / cleaning",
+  "tags": [
+   "robot vacuum",
+   "roomba",
+   "cleaning",
+   "vacuum",
+   "robot"
+  ]
+ },
+ "robot-mower": {
+  "set": "smart-home",
+  "title": "Robot mower",
+  "depicts": "Mower from above with its blade disc",
+  "use": "Robot mower / lawn",
+  "tags": [
+   "robot mower",
+   "lawn mower",
+   "garden",
+   "grass",
+   "robot"
+  ]
+ },
+ "smart-speaker": {
+  "set": "smart-home",
+  "title": "Smart speaker",
+  "depicts": "Cylinder speaker with a light ring",
+  "use": "Smart speaker",
+  "tags": [
+   "smart speaker",
+   "speaker",
+   "voice speaker",
+   "music",
+   "assistant"
+  ]
+ },
+ "smart-display": {
+  "set": "smart-home",
+  "title": "Smart display",
+  "depicts": "Screen on a wedge stand",
+  "use": "Smart display / home hub screen",
+  "tags": [
+   "smart display",
+   "hub screen",
+   "nest hub",
+   "echo show",
+   "screen"
+  ]
+ },
+ "streaming-stick": {
+  "set": "smart-home",
+  "title": "Streaming stick",
+  "depicts": "Dongle with a plug",
+  "use": "Streaming stick / TV dongle",
+  "tags": [
+   "streaming stick",
+   "dongle",
+   "chromecast",
+   "fire stick",
+   "tv"
+  ]
+ },
+ "remote-control": {
+  "set": "smart-home",
+  "title": "Remote control",
+  "depicts": "Remote with a pad and buttons",
+  "use": "Remote control",
+  "tags": [
+   "remote control",
+   "remote",
+   "tv remote",
+   "clicker",
+   "control"
+  ]
+ },
+ "smart-kettle": {
+  "set": "smart-home",
+  "title": "Smart kettle",
+  "depicts": "Kettle with signal arcs",
+  "use": "Smart kettle",
+  "tags": [
+   "smart kettle",
+   "kettle",
+   "boil",
+   "tea",
+   "appliance"
+  ]
+ },
+ "smart-oven": {
+  "set": "smart-home",
+  "title": "Smart oven",
+  "depicts": "Oven with a window and dials",
+  "use": "Smart oven / cooker",
+  "tags": [
+   "smart oven",
+   "oven",
+   "cooker",
+   "cooking",
+   "appliance"
+  ]
+ },
+ "pet-feeder": {
+  "set": "smart-home",
+  "title": "Pet feeder",
+  "depicts": "Bowl of kibble with a clock badge",
+  "use": "Pet feeder / feeding schedule",
+  "tags": [
+   "pet feeder",
+   "feeder",
+   "pet food",
+   "cat",
+   "dog"
+  ]
+ },
+ "baby-monitor": {
+  "set": "smart-home",
+  "title": "Baby monitor",
+  "depicts": "Parent unit with an antenna",
+  "use": "Baby monitor / nursery",
+  "tags": [
+   "baby monitor",
+   "nursery",
+   "parent unit",
+   "child",
+   "camera"
+  ]
+ },
+ "wifi-mesh": {
+  "set": "smart-home",
+  "title": "Wi-Fi mesh",
+  "depicts": "Mesh node with signal either side",
+  "use": "Mesh Wi-Fi / extender",
+  "tags": [
+   "wifi mesh",
+   "mesh",
+   "extender",
+   "coverage",
+   "network"
+  ]
+ },
+ "smart-lock": {
+  "set": "smart-home",
+  "title": "Smart lock",
+  "depicts": "Door lock with a keypad and handle",
+  "use": "Smart lock / keyless door",
+  "tags": [
+   "smart lock",
+   "keypad lock",
+   "door lock",
+   "keyless",
+   "security"
+  ]
+ },
+ "doorbell-camera": {
+  "set": "smart-home",
+  "title": "Doorbell camera",
+  "depicts": "Doorbell with signal arcs",
+  "use": "Video doorbell",
+  "tags": [
+   "doorbell camera",
+   "video doorbell",
+   "ring",
+   "front door",
+   "security"
+  ]
+ },
+ "indoor-camera": {
+  "set": "smart-home",
+  "title": "Indoor camera",
+  "depicts": "Round camera on a stand",
+  "use": "Indoor camera / home cam",
+  "tags": [
+   "indoor camera",
+   "home camera",
+   "pet cam",
+   "monitor",
+   "security"
+  ]
+ },
+ "floodlight-camera": {
+  "set": "smart-home",
+  "title": "Floodlight camera",
+  "depicts": "Camera under two floodlights",
+  "use": "Floodlight camera / outdoor light",
+  "tags": [
+   "floodlight camera",
+   "outdoor camera",
+   "security light",
+   "driveway",
+   "security"
+  ]
+ },
+ "door-chime": {
+  "set": "smart-home",
+  "title": "Door chime",
+  "depicts": "Door with a bell badge",
+  "use": "Door chime / entry alert",
+  "tags": [
+   "door chime",
+   "entry alert",
+   "door open",
+   "bell",
+   "notification"
+  ]
+ },
+ "motion-sensor": {
+  "set": "smart-home",
+  "title": "Motion sensor",
+  "depicts": "Dome sensor with waves",
+  "use": "Motion sensor / PIR",
+  "tags": [
+   "motion sensor",
+   "pir",
+   "movement",
+   "detector",
+   "sensor"
+  ]
+ },
+ "contact-sensor": {
+  "set": "smart-home",
+  "title": "Contact sensor",
+  "depicts": "Two sensor halves with a gap",
+  "use": "Door and window sensor",
+  "tags": [
+   "contact sensor",
+   "door sensor",
+   "window sensor",
+   "open close",
+   "sensor"
+  ]
+ },
+ "glass-break-sensor": {
+  "set": "smart-home",
+  "title": "Glass break sensor",
+  "depicts": "Two-pane window with an alert badge",
+  "use": "Glass break sensor",
+  "tags": [
+   "glass break",
+   "window",
+   "shatter",
+   "intrusion",
+   "sensor"
+  ]
+ },
+ "water-leak-sensor": {
+  "set": "smart-home",
+  "title": "Water leak sensor",
+  "depicts": "Puck with a drop above",
+  "use": "Water leak sensor / flood alert",
+  "tags": [
+   "water leak",
+   "flood sensor",
+   "leak detector",
+   "drip",
+   "sensor"
+  ]
+ },
+ "temperature-sensor": {
+  "set": "smart-home",
+  "title": "Temperature sensor",
+  "depicts": "Sensor with a thermometer",
+  "use": "Room temperature sensor",
+  "tags": [
+   "temperature sensor",
+   "room temperature",
+   "thermometer",
+   "climate",
+   "sensor"
+  ]
+ },
+ "air-quality-monitor": {
+  "set": "smart-home",
+  "title": "Air quality monitor",
+  "depicts": "Device with wind lines",
+  "use": "Air quality / CO2 monitor",
+  "tags": [
+   "air quality",
+   "co2",
+   "monitor",
+   "pollution",
+   "sensor"
+  ]
+ },
+ "co-detector": {
+  "set": "smart-home",
+  "title": "CO detector",
+  "depicts": "Round detector with wavy gas lines",
+  "use": "Carbon monoxide detector",
+  "tags": [
+   "co detector",
+   "carbon monoxide",
+   "gas",
+   "alarm",
+   "sensor"
+  ]
+ },
+ "presence-sensor": {
+  "set": "smart-home",
+  "title": "Presence sensor",
+  "depicts": "Figure with signal arcs",
+  "use": "Presence detection / occupancy",
+  "tags": [
+   "presence",
+   "occupancy",
+   "someone home",
+   "radar",
+   "sensor"
+  ]
+ },
+ "light-sensor": {
+  "set": "smart-home",
+  "title": "Light sensor",
+  "depicts": "Dome sensor under sun rays",
+  "use": "Light sensor / lux",
+  "tags": [
+   "light sensor",
+   "lux",
+   "daylight",
+   "brightness",
+   "sensor"
+  ]
+ },
+ "alarm-panel": {
+  "set": "smart-home",
+  "title": "Alarm panel",
+  "depicts": "Panel with a screen and a keypad",
+  "use": "Alarm panel / keypad",
+  "tags": [
+   "alarm panel",
+   "keypad",
+   "security system",
+   "arm",
+   "control"
+  ]
+ },
+ "alarm-armed": {
+  "set": "smart-home",
+  "title": "Alarm armed",
+  "depicts": "House with a shield badge",
+  "use": "Alarm armed / home secured",
+  "tags": [
+   "alarm armed",
+   "armed",
+   "secured",
+   "protected",
+   "security"
+  ]
+ },
+ "alarm-disarmed": {
+  "set": "smart-home",
+  "title": "Alarm disarmed",
+  "depicts": "House with a pause badge",
+  "use": "Alarm disarmed / paused",
+  "tags": [
+   "alarm disarmed",
+   "disarmed",
+   "paused",
+   "off",
+   "security"
+  ]
+ },
+ "panic-button": {
+  "set": "smart-home",
+  "title": "Panic button",
+  "depicts": "Round button with an exclamation mark",
+  "use": "Panic button / SOS",
+  "tags": [
+   "panic button",
+   "sos",
+   "emergency",
+   "help",
+   "alarm"
+  ]
+ },
+ "garage-door": {
+  "set": "smart-home",
+  "title": "Garage door",
+  "depicts": "Garage with a roll-up door",
+  "use": "Garage door opener",
+  "tags": [
+   "garage door",
+   "garage",
+   "roller door",
+   "opener",
+   "driveway"
+  ]
+ },
+ "gate-opener": {
+  "set": "smart-home",
+  "title": "Gate opener",
+  "depicts": "Gate with signal arcs",
+  "use": "Gate opener / driveway gate",
+  "tags": [
+   "gate opener",
+   "gate",
+   "driveway",
+   "access",
+   "remote"
+  ]
+ },
+ "package-detected": {
+  "set": "smart-home",
+  "title": "Package detected",
+  "depicts": "Box with a bell badge",
+  "use": "Package detected / delivery alert",
+  "tags": [
+   "package detected",
+   "delivery alert",
+   "parcel",
+   "doorstep",
+   "notification"
+  ]
+ },
+ "sprinkler": {
+  "set": "smart-home",
+  "title": "Sprinkler",
+  "depicts": "Sprinkler head with a fan of spray dashes",
+  "use": "Sprinkler / irrigation",
+  "tags": [
+   "sprinkler",
+   "irrigation",
+   "watering",
+   "lawn",
+   "garden"
+  ]
+ },
+ "smart-valve": {
+  "set": "smart-home",
+  "title": "Smart valve",
+  "depicts": "Valve on a pipe with signal arcs",
+  "use": "Smart water valve / shut-off",
+  "tags": [
+   "smart valve",
+   "water shut-off",
+   "valve",
+   "leak",
+   "plumbing"
+  ]
+ },
+ "pool-monitor": {
+  "set": "smart-home",
+  "title": "Pool monitor",
+  "depicts": "Floating sensor on waves",
+  "use": "Pool monitor / water quality",
+  "tags": [
+   "pool monitor",
+   "pool",
+   "water quality",
+   "chlorine",
+   "sensor"
+  ]
+ },
+ "smart-garden": {
+  "set": "smart-home",
+  "title": "Smart garden",
+  "depicts": "Planter with sprouts under a light bar",
+  "use": "Smart garden / indoor herbs",
+  "tags": [
+   "smart garden",
+   "indoor garden",
+   "herbs",
+   "grow light",
+   "plants"
+  ]
+ },
+ "hub": {
+  "set": "smart-home",
+  "title": "Hub",
+  "depicts": "Hub with four linked devices",
+  "use": "Smart home hub / bridge",
+  "tags": [
+   "hub",
+   "bridge",
+   "gateway",
+   "zigbee",
+   "smart home"
+  ]
+ },
+ "voice-assistant": {
+  "set": "smart-home",
+  "title": "Voice assistant",
+  "depicts": "Speech bubble with sound bars",
+  "use": "Voice assistant / voice control",
+  "tags": [
+   "voice assistant",
+   "voice control",
+   "alexa",
+   "google assistant",
+   "siri"
+  ]
+ },
+ "app-control": {
+  "set": "smart-home",
+  "title": "App control",
+  "depicts": "Phone with a house on screen",
+  "use": "Control from the app",
+  "tags": [
+   "app control",
+   "smart home app",
+   "remote control",
+   "phone",
+   "control"
+  ]
+ },
+ "automation": {
+  "set": "smart-home",
+  "title": "Automation",
+  "depicts": "Two blocks joined by an elbow arrow",
+  "use": "Automation / flow",
+  "tags": [
+   "automation",
+   "flow",
+   "workflow",
+   "if this then that",
+   "rule"
+  ]
+ },
+ "trigger": {
+  "set": "smart-home",
+  "title": "Trigger",
+  "depicts": "Bolt starting a line",
+  "use": "Automation trigger / when",
+  "tags": [
+   "trigger",
+   "when",
+   "event",
+   "start",
+   "automation"
+  ]
+ },
+ "condition": {
+  "set": "smart-home",
+  "title": "Condition",
+  "depicts": "Decision diamond splitting into two ends",
+  "use": "Automation condition / if",
+  "tags": [
+   "condition",
+   "if",
+   "rule",
+   "branch",
+   "automation"
+  ]
+ },
+ "routine": {
+  "set": "smart-home",
+  "title": "Routine",
+  "depicts": "List with a clock badge",
+  "use": "Routine / daily automation",
+  "tags": [
+   "routine",
+   "daily routine",
+   "morning routine",
+   "sequence",
+   "automation"
+  ]
+ },
+ "scene": {
+  "set": "smart-home",
+  "title": "Scene",
+  "depicts": "House with a sparkle badge",
+  "use": "Scene / mood",
+  "tags": [
+   "scene",
+   "mood",
+   "preset",
+   "ambience",
+   "smart home"
+  ]
+ },
+ "schedule": {
+  "set": "smart-home",
+  "title": "Schedule",
+  "depicts": "House with a clock badge",
+  "use": "Home schedule / timer",
+  "tags": [
+   "schedule",
+   "timer",
+   "home schedule",
+   "on off times",
+   "smart home"
+  ]
+ },
+ "geofence": {
+  "set": "smart-home",
+  "title": "Geofence",
+  "depicts": "Pin over a ring",
+  "use": "Geofence / arrive and leave",
+  "tags": [
+   "geofence",
+   "location",
+   "arrive",
+   "leave",
+   "radius"
+  ]
+ },
+ "home-mode": {
+  "set": "smart-home",
+  "title": "Home mode",
+  "depicts": "House with a figure inside",
+  "use": "Home mode / someone home",
+  "tags": [
+   "home mode",
+   "at home",
+   "occupied",
+   "mode",
+   "smart home"
+  ]
+ },
+ "presence": {
+  "set": "smart-home",
+  "title": "Presence",
+  "depicts": "House with two figures inside",
+  "use": "Who's home / household",
+  "tags": [
+   "presence",
+   "who's home",
+   "household",
+   "family",
+   "occupancy"
+  ]
+ },
+ "away-mode": {
+  "set": "smart-home",
+  "title": "Away mode",
+  "depicts": "House with a right arrow badge",
+  "use": "Away mode / nobody home",
+  "tags": [
+   "away mode",
+   "away",
+   "leaving",
+   "empty home",
+   "smart home"
+  ]
+ },
+ "night-mode": {
+  "set": "smart-home",
+  "title": "Night mode",
+  "depicts": "House with a moon badge",
+  "use": "Night mode / good night",
+  "tags": [
+   "night mode",
+   "good night",
+   "sleep",
+   "quiet hours",
+   "smart home"
+  ]
+ },
+ "vacation-mode": {
+  "set": "smart-home",
+  "title": "Vacation mode",
+  "depicts": "House with a globe badge",
+  "use": "Vacation mode / holiday",
+  "tags": [
+   "vacation mode",
+   "holiday",
+   "away",
+   "travel",
+   "smart home"
+  ]
+ },
+ "energy-monitor": {
+  "set": "smart-home",
+  "title": "Energy monitor",
+  "depicts": "House with a bolt badge",
+  "use": "Home energy monitor",
+  "tags": [
+   "energy monitor",
+   "power usage",
+   "consumption",
+   "electricity",
+   "smart home"
+  ]
+ },
+ "all-off": {
+  "set": "smart-home",
+  "title": "All off",
+  "depicts": "House with a power symbol",
+  "use": "Everything off",
+  "tags": [
+   "all off",
+   "power off",
+   "turn off",
+   "everything off",
+   "smart home"
+  ]
+ },
+ "eco-mode": {
+  "set": "smart-home",
+  "title": "Eco mode",
+  "depicts": "House with a leaf",
+  "use": "Eco mode / energy saving",
+  "tags": [
+   "eco mode",
+   "energy saving",
+   "green",
+   "efficient",
+   "smart home"
+  ]
+ },
+ "room": {
+  "set": "smart-home",
+  "title": "Room",
+  "depicts": "Room with a window and a door",
+  "use": "Room / area",
+  "tags": [
+   "room",
+   "area",
+   "floor plan",
+   "zone",
+   "space"
+  ]
+ },
+ "device-group": {
+  "set": "smart-home",
+  "title": "Device group",
+  "depicts": "Three stacked devices",
+  "use": "Device group / multiple devices",
+  "tags": [
+   "device group",
+   "devices",
+   "group",
+   "multiple",
+   "collection"
+  ]
+ },
+ "add-device": {
+  "set": "smart-home",
+  "title": "Add device",
+  "depicts": "Device with a plus",
+  "use": "Add device / set up",
+  "tags": [
+   "add device",
+   "new device",
+   "set up",
+   "pair",
+   "plus"
+  ]
+ },
+ "device-offline": {
+  "set": "smart-home",
+  "title": "Device offline",
+  "depicts": "Device with an x badge",
+  "use": "Device offline / unreachable",
+  "tags": [
+   "device offline",
+   "unreachable",
+   "disconnected",
+   "no response",
+   "error"
+  ]
+ },
+ "device-battery-low": {
+  "set": "smart-home",
+  "title": "Device battery low",
+  "depicts": "Device with a low battery",
+  "use": "Low battery / replace battery",
+  "tags": [
+   "battery low",
+   "replace battery",
+   "sensor battery",
+   "device",
+   "power"
+  ]
+ },
+ "pairing": {
+  "set": "smart-home",
+  "title": "Pairing",
+  "depicts": "Two devices joined by a link",
+  "use": "Pairing / connect a device",
+  "tags": [
+   "pairing",
+   "connect",
+   "link",
+   "bluetooth",
+   "setup"
+  ]
+ },
+ "firmware-update": {
+  "set": "smart-home",
+  "title": "Firmware update",
+  "depicts": "Chip with a refresh badge",
+  "use": "Firmware update",
+  "tags": [
+   "firmware update",
+   "update",
+   "chip",
+   "software",
+   "device"
+  ]
  }
 }
