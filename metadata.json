@@ -28253,5 +28253,981 @@
    "body type",
    "beetle"
   ]
+ },
+ "football": {
+  "set": "sports",
+  "title": "Football",
+  "depicts": "Ball with a pentagon and seams",
+  "use": "Football / soccer",
+  "tags": [
+   "football",
+   "soccer",
+   "ball",
+   "match",
+   "sport"
+  ]
+ },
+ "american-football": {
+  "set": "sports",
+  "title": "American football",
+  "depicts": "Oval ball with laces",
+  "use": "American football / rugby",
+  "tags": [
+   "american football",
+   "rugby",
+   "ball",
+   "nfl",
+   "sport"
+  ]
+ },
+ "basketball": {
+  "set": "sports",
+  "title": "Basketball",
+  "depicts": "Ball with crossed seams and two curves",
+  "use": "Basketball",
+  "tags": [
+   "basketball",
+   "ball",
+   "hoops",
+   "nba",
+   "sport"
+  ]
+ },
+ "baseball": {
+  "set": "sports",
+  "title": "Baseball",
+  "depicts": "Ball with two curved seams",
+  "use": "Baseball / softball",
+  "tags": [
+   "baseball",
+   "softball",
+   "ball",
+   "mlb",
+   "sport"
+  ]
+ },
+ "tennis": {
+  "set": "sports",
+  "title": "Tennis",
+  "depicts": "Diagonal racket with a string grid and a ball",
+  "use": "Tennis",
+  "tags": [
+   "tennis",
+   "racket",
+   "ball",
+   "court",
+   "sport"
+  ]
+ },
+ "padel": {
+  "set": "sports",
+  "title": "Padel",
+  "depicts": "Solid paddle with holes",
+  "use": "Padel / paddle tennis",
+  "tags": [
+   "padel",
+   "paddle",
+   "racket",
+   "court",
+   "sport"
+  ]
+ },
+ "badminton": {
+  "set": "sports",
+  "title": "Badminton",
+  "depicts": "Shuttlecock",
+  "use": "Badminton",
+  "tags": [
+   "badminton",
+   "shuttlecock",
+   "shuttle",
+   "racket sport",
+   "sport"
+  ]
+ },
+ "hockey": {
+  "set": "sports",
+  "title": "Hockey",
+  "depicts": "Stick and puck",
+  "use": "Hockey / ice hockey",
+  "tags": [
+   "hockey",
+   "ice hockey",
+   "stick",
+   "puck",
+   "sport"
+  ]
+ },
+ "bowling": {
+  "set": "sports",
+  "title": "Bowling",
+  "depicts": "Pin beside a ball",
+  "use": "Bowling / ten-pin",
+  "tags": [
+   "bowling",
+   "ten-pin",
+   "pins",
+   "strike",
+   "sport"
+  ]
+ },
+ "billiards": {
+  "set": "sports",
+  "title": "Billiards",
+  "depicts": "Triangle rack of balls",
+  "use": "Pool / snooker / billiards",
+  "tags": [
+   "billiards",
+   "pool",
+   "snooker",
+   "cue",
+   "sport"
+  ]
+ },
+ "darts": {
+  "set": "sports",
+  "title": "Darts",
+  "depicts": "Dart with flights",
+  "use": "Darts",
+  "tags": [
+   "darts",
+   "dart",
+   "board",
+   "bullseye",
+   "pub game"
+  ]
+ },
+ "boxing-glove": {
+  "set": "sports",
+  "title": "Boxing glove",
+  "depicts": "Boxing glove with a cuff",
+  "use": "Boxing",
+  "tags": [
+   "boxing",
+   "boxing glove",
+   "punch",
+   "fight",
+   "sport"
+  ]
+ },
+ "archery": {
+  "set": "sports",
+  "title": "Archery",
+  "depicts": "Bow with a level arrow",
+  "use": "Archery",
+  "tags": [
+   "archery",
+   "bow",
+   "arrow",
+   "target sport",
+   "sport"
+  ]
+ },
+ "golf-tee": {
+  "set": "sports",
+  "title": "Golf tee",
+  "depicts": "Ball on a tee",
+  "use": "Golf / tee off",
+  "tags": [
+   "golf",
+   "tee",
+   "tee off",
+   "ball",
+   "sport"
+  ]
+ },
+ "football-goal": {
+  "set": "sports",
+  "title": "Goal",
+  "depicts": "Goal frame with a net",
+  "use": "Goal / score",
+  "tags": [
+   "goal",
+   "net",
+   "score",
+   "football",
+   "match"
+  ]
+ },
+ "basketball-hoop": {
+  "set": "sports",
+  "title": "Basketball hoop",
+  "depicts": "Backboard with a hoop and net",
+  "use": "Hoop / basket",
+  "tags": [
+   "basketball hoop",
+   "basket",
+   "hoop",
+   "net",
+   "score"
+  ]
+ },
+ "scoreboard": {
+  "set": "sports",
+  "title": "Scoreboard",
+  "depicts": "Board with two score panels",
+  "use": "Scoreboard / live score",
+  "tags": [
+   "scoreboard",
+   "score",
+   "result",
+   "live score",
+   "match"
+  ]
+ },
+ "stadium": {
+  "set": "sports",
+  "title": "Stadium",
+  "depicts": "Bowl with two floodlights",
+  "use": "Stadium / venue",
+  "tags": [
+   "stadium",
+   "arena",
+   "venue",
+   "ground",
+   "match"
+  ]
+ },
+ "penalty-card": {
+  "set": "sports",
+  "title": "Penalty card",
+  "depicts": "Two cards held up",
+  "use": "Yellow card / red card",
+  "tags": [
+   "penalty card",
+   "yellow card",
+   "red card",
+   "booking",
+   "referee"
+  ]
+ },
+ "jersey": {
+  "set": "sports",
+  "title": "Jersey",
+  "depicts": "Sports shirt with a stripe",
+  "use": "Jersey / team kit",
+  "tags": [
+   "jersey",
+   "kit",
+   "shirt",
+   "team",
+   "uniform"
+  ]
+ },
+ "fixture": {
+  "set": "sports",
+  "title": "Fixture",
+  "depicts": "Calendar with a ball",
+  "use": "Fixture / match day",
+  "tags": [
+   "fixture",
+   "match day",
+   "schedule",
+   "kick-off",
+   "calendar"
+  ]
+ },
+ "tournament-bracket": {
+  "set": "sports",
+  "title": "Tournament bracket",
+  "depicts": "Knockout bracket",
+  "use": "Tournament / knockout",
+  "tags": [
+   "tournament",
+   "bracket",
+   "knockout",
+   "draw",
+   "cup"
+  ]
+ },
+ "pitch": {
+  "set": "sports",
+  "title": "Pitch",
+  "depicts": "Pitch with a halfway line and boxes",
+  "use": "Pitch / field",
+  "tags": [
+   "pitch",
+   "field",
+   "ground",
+   "formation",
+   "match"
+  ]
+ },
+ "finish-flag": {
+  "set": "sports",
+  "title": "Finish flag",
+  "depicts": "Chequered flag",
+  "use": "Finish / race result",
+  "tags": [
+   "finish",
+   "chequered flag",
+   "race",
+   "winner",
+   "end"
+  ]
+ },
+ "season-ticket": {
+  "set": "sports",
+  "title": "Season ticket",
+  "depicts": "Ticket with a ball",
+  "use": "Season ticket / membership",
+  "tags": [
+   "season ticket",
+   "ticket",
+   "membership",
+   "match pass",
+   "fan"
+  ]
+ },
+ "spin-bike": {
+  "set": "sports",
+  "title": "Spin bike",
+  "depicts": "Exercise bike with a flywheel",
+  "use": "Spin class / indoor cycling",
+  "tags": [
+   "spin bike",
+   "exercise bike",
+   "indoor cycling",
+   "cardio",
+   "gym"
+  ]
+ },
+ "treadmill": {
+  "set": "sports",
+  "title": "Treadmill",
+  "depicts": "Running deck with a console",
+  "use": "Treadmill / running machine",
+  "tags": [
+   "treadmill",
+   "running machine",
+   "cardio",
+   "run",
+   "gym"
+  ]
+ },
+ "rowing-machine": {
+  "set": "sports",
+  "title": "Rowing machine",
+  "depicts": "Rail with a seat and a flywheel",
+  "use": "Rowing machine / rower",
+  "tags": [
+   "rowing machine",
+   "rower",
+   "erg",
+   "cardio",
+   "gym"
+  ]
+ },
+ "gym-bench": {
+  "set": "sports",
+  "title": "Gym bench",
+  "depicts": "Incline bench",
+  "use": "Bench press / weight bench",
+  "tags": [
+   "gym bench",
+   "weight bench",
+   "bench press",
+   "incline",
+   "gym"
+  ]
+ },
+ "squat-rack": {
+  "set": "sports",
+  "title": "Squat rack",
+  "depicts": "Rack with a loaded bar",
+  "use": "Squat rack / power rack",
+  "tags": [
+   "squat rack",
+   "power rack",
+   "barbell",
+   "strength",
+   "gym"
+  ]
+ },
+ "pull-up-bar": {
+  "set": "sports",
+  "title": "Pull-up bar",
+  "depicts": "Figure hanging from a bar",
+  "use": "Pull-ups / calisthenics",
+  "tags": [
+   "pull-up bar",
+   "pull-ups",
+   "chin-up",
+   "calisthenics",
+   "gym"
+  ]
+ },
+ "kettlebell": {
+  "set": "sports",
+  "title": "Kettlebell",
+  "depicts": "Kettlebell",
+  "use": "Kettlebell / strength",
+  "tags": [
+   "kettlebell",
+   "weights",
+   "strength",
+   "swing",
+   "gym"
+  ]
+ },
+ "weight-plate": {
+  "set": "sports",
+  "title": "Weight plate",
+  "depicts": "Plate with a hole and grips",
+  "use": "Weight plate / load",
+  "tags": [
+   "weight plate",
+   "plate",
+   "weights",
+   "load",
+   "gym"
+  ]
+ },
+ "jump-rope": {
+  "set": "sports",
+  "title": "Jump rope",
+  "depicts": "Two handles with the rope below",
+  "use": "Skipping / jump rope",
+  "tags": [
+   "jump rope",
+   "skipping rope",
+   "cardio",
+   "warm-up",
+   "fitness"
+  ]
+ },
+ "resistance-band": {
+  "set": "sports",
+  "title": "Resistance band",
+  "depicts": "Band between two handles",
+  "use": "Resistance band / stretch",
+  "tags": [
+   "resistance band",
+   "stretch band",
+   "mobility",
+   "strength",
+   "fitness"
+  ]
+ },
+ "exercise-ball": {
+  "set": "sports",
+  "title": "Exercise ball",
+  "depicts": "Gym ball on the floor",
+  "use": "Pilates / exercise ball",
+  "tags": [
+   "exercise ball",
+   "pilates",
+   "gym ball",
+   "core",
+   "fitness"
+  ]
+ },
+ "yoga-mat": {
+  "set": "sports",
+  "title": "Yoga mat",
+  "depicts": "Mat half rolled up",
+  "use": "Yoga / mat class",
+  "tags": [
+   "yoga mat",
+   "yoga",
+   "mat",
+   "stretch",
+   "pilates"
+  ]
+ },
+ "foam-roller": {
+  "set": "sports",
+  "title": "Foam roller",
+  "depicts": "Ridged roller",
+  "use": "Foam roller / recovery",
+  "tags": [
+   "foam roller",
+   "recovery",
+   "massage",
+   "mobility",
+   "fitness"
+  ]
+ },
+ "punching-bag": {
+  "set": "sports",
+  "title": "Punching bag",
+  "depicts": "Heavy bag hung from the ceiling",
+  "use": "Boxing / heavy bag",
+  "tags": [
+   "punching bag",
+   "heavy bag",
+   "boxing",
+   "kickboxing",
+   "gym"
+  ]
+ },
+ "running-shoe": {
+  "set": "sports",
+  "title": "Running shoe",
+  "depicts": "Trainer with speed lines",
+  "use": "Running / jogging",
+  "tags": [
+   "running",
+   "running shoe",
+   "trainer",
+   "jogging",
+   "sneaker"
+  ]
+ },
+ "swim-goggles": {
+  "set": "sports",
+  "title": "Swim goggles",
+  "depicts": "Goggles over waves",
+  "use": "Swimming",
+  "tags": [
+   "swimming",
+   "goggles",
+   "pool",
+   "lane swim",
+   "water"
+  ]
+ },
+ "carabiner": {
+  "set": "sports",
+  "title": "Carabiner",
+  "depicts": "Carabiner with a rope through it",
+  "use": "Climbing / bouldering",
+  "tags": [
+   "climbing",
+   "carabiner",
+   "bouldering",
+   "rope",
+   "outdoor"
+  ]
+ },
+ "ice-skate": {
+  "set": "sports",
+  "title": "Ice skate",
+  "depicts": "Boot on a blade",
+  "use": "Ice skating",
+  "tags": [
+   "ice skate",
+   "skating",
+   "ice rink",
+   "figure skating",
+   "winter"
+  ]
+ },
+ "roller-skate": {
+  "set": "sports",
+  "title": "Roller skate",
+  "depicts": "Boot on four wheels",
+  "use": "Roller skating",
+  "tags": [
+   "roller skate",
+   "skating",
+   "roller disco",
+   "quad",
+   "skate"
+  ]
+ },
+ "surfboard": {
+  "set": "sports",
+  "title": "Surfboard",
+  "depicts": "Surfboard with a stringer",
+  "use": "Surfing",
+  "tags": [
+   "surfing",
+   "surfboard",
+   "waves",
+   "beach",
+   "water sport"
+  ]
+ },
+ "snowboard": {
+  "set": "sports",
+  "title": "Snowboard",
+  "depicts": "Board with two bindings",
+  "use": "Snowboarding",
+  "tags": [
+   "snowboard",
+   "snowboarding",
+   "winter sport",
+   "slope",
+   "snow"
+  ]
+ },
+ "protein-shaker": {
+  "set": "sports",
+  "title": "Protein shaker",
+  "depicts": "Shaker cup with a lid",
+  "use": "Protein shake / nutrition",
+  "tags": [
+   "protein shaker",
+   "shake",
+   "protein",
+   "supplement",
+   "nutrition"
+  ]
+ },
+ "sports-bottle": {
+  "set": "sports",
+  "title": "Sports bottle",
+  "depicts": "Squeeze bottle with a nozzle",
+  "use": "Water bottle / hydration",
+  "tags": [
+   "sports bottle",
+   "water bottle",
+   "drink",
+   "hydrate",
+   "gym"
+  ]
+ },
+ "gym-bag": {
+  "set": "sports",
+  "title": "Gym bag",
+  "depicts": "Barrel duffel with a strap",
+  "use": "Gym bag / kit bag",
+  "tags": [
+   "gym bag",
+   "duffel",
+   "kit bag",
+   "holdall",
+   "gym"
+  ]
+ },
+ "locker": {
+  "set": "sports",
+  "title": "Locker",
+  "depicts": "Locker with vents and a lock",
+  "use": "Locker / changing room",
+  "tags": [
+   "locker",
+   "changing room",
+   "storage",
+   "lock",
+   "gym"
+  ]
+ },
+ "workout-plan": {
+  "set": "sports",
+  "title": "Workout plan",
+  "depicts": "Clipboard with a dumbbell",
+  "use": "Workout plan / programme",
+  "tags": [
+   "workout plan",
+   "programme",
+   "routine",
+   "training plan",
+   "workout"
+  ]
+ },
+ "sets-reps": {
+  "set": "sports",
+  "title": "Sets and reps",
+  "depicts": "Dumbbell over three tally marks",
+  "use": "Sets and reps / log a set",
+  "tags": [
+   "sets",
+   "reps",
+   "repetitions",
+   "log",
+   "strength"
+  ]
+ },
+ "personal-best": {
+  "set": "sports",
+  "title": "Personal best",
+  "depicts": "Trophy with a star badge",
+  "use": "Personal best / PB",
+  "tags": [
+   "personal best",
+   "pb",
+   "record",
+   "achievement",
+   "trophy"
+  ]
+ },
+ "workout-history": {
+  "set": "sports",
+  "title": "Workout history",
+  "depicts": "Dumbbell with a clock badge",
+  "use": "Workout history / log",
+  "tags": [
+   "workout history",
+   "training log",
+   "past workouts",
+   "history",
+   "workout"
+  ]
+ },
+ "heart-zone": {
+  "set": "sports",
+  "title": "Heart zone",
+  "depicts": "Heart over five zone bars",
+  "use": "Heart rate zones",
+  "tags": [
+   "heart zone",
+   "heart rate zone",
+   "intensity",
+   "cardio",
+   "training"
+  ]
+ },
+ "calories": {
+  "set": "sports",
+  "title": "Calories",
+  "depicts": "Flame with a bolt badge",
+  "use": "Calories burned / energy",
+  "tags": [
+   "calories",
+   "kcal",
+   "burn",
+   "energy",
+   "workout"
+  ]
+ },
+ "running-track": {
+  "set": "sports",
+  "title": "Running track",
+  "depicts": "Oval track with lanes",
+  "use": "Distance / running track",
+  "tags": [
+   "running track",
+   "track",
+   "distance",
+   "laps",
+   "athletics"
+  ]
+ },
+ "pace": {
+  "set": "sports",
+  "title": "Pace",
+  "depicts": "Stopwatch with a right arrow badge",
+  "use": "Pace / speed",
+  "tags": [
+   "pace",
+   "speed",
+   "split",
+   "tempo",
+   "running"
+  ]
+ },
+ "interval-timer": {
+  "set": "sports",
+  "title": "Interval timer",
+  "depicts": "Stopwatch with a filled segment",
+  "use": "Interval timer / HIIT",
+  "tags": [
+   "interval timer",
+   "hiit",
+   "rounds",
+   "tabata",
+   "timer"
+  ]
+ },
+ "activity-rings": {
+  "set": "sports",
+  "title": "Activity rings",
+  "depicts": "Three nested open rings",
+  "use": "Activity goals / rings",
+  "tags": [
+   "activity rings",
+   "daily goals",
+   "move",
+   "progress",
+   "activity"
+  ]
+ },
+ "tally-counter": {
+  "set": "sports",
+  "title": "Tally counter",
+  "depicts": "Clicker counter with a button",
+  "use": "Rep counter / tally",
+  "tags": [
+   "tally counter",
+   "clicker",
+   "count",
+   "reps",
+   "counter"
+  ]
+ },
+ "workout-streak": {
+  "set": "sports",
+  "title": "Workout streak",
+  "depicts": "Calendar with a flame",
+  "use": "Workout streak / consecutive days",
+  "tags": [
+   "workout streak",
+   "streak",
+   "consecutive days",
+   "habit",
+   "on fire",
+   "calendar"
+  ]
+ },
+ "rest-day": {
+  "set": "sports",
+  "title": "Rest day",
+  "depicts": "Calendar with a moon badge",
+  "use": "Rest day / recovery day",
+  "tags": [
+   "rest day",
+   "day off",
+   "recovery",
+   "sleep",
+   "calendar"
+  ]
+ },
+ "class-booking": {
+  "set": "sports",
+  "title": "Class booking",
+  "depicts": "Calendar with a dumbbell",
+  "use": "Book a class / timetable",
+  "tags": [
+   "class booking",
+   "timetable",
+   "gym class",
+   "book",
+   "calendar"
+  ]
+ },
+ "recovery": {
+  "set": "sports",
+  "title": "Recovery",
+  "depicts": "Heart with a refresh badge",
+  "use": "Recovery / readiness",
+  "tags": [
+   "recovery",
+   "readiness",
+   "rest",
+   "heart",
+   "wellbeing"
+  ]
+ },
+ "hydration": {
+  "set": "sports",
+  "title": "Hydration",
+  "depicts": "Glass with a water line and a drop",
+  "use": "Hydration / water intake",
+  "tags": [
+   "hydration",
+   "water intake",
+   "drink water",
+   "glass",
+   "health"
+  ]
+ },
+ "body-measurement": {
+  "set": "sports",
+  "title": "Body measurement",
+  "depicts": "Torso with a tape at the waist",
+  "use": "Body measurements / progress",
+  "tags": [
+   "body measurement",
+   "waist",
+   "tape",
+   "progress",
+   "body"
+  ]
+ },
+ "gym-membership": {
+  "set": "sports",
+  "title": "Gym membership",
+  "depicts": "Card with a dumbbell",
+  "use": "Gym membership / member card",
+  "tags": [
+   "gym membership",
+   "member card",
+   "subscription",
+   "pass",
+   "gym"
+  ]
+ },
+ "gym-check-in": {
+  "set": "sports",
+  "title": "Gym check-in",
+  "depicts": "Member card with a check badge",
+  "use": "Check in / scan in",
+  "tags": [
+   "gym check-in",
+   "check in",
+   "scan in",
+   "entry",
+   "gym"
+  ]
+ },
+ "personal-trainer": {
+  "set": "sports",
+  "title": "Personal trainer",
+  "depicts": "Figure with a dumbbell",
+  "use": "Personal trainer / coach",
+  "tags": [
+   "personal trainer",
+   "coach",
+   "pt",
+   "instructor",
+   "gym"
+  ]
+ },
+ "challenge": {
+  "set": "sports",
+  "title": "Challenge",
+  "depicts": "Flag with a bolt badge",
+  "use": "Challenge / competition",
+  "tags": [
+   "challenge",
+   "competition",
+   "goal",
+   "contest",
+   "flag"
+  ]
+ },
+ "achievement": {
+  "set": "sports",
+  "title": "Achievement",
+  "depicts": "Hexagon badge with a star",
+  "use": "Achievement / badge earned",
+  "tags": [
+   "achievement",
+   "badge",
+   "unlocked",
+   "reward",
+   "milestone"
+  ]
+ },
+ "goal-reached": {
+  "set": "sports",
+  "title": "Goal reached",
+  "depicts": "Target with a check badge",
+  "use": "Goal reached / target hit",
+  "tags": [
+   "goal reached",
+   "target",
+   "goal",
+   "complete",
+   "hit"
+  ]
+ },
+ "fitness-tracker": {
+  "set": "sports",
+  "title": "Fitness tracker",
+  "depicts": "Wristband with a heart on its screen",
+  "use": "Fitness tracker / wearable",
+  "tags": [
+   "fitness tracker",
+   "wearable",
+   "band",
+   "activity tracker",
+   "wrist"
+  ]
+ },
+ "live-match": {
+  "set": "sports",
+  "title": "Live match",
+  "depicts": "Ball between broadcast arcs",
+  "use": "Live match / stream",
+  "tags": [
+   "live match",
+   "live",
+   "stream",
+   "watch",
+   "broadcast"
+  ]
  }
 }
