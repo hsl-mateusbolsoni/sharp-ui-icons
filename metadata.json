@@ -28127,7 +28127,7 @@
  "car-compare": {
   "set": "automotive",
   "title": "Car compare",
-  "depicts": "A car outline in front of a car silhouette",
+  "depicts": "Car outline in front of a car silhouette",
   "use": "Compare cars",
   "tags": [
    "car compare",
@@ -30494,7 +30494,7 @@
  "drone-insurance": {
   "set": "insurance",
   "title": "Drone insurance",
-  "depicts": "A drone in side view with its props",
+  "depicts": "Drone in side view with its props",
   "use": "Drone insurance",
   "tags": [
    "drone insurance",
@@ -31178,6 +31178,982 @@
    "destroyed",
    "uninhabitable",
    "claim"
+  ]
+ },
+ "robot-arm": {
+  "set": "manufacturing",
+  "title": "Robot arm",
+  "depicts": "Industrial arm with a gripper",
+  "use": "Robot arm / automation",
+  "tags": [
+   "robot arm",
+   "industrial robot",
+   "automation",
+   "cobot",
+   "manufacturing"
+  ]
+ },
+ "cnc-machine": {
+  "set": "manufacturing",
+  "title": "CNC machine",
+  "depicts": "Enclosure with a window and a spindle",
+  "use": "CNC machine / machining",
+  "tags": [
+   "cnc",
+   "cnc machine",
+   "machining",
+   "milling",
+   "machine tool"
+  ]
+ },
+ "lathe": {
+  "set": "manufacturing",
+  "title": "Lathe",
+  "depicts": "Lathe in side view with a tool post",
+  "use": "Lathe / turning",
+  "tags": [
+   "lathe",
+   "turning",
+   "machining",
+   "workpiece",
+   "machine tool"
+  ]
+ },
+ "milling-cutter": {
+  "set": "manufacturing",
+  "title": "Milling cutter",
+  "depicts": "End mill with flutes",
+  "use": "Cutting tool / end mill",
+  "tags": [
+   "milling cutter",
+   "end mill",
+   "cutting tool",
+   "tooling",
+   "machining"
+  ]
+ },
+ "hydraulic-press": {
+  "set": "manufacturing",
+  "title": "Hydraulic press",
+  "depicts": "Press with a ram over a part",
+  "use": "Press / stamping",
+  "tags": [
+   "hydraulic press",
+   "press",
+   "stamping",
+   "forming",
+   "machine"
+  ]
+ },
+ "injection-molding": {
+  "set": "manufacturing",
+  "title": "Injection molding",
+  "depicts": "Hopper and barrel feeding a mould",
+  "use": "Injection moulding / plastics",
+  "tags": [
+   "injection molding",
+   "moulding",
+   "plastics",
+   "mould",
+   "machine"
+  ]
+ },
+ "3d-printer": {
+  "set": "manufacturing",
+  "title": "3D printer",
+  "depicts": "Printer frame with a nozzle and a print",
+  "use": "3D printing / additive",
+  "tags": [
+   "3d printer",
+   "additive",
+   "prototype",
+   "printing",
+   "maker"
+  ]
+ },
+ "laser-cutter": {
+  "set": "manufacturing",
+  "title": "Laser cutter",
+  "depicts": "Head with a beam cutting a sheet",
+  "use": "Laser cutting",
+  "tags": [
+   "laser cutter",
+   "laser",
+   "cutting",
+   "engraving",
+   "machine"
+  ]
+ },
+ "production-line": {
+  "set": "manufacturing",
+  "title": "Production line",
+  "depicts": "Conveyor with parts becoming a box",
+  "use": "Production line / assembly line",
+  "tags": [
+   "production line",
+   "assembly line",
+   "conveyor",
+   "mass production",
+   "factory"
+  ]
+ },
+ "packaging-machine": {
+  "set": "manufacturing",
+  "title": "Packaging machine",
+  "depicts": "Box under a sealing head",
+  "use": "Packaging / boxing",
+  "tags": [
+   "packaging machine",
+   "packing",
+   "boxing",
+   "sealing",
+   "end of line"
+  ]
+ },
+ "bottling-line": {
+  "set": "manufacturing",
+  "title": "Bottling line",
+  "depicts": "Three bottles on a conveyor",
+  "use": "Bottling / filling line",
+  "tags": [
+   "bottling line",
+   "filling",
+   "bottles",
+   "beverage",
+   "conveyor"
+  ]
+ },
+ "sheet-metal": {
+  "set": "manufacturing",
+  "title": "Sheet metal",
+  "depicts": "Bent metal angle",
+  "use": "Sheet metal / fabrication",
+  "tags": [
+   "sheet metal",
+   "fabrication",
+   "bending",
+   "steel",
+   "material"
+  ]
+ },
+ "furnace": {
+  "set": "manufacturing",
+  "title": "Furnace",
+  "depicts": "Furnace with a glowing door and a flue",
+  "use": "Furnace / heat treatment",
+  "tags": [
+   "furnace",
+   "heat treatment",
+   "kiln",
+   "smelting",
+   "foundry"
+  ]
+ },
+ "foundry-ladle": {
+  "set": "manufacturing",
+  "title": "Foundry ladle",
+  "depicts": "Crucible of molten metal with handles",
+  "use": "Foundry / casting",
+  "tags": [
+   "foundry ladle",
+   "ladle",
+   "crucible",
+   "casting",
+   "molten metal",
+   "foundry"
+  ]
+ },
+ "industrial-mixer": {
+  "set": "manufacturing",
+  "title": "Industrial mixer",
+  "depicts": "Tank with an agitator",
+  "use": "Mixing / batch process",
+  "tags": [
+   "industrial mixer",
+   "agitator",
+   "mixing tank",
+   "process",
+   "chemical"
+  ]
+ },
+ "reactor-vessel": {
+  "set": "manufacturing",
+  "title": "Reactor vessel",
+  "depicts": "Domed vessel with pipes",
+  "use": "Reactor / process vessel",
+  "tags": [
+   "reactor",
+   "vessel",
+   "chemical plant",
+   "process",
+   "pressure vessel"
+  ]
+ },
+ "storage-tank": {
+  "set": "manufacturing",
+  "title": "Storage tank",
+  "depicts": "Horizontal tank on legs",
+  "use": "Storage tank / bulk liquid",
+  "tags": [
+   "storage tank",
+   "tank",
+   "bulk storage",
+   "liquid",
+   "plant"
+  ]
+ },
+ "silo": {
+  "set": "manufacturing",
+  "title": "Silo",
+  "depicts": "Tall silo with a dome",
+  "use": "Silo / bulk storage",
+  "tags": [
+   "silo",
+   "bulk storage",
+   "grain",
+   "powder",
+   "storage"
+  ]
+ },
+ "gantry-crane": {
+  "set": "manufacturing",
+  "title": "Gantry crane",
+  "depicts": "Gantry with a trolley and a hook",
+  "use": "Overhead crane / lifting",
+  "tags": [
+   "gantry crane",
+   "overhead crane",
+   "lifting",
+   "hoist",
+   "factory"
+  ]
+ },
+ "chain-hoist": {
+  "set": "manufacturing",
+  "title": "Chain hoist",
+  "depicts": "Hoist block with a chain and hook",
+  "use": "Chain hoist / lifting",
+  "tags": [
+   "chain hoist",
+   "block and tackle",
+   "lifting",
+   "hoist",
+   "workshop"
+  ]
+ },
+ "air-compressor": {
+  "set": "manufacturing",
+  "title": "Air compressor",
+  "depicts": "Tank with a motor and a gauge",
+  "use": "Compressed air / compressor",
+  "tags": [
+   "air compressor",
+   "compressor",
+   "pneumatics",
+   "compressed air",
+   "utility"
+  ]
+ },
+ "sewing-machine": {
+  "set": "manufacturing",
+  "title": "Sewing machine",
+  "depicts": "Sewing machine with a needle",
+  "use": "Garment / textile production",
+  "tags": [
+   "sewing machine",
+   "textile",
+   "garment",
+   "stitching",
+   "apparel"
+  ]
+ },
+ "loom": {
+  "set": "manufacturing",
+  "title": "Loom",
+  "depicts": "Frame with warp threads and a shuttle",
+  "use": "Weaving / textile mill",
+  "tags": [
+   "loom",
+   "weaving",
+   "textile",
+   "fabric",
+   "mill"
+  ]
+ },
+ "control-panel": {
+  "set": "manufacturing",
+  "title": "Control panel",
+  "depicts": "Panel with a screen and buttons",
+  "use": "Machine control / HMI",
+  "tags": [
+   "control panel",
+   "hmi",
+   "machine control",
+   "operator panel",
+   "plc"
+  ]
+ },
+ "smokestack": {
+  "set": "manufacturing",
+  "title": "Smokestack",
+  "depicts": "Single striped chimney with a smoke trail",
+  "use": "Emissions / chimney stack",
+  "tags": [
+   "smokestack",
+   "chimney",
+   "emissions",
+   "industry",
+   "pollution"
+  ]
+ },
+ "work-order": {
+  "set": "manufacturing",
+  "title": "Work order",
+  "depicts": "Clipboard with a cog badge",
+  "use": "Work order / job ticket",
+  "tags": [
+   "work order",
+   "job ticket",
+   "production order",
+   "job",
+   "task"
+  ]
+ },
+ "bill-of-materials": {
+  "set": "manufacturing",
+  "title": "Bill of materials",
+  "depicts": "Part tree",
+  "use": "Bill of materials / BOM",
+  "tags": [
+   "bill of materials",
+   "bom",
+   "parts list",
+   "structure",
+   "components"
+  ]
+ },
+ "batch": {
+  "set": "manufacturing",
+  "title": "Batch",
+  "depicts": "Three stacked boxes",
+  "use": "Batch / production run",
+  "tags": [
+   "batch",
+   "production run",
+   "lot",
+   "tray",
+   "quantity"
+  ]
+ },
+ "lot-number": {
+  "set": "manufacturing",
+  "title": "Lot number",
+  "depicts": "Tag with a barcode",
+  "use": "Lot number / batch code",
+  "tags": [
+   "lot number",
+   "batch code",
+   "serial",
+   "traceability",
+   "label"
+  ]
+ },
+ "maintenance-schedule": {
+  "set": "manufacturing",
+  "title": "Maintenance schedule",
+  "depicts": "Calendar with a wrench",
+  "use": "Maintenance schedule / planned work",
+  "tags": [
+   "maintenance schedule",
+   "planned maintenance",
+   "service plan",
+   "calendar",
+   "maintenance"
+  ]
+ },
+ "preventive-maintenance": {
+  "set": "manufacturing",
+  "title": "Preventive maintenance",
+  "depicts": "Wrench with a shield badge",
+  "use": "Preventive maintenance",
+  "tags": [
+   "preventive maintenance",
+   "pm",
+   "upkeep",
+   "reliability",
+   "maintenance"
+  ]
+ },
+ "kanban-card": {
+  "set": "manufacturing",
+  "title": "Kanban card",
+  "depicts": "Card with a hole and a quantity box",
+  "use": "Kanban card / pull signal",
+  "tags": [
+   "kanban card",
+   "pull signal",
+   "replenish",
+   "lean",
+   "card"
+  ]
+ },
+ "inventory-bin": {
+  "set": "manufacturing",
+  "title": "Inventory bin",
+  "depicts": "Stacking bin with a label",
+  "use": "Stock bin / parts storage",
+  "tags": [
+   "inventory bin",
+   "stock bin",
+   "parts bin",
+   "storage",
+   "stock"
+  ]
+ },
+ "machine-running": {
+  "set": "manufacturing",
+  "title": "Machine running",
+  "depicts": "Machine with a right arrow badge",
+  "use": "Machine running / in production",
+  "tags": [
+   "machine running",
+   "running",
+   "in production",
+   "online",
+   "status"
+  ]
+ },
+ "machine-stopped": {
+  "set": "manufacturing",
+  "title": "Machine stopped",
+  "depicts": "Machine with a pause badge",
+  "use": "Machine stopped / idle",
+  "tags": [
+   "machine stopped",
+   "idle",
+   "paused",
+   "stopped",
+   "status"
+  ]
+ },
+ "downtime": {
+  "set": "manufacturing",
+  "title": "Downtime",
+  "depicts": "Machine with a clock badge",
+  "use": "Downtime / time lost",
+  "tags": [
+   "downtime",
+   "time lost",
+   "outage",
+   "stoppage",
+   "status"
+  ]
+ },
+ "breakdown": {
+  "set": "manufacturing",
+  "title": "Breakdown",
+  "depicts": "Machine with an alert badge",
+  "use": "Breakdown / fault",
+  "tags": [
+   "breakdown",
+   "fault",
+   "failure",
+   "machine down",
+   "status"
+  ]
+ },
+ "andon-light": {
+  "set": "manufacturing",
+  "title": "Andon light",
+  "depicts": "Stack light on a pole",
+  "use": "Andon / line status light",
+  "tags": [
+   "andon",
+   "stack light",
+   "signal tower",
+   "line status",
+   "alert"
+  ]
+ },
+ "qa-inspection": {
+  "set": "manufacturing",
+  "title": "QA inspection",
+  "depicts": "Magnifier with a check",
+  "use": "Quality inspection / QC",
+  "tags": [
+   "qa inspection",
+   "quality control",
+   "qc",
+   "inspection",
+   "check"
+  ]
+ },
+ "defect": {
+  "set": "manufacturing",
+  "title": "Defect",
+  "depicts": "Hex nut with a crack",
+  "use": "Defect / non-conformance",
+  "tags": [
+   "defect",
+   "non-conformance",
+   "flaw",
+   "reject",
+   "quality"
+  ]
+ },
+ "rework": {
+  "set": "manufacturing",
+  "title": "Rework",
+  "depicts": "Hex nut with a refresh badge",
+  "use": "Rework / repair",
+  "tags": [
+   "rework",
+   "repair",
+   "fix",
+   "redo",
+   "quality"
+  ]
+ },
+ "scrap": {
+  "set": "manufacturing",
+  "title": "Scrap",
+  "depicts": "Bin of jagged offcuts",
+  "use": "Scrap / waste",
+  "tags": [
+   "scrap",
+   "waste",
+   "offcuts",
+   "reject",
+   "recycle"
+  ]
+ },
+ "caliper": {
+  "set": "manufacturing",
+  "title": "Caliper",
+  "depicts": "Vernier caliper",
+  "use": "Measurement / tolerance",
+  "tags": [
+   "caliper",
+   "vernier",
+   "measure",
+   "tolerance",
+   "metrology"
+  ]
+ },
+ "yield": {
+  "set": "manufacturing",
+  "title": "Yield",
+  "depicts": "Funnel with a percent badge",
+  "use": "Yield / first-pass yield",
+  "tags": [
+   "yield",
+   "first pass yield",
+   "output",
+   "efficiency",
+   "kpi"
+  ]
+ },
+ "throughput": {
+  "set": "manufacturing",
+  "title": "Throughput",
+  "depicts": "Arrow passing through a box",
+  "use": "Throughput / units per hour",
+  "tags": [
+   "throughput",
+   "flow",
+   "units per hour",
+   "output",
+   "kpi"
+  ]
+ },
+ "cycle-time": {
+  "set": "manufacturing",
+  "title": "Cycle time",
+  "depicts": "Stopwatch with a refresh badge",
+  "use": "Cycle time / takt",
+  "tags": [
+   "cycle time",
+   "takt time",
+   "timing",
+   "lean",
+   "kpi"
+  ]
+ },
+ "oee": {
+  "set": "manufacturing",
+  "title": "OEE",
+  "depicts": "Gauge in three segments",
+  "use": "OEE / equipment effectiveness",
+  "tags": [
+   "oee",
+   "equipment effectiveness",
+   "availability",
+   "performance",
+   "kpi"
+  ]
+ },
+ "operator": {
+  "set": "manufacturing",
+  "title": "Operator",
+  "depicts": "Figure in a hard hat",
+  "use": "Machine operator / worker",
+  "tags": [
+   "operator",
+   "worker",
+   "technician",
+   "shop floor",
+   "staff"
+  ]
+ },
+ "shift-change": {
+  "set": "manufacturing",
+  "title": "Shift change",
+  "depicts": "Figure with a refresh badge",
+  "use": "Shift change / handover",
+  "tags": [
+   "shift change",
+   "handover",
+   "rota",
+   "crew",
+   "staff"
+  ]
+ },
+ "spare-part": {
+  "set": "manufacturing",
+  "title": "Spare part",
+  "depicts": "Ball bearing",
+  "use": "Spare part / bearing",
+  "tags": [
+   "spare part",
+   "bearing",
+   "component",
+   "replacement",
+   "maintenance"
+  ]
+ },
+ "ingot": {
+  "set": "manufacturing",
+  "title": "Ingot",
+  "depicts": "Three stacked ingots",
+  "use": "Metal stock / raw material",
+  "tags": [
+   "ingot",
+   "metal",
+   "raw material",
+   "bullion",
+   "stock"
+  ]
+ },
+ "steel-coil": {
+  "set": "manufacturing",
+  "title": "Steel coil",
+  "depicts": "Coil with its strip unwinding",
+  "use": "Steel coil / sheet stock",
+  "tags": [
+   "steel coil",
+   "coil",
+   "sheet steel",
+   "stock",
+   "material"
+  ]
+ },
+ "plastic-pellets": {
+  "set": "manufacturing",
+  "title": "Plastic pellets",
+  "depicts": "Pile of pellets",
+  "use": "Plastic pellets / resin",
+  "tags": [
+   "plastic pellets",
+   "resin",
+   "granules",
+   "polymer",
+   "material"
+  ]
+ },
+ "fabric-roll": {
+  "set": "manufacturing",
+  "title": "Fabric roll",
+  "depicts": "Roll of cloth unrolling",
+  "use": "Fabric / textile stock",
+  "tags": [
+   "fabric roll",
+   "cloth",
+   "textile",
+   "bolt",
+   "material"
+  ]
+ },
+ "wire-spool": {
+  "set": "manufacturing",
+  "title": "Wire spool",
+  "depicts": "Spool wound with wire",
+  "use": "Wire / cable stock",
+  "tags": [
+   "wire spool",
+   "wire",
+   "spool",
+   "cable",
+   "material"
+  ]
+ },
+ "glass-sheet": {
+  "set": "manufacturing",
+  "title": "Glass sheet",
+  "depicts": "Pane with glare lines",
+  "use": "Glass / glazing",
+  "tags": [
+   "glass sheet",
+   "glass",
+   "pane",
+   "glazing",
+   "material"
+  ]
+ },
+ "chemical-drum": {
+  "set": "manufacturing",
+  "title": "Chemical drum",
+  "depicts": "Drum with a hazard diamond",
+  "use": "Chemicals / hazardous material",
+  "tags": [
+   "chemical drum",
+   "hazardous",
+   "chemicals",
+   "drum",
+   "coshh"
+  ]
+ },
+ "solvent-can": {
+  "set": "manufacturing",
+  "title": "Solvent can",
+  "depicts": "Jerrycan with a brace",
+  "use": "Solvents / fuel can",
+  "tags": [
+   "solvent can",
+   "jerrycan",
+   "fuel can",
+   "flammable",
+   "liquid"
+  ]
+ },
+ "lockout-tag": {
+  "set": "manufacturing",
+  "title": "Lockout tag",
+  "depicts": "Padlock with a tag",
+  "use": "Lockout / tagout (LOTO)",
+  "tags": [
+   "lockout tag",
+   "loto",
+   "tagout",
+   "isolation",
+   "safety"
+  ]
+ },
+ "emergency-stop": {
+  "set": "manufacturing",
+  "title": "Emergency stop",
+  "depicts": "Mushroom button on a base",
+  "use": "Emergency stop / e-stop",
+  "tags": [
+   "emergency stop",
+   "e-stop",
+   "kill switch",
+   "safety",
+   "machine"
+  ]
+ },
+ "respirator": {
+  "set": "manufacturing",
+  "title": "Respirator",
+  "depicts": "Half mask with two filters",
+  "use": "Respirator / RPE",
+  "tags": [
+   "respirator",
+   "rpe",
+   "dust mask",
+   "breathing protection",
+   "ppe"
+  ]
+ },
+ "eyewash-station": {
+  "set": "manufacturing",
+  "title": "Eyewash station",
+  "depicts": "Basin with two jets",
+  "use": "Eyewash station / first aid",
+  "tags": [
+   "eyewash",
+   "eye wash",
+   "first aid",
+   "safety shower",
+   "safety"
+  ]
+ },
+ "hazard-label": {
+  "set": "manufacturing",
+  "title": "Hazard label",
+  "depicts": "Diamond with an exclamation mark",
+  "use": "Hazard label / GHS pictogram",
+  "tags": [
+   "hazard label",
+   "ghs",
+   "warning label",
+   "hazardous",
+   "safety"
+  ]
+ },
+ "machine-guard": {
+  "set": "manufacturing",
+  "title": "Machine guard",
+  "depicts": "Mesh guard panel",
+  "use": "Machine guarding",
+  "tags": [
+   "machine guard",
+   "guarding",
+   "mesh",
+   "enclosure",
+   "safety"
+  ]
+ },
+ "safety-zone": {
+  "set": "manufacturing",
+  "title": "Safety zone",
+  "depicts": "Striped barrier on two posts",
+  "use": "Safety zone / keep clear",
+  "tags": [
+   "safety zone",
+   "keep clear",
+   "floor marking",
+   "hazard area",
+   "safety"
+  ]
+ },
+ "supplier": {
+  "set": "manufacturing",
+  "title": "Supplier",
+  "depicts": "Factory with a right arrow badge",
+  "use": "Supplier / vendor",
+  "tags": [
+   "supplier",
+   "vendor",
+   "source",
+   "manufacturer",
+   "supply chain"
+  ]
+ },
+ "factory-energy": {
+  "set": "manufacturing",
+  "title": "Factory energy",
+  "depicts": "Factory with a bolt badge",
+  "use": "Plant energy use",
+  "tags": [
+   "factory energy",
+   "energy use",
+   "power consumption",
+   "utilities",
+   "plant"
+  ]
+ },
+ "purchase-order": {
+  "set": "manufacturing",
+  "title": "Purchase order",
+  "depicts": "Document with a basket badge",
+  "use": "Purchase order / PO",
+  "tags": [
+   "purchase order",
+   "po",
+   "procurement",
+   "buying",
+   "order"
+  ]
+ },
+ "goods-received": {
+  "set": "manufacturing",
+  "title": "Goods received",
+  "depicts": "Box on a pallet with a check badge",
+  "use": "Goods received / GRN",
+  "tags": [
+   "goods received",
+   "grn",
+   "receiving",
+   "inbound",
+   "delivery"
+  ]
+ },
+ "quality-certificate": {
+  "set": "manufacturing",
+  "title": "Quality certificate",
+  "depicts": "Rosette with a check and ribbons",
+  "use": "Quality certificate / ISO",
+  "tags": [
+   "quality certificate",
+   "iso",
+   "certified",
+   "compliance",
+   "quality"
+  ]
+ },
+ "traceability": {
+  "set": "manufacturing",
+  "title": "Traceability",
+  "depicts": "Box linked to a pin by a route",
+  "use": "Traceability / track and trace",
+  "tags": [
+   "traceability",
+   "track and trace",
+   "provenance",
+   "genealogy",
+   "supply chain"
+  ]
+ },
+ "product-recall": {
+  "set": "manufacturing",
+  "title": "Product recall",
+  "depicts": "Box with a back arrow",
+  "use": "Product recall",
+  "tags": [
+   "product recall",
+   "recall",
+   "withdraw",
+   "return",
+   "safety notice"
+  ]
+ },
+ "lab-sample": {
+  "set": "manufacturing",
+  "title": "Lab sample",
+  "depicts": "Flask with a sample",
+  "use": "Lab sample / testing",
+  "tags": [
+   "lab sample",
+   "testing",
+   "flask",
+   "laboratory",
+   "qc lab"
+  ]
+ },
+ "tool-board": {
+  "set": "manufacturing",
+  "title": "Tool board",
+  "depicts": "Pegboard with hanging tools",
+  "use": "Tool board / shadow board",
+  "tags": [
+   "tool board",
+   "shadow board",
+   "pegboard",
+   "5s",
+   "tools"
+  ]
+ },
+ "technical-drawing": {
+  "set": "manufacturing",
+  "title": "Technical drawing",
+  "depicts": "Part with dimension lines",
+  "use": "Technical drawing / spec",
+  "tags": [
+   "technical drawing",
+   "engineering drawing",
+   "spec",
+   "cad",
+   "dimensions"
   ]
  }
 }
