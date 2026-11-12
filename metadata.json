@@ -26303,5 +26303,980 @@
    "bearer",
    "credential"
   ]
+ },
+ "cutlery": {
+  "set": "restaurants",
+  "title": "Cutlery",
+  "depicts": "Fork and knife",
+  "use": "Restaurant / dining",
+  "tags": [
+   "cutlery",
+   "restaurant",
+   "dining",
+   "fork and knife",
+   "eat"
+  ]
+ },
+ "place-setting": {
+  "set": "restaurants",
+  "title": "Place setting",
+  "depicts": "Plate between a fork and a knife",
+  "use": "Place setting / table for one",
+  "tags": [
+   "place setting",
+   "plate",
+   "table setting",
+   "cover",
+   "dining"
+  ]
+ },
+ "table-reservation": {
+  "set": "restaurants",
+  "title": "Table reservation",
+  "depicts": "Table with a check badge",
+  "use": "Table reserved / booking confirmed",
+  "tags": [
+   "table reservation",
+   "reserved",
+   "booking",
+   "confirmed",
+   "table"
+  ]
+ },
+ "table-turn": {
+  "set": "restaurants",
+  "title": "Table turn",
+  "depicts": "Table with a refresh badge",
+  "use": "Table turnover / reset table",
+  "tags": [
+   "table turn",
+   "turnover",
+   "reset table",
+   "next guests",
+   "table"
+  ]
+ },
+ "reserved-sign": {
+  "set": "restaurants",
+  "title": "Reserved sign",
+  "depicts": "Card standing on a table",
+  "use": "Reserved sign / held table",
+  "tags": [
+   "reserved",
+   "reserved sign",
+   "held",
+   "table card",
+   "booking"
+  ]
+ },
+ "waitlist": {
+  "set": "restaurants",
+  "title": "Waitlist",
+  "depicts": "List of guests with a clock badge",
+  "use": "Waitlist / queue for a table",
+  "tags": [
+   "waitlist",
+   "queue",
+   "wait time",
+   "walk-in",
+   "guests"
+  ]
+ },
+ "table-for-two": {
+  "set": "restaurants",
+  "title": "Table for two",
+  "depicts": "Table between two chairs",
+  "use": "Table for two / party size",
+  "tags": [
+   "table for two",
+   "two guests",
+   "couple",
+   "party size",
+   "seating"
+  ]
+ },
+ "booth": {
+  "set": "restaurants",
+  "title": "Booth",
+  "depicts": "Table between two bench seats",
+  "use": "Booth seating",
+  "tags": [
+   "booth",
+   "bench seating",
+   "seating",
+   "diner",
+   "table"
+  ]
+ },
+ "high-chair": {
+  "set": "restaurants",
+  "title": "High chair",
+  "depicts": "Tall chair with a tray",
+  "use": "High chair / kids seating",
+  "tags": [
+   "high chair",
+   "baby",
+   "kids",
+   "child seat",
+   "family"
+  ]
+ },
+ "outdoor-seating": {
+  "set": "restaurants",
+  "title": "Outdoor seating",
+  "depicts": "Table under a parasol",
+  "use": "Outdoor seating / terrace",
+  "tags": [
+   "outdoor seating",
+   "terrace",
+   "patio",
+   "al fresco",
+   "parasol"
+  ]
+ },
+ "bar-stool": {
+  "set": "restaurants",
+  "title": "Bar stool",
+  "depicts": "Tall stool with a footrest",
+  "use": "Bar seating / counter",
+  "tags": [
+   "bar stool",
+   "bar",
+   "counter seating",
+   "stool",
+   "seat"
+  ]
+ },
+ "buffet": {
+  "set": "restaurants",
+  "title": "Buffet",
+  "depicts": "Two cloches on a long table",
+  "use": "Buffet / self-service",
+  "tags": [
+   "buffet",
+   "self-service",
+   "catering",
+   "all you can eat",
+   "brunch"
+  ]
+ },
+ "waiter": {
+  "set": "restaurants",
+  "title": "Waiter",
+  "depicts": "Bust with a bow tie",
+  "use": "Waiter / table service",
+  "tags": [
+   "waiter",
+   "server",
+   "table service",
+   "staff",
+   "hospitality"
+  ]
+ },
+ "chef": {
+  "set": "restaurants",
+  "title": "Chef",
+  "depicts": "Figure in a toque",
+  "use": "Chef / kitchen staff",
+  "tags": [
+   "chef",
+   "cook",
+   "kitchen staff",
+   "head chef",
+   "culinary"
+  ]
+ },
+ "cocktail-shaker": {
+  "set": "restaurants",
+  "title": "Cocktail shaker",
+  "depicts": "Shaker with shake lines",
+  "use": "Cocktails / bar",
+  "tags": [
+   "cocktail shaker",
+   "cocktails",
+   "bar",
+   "mixology",
+   "drinks"
+  ]
+ },
+ "ice-bucket": {
+  "set": "restaurants",
+  "title": "Ice bucket",
+  "depicts": "Bottle upright in a bucket",
+  "use": "Ice bucket / bottle service",
+  "tags": [
+   "ice bucket",
+   "bottle service",
+   "wine",
+   "champagne",
+   "chilled"
+  ]
+ },
+ "happy-hour": {
+  "set": "restaurants",
+  "title": "Happy hour",
+  "depicts": "Cocktail glass with a clock badge",
+  "use": "Happy hour / drinks offer",
+  "tags": [
+   "happy hour",
+   "drinks offer",
+   "cocktail",
+   "bar",
+   "deal"
+  ]
+ },
+ "menu-card": {
+  "set": "restaurants",
+  "title": "Menu",
+  "depicts": "Open menu with cutlery and lines",
+  "use": "Menu / food and drinks",
+  "tags": [
+   "menu",
+   "food menu",
+   "dishes",
+   "restaurant",
+   "carte"
+  ]
+ },
+ "qr-menu": {
+  "set": "restaurants",
+  "title": "QR menu",
+  "depicts": "Menu card with a QR code",
+  "use": "QR menu / scan to order",
+  "tags": [
+   "qr menu",
+   "scan to order",
+   "digital menu",
+   "qr code",
+   "contactless"
+  ]
+ },
+ "wine-list": {
+  "set": "restaurants",
+  "title": "Wine list",
+  "depicts": "Book with a wine glass",
+  "use": "Wine list / drinks menu",
+  "tags": [
+   "wine list",
+   "drinks menu",
+   "wine",
+   "sommelier",
+   "cellar"
+  ]
+ },
+ "specials-board": {
+  "set": "restaurants",
+  "title": "Specials board",
+  "depicts": "Sandwich board with lines",
+  "use": "Daily specials / chalkboard menu",
+  "tags": [
+   "specials",
+   "daily specials",
+   "sandwich board",
+   "chalkboard",
+   "sign"
+  ]
+ },
+ "table-number": {
+  "set": "restaurants",
+  "title": "Table number",
+  "depicts": "Number card on a stand",
+  "use": "Table number / seat guests",
+  "tags": [
+   "table number",
+   "table",
+   "number",
+   "seating",
+   "order to table"
+  ]
+ },
+ "dine-in": {
+  "set": "restaurants",
+  "title": "Dine in",
+  "depicts": "House with a fork and knife",
+  "use": "Dine in / eat in",
+  "tags": [
+   "dine in",
+   "eat in",
+   "restaurant",
+   "on premises",
+   "seated"
+  ]
+ },
+ "pay-at-table": {
+  "set": "restaurants",
+  "title": "Pay at table",
+  "depicts": "Handheld card terminal",
+  "use": "Pay at table / card machine",
+  "tags": [
+   "pay at table",
+   "card machine",
+   "terminal",
+   "payment",
+   "bill"
+  ]
+ },
+ "bill-folder": {
+  "set": "restaurants",
+  "title": "Bill folder",
+  "depicts": "Receipt on a tray",
+  "use": "Bill / check presenter",
+  "tags": [
+   "bill",
+   "check",
+   "bill folder",
+   "pay",
+   "receipt"
+  ]
+ },
+ "kitchen-display": {
+  "set": "restaurants",
+  "title": "Kitchen display",
+  "depicts": "Screen with order tiles",
+  "use": "Kitchen display system / KDS",
+  "tags": [
+   "kitchen display",
+   "kds",
+   "orders",
+   "kitchen screen",
+   "tickets"
+  ]
+ },
+ "dish-ready": {
+  "set": "restaurants",
+  "title": "Dish ready",
+  "depicts": "Cloche with a check badge",
+  "use": "Order ready / dish up",
+  "tags": [
+   "dish ready",
+   "order up",
+   "ready",
+   "pass",
+   "service"
+  ]
+ },
+ "course-fired": {
+  "set": "restaurants",
+  "title": "Course fired",
+  "depicts": "Pan over flames",
+  "use": "Fire course / send to kitchen",
+  "tags": [
+   "fire course",
+   "course fired",
+   "send",
+   "kitchen",
+   "cook now"
+  ]
+ },
+ "food-safety": {
+  "set": "restaurants",
+  "title": "Food safety",
+  "depicts": "Shield with a fork and knife",
+  "use": "Food safety / HACCP",
+  "tags": [
+   "food safety",
+   "haccp",
+   "hygiene",
+   "safe food",
+   "compliance"
+  ]
+ },
+ "hygiene-rating": {
+  "set": "restaurants",
+  "title": "Hygiene rating",
+  "depicts": "Sticker with a check and three stars",
+  "use": "Hygiene rating / inspection score",
+  "tags": [
+   "hygiene rating",
+   "food rating",
+   "inspection",
+   "score",
+   "certified"
+  ]
+ },
+ "frying-pan": {
+  "set": "restaurants",
+  "title": "Frying pan",
+  "depicts": "Pan with a long handle",
+  "use": "Frying pan / saute",
+  "tags": [
+   "frying pan",
+   "skillet",
+   "saute",
+   "fry",
+   "cookware"
+  ]
+ },
+ "wok": {
+  "set": "restaurants",
+  "title": "Wok",
+  "depicts": "Deep bowl with a handle",
+  "use": "Wok / stir-fry",
+  "tags": [
+   "wok",
+   "stir-fry",
+   "asian",
+   "cookware",
+   "pan"
+  ]
+ },
+ "grill": {
+  "set": "restaurants",
+  "title": "Grill",
+  "depicts": "Kettle grill on legs",
+  "use": "Grill / barbecue",
+  "tags": [
+   "grill",
+   "barbecue",
+   "bbq",
+   "chargrill",
+   "outdoor"
+  ]
+ },
+ "pizza-oven": {
+  "set": "restaurants",
+  "title": "Pizza oven",
+  "depicts": "Dome oven with an arched mouth",
+  "use": "Pizza oven / wood-fired",
+  "tags": [
+   "pizza oven",
+   "wood-fired",
+   "oven",
+   "pizzeria",
+   "bake"
+  ]
+ },
+ "deep-fryer": {
+  "set": "restaurants",
+  "title": "Deep fryer",
+  "depicts": "Fryer with two baskets over the oil",
+  "use": "Deep fryer / fried food",
+  "tags": [
+   "deep fryer",
+   "fryer",
+   "fried",
+   "oil",
+   "chips"
+  ]
+ },
+ "sous-vide": {
+  "set": "restaurants",
+  "title": "Sous vide",
+  "depicts": "Circulator in a water bath",
+  "use": "Sous vide / slow cook",
+  "tags": [
+   "sous vide",
+   "circulator",
+   "slow cook",
+   "water bath",
+   "precision"
+  ]
+ },
+ "extractor-hood": {
+  "set": "restaurants",
+  "title": "Extractor hood",
+  "depicts": "Canopy hood with steam below",
+  "use": "Extractor hood / ventilation",
+  "tags": [
+   "extractor hood",
+   "range hood",
+   "ventilation",
+   "extraction",
+   "kitchen"
+  ]
+ },
+ "walk-in-fridge": {
+  "set": "restaurants",
+  "title": "Walk-in fridge",
+  "depicts": "Cold room door with a snowflake",
+  "use": "Walk-in fridge / cold room",
+  "tags": [
+   "walk-in fridge",
+   "cold room",
+   "cooler",
+   "refrigeration",
+   "storage"
+  ]
+ },
+ "hand-wash": {
+  "set": "restaurants",
+  "title": "Hand wash",
+  "depicts": "Sink with a tap",
+  "use": "Hand wash station / hygiene",
+  "tags": [
+   "hand wash",
+   "sink",
+   "hygiene",
+   "wash hands",
+   "station"
+  ]
+ },
+ "chef-knife": {
+  "set": "restaurants",
+  "title": "Chef's knife",
+  "depicts": "Broad kitchen knife",
+  "use": "Chef's knife / prep",
+  "tags": [
+   "chef's knife",
+   "knife",
+   "prep",
+   "chopping",
+   "kitchen"
+  ]
+ },
+ "cutting-board": {
+  "set": "restaurants",
+  "title": "Cutting board",
+  "depicts": "Board with a handle hole",
+  "use": "Cutting board / chopping",
+  "tags": [
+   "cutting board",
+   "chopping board",
+   "prep",
+   "wood",
+   "kitchen"
+  ]
+ },
+ "ladle": {
+  "set": "restaurants",
+  "title": "Ladle",
+  "depicts": "Deep spoon with a long handle",
+  "use": "Ladle / soup",
+  "tags": [
+   "ladle",
+   "soup",
+   "serve",
+   "spoon",
+   "utensil"
+  ]
+ },
+ "whisk": {
+  "set": "restaurants",
+  "title": "Whisk",
+  "depicts": "Balloon whisk",
+  "use": "Whisk / beat",
+  "tags": [
+   "whisk",
+   "beat",
+   "baking",
+   "mix",
+   "utensil"
+  ]
+ },
+ "spatula": {
+  "set": "restaurants",
+  "title": "Spatula",
+  "depicts": "Slotted turner",
+  "use": "Spatula / flip",
+  "tags": [
+   "spatula",
+   "turner",
+   "flip",
+   "fry",
+   "utensil"
+  ]
+ },
+ "tongs": {
+  "set": "restaurants",
+  "title": "Tongs",
+  "depicts": "Kitchen tongs",
+  "use": "Tongs / grab",
+  "tags": [
+   "tongs",
+   "grab",
+   "serve",
+   "grill",
+   "utensil"
+  ]
+ },
+ "rolling-pin": {
+  "set": "restaurants",
+  "title": "Rolling pin",
+  "depicts": "Rolling pin on the diagonal",
+  "use": "Rolling pin / baking",
+  "tags": [
+   "rolling pin",
+   "baking",
+   "pastry",
+   "dough",
+   "roll"
+  ]
+ },
+ "mixing-bowl": {
+  "set": "restaurants",
+  "title": "Mixing bowl",
+  "depicts": "Bowl with a spoon",
+  "use": "Mixing bowl / prep",
+  "tags": [
+   "mixing bowl",
+   "bowl",
+   "mix",
+   "baking",
+   "prep"
+  ]
+ },
+ "food-thermometer": {
+  "set": "restaurants",
+  "title": "Food thermometer",
+  "depicts": "Probe in a piece of meat",
+  "use": "Food thermometer / core temperature",
+  "tags": [
+   "food thermometer",
+   "probe",
+   "temperature",
+   "core temp",
+   "haccp"
+  ]
+ },
+ "measuring-cup": {
+  "set": "restaurants",
+  "title": "Measuring cup",
+  "depicts": "Jug with measuring marks",
+  "use": "Measuring cup / recipe",
+  "tags": [
+   "measuring cup",
+   "jug",
+   "measure",
+   "recipe",
+   "baking"
+  ]
+ },
+ "apron": {
+  "set": "restaurants",
+  "title": "Apron",
+  "depicts": "Apron with a neck strap and pocket",
+  "use": "Apron / kitchen uniform",
+  "tags": [
+   "apron",
+   "uniform",
+   "chef",
+   "kitchen",
+   "staff"
+  ]
+ },
+ "wine-glass": {
+  "set": "restaurants",
+  "title": "Wine glass",
+  "depicts": "Stemmed glass of wine",
+  "use": "Wine / drinks",
+  "tags": [
+   "wine glass",
+   "wine",
+   "drinks",
+   "red wine",
+   "bar"
+  ]
+ },
+ "champagne": {
+  "set": "restaurants",
+  "title": "Champagne",
+  "depicts": "Two flutes with bubbles",
+  "use": "Champagne / celebration",
+  "tags": [
+   "champagne",
+   "sparkling",
+   "celebration",
+   "toast",
+   "flutes"
+  ]
+ },
+ "soda-cup": {
+  "set": "restaurants",
+  "title": "Soda cup",
+  "depicts": "Cup with a lid and a straw",
+  "use": "Soft drink / soda",
+  "tags": [
+   "soda",
+   "soft drink",
+   "fountain drink",
+   "cup",
+   "straw"
+  ]
+ },
+ "takeaway-cup": {
+  "set": "restaurants",
+  "title": "Takeaway cup",
+  "depicts": "Coffee cup with a lid and a sleeve",
+  "use": "Coffee to go / takeaway drink",
+  "tags": [
+   "takeaway cup",
+   "coffee to go",
+   "takeout",
+   "coffee",
+   "cup"
+  ]
+ },
+ "sushi": {
+  "set": "restaurants",
+  "title": "Sushi",
+  "depicts": "Nigiri with a slice of fish",
+  "use": "Sushi / Japanese",
+  "tags": [
+   "sushi",
+   "nigiri",
+   "japanese",
+   "fish",
+   "rice"
+  ]
+ },
+ "ramen": {
+  "set": "restaurants",
+  "title": "Ramen",
+  "depicts": "Noodle bowl with chopsticks",
+  "use": "Ramen / noodles",
+  "tags": [
+   "ramen",
+   "noodles",
+   "noodle soup",
+   "japanese",
+   "bowl"
+  ]
+ },
+ "taco": {
+  "set": "restaurants",
+  "title": "Taco",
+  "depicts": "Folded shell with filling",
+  "use": "Taco / Mexican",
+  "tags": [
+   "taco",
+   "mexican",
+   "tortilla",
+   "street food",
+   "tex-mex"
+  ]
+ },
+ "dumpling": {
+  "set": "restaurants",
+  "title": "Dumpling",
+  "depicts": "Half-moon dumpling with pleats",
+  "use": "Dumplings / dim sum",
+  "tags": [
+   "dumpling",
+   "dim sum",
+   "gyoza",
+   "chinese",
+   "steamed"
+  ]
+ },
+ "hot-dog": {
+  "set": "restaurants",
+  "title": "Hot dog",
+  "depicts": "Sausage in a bun with mustard",
+  "use": "Hot dog / street food",
+  "tags": [
+   "hot dog",
+   "sausage",
+   "street food",
+   "fast food",
+   "snack"
+  ]
+ },
+ "fries": {
+  "set": "restaurants",
+  "title": "Fries",
+  "depicts": "Fries in a carton",
+  "use": "Fries / chips",
+  "tags": [
+   "fries",
+   "chips",
+   "french fries",
+   "fast food",
+   "side"
+  ]
+ },
+ "sandwich": {
+  "set": "restaurants",
+  "title": "Sandwich",
+  "depicts": "Sandwich half with its crust",
+  "use": "Sandwich / lunch",
+  "tags": [
+   "sandwich",
+   "lunch",
+   "deli",
+   "sub",
+   "snack"
+  ]
+ },
+ "croissant": {
+  "set": "restaurants",
+  "title": "Croissant",
+  "depicts": "Croissant with three lobes",
+  "use": "Croissant / bakery",
+  "tags": [
+   "croissant",
+   "pastry",
+   "bakery",
+   "breakfast",
+   "french"
+  ]
+ },
+ "pancakes": {
+  "set": "restaurants",
+  "title": "Pancakes",
+  "depicts": "Stack of pancakes with butter",
+  "use": "Pancakes / breakfast",
+  "tags": [
+   "pancakes",
+   "breakfast",
+   "brunch",
+   "stack",
+   "syrup"
+  ]
+ },
+ "drumstick": {
+  "set": "restaurants",
+  "title": "Drumstick",
+  "depicts": "Chicken leg with a bone",
+  "use": "Chicken / fried chicken",
+  "tags": [
+   "drumstick",
+   "chicken",
+   "fried chicken",
+   "poultry",
+   "meat"
+  ]
+ },
+ "cupcake": {
+  "set": "restaurants",
+  "title": "Cupcake",
+  "depicts": "Muffin with chocolate chips",
+  "use": "Cupcake / dessert",
+  "tags": [
+   "cupcake",
+   "dessert",
+   "muffin",
+   "bakery",
+   "sweet"
+  ]
+ },
+ "bento-box": {
+  "set": "restaurants",
+  "title": "Bento box",
+  "depicts": "Box with compartments",
+  "use": "Bento / lunch box",
+  "tags": [
+   "bento",
+   "lunch box",
+   "japanese",
+   "meal box",
+   "takeaway"
+  ]
+ },
+ "noodle-box": {
+  "set": "restaurants",
+  "title": "Noodle box",
+  "depicts": "Takeout pail with a wire handle",
+  "use": "Takeout / Chinese takeaway",
+  "tags": [
+   "noodle box",
+   "takeout",
+   "chinese takeaway",
+   "pail",
+   "to go"
+  ]
+ },
+ "delivery-rider": {
+  "set": "restaurants",
+  "title": "Delivery rider",
+  "depicts": "Moped with a delivery box",
+  "use": "Food delivery / rider",
+  "tags": [
+   "delivery rider",
+   "food delivery",
+   "courier",
+   "moped",
+   "rider"
+  ]
+ },
+ "drive-through": {
+  "set": "restaurants",
+  "title": "Drive-through",
+  "depicts": "Car at a service window",
+  "use": "Drive-through / drive-thru",
+  "tags": [
+   "drive-through",
+   "drive-thru",
+   "car",
+   "window",
+   "fast food"
+  ]
+ },
+ "order-pickup": {
+  "set": "restaurants",
+  "title": "Order pickup",
+  "depicts": "Bag on a counter with a number tag",
+  "use": "Order pickup / collection point",
+  "tags": [
+   "order pickup",
+   "collection",
+   "click and collect",
+   "pickup shelf",
+   "ready"
+  ]
+ },
+ "order-ticket": {
+  "set": "restaurants",
+  "title": "Order ticket",
+  "depicts": "Ticket hanging from a rail",
+  "use": "Kitchen ticket / order docket",
+  "tags": [
+   "order ticket",
+   "docket",
+   "kitchen ticket",
+   "chit",
+   "order"
+  ]
+ },
+ "order-online": {
+  "set": "restaurants",
+  "title": "Order online",
+  "depicts": "Phone with a fork and knife",
+  "use": "Order online / food app",
+  "tags": [
+   "order online",
+   "food app",
+   "mobile order",
+   "delivery app",
+   "phone"
+  ]
+ },
+ "allergen-menu": {
+  "set": "restaurants",
+  "title": "Allergen menu",
+  "depicts": "Menu card with an alert badge",
+  "use": "Allergen menu / dietary info",
+  "tags": [
+   "allergen menu",
+   "allergens",
+   "dietary",
+   "allergy",
+   "menu"
+  ]
+ },
+ "gluten-free": {
+  "set": "restaurants",
+  "title": "Gluten free",
+  "depicts": "Wheat ear with an x badge",
+  "use": "Gluten free / dietary",
+  "tags": [
+   "gluten free",
+   "coeliac",
+   "wheat free",
+   "dietary",
+   "allergen"
+  ]
+ },
+ "chef-special": {
+  "set": "restaurants",
+  "title": "Chef's special",
+  "depicts": "Chef hat with a star badge",
+  "use": "Chef's special / recommended",
+  "tags": [
+   "chef's special",
+   "recommended",
+   "signature dish",
+   "house special",
+   "star"
+  ]
  }
 }
