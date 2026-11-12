@@ -30204,5 +30204,980 @@
    "software",
    "device"
   ]
+ },
+ "umbrella-policy": {
+  "set": "insurance",
+  "title": "Insurance",
+  "depicts": "Umbrella with a handle",
+  "use": "Insurance / cover",
+  "tags": [
+   "insurance",
+   "cover",
+   "umbrella",
+   "protection",
+   "policy"
+  ]
+ },
+ "home-insurance": {
+  "set": "insurance",
+  "title": "Home insurance",
+  "depicts": "House under an umbrella",
+  "use": "Home insurance / buildings cover",
+  "tags": [
+   "home insurance",
+   "buildings cover",
+   "house",
+   "property",
+   "cover"
+  ]
+ },
+ "renters-insurance": {
+  "set": "insurance",
+  "title": "Renters insurance",
+  "depicts": "Apartment block under an umbrella",
+  "use": "Renters' insurance / tenant cover",
+  "tags": [
+   "renters insurance",
+   "tenant",
+   "apartment",
+   "flat",
+   "cover"
+  ]
+ },
+ "contents-insurance": {
+  "set": "insurance",
+  "title": "Contents insurance",
+  "depicts": "Sofa under an umbrella",
+  "use": "Contents insurance / belongings",
+  "tags": [
+   "contents insurance",
+   "belongings",
+   "possessions",
+   "furniture",
+   "cover"
+  ]
+ },
+ "landlord-insurance": {
+  "set": "insurance",
+  "title": "Landlord insurance",
+  "depicts": "House with a key under an umbrella",
+  "use": "Landlord insurance / buy-to-let",
+  "tags": [
+   "landlord insurance",
+   "buy to let",
+   "rental property",
+   "letting",
+   "cover"
+  ]
+ },
+ "mortgage-protection": {
+  "set": "insurance",
+  "title": "Mortgage protection",
+  "depicts": "House with a coin under an umbrella",
+  "use": "Mortgage protection",
+  "tags": [
+   "mortgage protection",
+   "mortgage",
+   "home loan",
+   "repayments",
+   "cover"
+  ]
+ },
+ "life-insurance": {
+  "set": "insurance",
+  "title": "Life insurance",
+  "depicts": "Heart under an umbrella",
+  "use": "Life insurance / life cover",
+  "tags": [
+   "life insurance",
+   "life cover",
+   "family",
+   "heart",
+   "cover"
+  ]
+ },
+ "health-insurance": {
+  "set": "insurance",
+  "title": "Health insurance",
+  "depicts": "Medical cross under an umbrella",
+  "use": "Health insurance / medical cover",
+  "tags": [
+   "health insurance",
+   "medical cover",
+   "private health",
+   "healthcare",
+   "cover"
+  ]
+ },
+ "dental-insurance": {
+  "set": "insurance",
+  "title": "Dental insurance",
+  "depicts": "Tooth under an umbrella",
+  "use": "Dental insurance / dental plan",
+  "tags": [
+   "dental insurance",
+   "dental plan",
+   "dentist",
+   "tooth",
+   "cover"
+  ]
+ },
+ "accident-insurance": {
+  "set": "insurance",
+  "title": "Accident insurance",
+  "depicts": "Plaster under an umbrella",
+  "use": "Personal accident cover",
+  "tags": [
+   "accident insurance",
+   "personal accident",
+   "injury",
+   "plaster",
+   "cover"
+  ]
+ },
+ "income-protection": {
+  "set": "insurance",
+  "title": "Income protection",
+  "depicts": "Coin under an umbrella",
+  "use": "Income protection / salary cover",
+  "tags": [
+   "income protection",
+   "salary",
+   "earnings",
+   "sick pay",
+   "cover"
+  ]
+ },
+ "family-cover": {
+  "set": "insurance",
+  "title": "Family cover",
+  "depicts": "Two figures under an umbrella",
+  "use": "Family cover / household",
+  "tags": [
+   "family cover",
+   "family",
+   "household",
+   "dependants",
+   "cover"
+  ]
+ },
+ "pet-insurance": {
+  "set": "insurance",
+  "title": "Pet insurance",
+  "depicts": "Paw print under an umbrella",
+  "use": "Pet insurance",
+  "tags": [
+   "pet insurance",
+   "pet",
+   "dog",
+   "cat",
+   "vet"
+  ]
+ },
+ "gadget-insurance": {
+  "set": "insurance",
+  "title": "Gadget insurance",
+  "depicts": "Phone under an umbrella",
+  "use": "Gadget / phone insurance",
+  "tags": [
+   "gadget insurance",
+   "phone insurance",
+   "device cover",
+   "electronics",
+   "cover"
+  ]
+ },
+ "bike-insurance": {
+  "set": "insurance",
+  "title": "Bike insurance",
+  "depicts": "Bicycle under an umbrella",
+  "use": "Bike / cycle insurance",
+  "tags": [
+   "bike insurance",
+   "cycle insurance",
+   "bicycle",
+   "theft",
+   "cover"
+  ]
+ },
+ "boat-insurance": {
+  "set": "insurance",
+  "title": "Boat insurance",
+  "depicts": "Sailboat under an umbrella",
+  "use": "Boat / marine insurance",
+  "tags": [
+   "boat insurance",
+   "marine",
+   "yacht",
+   "sailing",
+   "cover"
+  ]
+ },
+ "business-insurance": {
+  "set": "insurance",
+  "title": "Business insurance",
+  "depicts": "Briefcase under an umbrella",
+  "use": "Business insurance / commercial cover",
+  "tags": [
+   "business insurance",
+   "commercial",
+   "company",
+   "small business",
+   "cover"
+  ]
+ },
+ "liability-insurance": {
+  "set": "insurance",
+  "title": "Liability insurance",
+  "depicts": "Scales under an umbrella",
+  "use": "Liability insurance / public liability",
+  "tags": [
+   "liability insurance",
+   "public liability",
+   "third party",
+   "legal",
+   "cover"
+  ]
+ },
+ "cyber-insurance": {
+  "set": "insurance",
+  "title": "Cyber insurance",
+  "depicts": "Laptop under an umbrella",
+  "use": "Cyber insurance",
+  "tags": [
+   "cyber insurance",
+   "cyber",
+   "data breach",
+   "online risk",
+   "cover"
+  ]
+ },
+ "crop-insurance": {
+  "set": "insurance",
+  "title": "Crop insurance",
+  "depicts": "Sprout under an umbrella",
+  "use": "Crop / farm insurance",
+  "tags": [
+   "crop insurance",
+   "farm",
+   "harvest",
+   "agriculture",
+   "cover"
+  ]
+ },
+ "jewelry-insurance": {
+  "set": "insurance",
+  "title": "Jewelry insurance",
+  "depicts": "Gem under an umbrella",
+  "use": "Jewellery / valuables cover",
+  "tags": [
+   "jewelry insurance",
+   "valuables",
+   "jewellery",
+   "gem",
+   "cover"
+  ]
+ },
+ "equipment-insurance": {
+  "set": "insurance",
+  "title": "Equipment insurance",
+  "depicts": "Wrench under an umbrella",
+  "use": "Tools and equipment cover",
+  "tags": [
+   "equipment insurance",
+   "tools",
+   "equipment",
+   "trade",
+   "cover"
+  ]
+ },
+ "drone-insurance": {
+  "set": "insurance",
+  "title": "Drone insurance",
+  "depicts": "A drone in side view with its props",
+  "use": "Drone insurance",
+  "tags": [
+   "drone insurance",
+   "drone",
+   "uav",
+   "aerial",
+   "cover"
+  ]
+ },
+ "event-insurance": {
+  "set": "insurance",
+  "title": "Event insurance",
+  "depicts": "Calendar under an umbrella",
+  "use": "Event / wedding insurance",
+  "tags": [
+   "event insurance",
+   "wedding",
+   "cancellation",
+   "booking",
+   "cover"
+  ]
+ },
+ "student-insurance": {
+  "set": "insurance",
+  "title": "Student insurance",
+  "depicts": "Graduation cap under an umbrella",
+  "use": "Student insurance",
+  "tags": [
+   "student insurance",
+   "student",
+   "university",
+   "belongings",
+   "cover"
+  ]
+ },
+ "policy-document": {
+  "set": "insurance",
+  "title": "Policy document",
+  "depicts": "Document with an umbrella, centred below the fold",
+  "use": "Insurance policy / policy wording",
+  "tags": [
+   "policy document",
+   "policy",
+   "insurance documents",
+   "terms",
+   "cover"
+  ]
+ },
+ "insurance-quote": {
+  "set": "insurance",
+  "title": "Insurance quote",
+  "depicts": "Policy with a coin badge",
+  "use": "Get a quote / price",
+  "tags": [
+   "insurance quote",
+   "quote",
+   "price",
+   "compare",
+   "premium"
+  ]
+ },
+ "policy-renewal": {
+  "set": "insurance",
+  "title": "Policy renewal",
+  "depicts": "Policy with a refresh badge",
+  "use": "Renew policy / auto-renewal",
+  "tags": [
+   "policy renewal",
+   "renew",
+   "auto-renewal",
+   "renewal date",
+   "policy"
+  ]
+ },
+ "policy-cancel": {
+  "set": "insurance",
+  "title": "Policy cancel",
+  "depicts": "Policy with a minus badge",
+  "use": "Cancel policy",
+  "tags": [
+   "cancel policy",
+   "cancellation",
+   "end cover",
+   "policy",
+   "stop"
+  ]
+ },
+ "claim-file": {
+  "set": "insurance",
+  "title": "File a claim",
+  "depicts": "Policy with a plus",
+  "use": "Make a claim / new claim",
+  "tags": [
+   "file a claim",
+   "new claim",
+   "make a claim",
+   "claim",
+   "report"
+  ]
+ },
+ "claim-status": {
+  "set": "insurance",
+  "title": "Claim status",
+  "depicts": "Policy with a clock badge",
+  "use": "Claim in progress / status",
+  "tags": [
+   "claim status",
+   "in progress",
+   "pending",
+   "tracking",
+   "claim"
+  ]
+ },
+ "claim-approved": {
+  "set": "insurance",
+  "title": "Claim approved",
+  "depicts": "Policy with a check badge",
+  "use": "Claim approved / accepted",
+  "tags": [
+   "claim approved",
+   "accepted",
+   "settled",
+   "approved",
+   "claim"
+  ]
+ },
+ "claim-rejected": {
+  "set": "insurance",
+  "title": "Claim rejected",
+  "depicts": "Policy with an x badge",
+  "use": "Claim rejected / declined",
+  "tags": [
+   "claim rejected",
+   "declined",
+   "denied",
+   "rejected",
+   "claim"
+  ]
+ },
+ "waiting-period": {
+  "set": "insurance",
+  "title": "Waiting period",
+  "depicts": "Calendar with an umbrella",
+  "use": "Waiting period / cover starts",
+  "tags": [
+   "waiting period",
+   "cover start",
+   "start date",
+   "cooling off",
+   "calendar"
+  ]
+ },
+ "coverage": {
+  "set": "insurance",
+  "title": "Coverage",
+  "depicts": "Umbrella with a check badge",
+  "use": "Covered / what is covered",
+  "tags": [
+   "coverage",
+   "covered",
+   "included",
+   "protected",
+   "cover"
+  ]
+ },
+ "no-claims-bonus": {
+  "set": "insurance",
+  "title": "No-claims bonus",
+  "depicts": "Umbrella with a star badge",
+  "use": "No-claims bonus / discount",
+  "tags": [
+   "no-claims bonus",
+   "no claims discount",
+   "ncd",
+   "reward",
+   "discount"
+  ]
+ },
+ "coverage-gap": {
+  "set": "insurance",
+  "title": "Coverage gap",
+  "depicts": "Split umbrella with rain coming through",
+  "use": "Not covered / gap in cover",
+  "tags": [
+   "coverage gap",
+   "not covered",
+   "excluded",
+   "gap",
+   "exclusion"
+  ]
+ },
+ "premium": {
+  "set": "insurance",
+  "title": "Premium",
+  "depicts": "Coin with a refresh badge",
+  "use": "Premium / monthly payment",
+  "tags": [
+   "premium",
+   "monthly payment",
+   "instalment",
+   "price",
+   "pay"
+  ]
+ },
+ "deductible": {
+  "set": "insurance",
+  "title": "Deductible",
+  "depicts": "Coin with a minus badge",
+  "use": "Deductible / excess",
+  "tags": [
+   "deductible",
+   "excess",
+   "you pay",
+   "out of pocket",
+   "claim"
+  ]
+ },
+ "payout": {
+  "set": "insurance",
+  "title": "Payout",
+  "depicts": "Coin with a down arrow badge",
+  "use": "Payout / settlement",
+  "tags": [
+   "payout",
+   "settlement",
+   "compensation",
+   "paid",
+   "claim"
+  ]
+ },
+ "damage-report": {
+  "set": "insurance",
+  "title": "Damage report",
+  "depicts": "Clipboard with a crack",
+  "use": "Damage report / loss report",
+  "tags": [
+   "damage report",
+   "loss report",
+   "assessment",
+   "claim form",
+   "damage"
+  ]
+ },
+ "damage-photo": {
+  "set": "insurance",
+  "title": "Damage photo",
+  "depicts": "Camera with an alert badge",
+  "use": "Photo of the damage / evidence",
+  "tags": [
+   "damage photo",
+   "photo evidence",
+   "upload photo",
+   "claim",
+   "camera"
+  ]
+ },
+ "adjuster": {
+  "set": "insurance",
+  "title": "Adjuster",
+  "depicts": "Figure with a magnifier",
+  "use": "Loss adjuster / assessor",
+  "tags": [
+   "adjuster",
+   "loss adjuster",
+   "assessor",
+   "inspector",
+   "claim"
+  ]
+ },
+ "policyholder": {
+  "set": "insurance",
+  "title": "Policyholder",
+  "depicts": "Figure with a document",
+  "use": "Policyholder / insured",
+  "tags": [
+   "policyholder",
+   "insured",
+   "customer",
+   "member",
+   "policy"
+  ]
+ },
+ "beneficiary": {
+  "set": "insurance",
+  "title": "Beneficiary",
+  "depicts": "Figure with a coin badge",
+  "use": "Beneficiary / payee",
+  "tags": [
+   "beneficiary",
+   "payee",
+   "next of kin",
+   "recipient",
+   "life insurance"
+  ]
+ },
+ "broker": {
+  "set": "insurance",
+  "title": "Broker",
+  "depicts": "Figure with a briefcase",
+  "use": "Insurance broker / agent",
+  "tags": [
+   "broker",
+   "agent",
+   "adviser",
+   "intermediary",
+   "insurance"
+  ]
+ },
+ "claims-hotline": {
+  "set": "insurance",
+  "title": "Claims hotline",
+  "depicts": "Phone with an umbrella and call arcs",
+  "use": "Claims line / 24-hour helpline",
+  "tags": [
+   "claims hotline",
+   "helpline",
+   "call us",
+   "emergency line",
+   "support"
+  ]
+ },
+ "underwriting": {
+  "set": "insurance",
+  "title": "Underwriting",
+  "depicts": "Page with lines and a pen across its corner",
+  "use": "Underwriting / risk review",
+  "tags": [
+   "underwriting",
+   "risk review",
+   "assessment",
+   "sign off",
+   "policy"
+  ]
+ },
+ "risk-score": {
+  "set": "insurance",
+  "title": "Risk score",
+  "depicts": "Gauge with the needle high",
+  "use": "Risk score / risk level",
+  "tags": [
+   "risk score",
+   "risk level",
+   "rating",
+   "assessment",
+   "gauge"
+  ]
+ },
+ "fraud-check": {
+  "set": "insurance",
+  "title": "Fraud check",
+  "depicts": "Magnifier with an exclamation mark",
+  "use": "Fraud check / investigation",
+  "tags": [
+   "fraud check",
+   "investigation",
+   "suspicious",
+   "review",
+   "fraud"
+  ]
+ },
+ "flood": {
+  "set": "insurance",
+  "title": "Flood",
+  "depicts": "House above floodwater",
+  "use": "Flood / flood damage",
+  "tags": [
+   "flood",
+   "flood damage",
+   "water",
+   "rising water",
+   "peril"
+  ]
+ },
+ "storm": {
+  "set": "insurance",
+  "title": "Storm",
+  "depicts": "Tornado funnel",
+  "use": "Storm / windstorm",
+  "tags": [
+   "storm",
+   "tornado",
+   "windstorm",
+   "hurricane",
+   "peril"
+  ]
+ },
+ "hail": {
+  "set": "insurance",
+  "title": "Hail",
+  "depicts": "Cloud with hailstones",
+  "use": "Hail / hail damage",
+  "tags": [
+   "hail",
+   "hailstorm",
+   "hail damage",
+   "weather",
+   "peril"
+  ]
+ },
+ "lightning-strike": {
+  "set": "insurance",
+  "title": "Lightning strike",
+  "depicts": "Storm cloud with a bolt over a roof",
+  "use": "Lightning strike",
+  "tags": [
+   "lightning strike",
+   "lightning",
+   "thunderstorm",
+   "power surge",
+   "peril"
+  ]
+ },
+ "earthquake": {
+  "set": "insurance",
+  "title": "Earthquake",
+  "depicts": "House split by a crack",
+  "use": "Earthquake / subsidence",
+  "tags": [
+   "earthquake",
+   "quake",
+   "tremor",
+   "crack",
+   "peril"
+  ]
+ },
+ "subsidence": {
+  "set": "insurance",
+  "title": "Subsidence",
+  "depicts": "Cracked house with down arrows either side",
+  "use": "Subsidence / ground movement",
+  "tags": [
+   "subsidence",
+   "sinking",
+   "foundation",
+   "ground movement",
+   "peril"
+  ]
+ },
+ "fallen-tree": {
+  "set": "insurance",
+  "title": "Fallen tree",
+  "depicts": "Pine fallen onto a roof",
+  "use": "Fallen tree / storm damage",
+  "tags": [
+   "fallen tree",
+   "tree damage",
+   "storm damage",
+   "roof",
+   "peril"
+  ]
+ },
+ "fire-damage": {
+  "set": "insurance",
+  "title": "Fire damage",
+  "depicts": "Flame in a house",
+  "use": "Fire / fire damage",
+  "tags": [
+   "fire",
+   "fire damage",
+   "house fire",
+   "smoke",
+   "peril"
+  ]
+ },
+ "burst-pipe": {
+  "set": "insurance",
+  "title": "Burst pipe",
+  "depicts": "Cracked pipe spraying water",
+  "use": "Burst pipe / escape of water",
+  "tags": [
+   "burst pipe",
+   "escape of water",
+   "leak",
+   "plumbing",
+   "peril"
+  ]
+ },
+ "water-damage": {
+  "set": "insurance",
+  "title": "Water damage",
+  "depicts": "Ceiling drips over a puddle",
+  "use": "Water damage / leak from above",
+  "tags": [
+   "water damage",
+   "leak",
+   "ceiling",
+   "damp",
+   "peril"
+  ]
+ },
+ "power-surge": {
+  "set": "insurance",
+  "title": "Power surge",
+  "depicts": "Plug with a bolt badge",
+  "use": "Power surge / electrical damage",
+  "tags": [
+   "power surge",
+   "electrical damage",
+   "spike",
+   "outage",
+   "peril"
+  ]
+ },
+ "pest-damage": {
+  "set": "insurance",
+  "title": "Pest damage",
+  "depicts": "Bug with an alert badge",
+  "use": "Pest damage / infestation",
+  "tags": [
+   "pest damage",
+   "infestation",
+   "termites",
+   "vermin",
+   "peril"
+  ]
+ },
+ "theft": {
+  "set": "insurance",
+  "title": "Theft",
+  "depicts": "Bag with an alert badge",
+  "use": "Theft / stolen belongings",
+  "tags": [
+   "theft",
+   "stolen",
+   "robbery",
+   "pickpocket",
+   "crime"
+  ]
+ },
+ "burglary": {
+  "set": "insurance",
+  "title": "Burglary",
+  "depicts": "House with a broken window",
+  "use": "Burglary / break-in",
+  "tags": [
+   "burglary",
+   "break-in",
+   "intruder",
+   "forced entry",
+   "crime"
+  ]
+ },
+ "vandalism": {
+  "set": "insurance",
+  "title": "Vandalism",
+  "depicts": "Spray can in front of a tagged wall",
+  "use": "Vandalism / malicious damage",
+  "tags": [
+   "vandalism",
+   "graffiti",
+   "malicious damage",
+   "spray paint",
+   "crime"
+  ]
+ },
+ "stolen-phone": {
+  "set": "insurance",
+  "title": "Stolen phone",
+  "depicts": "Phone with an alert badge",
+  "use": "Stolen or lost phone",
+  "tags": [
+   "stolen phone",
+   "lost phone",
+   "device theft",
+   "mobile",
+   "crime"
+  ]
+ },
+ "accidental-damage": {
+  "set": "insurance",
+  "title": "Accidental damage",
+  "depicts": "Phone with a cracked screen",
+  "use": "Accidental damage / cracked screen",
+  "tags": [
+   "accidental damage",
+   "cracked screen",
+   "broken",
+   "dropped",
+   "gadget"
+  ]
+ },
+ "stolen-bike": {
+  "set": "insurance",
+  "title": "Stolen bike",
+  "depicts": "Bicycle with an alert badge",
+  "use": "Stolen bike",
+  "tags": [
+   "stolen bike",
+   "bike theft",
+   "bicycle",
+   "cycle",
+   "crime"
+  ]
+ },
+ "lost-luggage": {
+  "set": "insurance",
+  "title": "Lost luggage",
+  "depicts": "Suitcase with a question badge",
+  "use": "Lost or delayed baggage",
+  "tags": [
+   "lost luggage",
+   "delayed baggage",
+   "missing bag",
+   "suitcase",
+   "travel"
+  ]
+ },
+ "trip-cancellation": {
+  "set": "insurance",
+  "title": "Trip cancellation",
+  "depicts": "Plane with an x badge",
+  "use": "Trip cancellation / curtailment",
+  "tags": [
+   "trip cancellation",
+   "cancelled trip",
+   "curtailment",
+   "flight",
+   "travel"
+  ]
+ },
+ "hospital-cash": {
+  "set": "insurance",
+  "title": "Hospital cash",
+  "depicts": "Hospital with a coin badge",
+  "use": "Hospital cash / stay benefit",
+  "tags": [
+   "hospital cash",
+   "hospital stay",
+   "inpatient",
+   "benefit",
+   "health"
+  ]
+ },
+ "medical-bill": {
+  "set": "insurance",
+  "title": "Medical bill",
+  "depicts": "Receipt with a medical cross",
+  "use": "Medical bill / treatment cost",
+  "tags": [
+   "medical bill",
+   "treatment cost",
+   "invoice",
+   "healthcare",
+   "claim"
+  ]
+ },
+ "vet-bill": {
+  "set": "insurance",
+  "title": "Vet bill",
+  "depicts": "Receipt with a paw print",
+  "use": "Vet bill / pet treatment",
+  "tags": [
+   "vet bill",
+   "pet treatment",
+   "veterinary",
+   "invoice",
+   "pet"
+  ]
+ },
+ "legal-expenses": {
+  "set": "insurance",
+  "title": "Legal expenses",
+  "depicts": "Scales with a coin badge",
+  "use": "Legal expenses cover",
+  "tags": [
+   "legal expenses",
+   "legal cover",
+   "solicitor",
+   "court",
+   "claim"
+  ]
+ },
+ "total-loss": {
+  "set": "insurance",
+  "title": "Total loss",
+  "depicts": "House with an x badge",
+  "use": "Total loss / write-off",
+  "tags": [
+   "total loss",
+   "write-off",
+   "destroyed",
+   "uninhabitable",
+   "claim"
+  ]
  }
 }
