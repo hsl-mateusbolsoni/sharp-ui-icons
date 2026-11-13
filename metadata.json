@@ -35082,5 +35082,980 @@
    "away from keyboard",
    "sleep"
   ]
+ },
+ "campaign": {
+  "set": "marketing",
+  "title": "Campaign",
+  "depicts": "Flared megaphone with a handle and sound lines",
+  "use": "Campaign / launch",
+  "tags": [
+   "campaign",
+   "launch",
+   "marketing campaign",
+   "promotion",
+   "announce"
+  ]
+ },
+ "audience": {
+  "set": "marketing",
+  "title": "Audience",
+  "depicts": "Bust inside a ring",
+  "use": "Audience / target audience",
+  "tags": [
+   "audience",
+   "target audience",
+   "customers",
+   "viewers",
+   "market"
+  ]
+ },
+ "segment": {
+  "set": "marketing",
+  "title": "Segment",
+  "depicts": "Two overlapping circles with the overlap filled",
+  "use": "Audience segment / overlap",
+  "tags": [
+   "segment",
+   "audience segment",
+   "overlap",
+   "cohort",
+   "targeting"
+  ]
+ },
+ "persona": {
+  "set": "marketing",
+  "title": "Persona",
+  "depicts": "Profile card with a bust and lines",
+  "use": "Persona / customer profile",
+  "tags": [
+   "persona",
+   "customer profile",
+   "buyer persona",
+   "profile",
+   "ideal customer"
+  ]
+ },
+ "customer-journey": {
+  "set": "marketing",
+  "title": "Customer journey",
+  "depicts": "Winding path from a dot to a pin",
+  "use": "Customer journey / user flow",
+  "tags": [
+   "customer journey",
+   "user journey",
+   "flow",
+   "path",
+   "touchpoints"
+  ]
+ },
+ "ab-test": {
+  "set": "marketing",
+  "title": "A/B test",
+  "depicts": "Two tiles marked A and B",
+  "use": "A/B test / split test",
+  "tags": [
+   "a/b test",
+   "split test",
+   "experiment",
+   "variant",
+   "compare"
+  ]
+ },
+ "conversion": {
+  "set": "marketing",
+  "title": "Conversion",
+  "depicts": "Funnel with a check badge",
+  "use": "Conversion / goal reached",
+  "tags": [
+   "conversion",
+   "converted",
+   "goal",
+   "funnel",
+   "sign-up"
+  ]
+ },
+ "click-through": {
+  "set": "marketing",
+  "title": "Click-through",
+  "depicts": "Cursor clicking a card",
+  "use": "Click-through / CTR",
+  "tags": [
+   "click-through",
+   "ctr",
+   "click",
+   "ad click",
+   "cursor"
+  ]
+ },
+ "impression": {
+  "set": "marketing",
+  "title": "Impression",
+  "depicts": "Eye with rays",
+  "use": "Impressions / views",
+  "tags": [
+   "impression",
+   "impressions",
+   "views",
+   "seen",
+   "visibility"
+  ]
+ },
+ "reach": {
+  "set": "marketing",
+  "title": "Reach",
+  "depicts": "Bust with spreading arcs",
+  "use": "Reach / audience size",
+  "tags": [
+   "reach",
+   "audience size",
+   "spread",
+   "exposure",
+   "broadcast"
+  ]
+ },
+ "ad-spend": {
+  "set": "marketing",
+  "title": "Ad spend",
+  "depicts": "Megaphone with a handle and a coin badge",
+  "use": "Ad spend / marketing budget",
+  "tags": [
+   "ad spend",
+   "marketing budget",
+   "cost",
+   "paid media",
+   "spend"
+  ]
+ },
+ "roas": {
+  "set": "marketing",
+  "title": "ROAS",
+  "depicts": "Coin with an up arrow and a refresh badge",
+  "use": "Return on ad spend / ROI",
+  "tags": [
+   "roas",
+   "return on ad spend",
+   "roi",
+   "return",
+   "performance"
+  ]
+ },
+ "attribution": {
+  "set": "marketing",
+  "title": "Attribution",
+  "depicts": "Three dots linked to one node",
+  "use": "Attribution / touchpoints",
+  "tags": [
+   "attribution",
+   "touchpoints",
+   "channels",
+   "source",
+   "credit"
+  ]
+ },
+ "retargeting": {
+  "set": "marketing",
+  "title": "Retargeting",
+  "depicts": "Target with a refresh badge",
+  "use": "Retargeting / remarketing",
+  "tags": [
+   "retargeting",
+   "remarketing",
+   "target again",
+   "return visitors",
+   "ads"
+  ]
+ },
+ "lead": {
+  "set": "marketing",
+  "title": "Lead",
+  "depicts": "Bust dropping into a funnel",
+  "use": "Lead / prospect",
+  "tags": [
+   "lead",
+   "prospect",
+   "sign-up",
+   "contact",
+   "pipeline"
+  ]
+ },
+ "lead-magnet": {
+  "set": "marketing",
+  "title": "Lead magnet",
+  "depicts": "Tilted magnet pulling a bust",
+  "use": "Lead magnet / free download",
+  "tags": [
+   "lead magnet",
+   "free download",
+   "ebook",
+   "gated content",
+   "opt-in"
+  ]
+ },
+ "landing-page": {
+  "set": "marketing",
+  "title": "Landing page",
+  "depicts": "Window with a headline and a button",
+  "use": "Landing page / web page",
+  "tags": [
+   "landing page",
+   "web page",
+   "page",
+   "hero",
+   "call to action"
+  ]
+ },
+ "banner-ad": {
+  "set": "marketing",
+  "title": "Banner ad",
+  "depicts": "Window with a banner block",
+  "use": "Banner ad / display ad",
+  "tags": [
+   "banner ad",
+   "display ad",
+   "banner",
+   "web ad",
+   "placement"
+  ]
+ },
+ "video-ad": {
+  "set": "marketing",
+  "title": "Video ad",
+  "depicts": "Screen with a play and a coin badge",
+  "use": "Video ad / paid video",
+  "tags": [
+   "video ad",
+   "paid video",
+   "pre-roll",
+   "video",
+   "ad"
+  ]
+ },
+ "sponsored": {
+  "set": "marketing",
+  "title": "Sponsored",
+  "depicts": "Post card with a star badge",
+  "use": "Sponsored post / promoted",
+  "tags": [
+   "sponsored",
+   "promoted",
+   "paid post",
+   "partner",
+   "ad"
+  ]
+ },
+ "billboard": {
+  "set": "marketing",
+  "title": "Billboard",
+  "depicts": "Board on two legs",
+  "use": "Billboard / outdoor ad",
+  "tags": [
+   "billboard",
+   "outdoor ad",
+   "ooh",
+   "hoarding",
+   "signage"
+  ]
+ },
+ "flyer": {
+  "set": "marketing",
+  "title": "Flyer",
+  "depicts": "Sheet with a picture and lines",
+  "use": "Flyer / leaflet",
+  "tags": [
+   "flyer",
+   "leaflet",
+   "handout",
+   "print ad",
+   "poster"
+  ]
+ },
+ "pop-up-ad": {
+  "set": "marketing",
+  "title": "Pop-up ad",
+  "depicts": "Window popping over a window",
+  "use": "Pop-up / modal ad",
+  "tags": [
+   "pop-up",
+   "popup ad",
+   "modal",
+   "interstitial",
+   "overlay"
+  ]
+ },
+ "utm-link": {
+  "set": "marketing",
+  "title": "UTM link",
+  "depicts": "Link with a cog badge",
+  "use": "UTM link / tracking link",
+  "tags": [
+   "utm link",
+   "tracking link",
+   "campaign link",
+   "parameters",
+   "link"
+  ]
+ },
+ "short-link": {
+  "set": "marketing",
+  "title": "Short link",
+  "depicts": "Link with a minus badge",
+  "use": "Short link / URL shortener",
+  "tags": [
+   "short link",
+   "url shortener",
+   "shorten",
+   "link",
+   "share"
+  ]
+ },
+ "post": {
+  "set": "marketing",
+  "title": "Post",
+  "depicts": "Card with an avatar, a picture and a caption",
+  "use": "Social post / feed item",
+  "tags": [
+   "post",
+   "social post",
+   "feed",
+   "update",
+   "publish"
+  ]
+ },
+ "story": {
+  "set": "marketing",
+  "title": "Story",
+  "depicts": "Bust inside a broken ring",
+  "use": "Story / 24-hour post",
+  "tags": [
+   "story",
+   "stories",
+   "status",
+   "ephemeral",
+   "highlight"
+  ]
+ },
+ "pinned-post": {
+  "set": "marketing",
+  "title": "Pinned post",
+  "depicts": "Card with a pin",
+  "use": "Pinned post / featured",
+  "tags": [
+   "pinned post",
+   "pin",
+   "featured",
+   "top post",
+   "sticky"
+  ]
+ },
+ "carousel-post": {
+  "set": "marketing",
+  "title": "Carousel post",
+  "depicts": "Card between two edges with page dots",
+  "use": "Carousel / multi-image post",
+  "tags": [
+   "carousel",
+   "carousel post",
+   "slides",
+   "gallery",
+   "swipe"
+  ]
+ },
+ "scheduled-post": {
+  "set": "marketing",
+  "title": "Scheduled post",
+  "depicts": "Post card with a clock badge",
+  "use": "Scheduled post / queue",
+  "tags": [
+   "scheduled post",
+   "schedule",
+   "queue",
+   "publish later",
+   "planner"
+  ]
+ },
+ "content-calendar": {
+  "set": "marketing",
+  "title": "Content calendar",
+  "depicts": "Calendar with a picture",
+  "use": "Content calendar / editorial plan",
+  "tags": [
+   "content calendar",
+   "editorial calendar",
+   "content plan",
+   "schedule",
+   "posts"
+  ]
+ },
+ "repost": {
+  "set": "marketing",
+  "title": "Repost",
+  "depicts": "Post card with a refresh badge",
+  "use": "Repost / share again",
+  "tags": [
+   "repost",
+   "reshare",
+   "retweet",
+   "share",
+   "boost"
+  ]
+ },
+ "boost-post": {
+  "set": "marketing",
+  "title": "Boost post",
+  "depicts": "Post card with an up badge",
+  "use": "Boost post / promote",
+  "tags": [
+   "boost post",
+   "promote",
+   "boost",
+   "paid reach",
+   "amplify"
+  ]
+ },
+ "save-post": {
+  "set": "marketing",
+  "title": "Save post",
+  "depicts": "Post card with a bookmark",
+  "use": "Save post / saved",
+  "tags": [
+   "save post",
+   "saved",
+   "bookmark",
+   "collection",
+   "keep"
+  ]
+ },
+ "social-feed": {
+  "set": "marketing",
+  "title": "Social feed",
+  "depicts": "Two post cards with avatars and lines",
+  "use": "Social feed / timeline",
+  "tags": [
+   "social feed",
+   "timeline",
+   "feed",
+   "news feed",
+   "scroll"
+  ]
+ },
+ "follower": {
+  "set": "marketing",
+  "title": "Follower",
+  "depicts": "Bust with an up badge",
+  "use": "Followers / follower growth",
+  "tags": [
+   "follower",
+   "followers",
+   "follow",
+   "growth",
+   "fans"
+  ]
+ },
+ "unfollow": {
+  "set": "marketing",
+  "title": "Unfollow",
+  "depicts": "Bust with a down badge",
+  "use": "Unfollow / lost followers",
+  "tags": [
+   "unfollow",
+   "unfollowed",
+   "lost followers",
+   "churn",
+   "drop"
+  ]
+ },
+ "influencer": {
+  "set": "marketing",
+  "title": "Influencer",
+  "depicts": "Bust between two sparkles",
+  "use": "Influencer / creator partner",
+  "tags": [
+   "influencer",
+   "creator",
+   "ambassador",
+   "star",
+   "kol"
+  ]
+ },
+ "ugc": {
+  "set": "marketing",
+  "title": "UGC",
+  "depicts": "Picture frame with a bust in it",
+  "use": "User-generated content",
+  "tags": [
+   "ugc",
+   "user-generated content",
+   "customer photo",
+   "community content",
+   "review photo"
+  ]
+ },
+ "collab": {
+  "set": "marketing",
+  "title": "Collab",
+  "depicts": "Two busts side by side",
+  "use": "Collaboration / collab post",
+  "tags": [
+   "collab",
+   "collaboration",
+   "partnership",
+   "co-post",
+   "together"
+  ]
+ },
+ "direct-message": {
+  "set": "marketing",
+  "title": "Direct message",
+  "depicts": "Speech bubble with a paper plane",
+  "use": "Direct message / DM",
+  "tags": [
+   "direct message",
+   "dm",
+   "inbox",
+   "private message",
+   "chat"
+  ]
+ },
+ "link-in-bio": {
+  "set": "marketing",
+  "title": "Link in bio",
+  "depicts": "Phone with an avatar and a link",
+  "use": "Link in bio / link page",
+  "tags": [
+   "link in bio",
+   "link page",
+   "bio link",
+   "links",
+   "profile"
+  ]
+ },
+ "hashtag-trend": {
+  "set": "marketing",
+  "title": "Trending hashtag",
+  "depicts": "Hashtag with an up badge",
+  "use": "Trending hashtag / trending topic",
+  "tags": [
+   "hashtag trend",
+   "trending",
+   "trending topic",
+   "hashtag",
+   "popular"
+  ]
+ },
+ "viral": {
+  "set": "marketing",
+  "title": "Viral",
+  "depicts": "One dot branching into many",
+  "use": "Viral / shares spreading",
+  "tags": [
+   "viral",
+   "go viral",
+   "spread",
+   "shares",
+   "word of mouth"
+  ]
+ },
+ "engagement": {
+  "set": "marketing",
+  "title": "Engagement",
+  "depicts": "Speech bubble and a heart",
+  "use": "Engagement / likes and comments",
+  "tags": [
+   "engagement",
+   "likes",
+   "comments",
+   "interaction",
+   "reactions"
+  ]
+ },
+ "sentiment": {
+  "set": "marketing",
+  "title": "Sentiment",
+  "depicts": "Smiling face over a frowning face",
+  "use": "Sentiment / brand mood",
+  "tags": [
+   "sentiment",
+   "mood",
+   "opinion",
+   "positive",
+   "negative"
+  ]
+ },
+ "social-listening": {
+  "set": "marketing",
+  "title": "Social listening",
+  "depicts": "Ear beside a speech bubble",
+  "use": "Social listening / brand mentions",
+  "tags": [
+   "social listening",
+   "listening",
+   "brand mentions",
+   "monitoring",
+   "conversation"
+  ]
+ },
+ "giveaway": {
+  "set": "marketing",
+  "title": "Giveaway",
+  "depicts": "Gift with a star badge",
+  "use": "Giveaway / contest",
+  "tags": [
+   "giveaway",
+   "contest",
+   "prize",
+   "win",
+   "competition"
+  ]
+ },
+ "emoji-reaction": {
+  "set": "marketing",
+  "title": "Emoji reaction",
+  "depicts": "Smiling face with a plus badge",
+  "use": "Add reaction / react",
+  "tags": [
+   "emoji reaction",
+   "react",
+   "reaction",
+   "emoji",
+   "add reaction"
+  ]
+ },
+ "ar-filter": {
+  "set": "marketing",
+  "title": "AR filter",
+  "depicts": "Face with a big sparkle",
+  "use": "AR filter / face effect",
+  "tags": [
+   "ar filter",
+   "face filter",
+   "effect",
+   "lens",
+   "augmented reality"
+  ]
+ },
+ "email-campaign": {
+  "set": "marketing",
+  "title": "Email campaign",
+  "depicts": "Envelope in front of another",
+  "use": "Email campaign / bulk send",
+  "tags": [
+   "email campaign",
+   "bulk email",
+   "email blast",
+   "mailing",
+   "send"
+  ]
+ },
+ "drip-sequence": {
+  "set": "marketing",
+  "title": "Drip sequence",
+  "depicts": "Drop over an envelope",
+  "use": "Drip campaign / email sequence",
+  "tags": [
+   "drip sequence",
+   "drip campaign",
+   "email sequence",
+   "automation",
+   "nurture"
+  ]
+ },
+ "open-rate": {
+  "set": "marketing",
+  "title": "Open rate",
+  "depicts": "Open envelope with an up badge",
+  "use": "Open rate / emails opened",
+  "tags": [
+   "open rate",
+   "opens",
+   "opened",
+   "email metrics",
+   "engagement"
+  ]
+ },
+ "bounce-rate": {
+  "set": "marketing",
+  "title": "Bounce rate",
+  "depicts": "Envelope with a back arrow badge",
+  "use": "Bounce rate / bounced email",
+  "tags": [
+   "bounce rate",
+   "bounced",
+   "undelivered",
+   "email metrics",
+   "return"
+  ]
+ },
+ "unsubscribe": {
+  "set": "marketing",
+  "title": "Unsubscribe",
+  "depicts": "Newsletter with a minus badge",
+  "use": "Unsubscribe / opt out",
+  "tags": [
+   "unsubscribe",
+   "opt out",
+   "leave list",
+   "newsletter",
+   "stop emails"
+  ]
+ },
+ "email-template": {
+  "set": "marketing",
+  "title": "Email template",
+  "depicts": "Email layout with a flap, a block and a line",
+  "use": "Email template / email design",
+  "tags": [
+   "email template",
+   "email design",
+   "layout",
+   "template",
+   "html email"
+  ]
+ },
+ "newsletter-signup": {
+  "set": "marketing",
+  "title": "Newsletter sign-up",
+  "depicts": "Envelope over a sign-up field",
+  "use": "Newsletter sign-up / subscribe form",
+  "tags": [
+   "newsletter signup",
+   "subscribe",
+   "sign-up form",
+   "email capture",
+   "opt-in"
+  ]
+ },
+ "seo": {
+  "set": "marketing",
+  "title": "SEO",
+  "depicts": "Magnifier with a rising line",
+  "use": "SEO / search optimisation",
+  "tags": [
+   "seo",
+   "search engine optimisation",
+   "ranking",
+   "organic",
+   "search"
+  ]
+ },
+ "keyword": {
+  "set": "marketing",
+  "title": "Keyword",
+  "depicts": "Search field with text and a magnifier",
+  "use": "Keyword / search term",
+  "tags": [
+   "keyword",
+   "search term",
+   "query",
+   "search bar",
+   "term"
+  ]
+ },
+ "backlink": {
+  "set": "marketing",
+  "title": "Backlink",
+  "depicts": "Link with an in arrow badge",
+  "use": "Backlink / inbound link",
+  "tags": [
+   "backlink",
+   "inbound link",
+   "link building",
+   "referring domain",
+   "seo"
+  ]
+ },
+ "search-ranking": {
+  "set": "marketing",
+  "title": "Search ranking",
+  "depicts": "Result rows with a star on the first",
+  "use": "Search ranking / top result",
+  "tags": [
+   "search ranking",
+   "rank",
+   "serp",
+   "position",
+   "top result"
+  ]
+ },
+ "site-traffic": {
+  "set": "marketing",
+  "title": "Site traffic",
+  "depicts": "Window with a rising line",
+  "use": "Site traffic / visitors",
+  "tags": [
+   "site traffic",
+   "visitors",
+   "web traffic",
+   "sessions",
+   "analytics"
+  ]
+ },
+ "heatmap": {
+  "set": "marketing",
+  "title": "Heatmap",
+  "depicts": "Grid of cells, some filled",
+  "use": "Heatmap / click map",
+  "tags": [
+   "heatmap",
+   "click map",
+   "hotspots",
+   "scroll map",
+   "ux analytics"
+  ]
+ },
+ "competitor-analysis": {
+  "set": "marketing",
+  "title": "Competitor analysis",
+  "depicts": "Two pairs of bars, solid against outline",
+  "use": "Competitor analysis / benchmark",
+  "tags": [
+   "competitor analysis",
+   "competitors",
+   "benchmark",
+   "market share",
+   "compare"
+  ]
+ },
+ "market-research": {
+  "set": "marketing",
+  "title": "Market research",
+  "depicts": "Magnifier with bars inside",
+  "use": "Market research / insights",
+  "tags": [
+   "market research",
+   "research",
+   "insights",
+   "study",
+   "analysis"
+  ]
+ },
+ "brand-kit": {
+  "set": "marketing",
+  "title": "Brand kit",
+  "depicts": "Case with three colour dots",
+  "use": "Brand kit / brand assets",
+  "tags": [
+   "brand kit",
+   "brand assets",
+   "brand",
+   "identity",
+   "colours"
+  ]
+ },
+ "brand-guidelines": {
+  "set": "marketing",
+  "title": "Brand guidelines",
+  "depicts": "Open book with a colour dot on each page",
+  "use": "Brand guidelines / style guide",
+  "tags": [
+   "brand guidelines",
+   "style guide",
+   "brand book",
+   "identity",
+   "rules"
+  ]
+ },
+ "logo-design": {
+  "set": "marketing",
+  "title": "Logo design",
+  "depicts": "Circle, triangle and square",
+  "use": "Logo design / brand mark",
+  "tags": [
+   "logo design",
+   "logo",
+   "brand mark",
+   "shapes",
+   "identity"
+  ]
+ },
+ "brand-voice": {
+  "set": "marketing",
+  "title": "Brand voice",
+  "depicts": "Speech bubble with a star",
+  "use": "Brand voice / tone",
+  "tags": [
+   "brand voice",
+   "tone of voice",
+   "messaging",
+   "copy",
+   "personality"
+  ]
+ },
+ "brand-awareness": {
+  "set": "marketing",
+  "title": "Brand awareness",
+  "depicts": "Eye with a star pupil",
+  "use": "Brand awareness / recognition",
+  "tags": [
+   "brand awareness",
+   "recognition",
+   "visibility",
+   "recall",
+   "brand"
+  ]
+ },
+ "press-release": {
+  "set": "marketing",
+  "title": "Press release",
+  "depicts": "Document with a small megaphone",
+  "use": "Press release / announcement",
+  "tags": [
+   "press release",
+   "announcement",
+   "pr",
+   "news",
+   "media"
+  ]
+ },
+ "media-kit": {
+  "set": "marketing",
+  "title": "Media kit",
+  "depicts": "Folder with a picture",
+  "use": "Media kit / press kit",
+  "tags": [
+   "media kit",
+   "press kit",
+   "assets",
+   "photos",
+   "pr"
+  ]
+ },
+ "webinar": {
+  "set": "marketing",
+  "title": "Webinar",
+  "depicts": "Screen with a presenter and a live dot",
+  "use": "Webinar / online event",
+  "tags": [
+   "webinar",
+   "online event",
+   "live session",
+   "presentation",
+   "workshop"
+  ]
+ },
+ "event-promo": {
+  "set": "marketing",
+  "title": "Event promo",
+  "depicts": "Calendar with a megaphone",
+  "use": "Event promotion / launch event",
+  "tags": [
+   "event promo",
+   "event promotion",
+   "launch event",
+   "save the date",
+   "announce"
+  ]
+ },
+ "marketing-report": {
+  "set": "marketing",
+  "title": "Marketing report",
+  "depicts": "Document with bars",
+  "use": "Marketing report / analytics report",
+  "tags": [
+   "marketing report",
+   "report",
+   "analytics",
+   "results",
+   "performance"
+  ]
  }
 }
