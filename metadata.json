@@ -34106,5 +34106,981 @@
    "photographer",
    "celebrity"
   ]
+ },
+ "gamepad": {
+  "set": "gaming",
+  "title": "Gamepad",
+  "depicts": "Game controller",
+  "use": "Gaming / controller",
+  "tags": [
+   "gamepad",
+   "controller",
+   "gaming",
+   "console",
+   "play"
+  ]
+ },
+ "retro-gamepad": {
+  "set": "gaming",
+  "title": "Retro gamepad",
+  "depicts": "Rectangular retro controller",
+  "use": "Retro gaming",
+  "tags": [
+   "retro gamepad",
+   "retro",
+   "classic controller",
+   "8-bit",
+   "gaming"
+  ]
+ },
+ "handheld-console": {
+  "set": "gaming",
+  "title": "Handheld console",
+  "depicts": "Handheld with a screen and buttons",
+  "use": "Handheld / portable console",
+  "tags": [
+   "handheld console",
+   "portable console",
+   "handheld",
+   "game boy",
+   "gaming"
+  ]
+ },
+ "home-console": {
+  "set": "gaming",
+  "title": "Home console",
+  "depicts": "Flat console over a gamepad",
+  "use": "Games console",
+  "tags": [
+   "home console",
+   "games console",
+   "playstation",
+   "xbox",
+   "gaming"
+  ]
+ },
+ "vr-headset": {
+  "set": "gaming",
+  "title": "VR headset",
+  "depicts": "Headset with a strap",
+  "use": "Virtual reality / VR",
+  "tags": [
+   "vr headset",
+   "virtual reality",
+   "vr",
+   "metaverse",
+   "immersive"
+  ]
+ },
+ "motion-controller": {
+  "set": "gaming",
+  "title": "Motion controller",
+  "depicts": "Controller with a tracking ring",
+  "use": "VR controller / motion",
+  "tags": [
+   "motion controller",
+   "vr controller",
+   "tracking",
+   "wand",
+   "vr"
+  ]
+ },
+ "gaming-headset": {
+  "set": "gaming",
+  "title": "Gaming headset",
+  "depicts": "Headset with a boom mic",
+  "use": "Gaming headset / voice",
+  "tags": [
+   "gaming headset",
+   "headset",
+   "mic",
+   "voice chat",
+   "audio"
+  ]
+ },
+ "gaming-chair": {
+  "set": "gaming",
+  "title": "Gaming chair",
+  "depicts": "Racing-style chair",
+  "use": "Gaming chair / setup",
+  "tags": [
+   "gaming chair",
+   "racing chair",
+   "setup",
+   "seat",
+   "streamer"
+  ]
+ },
+ "gaming-pc": {
+  "set": "gaming",
+  "title": "Gaming PC",
+  "depicts": "Tower with a fan window",
+  "use": "Gaming PC / rig",
+  "tags": [
+   "gaming pc",
+   "rig",
+   "desktop",
+   "tower",
+   "pc gaming"
+  ]
+ },
+ "graphics-card": {
+  "set": "gaming",
+  "title": "Graphics card",
+  "depicts": "Card with two fans",
+  "use": "GPU / graphics card",
+  "tags": [
+   "graphics card",
+   "gpu",
+   "video card",
+   "hardware",
+   "performance"
+  ]
+ },
+ "arcade-cabinet": {
+  "set": "gaming",
+  "title": "Arcade cabinet",
+  "depicts": "Arcade machine with a screen",
+  "use": "Arcade / retro",
+  "tags": [
+   "arcade",
+   "arcade cabinet",
+   "retro",
+   "coin-op",
+   "gaming"
+  ]
+ },
+ "claw-machine": {
+  "set": "gaming",
+  "title": "Claw machine",
+  "depicts": "Claw over prizes in a cabinet",
+  "use": "Claw machine / prize game",
+  "tags": [
+   "claw machine",
+   "crane game",
+   "prize",
+   "arcade",
+   "win"
+  ]
+ },
+ "pinball": {
+  "set": "gaming",
+  "title": "Pinball",
+  "depicts": "Upright table with flippers and a bumper",
+  "use": "Pinball / arcade",
+  "tags": [
+   "pinball",
+   "arcade",
+   "flipper",
+   "table game",
+   "retro"
+  ]
+ },
+ "game-cartridge": {
+  "set": "gaming",
+  "title": "Game cartridge",
+  "depicts": "Cartridge with a label",
+  "use": "Game cartridge / retro",
+  "tags": [
+   "game cartridge",
+   "cartridge",
+   "retro",
+   "cart",
+   "game"
+  ]
+ },
+ "capture-card": {
+  "set": "gaming",
+  "title": "Capture card",
+  "depicts": "Card with a record light and gold fingers",
+  "use": "Capture card / record gameplay",
+  "tags": [
+   "capture card",
+   "record",
+   "gameplay",
+   "streaming",
+   "hardware"
+  ]
+ },
+ "dpad": {
+  "set": "gaming",
+  "title": "D-pad",
+  "depicts": "Directional pad",
+  "use": "Controls / direction",
+  "tags": [
+   "d-pad",
+   "directional pad",
+   "controls",
+   "direction",
+   "gaming"
+  ]
+ },
+ "action-buttons": {
+  "set": "gaming",
+  "title": "Action buttons",
+  "depicts": "Four buttons in a diamond",
+  "use": "Controls / buttons",
+  "tags": [
+   "action buttons",
+   "buttons",
+   "controls",
+   "face buttons",
+   "gaming"
+  ]
+ },
+ "cloud-gaming": {
+  "set": "gaming",
+  "title": "Cloud gaming",
+  "depicts": "Cloud with controls",
+  "use": "Cloud gaming / game streaming",
+  "tags": [
+   "cloud gaming",
+   "game streaming",
+   "stadia",
+   "xcloud",
+   "gaming"
+  ]
+ },
+ "couch-coop": {
+  "set": "gaming",
+  "title": "Couch co-op",
+  "depicts": "Two gamepads",
+  "use": "Local multiplayer / co-op",
+  "tags": [
+   "couch co-op",
+   "local multiplayer",
+   "co-op",
+   "two players",
+   "gaming"
+  ]
+ },
+ "game-token": {
+  "set": "gaming",
+  "title": "Game token",
+  "depicts": "Coin with a star",
+  "use": "Token / credits",
+  "tags": [
+   "game token",
+   "token",
+   "credits",
+   "arcade coin",
+   "currency"
+  ]
+ },
+ "playing-cards": {
+  "set": "gaming",
+  "title": "Playing cards",
+  "depicts": "Two cards fanned out",
+  "use": "Card games",
+  "tags": [
+   "playing cards",
+   "cards",
+   "card game",
+   "poker",
+   "solitaire"
+  ]
+ },
+ "board-game": {
+  "set": "gaming",
+  "title": "Board game",
+  "depicts": "Board with a path and a pawn",
+  "use": "Board games",
+  "tags": [
+   "board game",
+   "tabletop",
+   "pawn",
+   "game night",
+   "family"
+  ]
+ },
+ "meeple": {
+  "set": "gaming",
+  "title": "Meeple",
+  "depicts": "Meeple",
+  "use": "Board games / player",
+  "tags": [
+   "meeple",
+   "board game",
+   "player",
+   "token",
+   "tabletop"
+  ]
+ },
+ "d20": {
+  "set": "gaming",
+  "title": "D20",
+  "depicts": "Twenty-sided die",
+  "use": "Tabletop RPG / roll",
+  "tags": [
+   "d20",
+   "twenty-sided die",
+   "rpg",
+   "roll",
+   "tabletop"
+  ]
+ },
+ "game-library": {
+  "set": "gaming",
+  "title": "Game library",
+  "depicts": "Row of game boxes",
+  "use": "Game library / collection",
+  "tags": [
+   "game library",
+   "collection",
+   "games",
+   "library",
+   "owned"
+  ]
+ },
+ "health-bar": {
+  "set": "gaming",
+  "title": "Health bar",
+  "depicts": "Heart beside a bar",
+  "use": "Health / HP",
+  "tags": [
+   "health bar",
+   "hp",
+   "health",
+   "life",
+   "stats"
+  ]
+ },
+ "mana-bar": {
+  "set": "gaming",
+  "title": "Mana bar",
+  "depicts": "Drop beside a bar",
+  "use": "Mana / MP / energy",
+  "tags": [
+   "mana bar",
+   "mp",
+   "mana",
+   "energy",
+   "stats"
+  ]
+ },
+ "xp-bar": {
+  "set": "gaming",
+  "title": "XP bar",
+  "depicts": "Star beside a bar",
+  "use": "Experience / XP",
+  "tags": [
+   "xp bar",
+   "experience",
+   "xp",
+   "progress",
+   "stats"
+  ]
+ },
+ "level-up": {
+  "set": "gaming",
+  "title": "Level up",
+  "depicts": "Star with an up arrow badge",
+  "use": "Level up",
+  "tags": [
+   "level up",
+   "levelled up",
+   "rank up",
+   "progress",
+   "xp"
+  ]
+ },
+ "extra-life": {
+  "set": "gaming",
+  "title": "Extra life",
+  "depicts": "Heart with a plus",
+  "use": "Extra life / 1-up",
+  "tags": [
+   "extra life",
+   "1-up",
+   "life",
+   "heart",
+   "bonus"
+  ]
+ },
+ "damage": {
+  "set": "gaming",
+  "title": "Damage",
+  "depicts": "Cracked heart",
+  "use": "Damage / hit",
+  "tags": [
+   "damage",
+   "hit",
+   "hurt",
+   "broken heart",
+   "health"
+  ]
+ },
+ "cooldown": {
+  "set": "gaming",
+  "title": "Cooldown",
+  "depicts": "Ability tile with a clock sweep",
+  "use": "Cooldown / recharge",
+  "tags": [
+   "cooldown",
+   "recharge",
+   "timer",
+   "ability",
+   "wait"
+  ]
+ },
+ "ability": {
+  "set": "gaming",
+  "title": "Ability",
+  "depicts": "Hexagon with a sparkle",
+  "use": "Ability / skill",
+  "tags": [
+   "ability",
+   "skill",
+   "power",
+   "talent",
+   "spell"
+  ]
+ },
+ "power-up": {
+  "set": "gaming",
+  "title": "Power-up",
+  "depicts": "Block with a bolt",
+  "use": "Power-up / boost",
+  "tags": [
+   "power-up",
+   "boost",
+   "bonus",
+   "pickup",
+   "energy"
+  ]
+ },
+ "buff": {
+  "set": "gaming",
+  "title": "Buff",
+  "depicts": "Figure with up arrows",
+  "use": "Buff / boost",
+  "tags": [
+   "buff",
+   "boost",
+   "stat up",
+   "bonus",
+   "effect"
+  ]
+ },
+ "debuff": {
+  "set": "gaming",
+  "title": "Debuff",
+  "depicts": "Figure with down arrows",
+  "use": "Debuff / penalty",
+  "tags": [
+   "debuff",
+   "penalty",
+   "stat down",
+   "weaken",
+   "effect"
+  ]
+ },
+ "loot-box": {
+  "set": "gaming",
+  "title": "Loot box",
+  "depicts": "Crate with a question badge",
+  "use": "Loot box / mystery reward",
+  "tags": [
+   "loot box",
+   "mystery box",
+   "reward",
+   "drop",
+   "crate"
+  ]
+ },
+ "skin": {
+  "set": "gaming",
+  "title": "Skin",
+  "depicts": "Figure with a sparkle badge",
+  "use": "Skin / cosmetic",
+  "tags": [
+   "skin",
+   "cosmetic",
+   "outfit",
+   "costume",
+   "customise"
+  ]
+ },
+ "game-inventory": {
+  "set": "gaming",
+  "title": "Game inventory",
+  "depicts": "Backpack with a pocket",
+  "use": "Inventory / items",
+  "tags": [
+   "game inventory",
+   "inventory",
+   "items",
+   "backpack",
+   "bag",
+   "gear"
+  ]
+ },
+ "gems": {
+  "set": "gaming",
+  "title": "Gems",
+  "depicts": "Three gems",
+  "use": "Gems / premium currency",
+  "tags": [
+   "gems",
+   "premium currency",
+   "diamonds",
+   "currency",
+   "shop"
+  ]
+ },
+ "crafting": {
+  "set": "gaming",
+  "title": "Crafting",
+  "depicts": "Hammer over an anvil",
+  "use": "Crafting / forge",
+  "tags": [
+   "crafting",
+   "forge",
+   "anvil",
+   "make",
+   "upgrade"
+  ]
+ },
+ "quest": {
+  "set": "gaming",
+  "title": "Quest",
+  "depicts": "Scroll with an exclamation mark",
+  "use": "Quest / mission",
+  "tags": [
+   "quest",
+   "mission",
+   "task",
+   "objective",
+   "story"
+  ]
+ },
+ "quest-complete": {
+  "set": "gaming",
+  "title": "Quest complete",
+  "depicts": "Scroll with a check badge",
+  "use": "Quest complete / mission done",
+  "tags": [
+   "quest complete",
+   "mission complete",
+   "objective done",
+   "quest",
+   "finished"
+  ]
+ },
+ "waypoint": {
+  "set": "gaming",
+  "title": "Waypoint",
+  "depicts": "Diamond marker over a pad",
+  "use": "Waypoint / objective marker",
+  "tags": [
+   "waypoint",
+   "marker",
+   "objective",
+   "map marker",
+   "navigate"
+  ]
+ },
+ "checkpoint": {
+  "set": "gaming",
+  "title": "Checkpoint",
+  "depicts": "Flag on a pad",
+  "use": "Checkpoint / progress saved",
+  "tags": [
+   "checkpoint",
+   "progress",
+   "flag",
+   "save",
+   "level"
+  ]
+ },
+ "save-point": {
+  "set": "gaming",
+  "title": "Save point",
+  "depicts": "Crystal on a pedestal",
+  "use": "Save point / save game",
+  "tags": [
+   "save point",
+   "save game",
+   "crystal",
+   "progress",
+   "checkpoint"
+  ]
+ },
+ "respawn": {
+  "set": "gaming",
+  "title": "Respawn",
+  "depicts": "Figure rising from a pad",
+  "use": "Respawn / revive",
+  "tags": [
+   "respawn",
+   "revive",
+   "restart",
+   "life",
+   "retry"
+  ]
+ },
+ "npc": {
+  "set": "gaming",
+  "title": "NPC",
+  "depicts": "Figure with a speech bubble",
+  "use": "NPC / character dialogue",
+  "tags": [
+   "npc",
+   "character",
+   "dialogue",
+   "villager",
+   "quest giver"
+  ]
+ },
+ "boss": {
+  "set": "gaming",
+  "title": "Boss",
+  "depicts": "Skull with a crown",
+  "use": "Boss / boss fight",
+  "tags": [
+   "boss",
+   "boss fight",
+   "enemy",
+   "villain",
+   "final level"
+  ]
+ },
+ "game-over": {
+  "set": "gaming",
+  "title": "Game over",
+  "depicts": "Gamepad with an x badge",
+  "use": "Game over / defeat",
+  "tags": [
+   "game over",
+   "defeat",
+   "lost",
+   "try again",
+   "end"
+  ]
+ },
+ "lobby": {
+  "set": "gaming",
+  "title": "Lobby",
+  "depicts": "Panel of player slots",
+  "use": "Lobby / waiting room",
+  "tags": [
+   "lobby",
+   "waiting room",
+   "players",
+   "pre-game",
+   "room"
+  ]
+ },
+ "party": {
+  "set": "gaming",
+  "title": "Party",
+  "depicts": "Three busts side by side",
+  "use": "Party / squad",
+  "tags": [
+   "party",
+   "squad",
+   "group",
+   "friends",
+   "team up"
+  ]
+ },
+ "matchmaking": {
+  "set": "gaming",
+  "title": "Matchmaking",
+  "depicts": "Gamepad with a clock badge",
+  "use": "Matchmaking / finding a match",
+  "tags": [
+   "matchmaking",
+   "finding match",
+   "queue",
+   "searching",
+   "wait"
+  ]
+ },
+ "voice-chat": {
+  "set": "gaming",
+  "title": "Voice chat",
+  "depicts": "Speech bubble with a voice wave",
+  "use": "Voice chat / party chat",
+  "tags": [
+   "voice chat",
+   "party chat",
+   "talk",
+   "mic",
+   "comms"
+  ]
+ },
+ "team-emblem": {
+  "set": "gaming",
+  "title": "Team emblem",
+  "depicts": "Shield with a star",
+  "use": "Team emblem / clan",
+  "tags": [
+   "team emblem",
+   "clan",
+   "crest",
+   "team",
+   "guild"
+  ]
+ },
+ "versus": {
+  "set": "gaming",
+  "title": "Versus",
+  "depicts": "Disc split by a lightning line",
+  "use": "Versus / head to head",
+  "tags": [
+   "versus",
+   "vs",
+   "head to head",
+   "1v1",
+   "duel"
+  ]
+ },
+ "match-found": {
+  "set": "gaming",
+  "title": "Match found",
+  "depicts": "Gamepad with a check badge",
+  "use": "Match found / ready",
+  "tags": [
+   "match found",
+   "ready",
+   "accept",
+   "match",
+   "game found"
+  ]
+ },
+ "rank-badge": {
+  "set": "gaming",
+  "title": "Rank badge",
+  "depicts": "Hexagon with two chevrons",
+  "use": "Rank / tier",
+  "tags": [
+   "rank",
+   "tier",
+   "division",
+   "ranked",
+   "badge"
+  ]
+ },
+ "rank-up": {
+  "set": "gaming",
+  "title": "Rank up",
+  "depicts": "Rank badge with an up arrow badge",
+  "use": "Rank up / promotion",
+  "tags": [
+   "rank up",
+   "promotion",
+   "promoted",
+   "tier up",
+   "ranked"
+  ]
+ },
+ "esports-arena": {
+  "set": "gaming",
+  "title": "Esports arena",
+  "depicts": "Big screen over tiered seating",
+  "use": "Esports arena / LAN event",
+  "tags": [
+   "esports arena",
+   "lan event",
+   "esports",
+   "venue",
+   "tournament"
+  ]
+ },
+ "caster": {
+  "set": "gaming",
+  "title": "Caster",
+  "depicts": "Bust in a headset with a boom mic",
+  "use": "Caster / commentator",
+  "tags": [
+   "caster",
+   "commentator",
+   "shoutcaster",
+   "host",
+   "broadcast"
+  ]
+ },
+ "stream-gaming": {
+  "set": "gaming",
+  "title": "Game stream",
+  "depicts": "Screen with game controls and a live dot",
+  "use": "Game streaming / Twitch",
+  "tags": [
+   "stream gaming",
+   "game stream",
+   "twitch",
+   "live",
+   "streamer"
+  ]
+ },
+ "spectate": {
+  "set": "gaming",
+  "title": "Spectate",
+  "depicts": "Screen with an eye",
+  "use": "Spectate / watch match",
+  "tags": [
+   "spectate",
+   "watch",
+   "spectator",
+   "observer",
+   "view"
+  ]
+ },
+ "replay": {
+  "set": "gaming",
+  "title": "Replay",
+  "depicts": "Play inside a backward arrow",
+  "use": "Replay / instant replay",
+  "tags": [
+   "replay",
+   "instant replay",
+   "rewatch",
+   "highlight",
+   "killcam"
+  ]
+ },
+ "ping": {
+  "set": "gaming",
+  "title": "Ping",
+  "depicts": "Marker with signal arcs",
+  "use": "Ping / mark location",
+  "tags": [
+   "ping",
+   "mark",
+   "call out",
+   "marker",
+   "location"
+  ]
+ },
+ "season-pass": {
+  "set": "gaming",
+  "title": "Season pass",
+  "depicts": "Ticket with a star",
+  "use": "Season pass / battle pass",
+  "tags": [
+   "season pass",
+   "battle pass",
+   "pass",
+   "rewards",
+   "premium"
+  ]
+ },
+ "dlc": {
+  "set": "gaming",
+  "title": "DLC",
+  "depicts": "Game case with a disc and a plus badge",
+  "use": "DLC / expansion",
+  "tags": [
+   "dlc",
+   "expansion",
+   "add-on",
+   "downloadable content",
+   "extra"
+  ]
+ },
+ "in-game-store": {
+  "set": "gaming",
+  "title": "In-game store",
+  "depicts": "Bag with a gem",
+  "use": "In-game store / shop",
+  "tags": [
+   "in-game store",
+   "shop",
+   "store",
+   "microtransactions",
+   "buy"
+  ]
+ },
+ "controller-settings": {
+  "set": "gaming",
+  "title": "Controller settings",
+  "depicts": "Gamepad with a cog badge",
+  "use": "Controller settings / button mapping",
+  "tags": [
+   "controller settings",
+   "button mapping",
+   "controls",
+   "settings",
+   "gamepad"
+  ]
+ },
+ "cross-play": {
+  "set": "gaming",
+  "title": "Cross-play",
+  "depicts": "Gamepad with a globe badge",
+  "use": "Cross-play / cross-platform",
+  "tags": [
+   "cross-play",
+   "cross-platform",
+   "online",
+   "multiplatform",
+   "play together"
+  ]
+ },
+ "anti-cheat": {
+  "set": "gaming",
+  "title": "Anti-cheat",
+  "depicts": "Shield with a gamepad",
+  "use": "Anti-cheat / fair play",
+  "tags": [
+   "anti-cheat",
+   "fair play",
+   "protection",
+   "security",
+   "ban"
+  ]
+ },
+ "patch-notes": {
+  "set": "gaming",
+  "title": "Patch notes",
+  "depicts": "Document with a refresh badge",
+  "use": "Patch notes / update",
+  "tags": [
+   "patch notes",
+   "update",
+   "changelog",
+   "release notes",
+   "patch"
+  ]
+ },
+ "early-access": {
+  "set": "gaming",
+  "title": "Early access",
+  "depicts": "Flask with a liquid line",
+  "use": "Early access / beta",
+  "tags": [
+   "early access",
+   "beta",
+   "test",
+   "preview",
+   "experimental"
+  ]
+ },
+ "game-download": {
+  "set": "gaming",
+  "title": "Game download",
+  "depicts": "Gamepad with a down badge",
+  "use": "Download game / install",
+  "tags": [
+   "game download",
+   "install",
+   "download",
+   "get game",
+   "library"
+  ]
+ },
+ "afk": {
+  "set": "gaming",
+  "title": "AFK",
+  "depicts": "Bust with a crescent moon",
+  "use": "AFK / away",
+  "tags": [
+   "afk",
+   "away",
+   "idle",
+   "away from keyboard",
+   "sleep"
+  ]
  }
 }
