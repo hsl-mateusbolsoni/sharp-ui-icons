@@ -35775,7 +35775,7 @@
  "bounce-rate": {
   "set": "marketing",
   "title": "Bounce rate",
-  "depicts": "Envelope with a back arrow badge",
+  "depicts": "Envelope with a right arrow badge",
   "use": "Bounce rate / bounced email",
   "tags": [
    "bounce rate",
