@@ -32155,5 +32155,980 @@
    "cad",
    "dimensions"
   ]
+ },
+ "field": {
+  "set": "agriculture",
+  "title": "Field",
+  "depicts": "Field with furrows under the sun",
+  "use": "Field / farmland",
+  "tags": [
+   "field",
+   "farmland",
+   "acreage",
+   "plot",
+   "farm"
+  ]
+ },
+ "crop-rows": {
+  "set": "agriculture",
+  "title": "Crop rows",
+  "depicts": "Rows of plants from above",
+  "use": "Crop rows / planting plan",
+  "tags": [
+   "crop rows",
+   "rows",
+   "planting",
+   "beds",
+   "field"
+  ]
+ },
+ "plowed-field": {
+  "set": "agriculture",
+  "title": "Plowed field",
+  "depicts": "Furrowed field with a hill and the sun",
+  "use": "Ploughed field / tillage",
+  "tags": [
+   "plowed field",
+   "tillage",
+   "furrows",
+   "soil",
+   "field"
+  ]
+ },
+ "seedling": {
+  "set": "agriculture",
+  "title": "Seedling",
+  "depicts": "Sprout with two leaves",
+  "use": "Seedling / new growth",
+  "tags": [
+   "seedling",
+   "sprout",
+   "new growth",
+   "germination",
+   "plant"
+  ]
+ },
+ "growth-stages": {
+  "set": "agriculture",
+  "title": "Growth stages",
+  "depicts": "Three sprouts growing taller",
+  "use": "Growth stages / crop development",
+  "tags": [
+   "growth stages",
+   "development",
+   "progress",
+   "growth",
+   "crop"
+  ]
+ },
+ "sowing": {
+  "set": "agriculture",
+  "title": "Sowing",
+  "depicts": "Seeds dropping into a furrow",
+  "use": "Sowing / planting season",
+  "tags": [
+   "sowing",
+   "planting",
+   "seeds",
+   "furrow",
+   "season"
+  ]
+ },
+ "wheat": {
+  "set": "agriculture",
+  "title": "Wheat",
+  "depicts": "Wheat ear",
+  "use": "Wheat / grain",
+  "tags": [
+   "wheat",
+   "grain",
+   "cereal",
+   "harvest",
+   "crop"
+  ]
+ },
+ "rice-plant": {
+  "set": "agriculture",
+  "title": "Rice plant",
+  "depicts": "Drooping rice panicle",
+  "use": "Rice / paddy",
+  "tags": [
+   "rice",
+   "paddy",
+   "grain",
+   "rice field",
+   "crop"
+  ]
+ },
+ "sunflower": {
+  "set": "agriculture",
+  "title": "Sunflower",
+  "depicts": "Sunflower on a stem",
+  "use": "Sunflower / oilseed",
+  "tags": [
+   "sunflower",
+   "oilseed",
+   "flower",
+   "summer",
+   "crop"
+  ]
+ },
+ "cotton": {
+  "set": "agriculture",
+  "title": "Cotton",
+  "depicts": "Cotton boll on a stem",
+  "use": "Cotton / fibre crop",
+  "tags": [
+   "cotton",
+   "boll",
+   "fibre",
+   "textile",
+   "crop"
+  ]
+ },
+ "sugarcane": {
+  "set": "agriculture",
+  "title": "Sugarcane",
+  "depicts": "Canes with nodes",
+  "use": "Sugarcane",
+  "tags": [
+   "sugarcane",
+   "cane",
+   "sugar",
+   "tropical",
+   "crop"
+  ]
+ },
+ "olive-branch": {
+  "set": "agriculture",
+  "title": "Olive branch",
+  "depicts": "Branch with leaves and olives",
+  "use": "Olives / olive grove",
+  "tags": [
+   "olive",
+   "olive branch",
+   "grove",
+   "mediterranean",
+   "crop"
+  ]
+ },
+ "vineyard": {
+  "set": "agriculture",
+  "title": "Vineyard",
+  "depicts": "Vine on a trellis with grapes",
+  "use": "Vineyard / viticulture",
+  "tags": [
+   "vineyard",
+   "vines",
+   "grapes",
+   "wine",
+   "viticulture"
+  ]
+ },
+ "orchard": {
+  "set": "agriculture",
+  "title": "Orchard",
+  "depicts": "Two fruit trees",
+  "use": "Orchard / fruit trees",
+  "tags": [
+   "orchard",
+   "fruit trees",
+   "apples",
+   "grove",
+   "farm"
+  ]
+ },
+ "hops": {
+  "set": "agriculture",
+  "title": "Hops",
+  "depicts": "Hop cone with scales",
+  "use": "Hops / brewing crop",
+  "tags": [
+   "hops",
+   "hop cone",
+   "brewing",
+   "beer",
+   "crop"
+  ]
+ },
+ "berry-bush": {
+  "set": "agriculture",
+  "title": "Berry bush",
+  "depicts": "Bush with berries",
+  "use": "Berries / soft fruit",
+  "tags": [
+   "berry bush",
+   "berries",
+   "soft fruit",
+   "blueberry",
+   "crop"
+  ]
+ },
+ "coffee-cherry": {
+  "set": "agriculture",
+  "title": "Coffee cherry",
+  "depicts": "Twig with cherries and a leaf",
+  "use": "Coffee crop / plantation",
+  "tags": [
+   "coffee cherry",
+   "coffee plant",
+   "plantation",
+   "arabica",
+   "crop"
+  ]
+ },
+ "pumpkin": {
+  "set": "agriculture",
+  "title": "Pumpkin",
+  "depicts": "Pumpkin with ribs and a stem",
+  "use": "Pumpkin / squash",
+  "tags": [
+   "pumpkin",
+   "squash",
+   "gourd",
+   "autumn",
+   "crop"
+  ]
+ },
+ "hay-bale": {
+  "set": "agriculture",
+  "title": "Hay bale",
+  "depicts": "Round bale with twine",
+  "use": "Hay / straw bale",
+  "tags": [
+   "hay bale",
+   "straw",
+   "bale",
+   "fodder",
+   "harvest"
+  ]
+ },
+ "haystack": {
+  "set": "agriculture",
+  "title": "Haystack",
+  "depicts": "Domed stack of hay",
+  "use": "Haystack / straw",
+  "tags": [
+   "haystack",
+   "hay",
+   "straw",
+   "fodder",
+   "harvest"
+  ]
+ },
+ "seed-bag": {
+  "set": "agriculture",
+  "title": "Seed bag",
+  "depicts": "Sack with a seed",
+  "use": "Seed / planting stock",
+  "tags": [
+   "seed bag",
+   "seeds",
+   "seed stock",
+   "planting",
+   "sack"
+  ]
+ },
+ "crop-disease": {
+  "set": "agriculture",
+  "title": "Crop disease",
+  "depicts": "Spotted leaf with an alert badge",
+  "use": "Crop disease / blight",
+  "tags": [
+   "crop disease",
+   "blight",
+   "fungus",
+   "plant health",
+   "pest"
+  ]
+ },
+ "weed": {
+  "set": "agriculture",
+  "title": "Weed",
+  "depicts": "Dandelion with jagged leaves",
+  "use": "Weeds / weed control",
+  "tags": [
+   "weed",
+   "weed control",
+   "dandelion",
+   "invasive",
+   "pest"
+  ]
+ },
+ "crop-rotation": {
+  "set": "agriculture",
+  "title": "Crop rotation",
+  "depicts": "Leaf inside circling arrows",
+  "use": "Crop rotation",
+  "tags": [
+   "crop rotation",
+   "rotation",
+   "cycle",
+   "soil health",
+   "planning"
+  ]
+ },
+ "harvest-basket": {
+  "set": "agriculture",
+  "title": "Harvest basket",
+  "depicts": "Basket of produce",
+  "use": "Harvest / produce",
+  "tags": [
+   "harvest basket",
+   "harvest",
+   "produce",
+   "yield",
+   "pick"
+  ]
+ },
+ "cow": {
+  "set": "agriculture",
+  "title": "Cow",
+  "depicts": "Cow's face with horns",
+  "use": "Cattle / dairy",
+  "tags": [
+   "cow",
+   "cattle",
+   "dairy",
+   "beef",
+   "livestock"
+  ]
+ },
+ "pig": {
+  "set": "agriculture",
+  "title": "Pig",
+  "depicts": "Pig's face with a snout",
+  "use": "Pigs / pork",
+  "tags": [
+   "pig",
+   "pork",
+   "swine",
+   "hog",
+   "livestock"
+  ]
+ },
+ "sheep": {
+  "set": "agriculture",
+  "title": "Sheep",
+  "depicts": "Sheep with a woolly head",
+  "use": "Sheep / wool",
+  "tags": [
+   "sheep",
+   "lamb",
+   "wool",
+   "flock",
+   "livestock"
+  ]
+ },
+ "goat": {
+  "set": "agriculture",
+  "title": "Goat",
+  "depicts": "Goat's face with horns and a beard",
+  "use": "Goats",
+  "tags": [
+   "goat",
+   "kid",
+   "goat milk",
+   "herd",
+   "livestock"
+  ]
+ },
+ "chicken": {
+  "set": "agriculture",
+  "title": "Chicken",
+  "depicts": "Hen in profile",
+  "use": "Poultry / chickens",
+  "tags": [
+   "chicken",
+   "hen",
+   "poultry",
+   "eggs",
+   "livestock"
+  ]
+ },
+ "rooster": {
+  "set": "agriculture",
+  "title": "Rooster",
+  "depicts": "Rooster with a tail",
+  "use": "Rooster / cockerel",
+  "tags": [
+   "rooster",
+   "cockerel",
+   "poultry",
+   "morning",
+   "livestock"
+  ]
+ },
+ "duck": {
+  "set": "agriculture",
+  "title": "Duck",
+  "depicts": "Duck in profile",
+  "use": "Ducks / waterfowl",
+  "tags": [
+   "duck",
+   "waterfowl",
+   "poultry",
+   "pond",
+   "livestock"
+  ]
+ },
+ "herd": {
+  "set": "agriculture",
+  "title": "Herd",
+  "depicts": "Two cows",
+  "use": "Herd / livestock count",
+  "tags": [
+   "herd",
+   "livestock",
+   "flock",
+   "head count",
+   "animals"
+  ]
+ },
+ "bee": {
+  "set": "agriculture",
+  "title": "Bee",
+  "depicts": "Striped bee with wings",
+  "use": "Bees / pollination",
+  "tags": [
+   "bee",
+   "honeybee",
+   "pollination",
+   "apiary",
+   "insect"
+  ]
+ },
+ "beehive": {
+  "set": "agriculture",
+  "title": "Beehive",
+  "depicts": "Coiled skep with an entrance",
+  "use": "Beehive / apiary",
+  "tags": [
+   "beehive",
+   "skep",
+   "apiary",
+   "honey",
+   "bees"
+  ]
+ },
+ "barn": {
+  "set": "agriculture",
+  "title": "Barn",
+  "depicts": "Barn with a crossed door",
+  "use": "Barn / farm building",
+  "tags": [
+   "barn",
+   "farm building",
+   "shed",
+   "stable",
+   "farm"
+  ]
+ },
+ "chicken-coop": {
+  "set": "agriculture",
+  "title": "Chicken coop",
+  "depicts": "Coop on legs with a ramp",
+  "use": "Chicken coop / henhouse",
+  "tags": [
+   "chicken coop",
+   "henhouse",
+   "poultry house",
+   "roost",
+   "farm"
+  ]
+ },
+ "pasture": {
+  "set": "agriculture",
+  "title": "Pasture",
+  "depicts": "Fence above a grassy hill",
+  "use": "Pasture / grazing land",
+  "tags": [
+   "pasture",
+   "meadow",
+   "grazing",
+   "grassland",
+   "field"
+  ]
+ },
+ "feed-trough": {
+  "set": "agriculture",
+  "title": "Feed trough",
+  "depicts": "Trough with feed heaped up",
+  "use": "Feeding / feed",
+  "tags": [
+   "feed trough",
+   "feed",
+   "fodder",
+   "feeding",
+   "livestock"
+  ]
+ },
+ "water-trough": {
+  "set": "agriculture",
+  "title": "Water trough",
+  "depicts": "Trough with a water line",
+  "use": "Water trough / drinking",
+  "tags": [
+   "water trough",
+   "drinking water",
+   "water",
+   "trough",
+   "livestock"
+  ]
+ },
+ "milk-churn": {
+  "set": "agriculture",
+  "title": "Milk churn",
+  "depicts": "Milk churn with handles",
+  "use": "Milk / dairy",
+  "tags": [
+   "milk churn",
+   "milk",
+   "dairy",
+   "churn",
+   "farm produce"
+  ]
+ },
+ "milk-bucket": {
+  "set": "agriculture",
+  "title": "Milk bucket",
+  "depicts": "Pail of milk with a handle",
+  "use": "Milking / milk yield",
+  "tags": [
+   "milk bucket",
+   "pail",
+   "milking",
+   "milk yield",
+   "dairy"
+  ]
+ },
+ "egg-basket": {
+  "set": "agriculture",
+  "title": "Egg basket",
+  "depicts": "Basket of eggs",
+  "use": "Eggs / egg collection",
+  "tags": [
+   "egg basket",
+   "eggs",
+   "egg collection",
+   "free range",
+   "poultry"
+  ]
+ },
+ "wool": {
+  "set": "agriculture",
+  "title": "Wool",
+  "depicts": "Ball of yarn with two crossing strands",
+  "use": "Wool / fleece",
+  "tags": [
+   "wool",
+   "yarn",
+   "fleece",
+   "fibre",
+   "sheep"
+  ]
+ },
+ "shearing": {
+  "set": "agriculture",
+  "title": "Shearing",
+  "depicts": "Hand shears over a fleece",
+  "use": "Shearing",
+  "tags": [
+   "shearing",
+   "shears",
+   "fleece",
+   "sheep",
+   "wool"
+  ]
+ },
+ "horseshoe": {
+  "set": "agriculture",
+  "title": "Horseshoe",
+  "depicts": "Horseshoe with nail holes",
+  "use": "Horses / farrier",
+  "tags": [
+   "horseshoe",
+   "horse",
+   "farrier",
+   "stable",
+   "equine"
+  ]
+ },
+ "ear-tag": {
+  "set": "agriculture",
+  "title": "Ear tag",
+  "depicts": "Livestock ear tag",
+  "use": "Animal ID / ear tag",
+  "tags": [
+   "ear tag",
+   "animal id",
+   "livestock tag",
+   "traceability",
+   "identification"
+  ]
+ },
+ "animal-health": {
+  "set": "agriculture",
+  "title": "Animal health",
+  "depicts": "Cow's face with a plus badge",
+  "use": "Animal health / vet care",
+  "tags": [
+   "animal health",
+   "vet",
+   "veterinary",
+   "livestock health",
+   "welfare"
+  ]
+ },
+ "fish-farm": {
+  "set": "agriculture",
+  "title": "Fish farm",
+  "depicts": "Fish in a pen on the water",
+  "use": "Fish farming / aquaculture",
+  "tags": [
+   "fish farm",
+   "aquaculture",
+   "fish pen",
+   "hatchery",
+   "water"
+  ]
+ },
+ "incubator": {
+  "set": "agriculture",
+  "title": "Incubator",
+  "depicts": "Box with a window and eggs",
+  "use": "Incubator / hatchery",
+  "tags": [
+   "incubator",
+   "hatchery",
+   "eggs",
+   "chicks",
+   "poultry"
+  ]
+ },
+ "harvester": {
+  "set": "agriculture",
+  "title": "Harvester",
+  "depicts": "Combine with a reel and a cab",
+  "use": "Combine harvester",
+  "tags": [
+   "harvester",
+   "combine",
+   "harvest",
+   "machinery",
+   "farm"
+  ]
+ },
+ "plow": {
+  "set": "agriculture",
+  "title": "Plow",
+  "depicts": "Plough with three shares",
+  "use": "Plough / tillage",
+  "tags": [
+   "plow",
+   "plough",
+   "tillage",
+   "implement",
+   "farm"
+  ]
+ },
+ "seed-drill": {
+  "set": "agriculture",
+  "title": "Seed drill",
+  "depicts": "Hopper on wheels with seed tubes",
+  "use": "Seed drill / planter",
+  "tags": [
+   "seed drill",
+   "planter",
+   "drilling",
+   "sowing",
+   "implement"
+  ]
+ },
+ "baler": {
+  "set": "agriculture",
+  "title": "Baler",
+  "depicts": "Machine with a round bale inside",
+  "use": "Baler / baling",
+  "tags": [
+   "baler",
+   "baling",
+   "hay",
+   "round bale",
+   "implement"
+  ]
+ },
+ "crop-sprayer": {
+  "set": "agriculture",
+  "title": "Crop sprayer",
+  "depicts": "Tank on a boom with spray",
+  "use": "Crop spraying",
+  "tags": [
+   "crop sprayer",
+   "sprayer",
+   "spraying",
+   "boom",
+   "implement"
+  ]
+ },
+ "farm-drone": {
+  "set": "agriculture",
+  "title": "Farm drone",
+  "depicts": "Drone spraying from above",
+  "use": "Agricultural drone",
+  "tags": [
+   "farm drone",
+   "ag drone",
+   "crop spraying",
+   "survey",
+   "agtech"
+  ]
+ },
+ "center-pivot": {
+  "set": "agriculture",
+  "title": "Center pivot",
+  "depicts": "Irrigation spans dripping on a field",
+  "use": "Pivot irrigation",
+  "tags": [
+   "center pivot",
+   "irrigation",
+   "crop circle",
+   "sprinkler",
+   "water"
+  ]
+ },
+ "drip-irrigation": {
+  "set": "agriculture",
+  "title": "Drip irrigation",
+  "depicts": "Pipe dripping onto sprouts",
+  "use": "Drip irrigation",
+  "tags": [
+   "drip irrigation",
+   "micro irrigation",
+   "water saving",
+   "pipe",
+   "water"
+  ]
+ },
+ "water-well": {
+  "set": "agriculture",
+  "title": "Water well",
+  "depicts": "Well with a roof and a bucket",
+  "use": "Well / borehole",
+  "tags": [
+   "water well",
+   "borehole",
+   "water source",
+   "bucket",
+   "farm"
+  ]
+ },
+ "greenhouse": {
+  "set": "agriculture",
+  "title": "Greenhouse",
+  "depicts": "Glasshouse with panes",
+  "use": "Greenhouse / protected crops",
+  "tags": [
+   "greenhouse",
+   "glasshouse",
+   "protected crops",
+   "nursery",
+   "growing"
+  ]
+ },
+ "polytunnel": {
+  "set": "agriculture",
+  "title": "Polytunnel",
+  "depicts": "Hooped tunnel with a door",
+  "use": "Polytunnel / hoop house",
+  "tags": [
+   "polytunnel",
+   "hoop house",
+   "tunnel",
+   "growing",
+   "season extension"
+  ]
+ },
+ "soil-moisture": {
+  "set": "agriculture",
+  "title": "Soil moisture",
+  "depicts": "Probe in the soil with a drop",
+  "use": "Soil moisture sensor",
+  "tags": [
+   "soil moisture",
+   "probe",
+   "sensor",
+   "irrigation",
+   "agtech"
+  ]
+ },
+ "soil-test": {
+  "set": "agriculture",
+  "title": "Soil test",
+  "depicts": "Jar of layered soil",
+  "use": "Soil test / sample",
+  "tags": [
+   "soil test",
+   "soil sample",
+   "nutrients",
+   "ph",
+   "analysis"
+  ]
+ },
+ "weather-station": {
+  "set": "agriculture",
+  "title": "Weather station",
+  "depicts": "Mast with three anemometer cups",
+  "use": "Weather station",
+  "tags": [
+   "weather station",
+   "anemometer",
+   "wind speed",
+   "climate",
+   "agtech"
+  ]
+ },
+ "rain-gauge": {
+  "set": "agriculture",
+  "title": "Rain gauge",
+  "depicts": "Graduated cylinder with water",
+  "use": "Rainfall / rain gauge",
+  "tags": [
+   "rain gauge",
+   "rainfall",
+   "precipitation",
+   "measure",
+   "weather"
+  ]
+ },
+ "yield-map": {
+  "set": "agriculture",
+  "title": "Yield map",
+  "depicts": "Field with yield zones",
+  "use": "Yield map / precision farming",
+  "tags": [
+   "yield map",
+   "precision farming",
+   "zones",
+   "variable rate",
+   "agtech"
+  ]
+ },
+ "field-map": {
+  "set": "agriculture",
+  "title": "Field map",
+  "depicts": "Field boundary with a pin",
+  "use": "Field map / farm mapping",
+  "tags": [
+   "field map",
+   "boundary",
+   "mapping",
+   "gps",
+   "farm"
+  ]
+ },
+ "fertilizer": {
+  "set": "agriculture",
+  "title": "Fertilizer",
+  "depicts": "Sack with a sprout",
+  "use": "Fertiliser / nutrients",
+  "tags": [
+   "fertilizer",
+   "fertiliser",
+   "nutrients",
+   "npk",
+   "inputs"
+  ]
+ },
+ "pesticide": {
+  "set": "agriculture",
+  "title": "Pesticide",
+  "depicts": "Bug with an x badge",
+  "use": "Pesticide / pest control",
+  "tags": [
+   "pesticide",
+   "pest control",
+   "insecticide",
+   "spray",
+   "inputs"
+  ]
+ },
+ "organic-cert": {
+  "set": "agriculture",
+  "title": "Organic certification",
+  "depicts": "Rosette with a leaf",
+  "use": "Organic certification",
+  "tags": [
+   "organic certification",
+   "certified organic",
+   "eco label",
+   "standard",
+   "organic"
+  ]
+ },
+ "pitchfork": {
+  "set": "agriculture",
+  "title": "Pitchfork",
+  "depicts": "Pitchfork with three tines",
+  "use": "Pitchfork / hay fork",
+  "tags": [
+   "pitchfork",
+   "hay fork",
+   "fork",
+   "hand tool",
+   "farm"
+  ]
+ },
+ "sickle": {
+  "set": "agriculture",
+  "title": "Sickle",
+  "depicts": "Sickle with a curved blade",
+  "use": "Sickle / harvest by hand",
+  "tags": [
+   "sickle",
+   "reaping",
+   "harvest",
+   "hand tool",
+   "farm"
+  ]
+ },
+ "rake": {
+  "set": "agriculture",
+  "title": "Rake",
+  "depicts": "Rake with teeth",
+  "use": "Rake / garden tool",
+  "tags": [
+   "rake",
+   "garden tool",
+   "leaves",
+   "hand tool",
+   "farm"
+  ]
+ },
+ "watering-can": {
+  "set": "agriculture",
+  "title": "Watering can",
+  "depicts": "Watering can with a rose",
+  "use": "Watering / garden",
+  "tags": [
+   "watering can",
+   "watering",
+   "garden",
+   "plants",
+   "water"
+  ]
+ },
+ "scarecrow": {
+  "set": "agriculture",
+  "title": "Scarecrow",
+  "depicts": "Scarecrow on a pole",
+  "use": "Scarecrow / crop protection",
+  "tags": [
+   "scarecrow",
+   "crop protection",
+   "birds",
+   "field",
+   "farm"
+  ]
  }
 }
