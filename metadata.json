@@ -36057,5 +36057,980 @@
    "results",
    "performance"
   ]
+ },
+ "load-balancer": {
+  "set": "cloud",
+  "title": "Load balancer",
+  "depicts": "Box splitting into three",
+  "use": "Load balancer / traffic split",
+  "tags": [
+   "load balancer",
+   "traffic",
+   "distribute",
+   "balancing",
+   "network"
+  ]
+ },
+ "cdn": {
+  "set": "cloud",
+  "title": "CDN",
+  "depicts": "Globe with four edge nodes",
+  "use": "CDN / content delivery",
+  "tags": [
+   "cdn",
+   "content delivery",
+   "edge",
+   "cache",
+   "network"
+  ]
+ },
+ "dns": {
+  "set": "cloud",
+  "title": "DNS",
+  "depicts": "Globe beside its records",
+  "use": "DNS / domain records",
+  "tags": [
+   "dns",
+   "domain",
+   "records",
+   "nameserver",
+   "resolve"
+  ]
+ },
+ "api-gateway": {
+  "set": "cloud",
+  "title": "API gateway",
+  "depicts": "Box routing one line in to three out",
+  "use": "API gateway / entry point",
+  "tags": [
+   "api gateway",
+   "gateway",
+   "api",
+   "entry point",
+   "routing"
+  ]
+ },
+ "service-mesh": {
+  "set": "cloud",
+  "title": "Service mesh",
+  "depicts": "Four nodes all linked",
+  "use": "Service mesh / microservices",
+  "tags": [
+   "service mesh",
+   "microservices",
+   "mesh",
+   "services",
+   "network"
+  ]
+ },
+ "message-queue": {
+  "set": "cloud",
+  "title": "Message queue",
+  "depicts": "Row of slots in a pipe",
+  "use": "Message queue / jobs",
+  "tags": [
+   "message queue",
+   "queue",
+   "jobs",
+   "kafka",
+   "messaging"
+  ]
+ },
+ "event-bus": {
+  "set": "cloud",
+  "title": "Event bus",
+  "depicts": "Bar with nodes hanging off it",
+  "use": "Event bus / pub-sub",
+  "tags": [
+   "event bus",
+   "pub sub",
+   "events",
+   "publish",
+   "subscribe"
+  ]
+ },
+ "edge-location": {
+  "set": "cloud",
+  "title": "Edge location",
+  "depicts": "Ring with three nodes on it",
+  "use": "Edge location / point of presence",
+  "tags": [
+   "edge location",
+   "edge",
+   "pop",
+   "latency",
+   "network"
+  ]
+ },
+ "kubernetes-pod": {
+  "set": "cloud",
+  "title": "Kubernetes pod",
+  "depicts": "Hexagon holding a cube",
+  "use": "Kubernetes pod / containers",
+  "tags": [
+   "kubernetes",
+   "pod",
+   "k8s",
+   "containers",
+   "orchestration"
+  ]
+ },
+ "cluster": {
+  "set": "cloud",
+  "title": "Cluster",
+  "depicts": "Four linked nodes",
+  "use": "Cluster / node group",
+  "tags": [
+   "cluster",
+   "nodes",
+   "node group",
+   "kubernetes",
+   "compute"
+  ]
+ },
+ "auto-scaling": {
+  "set": "cloud",
+  "title": "Auto scaling",
+  "depicts": "Box with outward corner arrows",
+  "use": "Auto scaling / scale out",
+  "tags": [
+   "auto scaling",
+   "scale out",
+   "elastic",
+   "capacity",
+   "compute"
+  ]
+ },
+ "gpu-instance": {
+  "set": "cloud",
+  "title": "GPU instance",
+  "depicts": "Chip with a bolt badge",
+  "use": "GPU instance / accelerated compute",
+  "tags": [
+   "gpu instance",
+   "gpu",
+   "accelerator",
+   "compute",
+   "ml"
+  ]
+ },
+ "availability-zone": {
+  "set": "cloud",
+  "title": "Availability zone",
+  "depicts": "Region split into three zones",
+  "use": "Availability zones / redundancy",
+  "tags": [
+   "availability zone",
+   "az",
+   "zones",
+   "redundancy",
+   "region"
+  ]
+ },
+ "cloud-region": {
+  "set": "cloud",
+  "title": "Cloud region",
+  "depicts": "Cloud with a pin",
+  "use": "Cloud region / location",
+  "tags": [
+   "cloud region",
+   "region",
+   "location",
+   "geography",
+   "cloud"
+  ]
+ },
+ "vpc": {
+  "set": "cloud",
+  "title": "VPC",
+  "depicts": "Cloud enclosing two linked nodes",
+  "use": "Virtual private cloud / private network",
+  "tags": [
+   "vpc",
+   "private network",
+   "virtual network",
+   "isolated",
+   "cloud"
+  ]
+ },
+ "subnet": {
+  "set": "cloud",
+  "title": "Subnet",
+  "depicts": "Network block with one quarter marked",
+  "use": "Subnet / IP range",
+  "tags": [
+   "subnet",
+   "ip range",
+   "cidr",
+   "network",
+   "segment"
+  ]
+ },
+ "multi-cloud": {
+  "set": "cloud",
+  "title": "Multi-cloud",
+  "depicts": "Two clouds overlapping",
+  "use": "Multi-cloud / hybrid",
+  "tags": [
+   "multi-cloud",
+   "hybrid cloud",
+   "clouds",
+   "providers",
+   "cloud"
+  ]
+ },
+ "cloud-cost": {
+  "set": "cloud",
+  "title": "Cloud cost",
+  "depicts": "Cloud with a coin badge",
+  "use": "Cloud cost / billing",
+  "tags": [
+   "cloud cost",
+   "billing",
+   "spend",
+   "finops",
+   "cloud"
+  ]
+ },
+ "cloud-migration": {
+  "set": "cloud",
+  "title": "Cloud migration",
+  "depicts": "Cloud with a right arrow badge",
+  "use": "Migration / lift and shift",
+  "tags": [
+   "cloud migration",
+   "migrate",
+   "lift and shift",
+   "move",
+   "cloud"
+  ]
+ },
+ "data-lake": {
+  "set": "cloud",
+  "title": "Data lake",
+  "depicts": "Database over water",
+  "use": "Data lake / raw data",
+  "tags": [
+   "data lake",
+   "lake",
+   "raw data",
+   "analytics",
+   "storage"
+  ]
+ },
+ "object-storage": {
+  "set": "cloud",
+  "title": "Object storage",
+  "depicts": "Bucket with two bands",
+  "use": "Object storage / bucket",
+  "tags": [
+   "object storage",
+   "bucket",
+   "s3",
+   "blob",
+   "storage"
+  ]
+ },
+ "block-storage": {
+  "set": "cloud",
+  "title": "Block storage",
+  "depicts": "Panel of nine blocks",
+  "use": "Block storage / volume",
+  "tags": [
+   "block storage",
+   "volume",
+   "disk",
+   "ebs",
+   "storage"
+  ]
+ },
+ "cache": {
+  "set": "cloud",
+  "title": "Cache",
+  "depicts": "Database with a bolt badge",
+  "use": "Cache / fast storage",
+  "tags": [
+   "cache",
+   "redis",
+   "memory",
+   "fast",
+   "storage"
+  ]
+ },
+ "snapshot": {
+  "set": "cloud",
+  "title": "Snapshot",
+  "depicts": "Database inside frame corners",
+  "use": "Snapshot / point in time",
+  "tags": [
+   "snapshot",
+   "point in time",
+   "backup",
+   "image",
+   "storage"
+  ]
+ },
+ "replication": {
+  "set": "cloud",
+  "title": "Replication",
+  "depicts": "Database copied to another",
+  "use": "Replication / replica",
+  "tags": [
+   "replication",
+   "replica",
+   "copy",
+   "sync",
+   "storage"
+  ]
+ },
+ "deploy": {
+  "set": "cloud",
+  "title": "Deploy",
+  "depicts": "Server with an up badge",
+  "use": "Deploy / ship to servers",
+  "tags": [
+   "deploy",
+   "ship",
+   "release",
+   "push",
+   "rollout"
+  ]
+ },
+ "build-pass": {
+  "set": "cloud",
+  "title": "Build passed",
+  "depicts": "Cube with a check badge",
+  "use": "Build passed / green build",
+  "tags": [
+   "build passed",
+   "green build",
+   "ci",
+   "success",
+   "build"
+  ]
+ },
+ "build-fail": {
+  "set": "cloud",
+  "title": "Build failed",
+  "depicts": "Cube with an x badge",
+  "use": "Build failed / red build",
+  "tags": [
+   "build failed",
+   "red build",
+   "ci",
+   "broken",
+   "build"
+  ]
+ },
+ "build-running": {
+  "set": "cloud",
+  "title": "Build running",
+  "depicts": "Cube with a refresh badge",
+  "use": "Build running / in progress",
+  "tags": [
+   "build running",
+   "in progress",
+   "ci",
+   "building",
+   "build"
+  ]
+ },
+ "test-pass": {
+  "set": "cloud",
+  "title": "Tests passed",
+  "depicts": "Flask with a check badge",
+  "use": "Tests passed",
+  "tags": [
+   "tests passed",
+   "tests",
+   "green",
+   "qa",
+   "ci"
+  ]
+ },
+ "test-fail": {
+  "set": "cloud",
+  "title": "Tests failed",
+  "depicts": "Flask with an x badge",
+  "use": "Tests failed",
+  "tags": [
+   "tests failed",
+   "tests",
+   "red",
+   "qa",
+   "ci"
+  ]
+ },
+ "artifact": {
+  "set": "cloud",
+  "title": "Artifact",
+  "depicts": "Cube with a down badge",
+  "use": "Build artifact / download build",
+  "tags": [
+   "artifact",
+   "build output",
+   "package",
+   "binary",
+   "download"
+  ]
+ },
+ "ci-runner": {
+  "set": "cloud",
+  "title": "CI runner",
+  "depicts": "Server with a right arrow badge",
+  "use": "CI runner / build agent",
+  "tags": [
+   "ci runner",
+   "build agent",
+   "runner",
+   "worker",
+   "ci"
+  ]
+ },
+ "version": {
+  "set": "cloud",
+  "title": "Version",
+  "depicts": "Tag with lines",
+  "use": "Version / release tag",
+  "tags": [
+   "version",
+   "release",
+   "tag",
+   "semver",
+   "build number"
+  ]
+ },
+ "rollback": {
+  "set": "cloud",
+  "title": "Rollback",
+  "depicts": "Arrow looping back along a timeline",
+  "use": "Rollback / revert release",
+  "tags": [
+   "rollback",
+   "revert",
+   "undo",
+   "previous version",
+   "release"
+  ]
+ },
+ "canary-release": {
+  "set": "cloud",
+  "title": "Canary release",
+  "depicts": "Arrow splitting into a main line and a small branch",
+  "use": "Canary release / gradual rollout",
+  "tags": [
+   "canary release",
+   "canary",
+   "gradual rollout",
+   "percentage",
+   "release"
+  ]
+ },
+ "blue-green": {
+  "set": "cloud",
+  "title": "Blue-green deploy",
+  "depicts": "Two environments with a switch arrow",
+  "use": "Blue-green deployment / switch traffic",
+  "tags": [
+   "blue-green",
+   "blue green deployment",
+   "switch",
+   "cutover",
+   "release"
+  ]
+ },
+ "feature-flag": {
+  "set": "cloud",
+  "title": "Feature flag",
+  "depicts": "Flag with a cog badge",
+  "use": "Feature flag / toggle",
+  "tags": [
+   "feature flag",
+   "toggle",
+   "flag",
+   "rollout",
+   "config"
+  ]
+ },
+ "staging": {
+  "set": "cloud",
+  "title": "Staging",
+  "depicts": "Environment stack with a pointer at the middle level",
+  "use": "Staging environment",
+  "tags": [
+   "staging",
+   "pre-production",
+   "environment",
+   "test env",
+   "stage"
+  ]
+ },
+ "production": {
+  "set": "cloud",
+  "title": "Production",
+  "depicts": "Environment stack with a pointer at the top level",
+  "use": "Production environment / live",
+  "tags": [
+   "production",
+   "prod",
+   "live",
+   "environment",
+   "release"
+  ]
+ },
+ "hotfix": {
+  "set": "cloud",
+  "title": "Hotfix",
+  "depicts": "Bug with a bolt badge",
+  "use": "Hotfix / urgent fix",
+  "tags": [
+   "hotfix",
+   "urgent fix",
+   "patch",
+   "bug fix",
+   "emergency"
+  ]
+ },
+ "changelog": {
+  "set": "cloud",
+  "title": "Changelog",
+  "depicts": "Page of plus and minus lines",
+  "use": "Changelog / release notes",
+  "tags": [
+   "changelog",
+   "release notes",
+   "diff",
+   "changes",
+   "history"
+  ]
+ },
+ "merge-conflict": {
+  "set": "cloud",
+  "title": "Merge conflict",
+  "depicts": "Two branches meeting with an alert badge",
+  "use": "Merge conflict",
+  "tags": [
+   "merge conflict",
+   "conflict",
+   "git",
+   "merge",
+   "branch"
+  ]
+ },
+ "code-review": {
+  "set": "cloud",
+  "title": "Code review",
+  "depicts": "Code brackets with a magnifier",
+  "use": "Code review / pull request review",
+  "tags": [
+   "code review",
+   "review",
+   "pull request",
+   "inspect",
+   "code"
+  ]
+ },
+ "repository": {
+  "set": "cloud",
+  "title": "Repository",
+  "depicts": "Folder with a branch",
+  "use": "Repository / repo",
+  "tags": [
+   "repository",
+   "repo",
+   "git",
+   "codebase",
+   "source"
+  ]
+ },
+ "cron-job": {
+  "set": "cloud",
+  "title": "Cron job",
+  "depicts": "Clock with a refresh badge",
+  "use": "Cron job / scheduled task",
+  "tags": [
+   "cron job",
+   "scheduled task",
+   "cron",
+   "recurring",
+   "timer"
+  ]
+ },
+ "environment-variable": {
+  "set": "cloud",
+  "title": "Environment variable",
+  "depicts": "Curly braces around an x",
+  "use": "Environment variable / config value",
+  "tags": [
+   "environment variable",
+   "env var",
+   "variable",
+   "config",
+   "settings"
+  ]
+ },
+ "secret-vault": {
+  "set": "cloud",
+  "title": "Secret vault",
+  "depicts": "Vault with an asterisk for a dial",
+  "use": "Secrets manager / vault",
+  "tags": [
+   "secret vault",
+   "secrets",
+   "vault",
+   "credentials",
+   "keys"
+  ]
+ },
+ "infrastructure-as-code": {
+  "set": "cloud",
+  "title": "Infrastructure as code",
+  "depicts": "Server over code brackets",
+  "use": "Infrastructure as code / IaC",
+  "tags": [
+   "infrastructure as code",
+   "iac",
+   "terraform",
+   "config",
+   "automation"
+  ]
+ },
+ "container-registry": {
+  "set": "cloud",
+  "title": "Container registry",
+  "depicts": "Two stacked containers",
+  "use": "Container registry / images",
+  "tags": [
+   "container registry",
+   "images",
+   "docker hub",
+   "registry",
+   "containers"
+  ]
+ },
+ "uptime": {
+  "set": "cloud",
+  "title": "Uptime",
+  "depicts": "Clock with an up badge",
+  "use": "Uptime / availability history",
+  "tags": [
+   "uptime",
+   "availability",
+   "status history",
+   "reliability",
+   "monitoring"
+  ]
+ },
+ "latency": {
+  "set": "cloud",
+  "title": "Latency",
+  "depicts": "Clock above a link between two nodes",
+  "use": "Latency / response time",
+  "tags": [
+   "latency",
+   "response time",
+   "delay",
+   "ping",
+   "performance"
+  ]
+ },
+ "error-rate": {
+  "set": "cloud",
+  "title": "Error rate",
+  "depicts": "Rising line on a chart with an alert badge",
+  "use": "Error rate / failures",
+  "tags": [
+   "error rate",
+   "errors",
+   "failures",
+   "5xx",
+   "monitoring"
+  ]
+ },
+ "log-stream": {
+  "set": "cloud",
+  "title": "Log stream",
+  "depicts": "Log lines with a down arrow",
+  "use": "Log stream / tail logs",
+  "tags": [
+   "log stream",
+   "logs",
+   "tail",
+   "events",
+   "output"
+  ]
+ },
+ "trace": {
+  "set": "cloud",
+  "title": "Trace",
+  "depicts": "Staggered span bars",
+  "use": "Distributed trace / spans",
+  "tags": [
+   "trace",
+   "tracing",
+   "spans",
+   "waterfall",
+   "apm"
+  ]
+ },
+ "metrics-dashboard": {
+  "set": "cloud",
+  "title": "Metrics dashboard",
+  "depicts": "Screen with a gauge and bars",
+  "use": "Metrics dashboard / monitoring",
+  "tags": [
+   "metrics dashboard",
+   "metrics",
+   "grafana",
+   "monitoring",
+   "charts"
+  ]
+ },
+ "alert-rule": {
+  "set": "cloud",
+  "title": "Alert rule",
+  "depicts": "Line crossing a threshold",
+  "use": "Alert rule / threshold",
+  "tags": [
+   "alert rule",
+   "threshold",
+   "alarm",
+   "condition",
+   "monitoring"
+  ]
+ },
+ "health-check": {
+  "set": "cloud",
+  "title": "Health check",
+  "depicts": "Screen with a pulse line",
+  "use": "Health check / probe",
+  "tags": [
+   "health check",
+   "probe",
+   "liveness",
+   "heartbeat",
+   "monitoring"
+  ]
+ },
+ "bandwidth": {
+  "set": "cloud",
+  "title": "Bandwidth",
+  "depicts": "Two opposite arrows in a pipe",
+  "use": "Bandwidth / throughput",
+  "tags": [
+   "bandwidth",
+   "throughput",
+   "traffic",
+   "network",
+   "transfer"
+  ]
+ },
+ "ci-pipeline": {
+  "set": "cloud",
+  "title": "CI pipeline",
+  "depicts": "Three linked stages, the last solid",
+  "use": "CI/CD pipeline / stages",
+  "tags": [
+   "ci pipeline",
+   "pipeline",
+   "stages",
+   "ci/cd",
+   "workflow"
+  ]
+ },
+ "on-call": {
+  "set": "cloud",
+  "title": "On call",
+  "depicts": "Calendar with a person",
+  "use": "On call / rota",
+  "tags": [
+   "on call",
+   "rota",
+   "duty",
+   "shift",
+   "incident"
+  ]
+ },
+ "pager": {
+  "set": "cloud",
+  "title": "Pager",
+  "depicts": "Pager with a screen and a button",
+  "use": "Pager / page the on-call",
+  "tags": [
+   "pager",
+   "page",
+   "beeper",
+   "alert",
+   "on call"
+  ]
+ },
+ "incident-timeline": {
+  "set": "cloud",
+  "title": "Incident timeline",
+  "depicts": "Timeline with one marked event",
+  "use": "Incident timeline / events",
+  "tags": [
+   "incident timeline",
+   "timeline",
+   "events",
+   "incident",
+   "history"
+  ]
+ },
+ "status-page": {
+  "set": "cloud",
+  "title": "Status page",
+  "depicts": "Window with an uptime bar",
+  "use": "Status page / service status",
+  "tags": [
+   "status page",
+   "service status",
+   "uptime",
+   "incidents",
+   "public"
+  ]
+ },
+ "sla": {
+  "set": "cloud",
+  "title": "SLA",
+  "depicts": "Document with a clock badge",
+  "use": "SLA / service level",
+  "tags": [
+   "sla",
+   "service level",
+   "agreement",
+   "uptime target",
+   "contract"
+  ]
+ },
+ "runbook": {
+  "set": "cloud",
+  "title": "Runbook",
+  "depicts": "Book with a play sign",
+  "use": "Runbook / playbook",
+  "tags": [
+   "runbook",
+   "playbook",
+   "procedure",
+   "how-to",
+   "operations"
+  ]
+ },
+ "postmortem": {
+  "set": "cloud",
+  "title": "Postmortem",
+  "depicts": "Page with a bolt",
+  "use": "Postmortem / incident review",
+  "tags": [
+   "postmortem",
+   "incident review",
+   "retro",
+   "root cause",
+   "report"
+  ]
+ },
+ "maintenance-window": {
+  "set": "cloud",
+  "title": "Maintenance window",
+  "depicts": "Window with a wrench",
+  "use": "Maintenance window / planned downtime",
+  "tags": [
+   "maintenance window",
+   "planned downtime",
+   "maintenance",
+   "scheduled",
+   "operations"
+  ]
+ },
+ "rate-limit": {
+  "set": "cloud",
+  "title": "Rate limit",
+  "depicts": "Arrows stopped at a wall",
+  "use": "Rate limit / throttling",
+  "tags": [
+   "rate limit",
+   "throttling",
+   "429",
+   "limit",
+   "requests"
+  ]
+ },
+ "quota": {
+  "set": "cloud",
+  "title": "Quota",
+  "depicts": "Pie three-quarters full",
+  "use": "Quota / usage limit",
+  "tags": [
+   "quota",
+   "limit",
+   "allowance",
+   "cap",
+   "usage"
+  ]
+ },
+ "cpu-usage": {
+  "set": "cloud",
+  "title": "CPU usage",
+  "depicts": "Chip with an up badge",
+  "use": "CPU usage / load",
+  "tags": [
+   "cpu usage",
+   "cpu",
+   "load",
+   "processor",
+   "utilisation"
+  ]
+ },
+ "memory-usage": {
+  "set": "cloud",
+  "title": "Memory usage",
+  "depicts": "Memory stick with chips",
+  "use": "Memory usage / RAM",
+  "tags": [
+   "memory usage",
+   "ram",
+   "memory",
+   "heap",
+   "utilisation"
+  ]
+ },
+ "disk-usage": {
+  "set": "cloud",
+  "title": "Disk usage",
+  "depicts": "Drive with a usage bar",
+  "use": "Disk usage / storage space",
+  "tags": [
+   "disk usage",
+   "storage",
+   "disk space",
+   "capacity",
+   "utilisation"
+  ]
+ },
+ "ssh": {
+  "set": "cloud",
+  "title": "SSH",
+  "depicts": "Terminal with a padlock",
+  "use": "SSH / secure shell",
+  "tags": [
+   "ssh",
+   "secure shell",
+   "remote login",
+   "terminal",
+   "server"
+  ]
+ },
+ "root-access": {
+  "set": "cloud",
+  "title": "Root access",
+  "depicts": "Terminal with a hash prompt",
+  "use": "Root access / superuser",
+  "tags": [
+   "root access",
+   "root",
+   "superuser",
+   "sudo",
+   "admin"
+  ]
  }
 }
