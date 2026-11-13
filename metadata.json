@@ -33130,5 +33130,981 @@
    "field",
    "farm"
   ]
+ },
+ "film-reel": {
+  "set": "media",
+  "title": "Film reel",
+  "depicts": "Reel with holes and a tail of film",
+  "use": "Film / cinema",
+  "tags": [
+   "film reel",
+   "film",
+   "cinema",
+   "movie",
+   "reel"
+  ]
+ },
+ "film-strip": {
+  "set": "media",
+  "title": "Film strip",
+  "depicts": "Strip with sprocket holes and frames",
+  "use": "Film / footage",
+  "tags": [
+   "film strip",
+   "footage",
+   "frames",
+   "negative",
+   "film"
+  ]
+ },
+ "clapperboard": {
+  "set": "media",
+  "title": "Clapperboard",
+  "depicts": "Clapperboard",
+  "use": "Film production / action",
+  "tags": [
+   "clapperboard",
+   "clapper",
+   "action",
+   "film production",
+   "take"
+  ]
+ },
+ "film-projector": {
+  "set": "media",
+  "title": "Film projector",
+  "depicts": "Projector with two reels and a beam",
+  "use": "Film projection / screening",
+  "tags": [
+   "film projector",
+   "projector",
+   "screening",
+   "cinema",
+   "reels"
+  ]
+ },
+ "movie-ticket": {
+  "set": "media",
+  "title": "Movie ticket",
+  "depicts": "Ticket with a play sign",
+  "use": "Cinema ticket / admit one",
+  "tags": [
+   "movie ticket",
+   "cinema ticket",
+   "admit one",
+   "booking",
+   "film"
+  ]
+ },
+ "box-office": {
+  "set": "media",
+  "title": "Box office",
+  "depicts": "Ticket booth with a window",
+  "use": "Box office / tickets",
+  "tags": [
+   "box office",
+   "ticket booth",
+   "tickets",
+   "sales",
+   "cinema"
+  ]
+ },
+ "cinema-screen": {
+  "set": "media",
+  "title": "Cinema screen",
+  "depicts": "Screen between curtains above seats",
+  "use": "Cinema / auditorium",
+  "tags": [
+   "cinema screen",
+   "auditorium",
+   "theatre",
+   "big screen",
+   "cinema"
+  ]
+ },
+ "cinema-seat": {
+  "set": "media",
+  "title": "Cinema seat",
+  "depicts": "Theatre seat with armrests",
+  "use": "Seat selection / cinema seat",
+  "tags": [
+   "cinema seat",
+   "seat",
+   "seating",
+   "auditorium",
+   "booking"
+  ]
+ },
+ "premiere": {
+  "set": "media",
+  "title": "Premiere",
+  "depicts": "Red carpet between rope posts",
+  "use": "Premiere / red carpet",
+  "tags": [
+   "premiere",
+   "red carpet",
+   "launch",
+   "gala",
+   "film"
+  ]
+ },
+ "spotlight": {
+  "set": "media",
+  "title": "Spotlight",
+  "depicts": "Light cone onto a pool of light",
+  "use": "Spotlight / featured",
+  "tags": [
+   "spotlight",
+   "stage light",
+   "featured",
+   "limelight",
+   "show"
+  ]
+ },
+ "3d-glasses": {
+  "set": "media",
+  "title": "3D glasses",
+  "depicts": "Glasses with two different lenses",
+  "use": "3D film",
+  "tags": [
+   "3d glasses",
+   "3d",
+   "stereoscopic",
+   "cinema",
+   "glasses"
+  ]
+ },
+ "director-chair": {
+  "set": "media",
+  "title": "Director's chair",
+  "depicts": "Folding chair with a canvas back",
+  "use": "Director / production",
+  "tags": [
+   "director's chair",
+   "director",
+   "production",
+   "film set",
+   "chair"
+  ]
+ },
+ "film-award": {
+  "set": "media",
+  "title": "Film award",
+  "depicts": "Statuette on a base",
+  "use": "Film award / winner",
+  "tags": [
+   "film award",
+   "statuette",
+   "winner",
+   "academy award",
+   "prize"
+  ]
+ },
+ "film-festival": {
+  "set": "media",
+  "title": "Film festival",
+  "depicts": "Laurel wreath around a star",
+  "use": "Film festival / official selection",
+  "tags": [
+   "film festival",
+   "laurel",
+   "official selection",
+   "award",
+   "festival"
+  ]
+ },
+ "now-showing": {
+  "set": "media",
+  "title": "Now showing",
+  "depicts": "Marquee sign with bulbs",
+  "use": "Now showing / on screen",
+  "tags": [
+   "now showing",
+   "marquee",
+   "in cinemas",
+   "on screen",
+   "film"
+  ]
+ },
+ "coming-soon": {
+  "set": "media",
+  "title": "Coming soon",
+  "depicts": "Clapperboard with a clock badge",
+  "use": "Coming soon / upcoming release",
+  "tags": [
+   "coming soon",
+   "upcoming",
+   "release date",
+   "pre-release",
+   "film"
+  ]
+ },
+ "trailer": {
+  "set": "media",
+  "title": "Trailer",
+  "depicts": "Film strip with a play sign",
+  "use": "Trailer / preview",
+  "tags": [
+   "trailer",
+   "preview",
+   "teaser",
+   "clip",
+   "film"
+  ]
+ },
+ "streaming": {
+  "set": "media",
+  "title": "Streaming",
+  "depicts": "Cloud with a play sign",
+  "use": "Streaming / on demand",
+  "tags": [
+   "streaming",
+   "on demand",
+   "stream",
+   "online video",
+   "watch"
+  ]
+ },
+ "watchlist": {
+  "set": "media",
+  "title": "Watchlist",
+  "depicts": "Bookmark with a play sign",
+  "use": "Watchlist / save for later",
+  "tags": [
+   "watchlist",
+   "watch later",
+   "saved",
+   "my list",
+   "bookmark"
+  ]
+ },
+ "continue-watching": {
+  "set": "media",
+  "title": "Continue watching",
+  "depicts": "Screen with a progress bar",
+  "use": "Continue watching / resume",
+  "tags": [
+   "continue watching",
+   "resume",
+   "progress",
+   "keep watching",
+   "watch"
+  ]
+ },
+ "episode": {
+  "set": "media",
+  "title": "Episode",
+  "depicts": "Play sign beside an episode list",
+  "use": "Episode / episode list",
+  "tags": [
+   "episode",
+   "episode list",
+   "next episode",
+   "series",
+   "watch"
+  ]
+ },
+ "season": {
+  "set": "media",
+  "title": "Season",
+  "depicts": "Stack of three screens",
+  "use": "Season / box set",
+  "tags": [
+   "season",
+   "box set",
+   "series",
+   "episodes",
+   "binge"
+  ]
+ },
+ "dubbing": {
+  "set": "media",
+  "title": "Dubbing",
+  "depicts": "Two speech bubbles with sound waves",
+  "use": "Dubbing / audio language",
+  "tags": [
+   "dubbing",
+   "audio language",
+   "voice over",
+   "dub",
+   "language"
+  ]
+ },
+ "critic-review": {
+  "set": "media",
+  "title": "Critic review",
+  "depicts": "Speech bubble with a star",
+  "use": "Critic review / rating",
+  "tags": [
+   "critic review",
+   "review",
+   "rating",
+   "critic",
+   "score"
+  ]
+ },
+ "drive-in": {
+  "set": "media",
+  "title": "Drive-in",
+  "depicts": "Screen on posts with a car",
+  "use": "Drive-in cinema",
+  "tags": [
+   "drive-in",
+   "outdoor cinema",
+   "car",
+   "screen",
+   "cinema"
+  ]
+ },
+ "podcast": {
+  "set": "media",
+  "title": "Podcast",
+  "depicts": "Microphone with broadcast arcs",
+  "use": "Podcast",
+  "tags": [
+   "podcast",
+   "show",
+   "audio",
+   "listen",
+   "episode"
+  ]
+ },
+ "episode-download": {
+  "set": "media",
+  "title": "Episode download",
+  "depicts": "Microphone with a down arrow badge",
+  "use": "Download episode / listen offline",
+  "tags": [
+   "episode download",
+   "download",
+   "offline",
+   "podcast",
+   "save"
+  ]
+ },
+ "audiobook": {
+  "set": "media",
+  "title": "Audiobook",
+  "depicts": "Book with headphones",
+  "use": "Audiobook",
+  "tags": [
+   "audiobook",
+   "listen",
+   "book",
+   "narration",
+   "audio"
+  ]
+ },
+ "soundwave": {
+  "set": "media",
+  "title": "Soundwave",
+  "depicts": "Waveform bars",
+  "use": "Audio / waveform",
+  "tags": [
+   "soundwave",
+   "waveform",
+   "audio",
+   "voice",
+   "sound"
+  ]
+ },
+ "equalizer": {
+  "set": "media",
+  "title": "Equalizer",
+  "depicts": "Three sliders",
+  "use": "Equalizer / audio settings",
+  "tags": [
+   "equalizer",
+   "eq",
+   "mixer",
+   "sound settings",
+   "audio"
+  ]
+ },
+ "on-air": {
+  "set": "media",
+  "title": "On air",
+  "depicts": "Lit sign with a recording dot",
+  "use": "On air / live broadcast",
+  "tags": [
+   "on air",
+   "live",
+   "broadcast",
+   "radio show",
+   "recording"
+  ]
+ },
+ "vinyl-record": {
+  "set": "media",
+  "title": "Vinyl record",
+  "depicts": "Record with a label and glare",
+  "use": "Vinyl / record",
+  "tags": [
+   "vinyl",
+   "record",
+   "lp",
+   "album",
+   "music"
+  ]
+ },
+ "turntable": {
+  "set": "media",
+  "title": "Turntable",
+  "depicts": "Record deck with a tonearm",
+  "use": "Turntable / record player",
+  "tags": [
+   "turntable",
+   "record player",
+   "deck",
+   "vinyl",
+   "dj"
+  ]
+ },
+ "album": {
+  "set": "media",
+  "title": "Album",
+  "depicts": "Sleeve with a record peeking out",
+  "use": "Album / release",
+  "tags": [
+   "album",
+   "release",
+   "record sleeve",
+   "lp",
+   "music"
+  ]
+ },
+ "dj-mixer": {
+  "set": "media",
+  "title": "DJ mixer",
+  "depicts": "Mixer with two jog wheels",
+  "use": "DJ / mixing",
+  "tags": [
+   "dj mixer",
+   "dj",
+   "mixing",
+   "decks",
+   "club"
+  ]
+ },
+ "amplifier": {
+  "set": "media",
+  "title": "Amplifier",
+  "depicts": "Combo amp with knobs and a grille",
+  "use": "Amplifier / amp",
+  "tags": [
+   "amplifier",
+   "amp",
+   "guitar amp",
+   "volume",
+   "gear"
+  ]
+ },
+ "music-streaming": {
+  "set": "media",
+  "title": "Music streaming",
+  "depicts": "Phone with a music note",
+  "use": "Music streaming",
+  "tags": [
+   "music streaming",
+   "streaming",
+   "music app",
+   "listen",
+   "phone"
+  ]
+ },
+ "concert": {
+  "set": "media",
+  "title": "Concert",
+  "depicts": "Stage lights over a crowd",
+  "use": "Concert / gig",
+  "tags": [
+   "concert",
+   "gig",
+   "live music",
+   "show",
+   "tour"
+  ]
+ },
+ "setlist": {
+  "set": "media",
+  "title": "Setlist",
+  "depicts": "Clipboard with a note and lines",
+  "use": "Setlist / running order",
+  "tags": [
+   "setlist",
+   "running order",
+   "tracklist",
+   "gig",
+   "list"
+  ]
+ },
+ "live-stream": {
+  "set": "media",
+  "title": "Live stream",
+  "depicts": "Screen with a play sign and a live dot",
+  "use": "Live stream / broadcast",
+  "tags": [
+   "live stream",
+   "livestream",
+   "broadcast",
+   "go live",
+   "streaming"
+  ]
+ },
+ "karaoke": {
+  "set": "media",
+  "title": "Karaoke",
+  "depicts": "Handheld microphone with a note",
+  "use": "Karaoke / sing along",
+  "tags": [
+   "karaoke",
+   "sing along",
+   "microphone",
+   "vocals",
+   "party"
+  ]
+ },
+ "mic-stand": {
+  "set": "media",
+  "title": "Mic stand",
+  "depicts": "Microphone on a boom stand",
+  "use": "Vocals / recording",
+  "tags": [
+   "mic stand",
+   "microphone stand",
+   "vocals",
+   "stage",
+   "recording"
+  ]
+ },
+ "music-festival": {
+  "set": "media",
+  "title": "Music festival",
+  "depicts": "Stage with flags and a note",
+  "use": "Music festival",
+  "tags": [
+   "music festival",
+   "festival",
+   "tents",
+   "outdoor music",
+   "event"
+  ]
+ },
+ "tour-dates": {
+  "set": "media",
+  "title": "Tour dates",
+  "depicts": "Calendar with a music note",
+  "use": "Tour dates / gig calendar",
+  "tags": [
+   "tour dates",
+   "gigs",
+   "calendar",
+   "events",
+   "tour"
+  ]
+ },
+ "lyrics": {
+  "set": "media",
+  "title": "Lyrics",
+  "depicts": "Page with a note and lines",
+  "use": "Lyrics / song words",
+  "tags": [
+   "lyrics",
+   "song words",
+   "sing",
+   "text",
+   "song"
+  ]
+ },
+ "tempo": {
+  "set": "media",
+  "title": "Tempo",
+  "depicts": "Metronome with a pendulum",
+  "use": "Tempo / BPM",
+  "tags": [
+   "tempo",
+   "metronome",
+   "bpm",
+   "rhythm",
+   "practice"
+  ]
+ },
+ "drum": {
+  "set": "media",
+  "title": "Drum",
+  "depicts": "Snare drum with sticks",
+  "use": "Drums / percussion",
+  "tags": [
+   "drum",
+   "snare",
+   "percussion",
+   "drummer",
+   "beat"
+  ]
+ },
+ "violin": {
+  "set": "media",
+  "title": "Violin",
+  "depicts": "Violin with a neck and scroll",
+  "use": "Classical / strings",
+  "tags": [
+   "violin",
+   "fiddle",
+   "strings",
+   "classical",
+   "orchestra"
+  ]
+ },
+ "trumpet": {
+  "set": "media",
+  "title": "Trumpet",
+  "depicts": "Trumpet with valves and a bell",
+  "use": "Brass / jazz",
+  "tags": [
+   "trumpet",
+   "brass",
+   "horn",
+   "jazz",
+   "band"
+  ]
+ },
+ "saxophone": {
+  "set": "media",
+  "title": "Saxophone",
+  "depicts": "Saxophone with keys",
+  "use": "Saxophone / jazz",
+  "tags": [
+   "saxophone",
+   "sax",
+   "jazz",
+   "woodwind",
+   "band"
+  ]
+ },
+ "newspaper": {
+  "set": "media",
+  "title": "Newspaper",
+  "depicts": "Folded newspaper with a headline",
+  "use": "News / headlines",
+  "tags": [
+   "newspaper",
+   "news",
+   "headlines",
+   "press",
+   "daily"
+  ]
+ },
+ "breaking-news": {
+  "set": "media",
+  "title": "Breaking news",
+  "depicts": "Newspaper with an alert badge",
+  "use": "Breaking news",
+  "tags": [
+   "breaking news",
+   "news alert",
+   "headline",
+   "urgent",
+   "news"
+  ]
+ },
+ "magazine": {
+  "set": "media",
+  "title": "Magazine",
+  "depicts": "Magazine cover with a title and a picture",
+  "use": "Magazine / publication",
+  "tags": [
+   "magazine",
+   "publication",
+   "issue",
+   "cover",
+   "editorial"
+  ]
+ },
+ "comic": {
+  "set": "media",
+  "title": "Comic",
+  "depicts": "Comic page with panels and a bubble",
+  "use": "Comics / graphic novel",
+  "tags": [
+   "comic",
+   "graphic novel",
+   "manga",
+   "panels",
+   "strip"
+  ]
+ },
+ "press-pass": {
+  "set": "media",
+  "title": "Press pass",
+  "depicts": "Lanyard pass with a photo",
+  "use": "Press pass / accreditation",
+  "tags": [
+   "press pass",
+   "accreditation",
+   "media badge",
+   "lanyard",
+   "journalist"
+  ]
+ },
+ "press-interview": {
+  "set": "media",
+  "title": "Press interview",
+  "depicts": "Microphone and a speech bubble",
+  "use": "Interview / Q&A",
+  "tags": [
+   "press interview",
+   "interview",
+   "q&a",
+   "talk",
+   "press",
+   "conversation"
+  ]
+ },
+ "clip": {
+  "set": "media",
+  "title": "Clip",
+  "depicts": "Two frames with a cut between them",
+  "use": "Clip / trim",
+  "tags": [
+   "clip",
+   "trim",
+   "cut",
+   "snippet",
+   "edit"
+  ]
+ },
+ "highlight": {
+  "set": "media",
+  "title": "Highlight",
+  "depicts": "Star with a play sign",
+  "use": "Highlights / best bits",
+  "tags": [
+   "highlight",
+   "highlights",
+   "best bits",
+   "featured",
+   "reel"
+  ]
+ },
+ "shorts": {
+  "set": "media",
+  "title": "Shorts",
+  "depicts": "Vertical video with a play sign",
+  "use": "Short video / vertical video",
+  "tags": [
+   "shorts",
+   "short video",
+   "vertical video",
+   "reels",
+   "stories"
+  ]
+ },
+ "trending-video": {
+  "set": "media",
+  "title": "Trending video",
+  "depicts": "Play button with an up arrow badge",
+  "use": "Trending / popular now",
+  "tags": [
+   "trending",
+   "popular",
+   "hot",
+   "viral",
+   "video"
+  ]
+ },
+ "recommended": {
+  "set": "media",
+  "title": "Recommended",
+  "depicts": "Play button with a sparkle badge",
+  "use": "Recommended for you",
+  "tags": [
+   "recommended",
+   "for you",
+   "suggested",
+   "picks",
+   "video"
+  ]
+ },
+ "download-offline": {
+  "set": "media",
+  "title": "Download offline",
+  "depicts": "Play button with a down arrow badge",
+  "use": "Download to watch offline",
+  "tags": [
+   "download",
+   "offline",
+   "save video",
+   "watch offline",
+   "video"
+  ]
+ },
+ "skip-intro": {
+  "set": "media",
+  "title": "Skip intro",
+  "depicts": "Button with skip chevrons",
+  "use": "Skip intro / skip recap",
+  "tags": [
+   "skip intro",
+   "skip",
+   "skip recap",
+   "next",
+   "playback"
+  ]
+ },
+ "autoplay": {
+  "set": "media",
+  "title": "Autoplay",
+  "depicts": "Play sign in a circling arrow",
+  "use": "Autoplay / next up",
+  "tags": [
+   "autoplay",
+   "next up",
+   "auto play",
+   "continuous",
+   "playback"
+  ]
+ },
+ "playback-speed": {
+  "set": "media",
+  "title": "Playback speed",
+  "depicts": "Gauge with a play sign",
+  "use": "Playback speed",
+  "tags": [
+   "playback speed",
+   "speed",
+   "1x",
+   "faster",
+   "playback"
+  ]
+ },
+ "creator": {
+  "set": "media",
+  "title": "Creator",
+  "depicts": "Figure with a camera",
+  "use": "Creator / influencer",
+  "tags": [
+   "creator",
+   "influencer",
+   "vlogger",
+   "youtuber",
+   "channel"
+  ]
+ },
+ "channel": {
+  "set": "media",
+  "title": "Channel",
+  "depicts": "Screen with a profile",
+  "use": "Channel / creator page",
+  "tags": [
+   "channel",
+   "creator page",
+   "profile",
+   "account",
+   "video"
+  ]
+ },
+ "subscribe": {
+  "set": "media",
+  "title": "Subscribe",
+  "depicts": "Play button with a plus",
+  "use": "Subscribe / follow channel",
+  "tags": [
+   "subscribe",
+   "follow",
+   "channel",
+   "notifications",
+   "video"
+  ]
+ },
+ "go-live": {
+  "set": "media",
+  "title": "Go live",
+  "depicts": "Phone with a live dot and arcs",
+  "use": "Go live / broadcast now",
+  "tags": [
+   "go live",
+   "broadcast",
+   "live",
+   "stream now",
+   "creator"
+  ]
+ },
+ "view-count": {
+  "set": "media",
+  "title": "View count",
+  "depicts": "Eye with an up arrow badge",
+  "use": "Views / view count",
+  "tags": [
+   "view count",
+   "views",
+   "impressions",
+   "watched",
+   "analytics"
+  ]
+ },
+ "live-chat": {
+  "set": "media",
+  "title": "Live chat",
+  "depicts": "Screen with a chat bubble",
+  "use": "Live chat / comments",
+  "tags": [
+   "live chat",
+   "chat",
+   "comments",
+   "stream chat",
+   "audience"
+  ]
+ },
+ "watch-party": {
+  "set": "media",
+  "title": "Watch party",
+  "depicts": "Screen with an audience",
+  "use": "Watch party / watch together",
+  "tags": [
+   "watch party",
+   "watch together",
+   "group viewing",
+   "audience",
+   "social"
+  ]
+ },
+ "merch": {
+  "set": "media",
+  "title": "Merch",
+  "depicts": "T-shirt with a star",
+  "use": "Merchandise / merch",
+  "tags": [
+   "merch",
+   "merchandise",
+   "t-shirt",
+   "fan shop",
+   "store"
+  ]
+ },
+ "walk-of-fame": {
+  "set": "media",
+  "title": "Walk of fame",
+  "depicts": "Star set in a tile",
+  "use": "Fame / celebrity",
+  "tags": [
+   "walk of fame",
+   "celebrity",
+   "star",
+   "fame",
+   "icon"
+  ]
+ },
+ "paparazzi": {
+  "set": "media",
+  "title": "Paparazzi",
+  "depicts": "Camera with a flash burst",
+  "use": "Paparazzi / press photo",
+  "tags": [
+   "paparazzi",
+   "press photo",
+   "flash",
+   "photographer",
+   "celebrity"
+  ]
  }
 }
