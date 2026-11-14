@@ -43857,5 +43857,980 @@
    "calm",
    "anxiety"
   ]
+ },
+ "hamster": {
+  "set": "pets",
+  "title": "Hamster",
+  "depicts": "Round hamster face with ears",
+  "use": "Hamster / small pet",
+  "tags": [
+   "hamster",
+   "small pet",
+   "rodent",
+   "gerbil",
+   "pocket pet"
+  ]
+ },
+ "guinea-pig": {
+  "set": "pets",
+  "title": "Guinea pig",
+  "depicts": "Plump guinea pig with a round ear",
+  "use": "Guinea pig / cavy",
+  "tags": [
+   "guinea pig",
+   "cavy",
+   "small pet",
+   "rodent",
+   "pocket pet"
+  ]
+ },
+ "turtle": {
+  "set": "pets",
+  "title": "Turtle",
+  "depicts": "Domed shell with a round head",
+  "use": "Turtle / tortoise",
+  "tags": [
+   "turtle",
+   "tortoise",
+   "reptile",
+   "shell",
+   "slow"
+  ]
+ },
+ "parrot": {
+  "set": "pets",
+  "title": "Parrot",
+  "depicts": "Round bird with a hooked beak on a perch",
+  "use": "Parrot / pet bird",
+  "tags": [
+   "parrot",
+   "pet bird",
+   "budgie",
+   "macaw",
+   "cockatiel"
+  ]
+ },
+ "snake": {
+  "set": "pets",
+  "title": "Snake",
+  "depicts": "Big round head with two eyes on an S-curve",
+  "use": "Snake / reptile",
+  "tags": [
+   "snake",
+   "reptile",
+   "python",
+   "serpent",
+   "exotic pet"
+  ]
+ },
+ "lizard": {
+  "set": "pets",
+  "title": "Lizard",
+  "depicts": "Chibi gecko with a big head",
+  "use": "Lizard / gecko",
+  "tags": [
+   "lizard",
+   "gecko",
+   "reptile",
+   "bearded dragon",
+   "exotic pet"
+  ]
+ },
+ "ferret": {
+  "set": "pets",
+  "title": "Ferret",
+  "depicts": "Long body with a round head",
+  "use": "Ferret / mustelid",
+  "tags": [
+   "ferret",
+   "mustelid",
+   "small pet",
+   "weasel",
+   "playful"
+  ]
+ },
+ "hedgehog": {
+  "set": "pets",
+  "title": "Hedgehog",
+  "depicts": "Round body with short spines and a little face",
+  "use": "Hedgehog / small pet",
+  "tags": [
+   "hedgehog",
+   "small pet",
+   "spiky",
+   "pygmy hedgehog",
+   "exotic pet"
+  ]
+ },
+ "kennel": {
+  "set": "pets",
+  "title": "Kennel",
+  "depicts": "Dog house with an arched door",
+  "use": "Kennel / dog house",
+  "tags": [
+   "kennel",
+   "dog house",
+   "doghouse",
+   "outdoor",
+   "dog"
+  ]
+ },
+ "dog-bed": {
+  "set": "pets",
+  "title": "Dog bed",
+  "depicts": "Round bed with a raised rim",
+  "use": "Dog bed / pet bed",
+  "tags": [
+   "dog bed",
+   "pet bed",
+   "cushion",
+   "sleep",
+   "basket"
+  ]
+ },
+ "cat-tree": {
+  "set": "pets",
+  "title": "Cat tree",
+  "depicts": "Posts with platforms and a top bed",
+  "use": "Cat tree / cat tower",
+  "tags": [
+   "cat tree",
+   "cat tower",
+   "climbing",
+   "perch",
+   "cat"
+  ]
+ },
+ "scratching-post": {
+  "set": "pets",
+  "title": "Scratching post",
+  "depicts": "Rope-wrapped post on a base",
+  "use": "Scratching post / cat",
+  "tags": [
+   "scratching post",
+   "scratcher",
+   "cat",
+   "claws",
+   "sisal"
+  ]
+ },
+ "litter-box": {
+  "set": "pets",
+  "title": "Litter box",
+  "depicts": "Tray with litter",
+  "use": "Litter box / cat toilet",
+  "tags": [
+   "litter box",
+   "litter tray",
+   "cat toilet",
+   "cat",
+   "hygiene"
+  ]
+ },
+ "bird-cage": {
+  "set": "pets",
+  "title": "Bird cage",
+  "depicts": "Domed cage with bars and a perch",
+  "use": "Bird cage / aviary",
+  "tags": [
+   "bird cage",
+   "cage",
+   "aviary",
+   "budgie",
+   "bird"
+  ]
+ },
+ "hamster-wheel": {
+  "set": "pets",
+  "title": "Hamster wheel",
+  "depicts": "Wheel on a stand",
+  "use": "Hamster wheel / exercise wheel",
+  "tags": [
+   "hamster wheel",
+   "exercise wheel",
+   "running wheel",
+   "small pet",
+   "play"
+  ]
+ },
+ "pet-door": {
+  "set": "pets",
+  "title": "Pet door",
+  "depicts": "Door with a small flap at the bottom",
+  "use": "Pet door / cat flap",
+  "tags": [
+   "pet door",
+   "cat flap",
+   "dog door",
+   "flap",
+   "access"
+  ]
+ },
+ "pet-carrier": {
+  "set": "pets",
+  "title": "Pet carrier",
+  "depicts": "Box with a handle and a grille",
+  "use": "Pet carrier / travel crate",
+  "tags": [
+   "pet carrier",
+   "travel crate",
+   "carrier",
+   "transport",
+   "vet trip"
+  ]
+ },
+ "terrarium": {
+  "set": "pets",
+  "title": "Terrarium",
+  "depicts": "Glass tank with a lizard on a rock",
+  "use": "Terrarium / vivarium",
+  "tags": [
+   "terrarium",
+   "vivarium",
+   "reptile tank",
+   "habitat",
+   "enclosure"
+  ]
+ },
+ "hutch": {
+  "set": "pets",
+  "title": "Hutch",
+  "depicts": "Raised hutch with a mesh side",
+  "use": "Rabbit hutch / small pet home",
+  "tags": [
+   "hutch",
+   "rabbit hutch",
+   "pen",
+   "small pet",
+   "outdoor"
+  ]
+ },
+ "pet-gate": {
+  "set": "pets",
+  "title": "Pet gate",
+  "depicts": "Gate with bars",
+  "use": "Pet gate / safety gate",
+  "tags": [
+   "pet gate",
+   "safety gate",
+   "barrier",
+   "stair gate",
+   "puppy"
+  ]
+ },
+ "pet-sitter": {
+  "set": "pets",
+  "title": "Pet sitter",
+  "depicts": "Person beside a paw",
+  "use": "Pet sitter / carer",
+  "tags": [
+   "pet sitter",
+   "carer",
+   "pet care",
+   "sitter",
+   "boarding"
+  ]
+ },
+ "dog-walker": {
+  "set": "pets",
+  "title": "Dog walker",
+  "depicts": "Person holding a leash to a paw",
+  "use": "Dog walker / walks",
+  "tags": [
+   "dog walker",
+   "walks",
+   "walking",
+   "exercise",
+   "pet care"
+  ]
+ },
+ "dog-park": {
+  "set": "pets",
+  "title": "Dog park",
+  "depicts": "Paw over a fence",
+  "use": "Dog park / off-lead area",
+  "tags": [
+   "dog park",
+   "off lead",
+   "park",
+   "exercise",
+   "play"
+  ]
+ },
+ "pet-adoption": {
+  "set": "pets",
+  "title": "Pet adoption",
+  "depicts": "Paw inside a heart",
+  "use": "Pet adoption / rehome",
+  "tags": [
+   "pet adoption",
+   "adopt",
+   "rescue",
+   "rehome",
+   "foster"
+  ]
+ },
+ "pet-shelter": {
+  "set": "pets",
+  "title": "Pet shelter",
+  "depicts": "Roof over a paw",
+  "use": "Pet shelter / rescue centre",
+  "tags": [
+   "pet shelter",
+   "animal shelter",
+   "rescue centre",
+   "sanctuary",
+   "rehoming"
+  ]
+ },
+ "pet-bowl": {
+  "set": "pets",
+  "title": "Pet bowl",
+  "depicts": "Bowl with a paw and kibble",
+  "use": "Pet bowl / food bowl",
+  "tags": [
+   "pet bowl",
+   "food bowl",
+   "dog bowl",
+   "cat bowl",
+   "feeding"
+  ]
+ },
+ "pet-food-bag": {
+  "set": "pets",
+  "title": "Pet food bag",
+  "depicts": "Sack with a folded top and a paw",
+  "use": "Pet food / kibble bag",
+  "tags": [
+   "pet food",
+   "kibble",
+   "dog food",
+   "cat food",
+   "bag"
+  ]
+ },
+ "treat-jar": {
+  "set": "pets",
+  "title": "Treat jar",
+  "depicts": "Jar with a bone inside",
+  "use": "Treat jar / pet treats",
+  "tags": [
+   "treat jar",
+   "treats",
+   "biscuits",
+   "reward",
+   "snack"
+  ]
+ },
+ "fish-food": {
+  "set": "pets",
+  "title": "Fish food",
+  "depicts": "Shaker with falling flakes",
+  "use": "Fish food / flakes",
+  "tags": [
+   "fish food",
+   "flakes",
+   "aquarium",
+   "feeding",
+   "shaker"
+  ]
+ },
+ "pet-fountain": {
+  "set": "pets",
+  "title": "Pet fountain",
+  "depicts": "Bowl with water arcing from a spout",
+  "use": "Pet water fountain",
+  "tags": [
+   "pet fountain",
+   "water fountain",
+   "drinking",
+   "hydration",
+   "cat"
+  ]
+ },
+ "leash": {
+  "set": "pets",
+  "title": "Leash",
+  "depicts": "Lead with a hand loop and a clip",
+  "use": "Leash / lead",
+  "tags": [
+   "leash",
+   "lead",
+   "walk",
+   "dog",
+   "clip"
+  ]
+ },
+ "collar": {
+  "set": "pets",
+  "title": "Collar",
+  "depicts": "Collar with a buckle and a tag",
+  "use": "Collar / dog collar",
+  "tags": [
+   "collar",
+   "dog collar",
+   "cat collar",
+   "buckle",
+   "tag"
+  ]
+ },
+ "pet-tag": {
+  "set": "pets",
+  "title": "Pet tag",
+  "depicts": "Round tag with a paw on a ring",
+  "use": "Pet ID tag / name tag",
+  "tags": [
+   "pet tag",
+   "id tag",
+   "name tag",
+   "identification",
+   "collar"
+  ]
+ },
+ "gps-collar": {
+  "set": "pets",
+  "title": "GPS collar",
+  "depicts": "Collar with a location pin",
+  "use": "GPS collar / pet tracker",
+  "tags": [
+   "gps collar",
+   "pet tracker",
+   "location",
+   "tracking",
+   "lost pet"
+  ]
+ },
+ "harness": {
+  "set": "pets",
+  "title": "Harness",
+  "depicts": "Vest harness with a handle",
+  "use": "Harness / no-pull harness",
+  "tags": [
+   "harness",
+   "dog harness",
+   "no pull",
+   "walk",
+   "straps"
+  ]
+ },
+ "muzzle": {
+  "set": "pets",
+  "title": "Muzzle",
+  "depicts": "Basket muzzle with a strap",
+  "use": "Muzzle / basket muzzle",
+  "tags": [
+   "muzzle",
+   "basket muzzle",
+   "safety",
+   "vet visit",
+   "dog"
+  ]
+ },
+ "dog-coat": {
+  "set": "pets",
+  "title": "Dog coat",
+  "depicts": "Jacket with a paw on its side",
+  "use": "Dog coat / pet jacket",
+  "tags": [
+   "dog coat",
+   "pet jacket",
+   "raincoat",
+   "winter",
+   "clothing"
+  ]
+ },
+ "rope-toy": {
+  "set": "pets",
+  "title": "Rope toy",
+  "depicts": "Rope with knots at both ends",
+  "use": "Rope toy / tug toy",
+  "tags": [
+   "rope toy",
+   "tug toy",
+   "chew",
+   "play",
+   "dog toy"
+  ]
+ },
+ "squeaky-ball": {
+  "set": "pets",
+  "title": "Squeaky ball",
+  "depicts": "Ball with a seam and a squeak",
+  "use": "Squeaky ball / fetch",
+  "tags": [
+   "squeaky ball",
+   "ball",
+   "fetch",
+   "play",
+   "dog toy"
+  ]
+ },
+ "toy-mouse": {
+  "set": "pets",
+  "title": "Toy mouse",
+  "depicts": "Round toy mouse with big ears",
+  "use": "Toy mouse / cat toy",
+  "tags": [
+   "toy mouse",
+   "cat toy",
+   "catnip",
+   "play",
+   "mouse"
+  ]
+ },
+ "laser-toy": {
+  "set": "pets",
+  "title": "Laser toy",
+  "depicts": "Pointer with a beam to a dot",
+  "use": "Laser toy / chase",
+  "tags": [
+   "laser toy",
+   "laser pointer",
+   "chase",
+   "cat toy",
+   "play"
+  ]
+ },
+ "dog-whistle": {
+  "set": "pets",
+  "title": "Dog whistle",
+  "depicts": "Thin whistle with sound waves",
+  "use": "Dog whistle / recall",
+  "tags": [
+   "dog whistle",
+   "recall",
+   "training",
+   "ultrasonic",
+   "call"
+  ]
+ },
+ "clicker": {
+  "set": "pets",
+  "title": "Clicker",
+  "depicts": "Training clicker with a button",
+  "use": "Clicker / clicker training",
+  "tags": [
+   "clicker",
+   "clicker training",
+   "training",
+   "reward",
+   "positive"
+  ]
+ },
+ "agility-hurdle": {
+  "set": "pets",
+  "title": "Agility hurdle",
+  "depicts": "Two posts with a bar",
+  "use": "Agility / dog sports",
+  "tags": [
+   "agility",
+   "hurdle",
+   "jump",
+   "dog sports",
+   "training"
+  ]
+ },
+ "pet-camera": {
+  "set": "pets",
+  "title": "Pet camera",
+  "depicts": "Camera with a lens and a paw",
+  "use": "Pet camera / watch your pet",
+  "tags": [
+   "pet camera",
+   "pet cam",
+   "monitor",
+   "treat camera",
+   "watch"
+  ]
+ },
+ "poop-bag": {
+  "set": "pets",
+  "title": "Poop bag",
+  "depicts": "Tied bag with a paw",
+  "use": "Poop bag / waste bag",
+  "tags": [
+   "poop bag",
+   "waste bag",
+   "dog bag",
+   "clean up",
+   "walk"
+  ]
+ },
+ "litter-scoop": {
+  "set": "pets",
+  "title": "Litter scoop",
+  "depicts": "Slotted scoop with a handle",
+  "use": "Litter scoop / clean litter",
+  "tags": [
+   "litter scoop",
+   "scoop",
+   "litter",
+   "clean",
+   "cat"
+  ]
+ },
+ "pet-shampoo": {
+  "set": "pets",
+  "title": "Pet shampoo",
+  "depicts": "Bottle with a paw",
+  "use": "Pet shampoo / grooming",
+  "tags": [
+   "pet shampoo",
+   "dog shampoo",
+   "wash",
+   "grooming",
+   "bath"
+  ]
+ },
+ "grooming-brush": {
+  "set": "pets",
+  "title": "Grooming brush",
+  "depicts": "Slicker brush with bristles",
+  "use": "Grooming brush / slicker",
+  "tags": [
+   "grooming brush",
+   "slicker brush",
+   "deshedding",
+   "brush",
+   "grooming"
+  ]
+ },
+ "nail-clipper": {
+  "set": "pets",
+  "title": "Pet nail clipper",
+  "depicts": "Clipper with a cutting ring and a paw",
+  "use": "Pet nail clipper / claw trim",
+  "tags": [
+   "pet nail clipper",
+   "claw trim",
+   "nail trim",
+   "grooming",
+   "paws"
+  ]
+ },
+ "vet-clinic": {
+  "set": "pets",
+  "title": "Vet clinic",
+  "depicts": "Building with a cross sign and a paw",
+  "use": "Vet clinic / animal hospital",
+  "tags": [
+   "vet clinic",
+   "animal hospital",
+   "veterinary practice",
+   "vet",
+   "clinic"
+  ]
+ },
+ "veterinarian": {
+  "set": "pets",
+  "title": "Veterinarian",
+  "depicts": "Person with a stethoscope",
+  "use": "Veterinarian / vet",
+  "tags": [
+   "veterinarian",
+   "vet",
+   "animal doctor",
+   "clinician",
+   "care"
+  ]
+ },
+ "vet-appointment": {
+  "set": "pets",
+  "title": "Vet appointment",
+  "depicts": "Calendar with a paw",
+  "use": "Vet appointment / booking",
+  "tags": [
+   "vet appointment",
+   "booking",
+   "check-up",
+   "visit",
+   "schedule"
+  ]
+ },
+ "pet-record": {
+  "set": "pets",
+  "title": "Pet record",
+  "depicts": "Clipboard with a paw and lines",
+  "use": "Pet record / medical history",
+  "tags": [
+   "pet record",
+   "medical history",
+   "health record",
+   "file",
+   "notes"
+  ]
+ },
+ "vaccine-card": {
+  "set": "pets",
+  "title": "Vaccine card",
+  "depicts": "Card with a paw and ticked rows",
+  "use": "Vaccine card / vaccination record",
+  "tags": [
+   "vaccine card",
+   "vaccination record",
+   "jabs",
+   "booster",
+   "passport"
+  ]
+ },
+ "pet-prescription": {
+  "set": "pets",
+  "title": "Pet prescription",
+  "depicts": "Page with a paw and a pill",
+  "use": "Pet prescription / script",
+  "tags": [
+   "pet prescription",
+   "prescription",
+   "script",
+   "medicine",
+   "dosage"
+  ]
+ },
+ "pet-boarding": {
+  "set": "pets",
+  "title": "Pet boarding",
+  "depicts": "Kennel with a moon badge",
+  "use": "Pet boarding / overnight stay",
+  "tags": [
+   "pet boarding",
+   "kennels",
+   "overnight",
+   "cattery",
+   "stay"
+  ]
+ },
+ "e-collar": {
+  "set": "pets",
+  "title": "E-collar",
+  "depicts": "Cone collar round a head",
+  "use": "E-collar / cone of shame",
+  "tags": [
+   "e-collar",
+   "cone",
+   "recovery collar",
+   "post-op",
+   "wound"
+  ]
+ },
+ "microchip": {
+  "set": "pets",
+  "title": "Microchip",
+  "depicts": "Implant capsule sending a signal",
+  "use": "Microchip / pet ID chip",
+  "tags": [
+   "microchip",
+   "pet chip",
+   "identification",
+   "implant",
+   "scan"
+  ]
+ },
+ "flea-treatment": {
+  "set": "pets",
+  "title": "Flea treatment",
+  "depicts": "Pipette dropping onto a paw",
+  "use": "Flea treatment / spot-on",
+  "tags": [
+   "flea treatment",
+   "spot-on",
+   "parasite",
+   "tick",
+   "prevention"
+  ]
+ },
+ "tick-remover": {
+  "set": "pets",
+  "title": "Tick remover",
+  "depicts": "Tweezers holding a tick",
+  "use": "Tick remover / tick twister",
+  "tags": [
+   "tick remover",
+   "tick",
+   "parasite",
+   "remove",
+   "tool"
+  ]
+ },
+ "deworming": {
+  "set": "pets",
+  "title": "Deworming",
+  "depicts": "Scored tablet with a paw",
+  "use": "Deworming / wormer",
+  "tags": [
+   "deworming",
+   "wormer",
+   "tablet",
+   "parasite",
+   "prevention"
+  ]
+ },
+ "pet-xray": {
+  "set": "pets",
+  "title": "Pet X-ray",
+  "depicts": "Film with a bone",
+  "use": "Pet X-ray / imaging",
+  "tags": [
+   "pet x-ray",
+   "radiograph",
+   "imaging",
+   "scan",
+   "bone"
+  ]
+ },
+ "pet-dental": {
+  "set": "pets",
+  "title": "Pet dental",
+  "depicts": "Tooth with a paw",
+  "use": "Pet dental / teeth cleaning",
+  "tags": [
+   "pet dental",
+   "teeth cleaning",
+   "dental care",
+   "tooth",
+   "scale and polish"
+  ]
+ },
+ "pet-surgery": {
+  "set": "pets",
+  "title": "Pet surgery",
+  "depicts": "Scalpel with a paw",
+  "use": "Pet surgery / operation",
+  "tags": [
+   "pet surgery",
+   "operation",
+   "procedure",
+   "spay",
+   "neuter"
+  ]
+ },
+ "pet-recovery": {
+  "set": "pets",
+  "title": "Pet recovery",
+  "depicts": "Paw with a plaster cross",
+  "use": "Pet recovery / injury care",
+  "tags": [
+   "pet recovery",
+   "bandage",
+   "injury",
+   "aftercare",
+   "healing"
+  ]
+ },
+ "pet-medication": {
+  "set": "pets",
+  "title": "Pet medication",
+  "depicts": "Pill bottle with a paw label",
+  "use": "Pet medication / medicine",
+  "tags": [
+   "pet medication",
+   "medicine",
+   "pills",
+   "dose",
+   "treatment"
+  ]
+ },
+ "ear-check": {
+  "set": "pets",
+  "title": "Ear check",
+  "depicts": "Otoscope with a light",
+  "use": "Ear check / ear exam",
+  "tags": [
+   "ear check",
+   "ear exam",
+   "otoscope",
+   "ear infection",
+   "exam"
+  ]
+ },
+ "pet-blood-test": {
+  "set": "pets",
+  "title": "Pet blood test",
+  "depicts": "Tube with a drop and a paw",
+  "use": "Pet blood test / lab",
+  "tags": [
+   "pet blood test",
+   "blood test",
+   "lab",
+   "sample",
+   "diagnostics"
+  ]
+ },
+ "pet-diet": {
+  "set": "pets",
+  "title": "Pet diet",
+  "depicts": "Bowl with a leaf",
+  "use": "Pet diet / nutrition",
+  "tags": [
+   "pet diet",
+   "nutrition",
+   "special diet",
+   "weight loss",
+   "feeding"
+  ]
+ },
+ "pet-weight": {
+  "set": "pets",
+  "title": "Pet weight",
+  "depicts": "Scale platform with a paw",
+  "use": "Pet weight / weigh-in",
+  "tags": [
+   "pet weight",
+   "weigh-in",
+   "scale",
+   "obesity",
+   "check-up"
+  ]
+ },
+ "pet-temperature": {
+  "set": "pets",
+  "title": "Pet temperature",
+  "depicts": "Paw with a thermometer badge",
+  "use": "Pet temperature / fever",
+  "tags": [
+   "pet temperature",
+   "fever",
+   "thermometer",
+   "check",
+   "symptom"
+  ]
+ },
+ "pet-allergy": {
+  "set": "pets",
+  "title": "Pet allergy",
+  "depicts": "Paw with an alert badge",
+  "use": "Pet allergy / sensitivity",
+  "tags": [
+   "pet allergy",
+   "allergy",
+   "sensitivity",
+   "itch",
+   "reaction"
+  ]
+ },
+ "pet-emergency": {
+  "set": "pets",
+  "title": "Pet emergency",
+  "depicts": "Paw with a cross badge",
+  "use": "Pet emergency / urgent care",
+  "tags": [
+   "pet emergency",
+   "urgent care",
+   "out of hours",
+   "emergency vet",
+   "help"
+  ]
+ },
+ "pet-heartbeat": {
+  "set": "pets",
+  "title": "Pet heartbeat",
+  "depicts": "Paw with a heart badge",
+  "use": "Pet heartbeat / vital signs",
+  "tags": [
+   "pet heartbeat",
+   "vital signs",
+   "heart rate",
+   "cardiac",
+   "health"
+  ]
  }
 }
