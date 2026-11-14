@@ -41907,5 +41907,980 @@
    "ground ops",
    "truck"
   ]
+ },
+ "tanker-ship": {
+  "set": "maritime",
+  "title": "Tanker",
+  "depicts": "Long hull with a deck pipe and a bridge aft",
+  "use": "Tanker / oil tanker",
+  "tags": [
+   "tanker",
+   "oil tanker",
+   "lng carrier",
+   "ship",
+   "bulk liquid"
+  ]
+ },
+ "bulk-carrier": {
+  "set": "maritime",
+  "title": "Bulk carrier",
+  "depicts": "Hull with hatch covers and a bridge aft",
+  "use": "Bulk carrier / dry bulk",
+  "tags": [
+   "bulk carrier",
+   "dry bulk",
+   "grain ship",
+   "freighter",
+   "ship"
+  ]
+ },
+ "tugboat": {
+  "set": "maritime",
+  "title": "Tugboat",
+  "depicts": "Short boat with a wheelhouse, funnel and fenders",
+  "use": "Tugboat / tug",
+  "tags": [
+   "tugboat",
+   "tug",
+   "towing",
+   "harbour tug",
+   "workboat"
+  ]
+ },
+ "barge": {
+  "set": "maritime",
+  "title": "Barge",
+  "depicts": "Flat hull with a heap of cargo",
+  "use": "Barge / river freight",
+  "tags": [
+   "barge",
+   "river freight",
+   "lighter",
+   "bulk",
+   "canal"
+  ]
+ },
+ "dredger": {
+  "set": "maritime",
+  "title": "Dredger",
+  "depicts": "Boat with an arm lowering a bucket",
+  "use": "Dredger / dredging",
+  "tags": [
+   "dredger",
+   "dredging",
+   "excavation",
+   "channel",
+   "workboat"
+  ]
+ },
+ "icebreaker": {
+  "set": "maritime",
+  "title": "Icebreaker",
+  "depicts": "Ship with ice floes on the waterline",
+  "use": "Icebreaker / polar",
+  "tags": [
+   "icebreaker",
+   "polar",
+   "ice",
+   "arctic",
+   "ship"
+  ]
+ },
+ "research-vessel": {
+  "set": "maritime",
+  "title": "Research vessel",
+  "depicts": "Ship with a dome and a stern A-frame",
+  "use": "Research vessel / survey ship",
+  "tags": [
+   "research vessel",
+   "survey ship",
+   "oceanography",
+   "science",
+   "ship"
+  ]
+ },
+ "coast-guard": {
+  "set": "maritime",
+  "title": "Coast guard",
+  "depicts": "Patrol boat with a hull stripe and a light",
+  "use": "Coast guard / patrol",
+  "tags": [
+   "coast guard",
+   "patrol boat",
+   "rescue",
+   "border",
+   "maritime safety"
+  ]
+ },
+ "pilot-boat": {
+  "set": "maritime",
+  "title": "Pilot boat",
+  "depicts": "Small boat with a split flag on a mast",
+  "use": "Pilot boat / harbour pilot",
+  "tags": [
+   "pilot boat",
+   "harbour pilot",
+   "pilotage",
+   "boarding",
+   "workboat"
+  ]
+ },
+ "yacht": {
+  "set": "maritime",
+  "title": "Yacht",
+  "depicts": "Sleek hull with tiered cabins",
+  "use": "Yacht / superyacht",
+  "tags": [
+   "yacht",
+   "superyacht",
+   "motor yacht",
+   "luxury",
+   "marina"
+  ]
+ },
+ "speedboat": {
+  "set": "maritime",
+  "title": "Speedboat",
+  "depicts": "Low hull with a windscreen and a wake",
+  "use": "Speedboat / motorboat",
+  "tags": [
+   "speedboat",
+   "motorboat",
+   "powerboat",
+   "fast boat",
+   "leisure"
+  ]
+ },
+ "catamaran": {
+  "set": "maritime",
+  "title": "Catamaran",
+  "depicts": "Twin hulls under a sail",
+  "use": "Catamaran / multihull",
+  "tags": [
+   "catamaran",
+   "multihull",
+   "sailing",
+   "twin hull",
+   "charter"
+  ]
+ },
+ "rowing-boat": {
+  "set": "maritime",
+  "title": "Rowing boat",
+  "depicts": "Small boat with two oars",
+  "use": "Rowing boat / dinghy rowing",
+  "tags": [
+   "rowing boat",
+   "row boat",
+   "oars",
+   "lake",
+   "leisure"
+  ]
+ },
+ "canoe": {
+  "set": "maritime",
+  "title": "Canoe",
+  "depicts": "Canoe with a paddle above",
+  "use": "Canoe / paddling",
+  "tags": [
+   "canoe",
+   "paddling",
+   "river",
+   "outdoor",
+   "leisure"
+  ]
+ },
+ "jet-ski": {
+  "set": "maritime",
+  "title": "Jet ski",
+  "depicts": "Personal watercraft with handlebars",
+  "use": "Jet ski / personal watercraft",
+  "tags": [
+   "jet ski",
+   "personal watercraft",
+   "pwc",
+   "water sport",
+   "leisure"
+  ]
+ },
+ "hovercraft": {
+  "set": "maritime",
+  "title": "Hovercraft",
+  "depicts": "Craft on a skirt with a rear fan",
+  "use": "Hovercraft / air cushion",
+  "tags": [
+   "hovercraft",
+   "air cushion",
+   "amphibious",
+   "ferry",
+   "craft"
+  ]
+ },
+ "houseboat": {
+  "set": "maritime",
+  "title": "Houseboat",
+  "depicts": "Little house on a hull",
+  "use": "Houseboat / narrowboat",
+  "tags": [
+   "houseboat",
+   "narrowboat",
+   "living afloat",
+   "canal",
+   "boat"
+  ]
+ },
+ "paddle-steamer": {
+  "set": "maritime",
+  "title": "Paddle steamer",
+  "depicts": "Boat with a paddle box and two funnels",
+  "use": "Paddle steamer / riverboat",
+  "tags": [
+   "paddle steamer",
+   "riverboat",
+   "steamboat",
+   "heritage",
+   "cruise"
+  ]
+ },
+ "tall-ship": {
+  "set": "maritime",
+  "title": "Tall ship",
+  "depicts": "Hull with a mast of three billowing sails",
+  "use": "Tall ship / sailing ship",
+  "tags": [
+   "tall ship",
+   "sailing ship",
+   "square rigger",
+   "heritage",
+   "brig"
+  ]
+ },
+ "ferry": {
+  "set": "maritime",
+  "title": "Ferry",
+  "depicts": "Double-ended hull with a deck and a bridge",
+  "use": "Ferry / passenger ferry",
+  "tags": [
+   "ferry",
+   "passenger ferry",
+   "crossing",
+   "boat",
+   "commuter"
+  ]
+ },
+ "car-ferry": {
+  "set": "maritime",
+  "title": "Car ferry",
+  "depicts": "Ferry with a car on its open deck",
+  "use": "Car ferry / ro-ro",
+  "tags": [
+   "car ferry",
+   "ro-ro",
+   "vehicle ferry",
+   "crossing",
+   "drive on"
+  ]
+ },
+ "dinghy": {
+  "set": "maritime",
+  "title": "Dinghy",
+  "depicts": "Inflatable with an outboard in the water",
+  "use": "Dinghy / inflatable",
+  "tags": [
+   "dinghy",
+   "inflatable",
+   "rib",
+   "tender",
+   "small boat"
+  ]
+ },
+ "fishing-boat": {
+  "set": "maritime",
+  "title": "Fishing boat",
+  "depicts": "Boat with a wheelhouse and a line from the mast",
+  "use": "Fishing boat / trawler",
+  "tags": [
+   "fishing boat",
+   "trawler",
+   "fishing",
+   "commercial fishing",
+   "boat"
+  ]
+ },
+ "submarine": {
+  "set": "maritime",
+  "title": "Submarine",
+  "depicts": "Long capsule with a tower and periscope",
+  "use": "Submarine",
+  "tags": [
+   "submarine",
+   "sub",
+   "underwater",
+   "navy",
+   "deep sea"
+  ]
+ },
+ "lifeboat": {
+  "set": "maritime",
+  "title": "Lifeboat",
+  "depicts": "Enclosed boat with a domed canopy",
+  "use": "Lifeboat / rescue boat",
+  "tags": [
+   "lifeboat",
+   "rescue boat",
+   "survival craft",
+   "abandon ship",
+   "safety"
+  ]
+ },
+ "harbour": {
+  "set": "maritime",
+  "title": "Harbour",
+  "depicts": "Boat inside a sheltered quay",
+  "use": "Harbour / port",
+  "tags": [
+   "harbour",
+   "harbor",
+   "port",
+   "haven",
+   "quay"
+  ]
+ },
+ "berth": {
+  "set": "maritime",
+  "title": "Berth",
+  "depicts": "Ship moored at a quay, from above",
+  "use": "Berth / mooring place",
+  "tags": [
+   "berth",
+   "mooring",
+   "quay",
+   "dock",
+   "alongside"
+  ]
+ },
+ "pier": {
+  "set": "maritime",
+  "title": "Pier",
+  "depicts": "Deck on piles over water",
+  "use": "Pier / jetty",
+  "tags": [
+   "pier",
+   "jetty",
+   "wharf",
+   "boardwalk",
+   "waterfront"
+  ]
+ },
+ "marina": {
+  "set": "maritime",
+  "title": "Marina",
+  "depicts": "Small boats between pontoon fingers",
+  "use": "Marina / moorings",
+  "tags": [
+   "marina",
+   "moorings",
+   "pontoon",
+   "yacht harbour",
+   "leisure"
+  ]
+ },
+ "dry-dock": {
+  "set": "maritime",
+  "title": "Dry dock",
+  "depicts": "Ship on supports in a basin",
+  "use": "Dry dock / ship repair",
+  "tags": [
+   "dry dock",
+   "ship repair",
+   "shipyard",
+   "maintenance",
+   "hull"
+  ]
+ },
+ "canal-lock": {
+  "set": "maritime",
+  "title": "Canal lock",
+  "depicts": "Lock gate with water at two levels",
+  "use": "Canal lock / locks",
+  "tags": [
+   "canal lock",
+   "lock",
+   "lock gate",
+   "waterway",
+   "canal"
+  ]
+ },
+ "breakwater": {
+  "set": "maritime",
+  "title": "Breakwater",
+  "depicts": "Sloped wall with waves hitting it",
+  "use": "Breakwater / sea wall",
+  "tags": [
+   "breakwater",
+   "sea wall",
+   "jetty",
+   "coastal defence",
+   "harbour wall"
+  ]
+ },
+ "navigation-buoy": {
+  "set": "maritime",
+  "title": "Navigation buoy",
+  "depicts": "Buoy with a cage and a light",
+  "use": "Navigation buoy / marker",
+  "tags": [
+   "navigation buoy",
+   "buoy",
+   "marker",
+   "channel",
+   "safe water"
+  ]
+ },
+ "channel-marker": {
+  "set": "maritime",
+  "title": "Channel marker",
+  "depicts": "Post with a triangle topmark",
+  "use": "Channel marker / beacon",
+  "tags": [
+   "channel marker",
+   "beacon",
+   "daymark",
+   "navigation",
+   "lateral mark"
+  ]
+ },
+ "shipping-lane": {
+  "set": "maritime",
+  "title": "Shipping lane",
+  "depicts": "Two dashed lanes with opposite arrows",
+  "use": "Shipping lane / traffic separation",
+  "tags": [
+   "shipping lane",
+   "traffic separation",
+   "sea lane",
+   "route",
+   "navigation"
+  ]
+ },
+ "container-stack": {
+  "set": "maritime",
+  "title": "Container stack",
+  "depicts": "Three containers stacked",
+  "use": "Container stack / yard",
+  "tags": [
+   "container stack",
+   "container yard",
+   "stacking",
+   "boxes",
+   "terminal"
+  ]
+ },
+ "reefer-container": {
+  "set": "maritime",
+  "title": "Reefer container",
+  "depicts": "Container with a snowflake",
+  "use": "Reefer / refrigerated container",
+  "tags": [
+   "reefer",
+   "refrigerated container",
+   "cold chain",
+   "frozen cargo",
+   "container"
+  ]
+ },
+ "flat-rack": {
+  "set": "maritime",
+  "title": "Flat rack",
+  "depicts": "Platform with end walls and a load",
+  "use": "Flat rack / out-of-gauge cargo",
+  "tags": [
+   "flat rack",
+   "out of gauge",
+   "heavy cargo",
+   "platform",
+   "container"
+  ]
+ },
+ "straddle-carrier": {
+  "set": "maritime",
+  "title": "Straddle carrier",
+  "depicts": "Tall frame carrying a container",
+  "use": "Straddle carrier / container handler",
+  "tags": [
+   "straddle carrier",
+   "container handler",
+   "terminal vehicle",
+   "port",
+   "lift"
+  ]
+ },
+ "reach-stacker": {
+  "set": "maritime",
+  "title": "Reach stacker",
+  "depicts": "Vehicle with a boom lifting a container",
+  "use": "Reach stacker / container lift",
+  "tags": [
+   "reach stacker",
+   "container lift",
+   "port vehicle",
+   "boom",
+   "handler"
+  ]
+ },
+ "cargo-hold": {
+  "set": "maritime",
+  "title": "Cargo hold",
+  "depicts": "Open hold with containers, from above",
+  "use": "Cargo hold / below deck",
+  "tags": [
+   "cargo hold",
+   "hold",
+   "below deck",
+   "stowage",
+   "capacity"
+  ]
+ },
+ "ballast-tank": {
+  "set": "maritime",
+  "title": "Ballast tank",
+  "depicts": "Tank with a level gauge",
+  "use": "Ballast tank / ballast water",
+  "tags": [
+   "ballast tank",
+   "ballast water",
+   "stability",
+   "trim",
+   "hull"
+  ]
+ },
+ "twistlock": {
+  "set": "maritime",
+  "title": "Twistlock",
+  "depicts": "Corner casting with oval holes",
+  "use": "Twistlock / container lock",
+  "tags": [
+   "twistlock",
+   "container lock",
+   "lashing",
+   "securing",
+   "corner casting"
+  ]
+ },
+ "container-seal": {
+  "set": "maritime",
+  "title": "Container seal",
+  "depicts": "Bolt seal with a pin and barrel",
+  "use": "Container seal / bolt seal",
+  "tags": [
+   "container seal",
+   "bolt seal",
+   "security seal",
+   "tamper",
+   "customs"
+  ]
+ },
+ "port-call": {
+  "set": "maritime",
+  "title": "Port call",
+  "depicts": "Calendar with a ship",
+  "use": "Port call / arrival schedule",
+  "tags": [
+   "port call",
+   "arrival",
+   "schedule",
+   "eta",
+   "visit"
+  ]
+ },
+ "vessel-tracking": {
+  "set": "maritime",
+  "title": "Vessel tracking",
+  "depicts": "Map with a ship and a dashed track",
+  "use": "Vessel tracking / AIS map",
+  "tags": [
+   "vessel tracking",
+   "ais",
+   "ship tracking",
+   "map",
+   "position"
+  ]
+ },
+ "stevedore": {
+  "set": "maritime",
+  "title": "Stevedore",
+  "depicts": "Docker carrying a box overhead",
+  "use": "Stevedore / dock worker",
+  "tags": [
+   "stevedore",
+   "docker",
+   "longshoreman",
+   "dock worker",
+   "labour"
+  ]
+ },
+ "mooring-line": {
+  "set": "maritime",
+  "title": "Mooring line",
+  "depicts": "Rope sagging to a bollard",
+  "use": "Mooring line / tie up",
+  "tags": [
+   "mooring line",
+   "rope",
+   "tie up",
+   "warp",
+   "mooring"
+  ]
+ },
+ "bollard": {
+  "set": "maritime",
+  "title": "Bollard",
+  "depicts": "Mushroom bollard on a quay",
+  "use": "Bollard / quayside",
+  "tags": [
+   "bollard",
+   "quayside",
+   "mooring post",
+   "dock",
+   "port"
+  ]
+ },
+ "tide-table": {
+  "set": "maritime",
+  "title": "Tide table",
+  "depicts": "Rows with up and down arrows",
+  "use": "Tide table / high and low water",
+  "tags": [
+   "tide table",
+   "tides",
+   "high water",
+   "low water",
+   "times"
+  ]
+ },
+ "ship-wheel": {
+  "set": "maritime",
+  "title": "Ship wheel",
+  "depicts": "Helm with spokes and handles",
+  "use": "Ship wheel / helm",
+  "tags": [
+   "ship wheel",
+   "helm",
+   "steer",
+   "captain",
+   "nautical"
+  ]
+ },
+ "ship-bridge": {
+  "set": "maritime",
+  "title": "Ship bridge",
+  "depicts": "Stepped decks rising to the bridge",
+  "use": "Ship bridge / wheelhouse",
+  "tags": [
+   "ship bridge",
+   "wheelhouse",
+   "command",
+   "navigation deck",
+   "helm"
+  ]
+ },
+ "engine-room": {
+  "set": "maritime",
+  "title": "Engine room",
+  "depicts": "Gauge on a pipe",
+  "use": "Engine room / machinery space",
+  "tags": [
+   "engine room",
+   "machinery",
+   "gauge",
+   "pressure",
+   "marine engineer"
+  ]
+ },
+ "ship-propeller": {
+  "set": "maritime",
+  "title": "Ship propeller",
+  "depicts": "Four curved blades round a hub",
+  "use": "Ship propeller / screw",
+  "tags": [
+   "ship propeller",
+   "screw",
+   "propulsion",
+   "blades",
+   "marine"
+  ]
+ },
+ "rudder": {
+  "set": "maritime",
+  "title": "Rudder",
+  "depicts": "Rudder blade on a stock",
+  "use": "Rudder / steering gear",
+  "tags": [
+   "rudder",
+   "steering gear",
+   "stern",
+   "helm",
+   "ship"
+  ]
+ },
+ "hull": {
+  "set": "maritime",
+  "title": "Hull",
+  "depicts": "Hull with a waterline",
+  "use": "Hull / ship hull",
+  "tags": [
+   "hull",
+   "ship hull",
+   "waterline",
+   "draft",
+   "keel"
+  ]
+ },
+ "porthole": {
+  "set": "maritime",
+  "title": "Porthole",
+  "depicts": "Round window with bolts",
+  "use": "Porthole / cabin window",
+  "tags": [
+   "porthole",
+   "cabin window",
+   "ship window",
+   "round window",
+   "nautical"
+  ]
+ },
+ "ship-bell": {
+  "set": "maritime",
+  "title": "Ship bell",
+  "depicts": "Bell hanging from a bracket",
+  "use": "Ship bell / watch bell",
+  "tags": [
+   "ship bell",
+   "watch bell",
+   "bell",
+   "signal",
+   "nautical"
+  ]
+ },
+ "foghorn": {
+  "set": "maritime",
+  "title": "Foghorn",
+  "depicts": "Horn sounding over fog lines",
+  "use": "Foghorn / sound signal",
+  "tags": [
+   "foghorn",
+   "horn",
+   "sound signal",
+   "fog",
+   "warning"
+  ]
+ },
+ "sextant": {
+  "set": "maritime",
+  "title": "Sextant",
+  "depicts": "Pivot, arms and an arc with a scope",
+  "use": "Sextant / celestial navigation",
+  "tags": [
+   "sextant",
+   "celestial navigation",
+   "navigation",
+   "angle",
+   "instrument"
+  ]
+ },
+ "nautical-chart": {
+  "set": "maritime",
+  "title": "Nautical chart",
+  "depicts": "Chart with depth contours and a compass rose",
+  "use": "Nautical chart / sea chart",
+  "tags": [
+   "nautical chart",
+   "sea chart",
+   "navigation",
+   "chart",
+   "route"
+  ]
+ },
+ "sonar": {
+  "set": "maritime",
+  "title": "Sonar",
+  "depicts": "Ship sending pings down",
+  "use": "Sonar / echo sounding",
+  "tags": [
+   "sonar",
+   "echo",
+   "ping",
+   "underwater",
+   "detection"
+  ]
+ },
+ "depth-sounder": {
+  "set": "maritime",
+  "title": "Depth sounder",
+  "depicts": "Ship with a depth line to the seabed",
+  "use": "Depth sounder / fathometer",
+  "tags": [
+   "depth sounder",
+   "fathometer",
+   "depth",
+   "seabed",
+   "echo sounder"
+  ]
+ },
+ "ais-transponder": {
+  "set": "maritime",
+  "title": "AIS transponder",
+  "depicts": "Box with a ship and signal waves",
+  "use": "AIS transponder / ship identity",
+  "tags": [
+   "ais",
+   "transponder",
+   "vessel id",
+   "tracking",
+   "broadcast"
+  ]
+ },
+ "sea-state": {
+  "set": "maritime",
+  "title": "Sea state",
+  "depicts": "Waves growing from small to large",
+  "use": "Sea state / wave height",
+  "tags": [
+   "sea state",
+   "wave height",
+   "swell",
+   "rough sea",
+   "beaufort"
+  ]
+ },
+ "tide": {
+  "set": "maritime",
+  "title": "Tide",
+  "depicts": "Moon over a wave",
+  "use": "Tide / tidal",
+  "tags": [
+   "tide",
+   "tidal",
+   "high tide",
+   "low tide",
+   "moon"
+  ]
+ },
+ "nautical-mile": {
+  "set": "maritime",
+  "title": "Nautical mile",
+  "depicts": "Dividers spanning a scale",
+  "use": "Nautical mile / distance",
+  "tags": [
+   "nautical mile",
+   "distance",
+   "dividers",
+   "measure",
+   "chart"
+  ]
+ },
+ "captain": {
+  "set": "maritime",
+  "title": "Captain",
+  "depicts": "Bust in a peaked captain cap",
+  "use": "Captain / skipper",
+  "tags": [
+   "captain",
+   "skipper",
+   "master",
+   "officer",
+   "crew"
+  ]
+ },
+ "sailor": {
+  "set": "maritime",
+  "title": "Sailor",
+  "depicts": "Bust in a round cap with a collar",
+  "use": "Sailor / deckhand",
+  "tags": [
+   "sailor",
+   "deckhand",
+   "seaman",
+   "crew",
+   "navy"
+  ]
+ },
+ "man-overboard": {
+  "set": "maritime",
+  "title": "Man overboard",
+  "depicts": "Person in the waves raising an arm",
+  "use": "Man overboard / person in water",
+  "tags": [
+   "man overboard",
+   "person in water",
+   "rescue",
+   "mob",
+   "emergency"
+  ]
+ },
+ "distress-flare": {
+  "set": "maritime",
+  "title": "Distress flare",
+  "depicts": "Handheld flare with a burst",
+  "use": "Distress flare / signal",
+  "tags": [
+   "distress flare",
+   "flare",
+   "signal",
+   "emergency",
+   "pyrotechnic"
+  ]
+ },
+ "mayday": {
+  "set": "maritime",
+  "title": "Mayday",
+  "depicts": "Radio with an alert badge",
+  "use": "Mayday / distress call",
+  "tags": [
+   "mayday",
+   "distress call",
+   "vhf radio",
+   "sos",
+   "emergency"
+  ]
+ },
+ "life-raft": {
+  "set": "maritime",
+  "title": "Life raft",
+  "depicts": "Round raft with a canopy",
+  "use": "Life raft / survival raft",
+  "tags": [
+   "life raft",
+   "survival raft",
+   "liferaft",
+   "abandon ship",
+   "safety"
+  ]
+ },
+ "oil-spill": {
+  "set": "maritime",
+  "title": "Oil spill",
+  "depicts": "Drop over a spreading slick",
+  "use": "Oil spill / pollution",
+  "tags": [
+   "oil spill",
+   "pollution",
+   "slick",
+   "leak",
+   "environment"
+  ]
+ },
+ "rope-knot": {
+  "set": "maritime",
+  "title": "Rope knot",
+  "depicts": "Figure-eight knot",
+  "use": "Rope knot / seamanship",
+  "tags": [
+   "rope knot",
+   "knot",
+   "reef knot",
+   "seamanship",
+   "rope"
+  ]
  }
 }
