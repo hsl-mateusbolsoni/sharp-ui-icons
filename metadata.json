@@ -40932,5 +40932,980 @@
    "dead zone",
    "signal"
   ]
+ },
+ "takeoff": {
+  "set": "aviation",
+  "title": "Takeoff",
+  "depicts": "Plane climbing over a runway line",
+  "use": "Takeoff / departures",
+  "tags": [
+   "takeoff",
+   "departures",
+   "depart",
+   "climb",
+   "flight"
+  ]
+ },
+ "landing": {
+  "set": "aviation",
+  "title": "Landing",
+  "depicts": "Plane descending to a runway line",
+  "use": "Landing / arrivals",
+  "tags": [
+   "landing",
+   "arrivals",
+   "arrive",
+   "touchdown",
+   "flight"
+  ]
+ },
+ "jet": {
+  "set": "aviation",
+  "title": "Jet",
+  "depicts": "Airliner side view with a wing",
+  "use": "Jet / airliner",
+  "tags": [
+   "jet",
+   "airliner",
+   "aircraft",
+   "commercial flight",
+   "plane"
+  ]
+ },
+ "propeller-plane": {
+  "set": "aviation",
+  "title": "Propeller plane",
+  "depicts": "Small plane side view with a nose propeller",
+  "use": "Propeller plane / light aircraft",
+  "tags": [
+   "propeller plane",
+   "light aircraft",
+   "prop plane",
+   "cessna",
+   "general aviation"
+  ]
+ },
+ "cargo-plane": {
+  "set": "aviation",
+  "title": "Cargo plane",
+  "depicts": "Plane with a crate on its body",
+  "use": "Cargo plane / air freight",
+  "tags": [
+   "cargo plane",
+   "air freight",
+   "air cargo",
+   "freighter",
+   "shipping"
+  ]
+ },
+ "private-jet": {
+  "set": "aviation",
+  "title": "Private jet",
+  "depicts": "Slim jet with a rear engine",
+  "use": "Private jet / business aviation",
+  "tags": [
+   "private jet",
+   "business jet",
+   "charter",
+   "executive",
+   "luxury"
+  ]
+ },
+ "seaplane": {
+  "set": "aviation",
+  "title": "Seaplane",
+  "depicts": "Plane on floats over water",
+  "use": "Seaplane / floatplane",
+  "tags": [
+   "seaplane",
+   "floatplane",
+   "water landing",
+   "island hop",
+   "aircraft"
+  ]
+ },
+ "glider": {
+  "set": "aviation",
+  "title": "Glider",
+  "depicts": "Long wings with a thin body",
+  "use": "Glider / sailplane",
+  "tags": [
+   "glider",
+   "sailplane",
+   "soaring",
+   "gliding",
+   "aircraft"
+  ]
+ },
+ "airship": {
+  "set": "aviation",
+  "title": "Airship",
+  "depicts": "Blimp with a gondola",
+  "use": "Airship / blimp",
+  "tags": [
+   "airship",
+   "blimp",
+   "zeppelin",
+   "dirigible",
+   "aircraft"
+  ]
+ },
+ "cockpit": {
+  "set": "aviation",
+  "title": "Cockpit",
+  "depicts": "Windshield panes over an instrument panel",
+  "use": "Cockpit / flight deck",
+  "tags": [
+   "cockpit",
+   "flight deck",
+   "pilot seat",
+   "controls",
+   "windshield"
+  ]
+ },
+ "jet-engine": {
+  "set": "aviation",
+  "title": "Jet engine",
+  "depicts": "Engine intake with fan blades",
+  "use": "Jet engine / turbofan",
+  "tags": [
+   "jet engine",
+   "turbofan",
+   "engine",
+   "intake",
+   "thrust"
+  ]
+ },
+ "propeller": {
+  "set": "aviation",
+  "title": "Propeller",
+  "depicts": "Three blades round a hub",
+  "use": "Propeller / prop",
+  "tags": [
+   "propeller",
+   "prop",
+   "blades",
+   "rotor",
+   "aircraft"
+  ]
+ },
+ "wing-flap": {
+  "set": "aviation",
+  "title": "Wing flap",
+  "depicts": "Wing section with a lowered flap and a down arrow",
+  "use": "Wing flap / high lift",
+  "tags": [
+   "wing flap",
+   "flaps",
+   "high lift",
+   "aileron",
+   "wing"
+  ]
+ },
+ "landing-gear": {
+  "set": "aviation",
+  "title": "Landing gear",
+  "depicts": "Strut with two wheels",
+  "use": "Landing gear / undercarriage",
+  "tags": [
+   "landing gear",
+   "undercarriage",
+   "wheels",
+   "gear down",
+   "aircraft"
+  ]
+ },
+ "black-box": {
+  "set": "aviation",
+  "title": "Black box",
+  "depicts": "Box with a waveform and a plane",
+  "use": "Black box / flight recorder",
+  "tags": [
+   "black box",
+   "flight recorder",
+   "data recorder",
+   "investigation",
+   "record"
+  ]
+ },
+ "autopilot": {
+  "set": "aviation",
+  "title": "Autopilot",
+  "depicts": "Yoke with a sparkle badge",
+  "use": "Autopilot / auto mode",
+  "tags": [
+   "autopilot",
+   "auto mode",
+   "automation",
+   "yoke",
+   "controls"
+  ]
+ },
+ "altimeter": {
+  "set": "aviation",
+  "title": "Altimeter",
+  "depicts": "Tape scale with a pointer",
+  "use": "Altimeter / altitude reading",
+  "tags": [
+   "altimeter",
+   "altitude reading",
+   "instrument",
+   "height",
+   "gauge"
+  ]
+ },
+ "attitude-indicator": {
+  "set": "aviation",
+  "title": "Attitude indicator",
+  "depicts": "Dial with a tilted horizon and wings",
+  "use": "Attitude indicator / artificial horizon",
+  "tags": [
+   "attitude indicator",
+   "artificial horizon",
+   "instrument",
+   "pitch",
+   "bank"
+  ]
+ },
+ "flight-path": {
+  "set": "aviation",
+  "title": "Flight path",
+  "depicts": "Dashed arc to a plane",
+  "use": "Flight path / route",
+  "tags": [
+   "flight path",
+   "route",
+   "trajectory",
+   "track",
+   "journey"
+  ]
+ },
+ "holding-pattern": {
+  "set": "aviation",
+  "title": "Holding pattern",
+  "depicts": "Racetrack loop with an arrow",
+  "use": "Holding pattern / circling",
+  "tags": [
+   "holding pattern",
+   "circling",
+   "hold",
+   "stack",
+   "delay"
+  ]
+ },
+ "turbulence": {
+  "set": "aviation",
+  "title": "Turbulence",
+  "depicts": "Plane over bumpy air",
+  "use": "Turbulence / rough air",
+  "tags": [
+   "turbulence",
+   "rough air",
+   "bumpy",
+   "weather",
+   "seatbelt"
+  ]
+ },
+ "altitude": {
+  "set": "aviation",
+  "title": "Altitude",
+  "depicts": "Plane above mountains",
+  "use": "Altitude / cruising height",
+  "tags": [
+   "altitude",
+   "cruising",
+   "height",
+   "elevation",
+   "flight level"
+  ]
+ },
+ "airspeed": {
+  "set": "aviation",
+  "title": "Airspeed",
+  "depicts": "Plane with speed lines",
+  "use": "Airspeed / fast flight",
+  "tags": [
+   "airspeed",
+   "speed",
+   "fast",
+   "knots",
+   "velocity"
+  ]
+ },
+ "pilot": {
+  "set": "aviation",
+  "title": "Pilot",
+  "depicts": "Bust with a pilot cap",
+  "use": "Pilot / captain",
+  "tags": [
+   "pilot",
+   "captain",
+   "aviator",
+   "flight crew",
+   "first officer"
+  ]
+ },
+ "flight-crew": {
+  "set": "aviation",
+  "title": "Flight crew",
+  "depicts": "Two busts in pilot caps",
+  "use": "Flight crew / cabin crew",
+  "tags": [
+   "flight crew",
+   "cabin crew",
+   "crew",
+   "staff",
+   "team"
+  ]
+ },
+ "terminal-building": {
+  "set": "aviation",
+  "title": "Terminal",
+  "depicts": "Tower beside a low terminal",
+  "use": "Airport terminal",
+  "tags": [
+   "terminal",
+   "airport terminal",
+   "airport",
+   "building",
+   "departures hall"
+  ]
+ },
+ "runway": {
+  "set": "aviation",
+  "title": "Runway",
+  "depicts": "Runway in perspective with centre dashes",
+  "use": "Runway / airstrip",
+  "tags": [
+   "runway",
+   "airstrip",
+   "landing strip",
+   "airfield",
+   "tarmac"
+  ]
+ },
+ "runway-lights": {
+  "set": "aviation",
+  "title": "Runway lights",
+  "depicts": "Runway edges lined with lights",
+  "use": "Runway lights / approach lighting",
+  "tags": [
+   "runway lights",
+   "approach lights",
+   "edge lights",
+   "night landing",
+   "airfield"
+  ]
+ },
+ "taxiway": {
+  "set": "aviation",
+  "title": "Taxiway",
+  "depicts": "Sign with an arrow on two posts",
+  "use": "Taxiway / taxi route",
+  "tags": [
+   "taxiway",
+   "taxi route",
+   "airfield sign",
+   "direction",
+   "ground movement"
+  ]
+ },
+ "hangar": {
+  "set": "aviation",
+  "title": "Hangar",
+  "depicts": "Arched building with a big door",
+  "use": "Hangar / aircraft shed",
+  "tags": [
+   "hangar",
+   "aircraft shed",
+   "maintenance",
+   "storage",
+   "mro"
+  ]
+ },
+ "windsock": {
+  "set": "aviation",
+  "title": "Windsock",
+  "depicts": "Striped sock on a pole",
+  "use": "Windsock / wind direction",
+  "tags": [
+   "windsock",
+   "wind direction",
+   "wind",
+   "airfield",
+   "weather"
+  ]
+ },
+ "aircraft-stand": {
+  "set": "aviation",
+  "title": "Aircraft stand",
+  "depicts": "Plane parked between bay lines",
+  "use": "Aircraft stand / gate parking",
+  "tags": [
+   "aircraft stand",
+   "apron",
+   "gate parking",
+   "bay",
+   "ramp"
+  ]
+ },
+ "jet-bridge": {
+  "set": "aviation",
+  "title": "Jet bridge",
+  "depicts": "Plane nosed up to a walkway, from above",
+  "use": "Jet bridge / air bridge",
+  "tags": [
+   "jet bridge",
+   "air bridge",
+   "airbridge",
+   "gangway",
+   "boarding"
+  ]
+ },
+ "boarding-gate": {
+  "set": "aviation",
+  "title": "Boarding gate",
+  "depicts": "Doorway with a sign and an arrow through",
+  "use": "Boarding gate / gate",
+  "tags": [
+   "boarding gate",
+   "gate",
+   "departure gate",
+   "board",
+   "airport"
+  ]
+ },
+ "gate-change": {
+  "set": "aviation",
+  "title": "Gate change",
+  "depicts": "Sign with a refresh badge",
+  "use": "Gate change / updated gate",
+  "tags": [
+   "gate change",
+   "gate update",
+   "new gate",
+   "moved",
+   "departure"
+  ]
+ },
+ "check-in-desk": {
+  "set": "aviation",
+  "title": "Check-in desk",
+  "depicts": "Agent behind a counter",
+  "use": "Check-in desk / counter",
+  "tags": [
+   "check-in desk",
+   "counter",
+   "check in",
+   "airline desk",
+   "agent"
+  ]
+ },
+ "self-check-in": {
+  "set": "aviation",
+  "title": "Self check-in",
+  "depicts": "Kiosk screen with a tick",
+  "use": "Self check-in / kiosk",
+  "tags": [
+   "self check-in",
+   "kiosk",
+   "self service",
+   "check in",
+   "touch screen"
+  ]
+ },
+ "bag-drop": {
+  "set": "aviation",
+  "title": "Bag drop",
+  "depicts": "Suitcase with a down badge",
+  "use": "Bag drop / drop off luggage",
+  "tags": [
+   "bag drop",
+   "drop off",
+   "luggage",
+   "checked bag",
+   "counter"
+  ]
+ },
+ "security-checkpoint": {
+  "set": "aviation",
+  "title": "Security checkpoint",
+  "depicts": "Person walking through an arch",
+  "use": "Security checkpoint / screening",
+  "tags": [
+   "security checkpoint",
+   "screening",
+   "metal detector",
+   "security",
+   "airport"
+  ]
+ },
+ "body-scanner": {
+  "set": "aviation",
+  "title": "Body scanner",
+  "depicts": "Person with a scan line in brackets",
+  "use": "Body scanner / full-body scan",
+  "tags": [
+   "body scanner",
+   "full body scan",
+   "millimetre wave",
+   "screening",
+   "security"
+  ]
+ },
+ "x-ray-scanner": {
+  "set": "aviation",
+  "title": "X-ray scanner",
+  "depicts": "Monitor showing a case in x-ray",
+  "use": "Baggage X-ray / scanner",
+  "tags": [
+   "x-ray scanner",
+   "baggage scanner",
+   "screening",
+   "conveyor",
+   "security"
+  ]
+ },
+ "boarding-call": {
+  "set": "aviation",
+  "title": "Boarding call",
+  "depicts": "Plane with a bell badge",
+  "use": "Boarding call / now boarding",
+  "tags": [
+   "boarding call",
+   "now boarding",
+   "announcement",
+   "final call",
+   "gate"
+  ]
+ },
+ "priority-boarding": {
+  "set": "aviation",
+  "title": "Priority boarding",
+  "depicts": "Plane with a star badge",
+  "use": "Priority boarding / fast track",
+  "tags": [
+   "priority boarding",
+   "fast track",
+   "premium",
+   "priority",
+   "board first"
+  ]
+ },
+ "airport-lounge": {
+  "set": "aviation",
+  "title": "Airport lounge",
+  "depicts": "Armchair with a cup beside",
+  "use": "Airport lounge / VIP lounge",
+  "tags": [
+   "airport lounge",
+   "vip lounge",
+   "lounge",
+   "relax",
+   "premium"
+  ]
+ },
+ "duty-free": {
+  "set": "aviation",
+  "title": "Duty free",
+  "depicts": "Shopping bag with a percent badge",
+  "use": "Duty free / tax-free shopping",
+  "tags": [
+   "duty free",
+   "tax free",
+   "shopping",
+   "airport shop",
+   "travel retail"
+  ]
+ },
+ "airport-shuttle": {
+  "set": "aviation",
+  "title": "Airport shuttle",
+  "depicts": "Minibus with a plane on its side",
+  "use": "Airport shuttle / transfer bus",
+  "tags": [
+   "airport shuttle",
+   "transfer bus",
+   "shuttle",
+   "minibus",
+   "ground transport"
+  ]
+ },
+ "airport-parking": {
+  "set": "aviation",
+  "title": "Airport parking",
+  "depicts": "P sign with a plane",
+  "use": "Airport parking / car park",
+  "tags": [
+   "airport parking",
+   "car park",
+   "long stay",
+   "parking",
+   "airport"
+  ]
+ },
+ "transfer-desk": {
+  "set": "aviation",
+  "title": "Transfer desk",
+  "depicts": "Counter under two-way arrows",
+  "use": "Transfer desk / connections",
+  "tags": [
+   "transfer desk",
+   "connections",
+   "transfer",
+   "flight connections",
+   "help desk"
+  ]
+ },
+ "airport-map": {
+  "set": "aviation",
+  "title": "Airport map",
+  "depicts": "Map with a plane",
+  "use": "Airport map / terminal map",
+  "tags": [
+   "airport map",
+   "terminal map",
+   "wayfinding",
+   "map",
+   "directions"
+  ]
+ },
+ "baggage-trolley": {
+  "set": "aviation",
+  "title": "Baggage trolley",
+  "depicts": "Trolley carrying two cases",
+  "use": "Baggage trolley / luggage cart",
+  "tags": [
+   "baggage trolley",
+   "luggage cart",
+   "trolley",
+   "cart",
+   "bags"
+  ]
+ },
+ "flight-booking": {
+  "set": "aviation",
+  "title": "Flight booking",
+  "depicts": "Calendar with a plane",
+  "use": "Book a flight / reservation",
+  "tags": [
+   "flight booking",
+   "book flight",
+   "reservation",
+   "itinerary",
+   "travel dates"
+  ]
+ },
+ "connecting-flight": {
+  "set": "aviation",
+  "title": "Connecting flight",
+  "depicts": "Dashed arc between two dots with a plane on top",
+  "use": "Connecting flight / connection",
+  "tags": [
+   "connecting flight",
+   "connection",
+   "transfer",
+   "two legs",
+   "route"
+  ]
+ },
+ "layover": {
+  "set": "aviation",
+  "title": "Layover",
+  "depicts": "Clock between two legs of a journey",
+  "use": "Layover / stopover",
+  "tags": [
+   "layover",
+   "stopover",
+   "wait",
+   "connection time",
+   "transit"
+  ]
+ },
+ "cancelled-flight": {
+  "set": "aviation",
+  "title": "Cancelled flight",
+  "depicts": "Plane with an x badge",
+  "use": "Cancelled flight",
+  "tags": [
+   "cancelled flight",
+   "cancellation",
+   "cancelled",
+   "grounded",
+   "flight"
+  ]
+ },
+ "frequent-flyer": {
+  "set": "aviation",
+  "title": "Frequent flyer",
+  "depicts": "Membership card with a plane",
+  "use": "Frequent flyer / loyalty card",
+  "tags": [
+   "frequent flyer",
+   "loyalty card",
+   "membership",
+   "airline status",
+   "tier"
+  ]
+ },
+ "airline-miles": {
+  "set": "aviation",
+  "title": "Airline miles",
+  "depicts": "Plane with a coin badge",
+  "use": "Airline miles / earn points",
+  "tags": [
+   "airline miles",
+   "air miles",
+   "points",
+   "rewards",
+   "earn"
+  ]
+ },
+ "delay-compensation": {
+  "set": "aviation",
+  "title": "Delay compensation",
+  "depicts": "Clock with a coin badge",
+  "use": "Delay compensation / refund",
+  "tags": [
+   "delay compensation",
+   "compensation",
+   "refund",
+   "claim",
+   "delay"
+  ]
+ },
+ "seat-upgrade": {
+  "set": "aviation",
+  "title": "Seat upgrade",
+  "depicts": "Airline seat with an up badge",
+  "use": "Seat upgrade / class upgrade",
+  "tags": [
+   "seat upgrade",
+   "upgrade",
+   "class upgrade",
+   "better seat",
+   "premium"
+  ]
+ },
+ "economy-seat": {
+  "set": "aviation",
+  "title": "Economy seat",
+  "depicts": "Row of three seats with headrests",
+  "use": "Economy seat / standard class",
+  "tags": [
+   "economy seat",
+   "economy",
+   "standard class",
+   "row",
+   "cabin"
+  ]
+ },
+ "business-class": {
+  "set": "aviation",
+  "title": "Business class",
+  "depicts": "Lie-flat seat with a screen",
+  "use": "Business class / premium cabin",
+  "tags": [
+   "business class",
+   "lie flat",
+   "premium cabin",
+   "first class",
+   "bed"
+  ]
+ },
+ "in-flight-meal": {
+  "set": "aviation",
+  "title": "In-flight meal",
+  "depicts": "Tray with a plate and a cup",
+  "use": "In-flight meal / catering",
+  "tags": [
+   "in-flight meal",
+   "meal",
+   "catering",
+   "food",
+   "tray"
+  ]
+ },
+ "in-flight-wifi": {
+  "set": "aviation",
+  "title": "In-flight Wi-Fi",
+  "depicts": "Plane under Wi-Fi arcs",
+  "use": "In-flight Wi-Fi / connectivity",
+  "tags": [
+   "in-flight wifi",
+   "wifi",
+   "onboard internet",
+   "connectivity",
+   "online"
+  ]
+ },
+ "in-flight-entertainment": {
+  "set": "aviation",
+  "title": "In-flight entertainment",
+  "depicts": "Seatback screen with a play mark",
+  "use": "In-flight entertainment / IFE",
+  "tags": [
+   "in-flight entertainment",
+   "ife",
+   "movies",
+   "screen",
+   "seatback"
+  ]
+ },
+ "overhead-bin": {
+  "set": "aviation",
+  "title": "Overhead bin",
+  "depicts": "Cabin bin with a case below",
+  "use": "Overhead bin / cabin storage",
+  "tags": [
+   "overhead bin",
+   "cabin storage",
+   "locker",
+   "hand luggage",
+   "stow"
+  ]
+ },
+ "life-vest": {
+  "set": "aviation",
+  "title": "Life vest",
+  "depicts": "Inflatable collar with a buckled strap",
+  "use": "Life vest / life jacket",
+  "tags": [
+   "life vest",
+   "life jacket",
+   "safety",
+   "flotation",
+   "emergency"
+  ]
+ },
+ "oxygen-mask": {
+  "set": "aviation",
+  "title": "Oxygen mask",
+  "depicts": "Two masks dropped from a panel",
+  "use": "Oxygen mask / safety demo",
+  "tags": [
+   "oxygen mask",
+   "safety",
+   "emergency",
+   "cabin pressure",
+   "breathe"
+  ]
+ },
+ "emergency-exit": {
+  "set": "aviation",
+  "title": "Emergency exit",
+  "depicts": "Sign with an arrow to a door",
+  "use": "Emergency exit / exit row",
+  "tags": [
+   "emergency exit",
+   "exit row",
+   "exit",
+   "evacuation",
+   "safety"
+  ]
+ },
+ "cabin-call": {
+  "set": "aviation",
+  "title": "Cabin call",
+  "depicts": "Call button with a person",
+  "use": "Call cabin crew / attendant button",
+  "tags": [
+   "cabin call",
+   "call button",
+   "attendant",
+   "cabin crew",
+   "help"
+  ]
+ },
+ "carry-on": {
+  "set": "aviation",
+  "title": "Carry-on",
+  "depicts": "Small case on wheels with a handle",
+  "use": "Carry-on / cabin bag",
+  "tags": [
+   "carry-on",
+   "cabin bag",
+   "hand luggage",
+   "trolley case",
+   "baggage"
+  ]
+ },
+ "oversize-baggage": {
+  "set": "aviation",
+  "title": "Oversize baggage",
+  "depicts": "Wide case under a dimension arrow",
+  "use": "Oversize baggage / large item",
+  "tags": [
+   "oversize baggage",
+   "large item",
+   "excess baggage",
+   "big bag",
+   "fee"
+  ]
+ },
+ "unaccompanied-minor": {
+  "set": "aviation",
+  "title": "Unaccompanied minor",
+  "depicts": "Child with a lanyard tag",
+  "use": "Unaccompanied minor / child travelling alone",
+  "tags": [
+   "unaccompanied minor",
+   "child alone",
+   "young flyer",
+   "escort",
+   "child"
+  ]
+ },
+ "de-icing": {
+  "set": "aviation",
+  "title": "De-icing",
+  "depicts": "Snowflake over a plane",
+  "use": "De-icing / winter operations",
+  "tags": [
+   "de-icing",
+   "anti-icing",
+   "winter",
+   "ice",
+   "ground ops"
+  ]
+ },
+ "refuelling": {
+  "set": "aviation",
+  "title": "Refuelling",
+  "depicts": "Plane with a fuel drop",
+  "use": "Aircraft refuelling",
+  "tags": [
+   "refuelling",
+   "refueling",
+   "fuel",
+   "jet fuel",
+   "ground ops"
+  ]
+ },
+ "marshaller": {
+  "set": "aviation",
+  "title": "Marshaller",
+  "depicts": "Person signalling with two batons",
+  "use": "Marshaller / ground crew",
+  "tags": [
+   "marshaller",
+   "ground crew",
+   "ramp agent",
+   "signals",
+   "apron"
+  ]
+ },
+ "catering-truck": {
+  "set": "aviation",
+  "title": "Catering truck",
+  "depicts": "Truck with a raised box on a scissor lift",
+  "use": "Catering truck / high loader",
+  "tags": [
+   "catering truck",
+   "high loader",
+   "catering",
+   "ground ops",
+   "truck"
+  ]
  }
 }
