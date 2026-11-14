@@ -37032,5 +37032,980 @@
    "sudo",
    "admin"
   ]
+ },
+ "ai-model": {
+  "set": "ai",
+  "title": "AI model",
+  "depicts": "Cube with a sparkle badge",
+  "use": "AI model / ML model",
+  "tags": [
+   "ai model",
+   "ml model",
+   "model",
+   "llm",
+   "machine learning"
+  ]
+ },
+ "neural-network": {
+  "set": "ai",
+  "title": "Neural network",
+  "depicts": "Five nodes in a bow-tie",
+  "use": "Neural network / deep learning",
+  "tags": [
+   "neural network",
+   "deep learning",
+   "layers",
+   "nodes",
+   "model"
+  ]
+ },
+ "model-training": {
+  "set": "ai",
+  "title": "Model training",
+  "depicts": "Neural network with a refresh badge",
+  "use": "Model training / training run",
+  "tags": [
+   "model training",
+   "training run",
+   "train",
+   "learning",
+   "epochs"
+  ]
+ },
+ "inference": {
+  "set": "ai",
+  "title": "Inference",
+  "depicts": "Arrow in and out of a box with a sparkle",
+  "use": "Inference / prediction",
+  "tags": [
+   "inference",
+   "prediction",
+   "run model",
+   "serving",
+   "output"
+  ]
+ },
+ "fine-tune": {
+  "set": "ai",
+  "title": "Fine-tune",
+  "depicts": "Sliders with a sparkle badge",
+  "use": "Fine-tuning / adapt a model",
+  "tags": [
+   "fine-tune",
+   "fine tuning",
+   "adapt",
+   "customise",
+   "training"
+  ]
+ },
+ "model-registry": {
+  "set": "ai",
+  "title": "Model registry",
+  "depicts": "Cube beside a list",
+  "use": "Model registry / model versions",
+  "tags": [
+   "model registry",
+   "models",
+   "versions",
+   "catalog",
+   "mlops"
+  ]
+ },
+ "model-card": {
+  "set": "ai",
+  "title": "Model card",
+  "depicts": "Card with a sparkle and lines",
+  "use": "Model card / model documentation",
+  "tags": [
+   "model card",
+   "documentation",
+   "model info",
+   "datasheet",
+   "transparency"
+  ]
+ },
+ "model-checkpoint": {
+  "set": "ai",
+  "title": "Model checkpoint",
+  "depicts": "Flag on a timeline",
+  "use": "Model checkpoint / saved weights",
+  "tags": [
+   "model checkpoint",
+   "checkpoint",
+   "saved weights",
+   "snapshot",
+   "training"
+  ]
+ },
+ "distillation": {
+  "set": "ai",
+  "title": "Distillation",
+  "depicts": "Funnel with a drop below",
+  "use": "Model distillation / compress",
+  "tags": [
+   "distillation",
+   "distil",
+   "compress",
+   "smaller model",
+   "student model"
+  ]
+ },
+ "quantization": {
+  "set": "ai",
+  "title": "Quantization",
+  "depicts": "Stairs with dots on the corners",
+  "use": "Quantization / lower precision",
+  "tags": [
+   "quantization",
+   "quantize",
+   "precision",
+   "compress",
+   "int8"
+  ]
+ },
+ "parameters": {
+  "set": "ai",
+  "title": "Parameters",
+  "depicts": "Three sliders with knobs",
+  "use": "Model parameters / weights",
+  "tags": [
+   "parameters",
+   "weights",
+   "model size",
+   "knobs",
+   "settings"
+  ]
+ },
+ "model-temperature": {
+  "set": "ai",
+  "title": "Temperature",
+  "depicts": "Thermometer with a sparkle badge",
+  "use": "Model temperature / randomness",
+  "tags": [
+   "temperature",
+   "randomness",
+   "creativity",
+   "sampling",
+   "model setting"
+  ]
+ },
+ "dataset": {
+  "set": "ai",
+  "title": "Dataset",
+  "depicts": "Database with a sparkle badge",
+  "use": "Dataset / training set",
+  "tags": [
+   "dataset",
+   "training set",
+   "data",
+   "corpus",
+   "samples"
+  ]
+ },
+ "training-data": {
+  "set": "ai",
+  "title": "Training data",
+  "depicts": "Stacked pages with a sparkle badge",
+  "use": "Training data / corpus",
+  "tags": [
+   "training data",
+   "corpus",
+   "documents",
+   "data",
+   "examples"
+  ]
+ },
+ "synthetic-data": {
+  "set": "ai",
+  "title": "Synthetic data",
+  "depicts": "Grid of points with a sparkle",
+  "use": "Synthetic data / generated data",
+  "tags": [
+   "synthetic data",
+   "generated data",
+   "simulation",
+   "fake data",
+   "augmentation"
+  ]
+ },
+ "data-labeling": {
+  "set": "ai",
+  "title": "Data labeling",
+  "depicts": "Tag with a sparkle badge",
+  "use": "Data labeling / annotation",
+  "tags": [
+   "data labeling",
+   "annotation",
+   "label",
+   "tagging",
+   "ground truth"
+  ]
+ },
+ "ground-truth": {
+  "set": "ai",
+  "title": "Ground truth",
+  "depicts": "Card with three checked rows",
+  "use": "Ground truth / answer key",
+  "tags": [
+   "ground truth",
+   "answer key",
+   "labels",
+   "reference",
+   "gold set"
+  ]
+ },
+ "vector-db": {
+  "set": "ai",
+  "title": "Vector database",
+  "depicts": "Database with an arrow inside",
+  "use": "Vector database / embeddings store",
+  "tags": [
+   "vector database",
+   "vector db",
+   "embeddings",
+   "similarity search",
+   "store"
+  ]
+ },
+ "embedding": {
+  "set": "ai",
+  "title": "Embedding",
+  "depicts": "Vectors from an origin in space",
+  "use": "Embedding / vector space",
+  "tags": [
+   "embedding",
+   "vector",
+   "vector space",
+   "representation",
+   "semantic"
+  ]
+ },
+ "tokenizer": {
+  "set": "ai",
+  "title": "Tokenizer",
+  "depicts": "Text split into token blocks",
+  "use": "Tokenizer / tokens",
+  "tags": [
+   "tokenizer",
+   "tokens",
+   "tokenization",
+   "text",
+   "split"
+  ]
+ },
+ "context-window": {
+  "set": "ai",
+  "title": "Context window",
+  "depicts": "Lines inside brackets",
+  "use": "Context window / context length",
+  "tags": [
+   "context window",
+   "context length",
+   "tokens",
+   "memory",
+   "input"
+  ]
+ },
+ "loss-curve": {
+  "set": "ai",
+  "title": "Loss curve",
+  "depicts": "Falling curve on a chart",
+  "use": "Loss curve / training loss",
+  "tags": [
+   "loss curve",
+   "training loss",
+   "convergence",
+   "chart",
+   "training"
+  ]
+ },
+ "evaluation": {
+  "set": "ai",
+  "title": "Evaluation",
+  "depicts": "Checklist with a sparkle badge",
+  "use": "Model evaluation / evals",
+  "tags": [
+   "evaluation",
+   "evals",
+   "testing",
+   "scoring",
+   "quality"
+  ]
+ },
+ "ai-benchmark": {
+  "set": "ai",
+  "title": "Benchmark",
+  "depicts": "Bar chart with a sparkle badge",
+  "use": "Benchmark / leaderboard score",
+  "tags": [
+   "benchmark",
+   "leaderboard",
+   "score",
+   "comparison",
+   "evaluation"
+  ]
+ },
+ "accuracy": {
+  "set": "ai",
+  "title": "Accuracy",
+  "depicts": "Target with a sparkle badge",
+  "use": "Accuracy / precision",
+  "tags": [
+   "accuracy",
+   "precision",
+   "correct",
+   "score",
+   "target"
+  ]
+ },
+ "prompt": {
+  "set": "ai",
+  "title": "Prompt",
+  "depicts": "Input field with a cursor and a sparkle",
+  "use": "Prompt / ask the model",
+  "tags": [
+   "prompt",
+   "ask",
+   "input",
+   "query",
+   "instruction"
+  ]
+ },
+ "prompt-template": {
+  "set": "ai",
+  "title": "Prompt template",
+  "depicts": "Two input fields, the first with a sparkle",
+  "use": "Prompt template / reusable prompt",
+  "tags": [
+   "prompt template",
+   "template",
+   "reusable prompt",
+   "variables",
+   "library"
+  ]
+ },
+ "chatbot": {
+  "set": "ai",
+  "title": "Chatbot",
+  "depicts": "Speech bubble with a robot face",
+  "use": "Chatbot / bot",
+  "tags": [
+   "chatbot",
+   "bot",
+   "assistant",
+   "chat",
+   "support bot"
+  ]
+ },
+ "ai-agent": {
+  "set": "ai",
+  "title": "AI agent",
+  "depicts": "Bust with a sparkle badge",
+  "use": "AI agent / autonomous assistant",
+  "tags": [
+   "ai agent",
+   "agent",
+   "autonomous",
+   "assistant",
+   "automation"
+  ]
+ },
+ "agent-workflow": {
+  "set": "ai",
+  "title": "Agent workflow",
+  "depicts": "Sparkle branching to two steps",
+  "use": "Agent workflow / AI automation",
+  "tags": [
+   "agent workflow",
+   "ai automation",
+   "workflow",
+   "steps",
+   "orchestration"
+  ]
+ },
+ "tool-use": {
+  "set": "ai",
+  "title": "Tool use",
+  "depicts": "Wrench with a sparkle badge",
+  "use": "Tool use / function calling",
+  "tags": [
+   "tool use",
+   "function calling",
+   "tools",
+   "actions",
+   "agent"
+  ]
+ },
+ "ai-assistant": {
+  "set": "ai",
+  "title": "AI assistant",
+  "depicts": "Orb with a sparkle",
+  "use": "AI assistant",
+  "tags": [
+   "ai assistant",
+   "assistant",
+   "helper",
+   "chat",
+   "ask ai"
+  ]
+ },
+ "copilot": {
+  "set": "ai",
+  "title": "Copilot",
+  "depicts": "Cursor with a sparkle beside it",
+  "use": "Copilot / AI pair",
+  "tags": [
+   "copilot",
+   "pair",
+   "ai help",
+   "inline ai",
+   "assist"
+  ]
+ },
+ "ai-video": {
+  "set": "ai",
+  "title": "AI video",
+  "depicts": "Screen with a play and a sparkle badge",
+  "use": "AI video / generated video",
+  "tags": [
+   "ai video",
+   "generated video",
+   "text to video",
+   "video",
+   "generative"
+  ]
+ },
+ "voice-ai": {
+  "set": "ai",
+  "title": "Voice AI",
+  "depicts": "Microphone with a sparkle badge",
+  "use": "Voice AI / voice assistant",
+  "tags": [
+   "voice ai",
+   "voice assistant",
+   "speech",
+   "voice",
+   "talk"
+  ]
+ },
+ "text-to-speech": {
+  "set": "ai",
+  "title": "Text to speech",
+  "depicts": "Text lines beside sound arcs",
+  "use": "Text to speech / read aloud",
+  "tags": [
+   "text to speech",
+   "tts",
+   "read aloud",
+   "voice",
+   "audio"
+  ]
+ },
+ "speech-to-text": {
+  "set": "ai",
+  "title": "Speech to text",
+  "depicts": "Sound arcs beside text lines",
+  "use": "Speech to text / transcription",
+  "tags": [
+   "speech to text",
+   "stt",
+   "transcription",
+   "dictation",
+   "captions"
+  ]
+ },
+ "ai-writing": {
+  "set": "ai",
+  "title": "AI writing",
+  "depicts": "Pencil with a sparkle",
+  "use": "AI writing / write with AI",
+  "tags": [
+   "ai writing",
+   "write",
+   "draft",
+   "compose",
+   "generative"
+  ]
+ },
+ "ai-code": {
+  "set": "ai",
+  "title": "AI code",
+  "depicts": "Code brackets with a sparkle badge",
+  "use": "AI code / code generation",
+  "tags": [
+   "ai code",
+   "code generation",
+   "coding assistant",
+   "code",
+   "generative"
+  ]
+ },
+ "ai-translate": {
+  "set": "ai",
+  "title": "AI translate",
+  "depicts": "Two speech bubbles, one with a sparkle",
+  "use": "AI translation",
+  "tags": [
+   "ai translate",
+   "translation",
+   "language",
+   "localise",
+   "multilingual"
+  ]
+ },
+ "ai-avatar": {
+  "set": "ai",
+  "title": "AI avatar",
+  "depicts": "Profile circle with a sparkle badge",
+  "use": "AI avatar / digital human",
+  "tags": [
+   "ai avatar",
+   "digital human",
+   "avatar",
+   "persona",
+   "generated"
+  ]
+ },
+ "ai-music": {
+  "set": "ai",
+  "title": "AI music",
+  "depicts": "Beamed note with a sparkle",
+  "use": "AI music / generated audio",
+  "tags": [
+   "ai music",
+   "generated music",
+   "audio",
+   "song",
+   "generative"
+  ]
+ },
+ "multimodal": {
+  "set": "ai",
+  "title": "Multimodal",
+  "depicts": "Four tiles: text, image, video, audio",
+  "use": "Multimodal / any input",
+  "tags": [
+   "multimodal",
+   "modalities",
+   "text image audio",
+   "inputs",
+   "model"
+  ]
+ },
+ "auto-complete": {
+  "set": "ai",
+  "title": "Autocomplete",
+  "depicts": "Field with typed text and a ghosted rest",
+  "use": "Autocomplete / inline suggestion",
+  "tags": [
+   "autocomplete",
+   "inline suggestion",
+   "completion",
+   "predict",
+   "typing"
+  ]
+ },
+ "ai-suggestion": {
+  "set": "ai",
+  "title": "AI suggestion",
+  "depicts": "Light bulb with a sparkle badge",
+  "use": "AI suggestion / idea",
+  "tags": [
+   "ai suggestion",
+   "suggestion",
+   "idea",
+   "tip",
+   "recommend"
+  ]
+ },
+ "ai-credits": {
+  "set": "ai",
+  "title": "AI credits",
+  "depicts": "Coin with a sparkle",
+  "use": "AI credits / usage balance",
+  "tags": [
+   "ai credits",
+   "credits",
+   "balance",
+   "usage",
+   "billing"
+  ]
+ },
+ "token-usage": {
+  "set": "ai",
+  "title": "Token usage",
+  "depicts": "Two rows of token blocks, most filled",
+  "use": "Token usage / consumption",
+  "tags": [
+   "token usage",
+   "tokens",
+   "consumption",
+   "quota",
+   "usage"
+  ]
+ },
+ "retrieval": {
+  "set": "ai",
+  "title": "Retrieval",
+  "depicts": "Database feeding a sparkle",
+  "use": "Retrieval / RAG",
+  "tags": [
+   "retrieval",
+   "rag",
+   "grounding",
+   "search",
+   "documents"
+  ]
+ },
+ "knowledge-base": {
+  "set": "ai",
+  "title": "Knowledge base",
+  "depicts": "Book with a sparkle badge",
+  "use": "Knowledge base / sources",
+  "tags": [
+   "knowledge base",
+   "sources",
+   "docs",
+   "library",
+   "context"
+  ]
+ },
+ "ai-memory": {
+  "set": "ai",
+  "title": "AI memory",
+  "depicts": "Bookmark with a sparkle",
+  "use": "AI memory / remembers context",
+  "tags": [
+   "ai memory",
+   "memory",
+   "remember",
+   "context",
+   "personalisation"
+  ]
+ },
+ "ocr": {
+  "set": "ai",
+  "title": "OCR",
+  "depicts": "Letter T inside scan brackets",
+  "use": "OCR / text recognition",
+  "tags": [
+   "ocr",
+   "text recognition",
+   "scan text",
+   "extract text",
+   "vision"
+  ]
+ },
+ "object-detection": {
+  "set": "ai",
+  "title": "Object detection",
+  "depicts": "Box with a label tab and a dot",
+  "use": "Object detection / bounding box",
+  "tags": [
+   "object detection",
+   "bounding box",
+   "detect",
+   "vision",
+   "computer vision"
+  ]
+ },
+ "pose-estimation": {
+  "set": "ai",
+  "title": "Pose estimation",
+  "depicts": "Stick figure with joints",
+  "use": "Pose estimation / body tracking",
+  "tags": [
+   "pose estimation",
+   "body tracking",
+   "skeleton",
+   "keypoints",
+   "vision"
+  ]
+ },
+ "image-classification": {
+  "set": "ai",
+  "title": "Image classification",
+  "depicts": "Picture with a tag",
+  "use": "Image classification / labels",
+  "tags": [
+   "image classification",
+   "classify",
+   "label",
+   "vision",
+   "tag"
+  ]
+ },
+ "segmentation": {
+  "set": "ai",
+  "title": "Segmentation",
+  "depicts": "Frame divided into regions",
+  "use": "Image segmentation / masks",
+  "tags": [
+   "segmentation",
+   "mask",
+   "regions",
+   "vision",
+   "pixels"
+  ]
+ },
+ "text-classification": {
+  "set": "ai",
+  "title": "Text classification",
+  "depicts": "Lines with tags",
+  "use": "Text classification / categorise",
+  "tags": [
+   "text classification",
+   "categorise",
+   "labels",
+   "nlp",
+   "tagging"
+  ]
+ },
+ "anomaly-detection": {
+  "set": "ai",
+  "title": "Anomaly detection",
+  "depicts": "Cluster of dots with one outlier ringed",
+  "use": "Anomaly detection / outliers",
+  "tags": [
+   "anomaly detection",
+   "outlier",
+   "unusual",
+   "fraud",
+   "monitoring"
+  ]
+ },
+ "recommendation": {
+  "set": "ai",
+  "title": "Recommendation",
+  "depicts": "Star with a sparkle badge",
+  "use": "Recommendation / for you",
+  "tags": [
+   "recommendation",
+   "for you",
+   "suggested",
+   "personalised",
+   "picks"
+  ]
+ },
+ "forecast": {
+  "set": "ai",
+  "title": "Forecast",
+  "depicts": "Chart line continuing as dashes",
+  "use": "Forecast / prediction",
+  "tags": [
+   "forecast",
+   "prediction",
+   "projection",
+   "trend",
+   "analytics"
+  ]
+ },
+ "data-clustering": {
+  "set": "ai",
+  "title": "Clustering",
+  "depicts": "Two groups of dots, solid and hollow",
+  "use": "Clustering / groups",
+  "tags": [
+   "clustering",
+   "groups",
+   "segments",
+   "k-means",
+   "unsupervised"
+  ]
+ },
+ "edge-ai": {
+  "set": "ai",
+  "title": "Edge AI",
+  "depicts": "Phone with a sparkle",
+  "use": "Edge AI / on-device model",
+  "tags": [
+   "edge ai",
+   "on-device",
+   "local model",
+   "mobile ai",
+   "offline"
+  ]
+ },
+ "hallucination": {
+  "set": "ai",
+  "title": "Hallucination",
+  "depicts": "Thought bubble with a question mark",
+  "use": "Hallucination / made-up answer",
+  "tags": [
+   "hallucination",
+   "made up",
+   "confabulation",
+   "wrong answer",
+   "ai risk"
+  ]
+ },
+ "guardrail": {
+  "set": "ai",
+  "title": "Guardrail",
+  "depicts": "Sparkle kept between two rails",
+  "use": "Guardrails / AI limits",
+  "tags": [
+   "guardrail",
+   "limits",
+   "policy",
+   "filter",
+   "ai safety"
+  ]
+ },
+ "ai-safety": {
+  "set": "ai",
+  "title": "AI safety",
+  "depicts": "Shield with a sparkle",
+  "use": "AI safety / responsible AI",
+  "tags": [
+   "ai safety",
+   "responsible ai",
+   "alignment",
+   "safety",
+   "trust"
+  ]
+ },
+ "bias-check": {
+  "set": "ai",
+  "title": "Bias check",
+  "depicts": "Balance scale under a sparkle",
+  "use": "Bias check / fairness",
+  "tags": [
+   "bias check",
+   "fairness",
+   "balance",
+   "equity",
+   "audit"
+  ]
+ },
+ "red-team": {
+  "set": "ai",
+  "title": "Red team",
+  "depicts": "Crosshair over a sparkle",
+  "use": "Red teaming / adversarial testing",
+  "tags": [
+   "red team",
+   "adversarial",
+   "attack",
+   "jailbreak",
+   "testing"
+  ]
+ },
+ "human-in-the-loop": {
+  "set": "ai",
+  "title": "Human in the loop",
+  "depicts": "Bust inside a looping arrow",
+  "use": "Human in the loop / review",
+  "tags": [
+   "human in the loop",
+   "review",
+   "approval",
+   "oversight",
+   "hitl"
+  ]
+ },
+ "ai-feedback": {
+  "set": "ai",
+  "title": "AI feedback",
+  "depicts": "Speech bubble with up and down chevrons",
+  "use": "Rate a response / feedback",
+  "tags": [
+   "ai feedback",
+   "rate response",
+   "thumbs",
+   "rlhf",
+   "feedback"
+  ]
+ },
+ "model-drift": {
+  "set": "ai",
+  "title": "Model drift",
+  "depicts": "Line drifting away from a baseline",
+  "use": "Model drift / degradation",
+  "tags": [
+   "model drift",
+   "drift",
+   "degradation",
+   "data drift",
+   "monitoring"
+  ]
+ },
+ "explainability": {
+  "set": "ai",
+  "title": "Explainability",
+  "depicts": "Magnifier over linked nodes",
+  "use": "Explainability / why this answer",
+  "tags": [
+   "explainability",
+   "xai",
+   "interpretability",
+   "why",
+   "transparency"
+  ]
+ },
+ "ai-label": {
+  "set": "ai",
+  "title": "AI label",
+  "depicts": "Label with a sparkle",
+  "use": "AI-generated label / made with AI",
+  "tags": [
+   "ai label",
+   "ai generated",
+   "made with ai",
+   "disclosure",
+   "tag"
+  ]
+ },
+ "ai-watermark": {
+  "set": "ai",
+  "title": "AI watermark",
+  "depicts": "Drop with a sparkle",
+  "use": "AI watermark / provenance",
+  "tags": [
+   "ai watermark",
+   "watermark",
+   "provenance",
+   "content credentials",
+   "trace"
+  ]
+ },
+ "ai-detector": {
+  "set": "ai",
+  "title": "AI detector",
+  "depicts": "Sparkle inside scan brackets",
+  "use": "AI content detector",
+  "tags": [
+   "ai detector",
+   "detect ai",
+   "ai checker",
+   "authenticity",
+   "scan"
+  ]
+ },
+ "model-api": {
+  "set": "ai",
+  "title": "Model API",
+  "depicts": "Plug with a sparkle badge",
+  "use": "Model API / endpoint",
+  "tags": [
+   "model api",
+   "api",
+   "endpoint",
+   "integration",
+   "inference"
+  ]
+ },
+ "ai-policy": {
+  "set": "ai",
+  "title": "AI policy",
+  "depicts": "Document with a sparkle badge",
+  "use": "AI policy / usage rules",
+  "tags": [
+   "ai policy",
+   "usage policy",
+   "rules",
+   "governance",
+   "terms"
+  ]
  }
 }
