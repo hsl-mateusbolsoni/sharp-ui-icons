@@ -39957,5 +39957,980 @@
    "sapling",
    "environment"
   ]
+ },
+ "cell-tower": {
+  "set": "telecom",
+  "title": "Cell tower",
+  "depicts": "Lattice tower with waves either side",
+  "use": "Cell tower / mobile mast",
+  "tags": [
+   "cell tower",
+   "mobile mast",
+   "cell site",
+   "tower",
+   "coverage"
+  ]
+ },
+ "network-operations": {
+  "set": "telecom",
+  "title": "Network operations",
+  "depicts": "Wall of four screens over a desk",
+  "use": "Network operations centre / NOC",
+  "tags": [
+   "network operations",
+   "noc",
+   "monitoring",
+   "control room",
+   "operations"
+  ]
+ },
+ "base-station": {
+  "set": "telecom",
+  "title": "Base station",
+  "depicts": "Cabinet with an antenna on top",
+  "use": "Base station / cell site equipment",
+  "tags": [
+   "base station",
+   "enodeb",
+   "cell site",
+   "radio unit",
+   "equipment"
+  ]
+ },
+ "small-cell": {
+  "set": "telecom",
+  "title": "Small cell",
+  "depicts": "Box on a pole with waves either side",
+  "use": "Small cell / street radio",
+  "tags": [
+   "small cell",
+   "street radio",
+   "densification",
+   "node",
+   "coverage"
+  ]
+ },
+ "microwave-link": {
+  "set": "telecom",
+  "title": "Microwave link",
+  "depicts": "Two masts with dishes and a dashed beam",
+  "use": "Microwave link / point-to-point",
+  "tags": [
+   "microwave link",
+   "point to point",
+   "radio link",
+   "backhaul",
+   "mast"
+  ]
+ },
+ "satellite-dish": {
+  "set": "telecom",
+  "title": "Satellite dish",
+  "depicts": "Dish with a feed on a stand",
+  "use": "Satellite dish / receiver",
+  "tags": [
+   "satellite dish",
+   "dish",
+   "receiver",
+   "satellite tv",
+   "antenna"
+  ]
+ },
+ "ground-station": {
+  "set": "telecom",
+  "title": "Ground station",
+  "depicts": "Dish on a building sending waves up",
+  "use": "Ground station / satellite uplink",
+  "tags": [
+   "ground station",
+   "uplink",
+   "teleport",
+   "earth station",
+   "satellite"
+  ]
+ },
+ "backhaul": {
+  "set": "telecom",
+  "title": "Backhaul",
+  "depicts": "Tower linked to an exchange",
+  "use": "Backhaul / transport network",
+  "tags": [
+   "backhaul",
+   "transport",
+   "fibre link",
+   "core network",
+   "exchange"
+  ]
+ },
+ "coverage-map": {
+  "set": "telecom",
+  "title": "Coverage map",
+  "depicts": "Map with a coverage ring",
+  "use": "Coverage map / service area",
+  "tags": [
+   "coverage map",
+   "service area",
+   "network coverage",
+   "map",
+   "signal"
+  ]
+ },
+ "fiber-optic": {
+  "set": "telecom",
+  "title": "Fibre optic",
+  "depicts": "Strands fanning out of a cable, lit at the tips",
+  "use": "Fibre optic / light",
+  "tags": [
+   "fibre optic",
+   "fiber optic",
+   "light",
+   "strands",
+   "high speed"
+  ]
+ },
+ "fiber-cable": {
+  "set": "telecom",
+  "title": "Fibre cable",
+  "depicts": "Cable cross-section with fibres",
+  "use": "Fibre cable / bundle",
+  "tags": [
+   "fibre cable",
+   "fiber cable",
+   "bundle",
+   "cross-section",
+   "fibres"
+  ]
+ },
+ "subsea-cable": {
+  "set": "telecom",
+  "title": "Subsea cable",
+  "depicts": "Cable on the seabed under waves",
+  "use": "Subsea cable / undersea link",
+  "tags": [
+   "subsea cable",
+   "undersea cable",
+   "submarine cable",
+   "ocean",
+   "intercontinental"
+  ]
+ },
+ "fiber-splice": {
+  "set": "telecom",
+  "title": "Fibre splice",
+  "depicts": "Two fibres joined in a sleeve",
+  "use": "Fibre splice / join",
+  "tags": [
+   "fibre splice",
+   "fiber splice",
+   "fusion splice",
+   "join",
+   "repair"
+  ]
+ },
+ "coaxial-cable": {
+  "set": "telecom",
+  "title": "Coaxial cable",
+  "depicts": "Cable with a threaded connector and a pin",
+  "use": "Coaxial cable / coax",
+  "tags": [
+   "coaxial cable",
+   "coax",
+   "f connector",
+   "cable tv",
+   "connector"
+  ]
+ },
+ "patch-panel": {
+  "set": "telecom",
+  "title": "Patch panel",
+  "depicts": "Rack panel with two rows of ports",
+  "use": "Patch panel / cabling",
+  "tags": [
+   "patch panel",
+   "cabling",
+   "ports",
+   "rack",
+   "structured cabling"
+  ]
+ },
+ "network-cabinet": {
+  "set": "telecom",
+  "title": "Network cabinet",
+  "depicts": "Rack cabinet with slots",
+  "use": "Network cabinet / rack",
+  "tags": [
+   "network cabinet",
+   "rack",
+   "comms cabinet",
+   "server rack",
+   "equipment"
+  ]
+ },
+ "street-cabinet": {
+  "set": "telecom",
+  "title": "Street cabinet",
+  "depicts": "Roadside cabinet with two doors",
+  "use": "Street cabinet / green box",
+  "tags": [
+   "street cabinet",
+   "green box",
+   "roadside cabinet",
+   "fttc",
+   "node"
+  ]
+ },
+ "phone-box": {
+  "set": "telecom",
+  "title": "Phone box",
+  "depicts": "Booth with a sign and panes",
+  "use": "Phone box / payphone",
+  "tags": [
+   "phone box",
+   "payphone",
+   "telephone booth",
+   "kiosk",
+   "public phone"
+  ]
+ },
+ "ethernet-port": {
+  "set": "telecom",
+  "title": "Ethernet port",
+  "depicts": "Wall socket with a port",
+  "use": "Ethernet port / wired connection",
+  "tags": [
+   "ethernet port",
+   "lan port",
+   "rj45",
+   "wall socket",
+   "wired"
+  ]
+ },
+ "sim-card": {
+  "set": "telecom",
+  "title": "SIM card",
+  "depicts": "Card with a cut corner and a chip",
+  "use": "SIM card",
+  "tags": [
+   "sim card",
+   "sim",
+   "mobile",
+   "chip",
+   "subscriber"
+  ]
+ },
+ "esim": {
+  "set": "telecom",
+  "title": "eSIM",
+  "depicts": "Phone with a chip inside",
+  "use": "eSIM / embedded SIM",
+  "tags": [
+   "esim",
+   "embedded sim",
+   "digital sim",
+   "activate",
+   "mobile"
+  ]
+ },
+ "signal-booster": {
+  "set": "telecom",
+  "title": "Signal booster",
+  "depicts": "Signal bars with an up badge",
+  "use": "Signal booster / amplifier",
+  "tags": [
+   "signal booster",
+   "amplifier",
+   "boost",
+   "signal",
+   "reception"
+  ]
+ },
+ "repeater": {
+  "set": "telecom",
+  "title": "Repeater",
+  "depicts": "Signal passing through a box and spreading out",
+  "use": "Repeater / relay",
+  "tags": [
+   "repeater",
+   "relay",
+   "regenerator",
+   "extend",
+   "signal"
+  ]
+ },
+ "network-topology": {
+  "set": "telecom",
+  "title": "Network topology",
+  "depicts": "Four nodes in a ring with a cross link",
+  "use": "Network topology / layout",
+  "tags": [
+   "network topology",
+   "topology",
+   "ring",
+   "network map",
+   "nodes"
+  ]
+ },
+ "network-node": {
+  "set": "telecom",
+  "title": "Network node",
+  "depicts": "Node with four links",
+  "use": "Network node / hub",
+  "tags": [
+   "network node",
+   "hub",
+   "node",
+   "connection point",
+   "peer"
+  ]
+ },
+ "mobile-plan": {
+  "set": "telecom",
+  "title": "Mobile plan",
+  "depicts": "Phone with a list of plan details",
+  "use": "Mobile plan / tariff",
+  "tags": [
+   "mobile plan",
+   "tariff",
+   "contract",
+   "subscription",
+   "bundle"
+  ]
+ },
+ "data-plan": {
+  "set": "telecom",
+  "title": "Data plan",
+  "depicts": "Phone with up and down arrows",
+  "use": "Data plan / mobile data",
+  "tags": [
+   "data plan",
+   "mobile data",
+   "data allowance",
+   "gb",
+   "internet"
+  ]
+ },
+ "data-usage": {
+  "set": "telecom",
+  "title": "Data usage",
+  "depicts": "Ring with three quarters filled",
+  "use": "Data usage / allowance used",
+  "tags": [
+   "data usage",
+   "allowance used",
+   "usage",
+   "consumption",
+   "data"
+  ]
+ },
+ "data-roaming": {
+  "set": "telecom",
+  "title": "Data roaming",
+  "depicts": "Phone with a globe badge",
+  "use": "Data roaming / abroad",
+  "tags": [
+   "data roaming",
+   "roaming",
+   "abroad",
+   "travel",
+   "international"
+  ]
+ },
+ "top-up": {
+  "set": "telecom",
+  "title": "Top up",
+  "depicts": "Phone with a coin and a plus",
+  "use": "Top up / add credit",
+  "tags": [
+   "top up",
+   "add credit",
+   "recharge",
+   "pay as you go",
+   "credit"
+  ]
+ },
+ "prepaid": {
+  "set": "telecom",
+  "title": "Prepaid",
+  "depicts": "SIM card with a coin badge",
+  "use": "Prepaid / pay as you go SIM",
+  "tags": [
+   "prepaid",
+   "pay as you go",
+   "payg",
+   "sim",
+   "no contract"
+  ]
+ },
+ "phone-bill": {
+  "set": "telecom",
+  "title": "Phone bill",
+  "depicts": "Receipt with a handset",
+  "use": "Phone bill / statement",
+  "tags": [
+   "phone bill",
+   "statement",
+   "invoice",
+   "monthly bill",
+   "charges"
+  ]
+ },
+ "unlimited-data": {
+  "set": "telecom",
+  "title": "Unlimited data",
+  "depicts": "Phone with an infinity sign",
+  "use": "Unlimited data / no cap",
+  "tags": [
+   "unlimited data",
+   "unlimited",
+   "no cap",
+   "all you can use",
+   "data"
+  ]
+ },
+ "number-port": {
+  "set": "telecom",
+  "title": "Number port",
+  "depicts": "Arrow arcing from one phone to another",
+  "use": "Port your number / switch carrier",
+  "tags": [
+   "number port",
+   "port number",
+   "keep your number",
+   "switch carrier",
+   "transfer"
+  ]
+ },
+ "phone-upgrade": {
+  "set": "telecom",
+  "title": "Phone upgrade",
+  "depicts": "Phone with a sparkle badge",
+  "use": "Phone upgrade / new device",
+  "tags": [
+   "phone upgrade",
+   "new phone",
+   "upgrade",
+   "new device",
+   "handset"
+  ]
+ },
+ "sim-swap": {
+  "set": "telecom",
+  "title": "SIM swap",
+  "depicts": "SIM card with a refresh badge",
+  "use": "SIM swap / replace SIM",
+  "tags": [
+   "sim swap",
+   "replace sim",
+   "new sim",
+   "sim change",
+   "swap"
+  ]
+ },
+ "feature-phone": {
+  "set": "telecom",
+  "title": "Feature phone",
+  "depicts": "Phone with a small screen and keypad",
+  "use": "Feature phone / basic phone",
+  "tags": [
+   "feature phone",
+   "basic phone",
+   "keypad phone",
+   "mobile",
+   "handset"
+  ]
+ },
+ "call-minutes": {
+  "set": "telecom",
+  "title": "Call minutes",
+  "depicts": "Clock face with a handset",
+  "use": "Call minutes / talk time",
+  "tags": [
+   "call minutes",
+   "talk time",
+   "minutes",
+   "allowance",
+   "calls"
+  ]
+ },
+ "sms-bundle": {
+  "set": "telecom",
+  "title": "SMS bundle",
+  "depicts": "Stacked speech bubbles",
+  "use": "SMS bundle / texts",
+  "tags": [
+   "sms bundle",
+   "texts",
+   "messages",
+   "sms",
+   "allowance"
+  ]
+ },
+ "international-call": {
+  "set": "telecom",
+  "title": "International call",
+  "depicts": "Handset with a globe badge",
+  "use": "International call / call abroad",
+  "tags": [
+   "international call",
+   "call abroad",
+   "overseas",
+   "iddd",
+   "global"
+  ]
+ },
+ "call-forwarding": {
+  "set": "telecom",
+  "title": "Call forwarding",
+  "depicts": "Handset with a right badge",
+  "use": "Call forwarding / divert",
+  "tags": [
+   "call forwarding",
+   "divert",
+   "forward calls",
+   "redirect",
+   "transfer"
+  ]
+ },
+ "call-waiting": {
+  "set": "telecom",
+  "title": "Call waiting",
+  "depicts": "Handset with a waiting bubble",
+  "use": "Call waiting / second call",
+  "tags": [
+   "call waiting",
+   "second call",
+   "incoming",
+   "hold",
+   "busy"
+  ]
+ },
+ "call-history": {
+  "set": "telecom",
+  "title": "Call history",
+  "depicts": "Handset with a list of calls",
+  "use": "Call history / recent calls",
+  "tags": [
+   "call history",
+   "recent calls",
+   "call log",
+   "calls",
+   "list"
+  ]
+ },
+ "call-quality": {
+  "set": "telecom",
+  "title": "Call quality",
+  "depicts": "Handset with a star badge",
+  "use": "Call quality / rate a call",
+  "tags": [
+   "call quality",
+   "rate call",
+   "hd voice",
+   "quality",
+   "feedback"
+  ]
+ },
+ "dropped-call": {
+  "set": "telecom",
+  "title": "Dropped call",
+  "depicts": "Handset with an x badge",
+  "use": "Dropped call / call failed",
+  "tags": [
+   "dropped call",
+   "call failed",
+   "disconnected",
+   "lost call",
+   "error"
+  ]
+ },
+ "call-recording": {
+  "set": "telecom",
+  "title": "Call recording",
+  "depicts": "Handset with a record dot",
+  "use": "Call recording / record call",
+  "tags": [
+   "call recording",
+   "record call",
+   "recording",
+   "voice",
+   "compliance"
+  ]
+ },
+ "landline": {
+  "set": "telecom",
+  "title": "Landline",
+  "depicts": "Desk phone with a keypad",
+  "use": "Landline / home phone",
+  "tags": [
+   "landline",
+   "home phone",
+   "desk phone",
+   "fixed line",
+   "telephone"
+  ]
+ },
+ "phone-number": {
+  "set": "telecom",
+  "title": "Phone number",
+  "depicts": "Dial pad",
+  "use": "Phone number / dial",
+  "tags": [
+   "phone number",
+   "dial",
+   "dial pad",
+   "keypad",
+   "contact"
+  ]
+ },
+ "hotspot": {
+  "set": "telecom",
+  "title": "Hotspot",
+  "depicts": "Phone with Wi-Fi on its screen",
+  "use": "Mobile hotspot / share connection",
+  "tags": [
+   "hotspot",
+   "mobile hotspot",
+   "share connection",
+   "wifi",
+   "tether"
+  ]
+ },
+ "tethering": {
+  "set": "telecom",
+  "title": "Tethering",
+  "depicts": "Phone in front of a laptop",
+  "use": "Tethering / USB tether",
+  "tags": [
+   "tethering",
+   "usb tether",
+   "share data",
+   "laptop",
+   "connection"
+  ]
+ },
+ "broadband": {
+  "set": "telecom",
+  "title": "Broadband",
+  "depicts": "House with Wi-Fi inside",
+  "use": "Broadband / home internet",
+  "tags": [
+   "broadband",
+   "home internet",
+   "fibre broadband",
+   "isp",
+   "connection"
+  ]
+ },
+ "modem": {
+  "set": "telecom",
+  "title": "Modem",
+  "depicts": "Box with lights and a cable",
+  "use": "Modem / gateway",
+  "tags": [
+   "modem",
+   "gateway",
+   "dsl modem",
+   "cable modem",
+   "hub"
+  ]
+ },
+ "ont": {
+  "set": "telecom",
+  "title": "ONT",
+  "depicts": "Box with a row of lights and a fibre on top",
+  "use": "Optical network terminal / fibre box",
+  "tags": [
+   "ont",
+   "optical network terminal",
+   "fibre box",
+   "ftth",
+   "termination"
+  ]
+ },
+ "wifi-extender": {
+  "set": "telecom",
+  "title": "Wi-Fi extender",
+  "depicts": "Plug-in unit with Wi-Fi",
+  "use": "Wi-Fi extender / booster",
+  "tags": [
+   "wifi extender",
+   "booster",
+   "range extender",
+   "plug-in",
+   "coverage"
+  ]
+ },
+ "fiber-install": {
+  "set": "telecom",
+  "title": "Fibre install",
+  "depicts": "Fibre cable entering a house",
+  "use": "Fibre installation / connection",
+  "tags": [
+   "fibre install",
+   "fiber install",
+   "installation",
+   "connection",
+   "ftth"
+  ]
+ },
+ "installation-visit": {
+  "set": "telecom",
+  "title": "Installation visit",
+  "depicts": "Calendar with a house",
+  "use": "Installation visit / appointment",
+  "tags": [
+   "installation visit",
+   "appointment",
+   "engineer booking",
+   "install date",
+   "visit"
+  ]
+ },
+ "line-check": {
+  "set": "telecom",
+  "title": "Line check",
+  "depicts": "Phone socket with a check badge",
+  "use": "Line check / test your line",
+  "tags": [
+   "line check",
+   "line test",
+   "diagnostics",
+   "socket",
+   "fault check"
+  ]
+ },
+ "line-fault": {
+  "set": "telecom",
+  "title": "Line fault",
+  "depicts": "Cut wire with a bolt",
+  "use": "Line fault / broken connection",
+  "tags": [
+   "line fault",
+   "broken line",
+   "fault",
+   "disconnected",
+   "repair"
+  ]
+ },
+ "speed-test": {
+  "set": "telecom",
+  "title": "Speed test",
+  "depicts": "Dial over a go button",
+  "use": "Speed test / test connection",
+  "tags": [
+   "speed test",
+   "test connection",
+   "internet speed",
+   "mbps",
+   "benchmark"
+  ]
+ },
+ "download-speed": {
+  "set": "telecom",
+  "title": "Download speed",
+  "depicts": "Dial with a down badge",
+  "use": "Download speed",
+  "tags": [
+   "download speed",
+   "download",
+   "speed",
+   "mbps",
+   "downstream"
+  ]
+ },
+ "upload-speed": {
+  "set": "telecom",
+  "title": "Upload speed",
+  "depicts": "Dial with an up badge",
+  "use": "Upload speed",
+  "tags": [
+   "upload speed",
+   "upload",
+   "speed",
+   "mbps",
+   "upstream"
+  ]
+ },
+ "traceroute": {
+  "set": "telecom",
+  "title": "Traceroute",
+  "depicts": "Path hopping between nodes",
+  "use": "Traceroute / route hops",
+  "tags": [
+   "traceroute",
+   "route",
+   "hops",
+   "path",
+   "diagnostics"
+  ]
+ },
+ "packet-loss": {
+  "set": "telecom",
+  "title": "Packet loss",
+  "depicts": "Row of packets with one missing",
+  "use": "Packet loss / dropped packets",
+  "tags": [
+   "packet loss",
+   "dropped packets",
+   "loss",
+   "unstable",
+   "quality"
+  ]
+ },
+ "jitter": {
+  "set": "telecom",
+  "title": "Jitter",
+  "depicts": "Square wave with uneven steps",
+  "use": "Jitter / latency variation",
+  "tags": [
+   "jitter",
+   "latency variation",
+   "timing",
+   "unstable",
+   "quality"
+  ]
+ },
+ "data-cap": {
+  "set": "telecom",
+  "title": "Data cap",
+  "depicts": "Bar nearly full against a limit line",
+  "use": "Data cap / usage limit",
+  "tags": [
+   "data cap",
+   "usage limit",
+   "allowance",
+   "limit",
+   "fair use"
+  ]
+ },
+ "network-slicing": {
+  "set": "telecom",
+  "title": "Network slicing",
+  "depicts": "Three stacked layers",
+  "use": "Network slicing / 5G slices",
+  "tags": [
+   "network slicing",
+   "5g",
+   "slices",
+   "virtual network",
+   "partition"
+  ]
+ },
+ "static-ip": {
+  "set": "telecom",
+  "title": "Static IP",
+  "depicts": "Tag with IP",
+  "use": "Static IP / fixed address",
+  "tags": [
+   "static ip",
+   "fixed ip",
+   "ip address",
+   "address",
+   "network"
+  ]
+ },
+ "port-forwarding": {
+  "set": "telecom",
+  "title": "Port forwarding",
+  "depicts": "Router with a right badge",
+  "use": "Port forwarding / open port",
+  "tags": [
+   "port forwarding",
+   "open port",
+   "nat",
+   "router",
+   "redirect"
+  ]
+ },
+ "iptv": {
+  "set": "telecom",
+  "title": "IPTV",
+  "depicts": "Screen with a play mark and a globe badge",
+  "use": "IPTV / streaming TV",
+  "tags": [
+   "iptv",
+   "streaming tv",
+   "internet tv",
+   "tv",
+   "channels"
+  ]
+ },
+ "network-status": {
+  "set": "telecom",
+  "title": "Network status",
+  "depicts": "Three linked nodes with a check badge",
+  "use": "Network status / all systems go",
+  "tags": [
+   "network status",
+   "status",
+   "operational",
+   "online",
+   "health"
+  ]
+ },
+ "dual-band": {
+  "set": "telecom",
+  "title": "Dual band",
+  "depicts": "Router with one and two waves on its antennas",
+  "use": "Dual band Wi-Fi / 2.4 and 5 GHz",
+  "tags": [
+   "dual band",
+   "2.4 ghz",
+   "5 ghz",
+   "wifi",
+   "router"
+  ]
+ },
+ "outage-report": {
+  "set": "telecom",
+  "title": "Outage report",
+  "depicts": "Mast with an alert badge",
+  "use": "Report an outage / network down",
+  "tags": [
+   "outage report",
+   "report outage",
+   "network down",
+   "fault",
+   "alert"
+  ]
+ },
+ "tower-down": {
+  "set": "telecom",
+  "title": "Tower down",
+  "depicts": "Tower struck through",
+  "use": "Tower down / site offline",
+  "tags": [
+   "tower down",
+   "site offline",
+   "mast down",
+   "no coverage",
+   "outage"
+  ]
+ },
+ "service-restored": {
+  "set": "telecom",
+  "title": "Service restored",
+  "depicts": "Mast with a check badge",
+  "use": "Service restored / back online",
+  "tags": [
+   "service restored",
+   "back online",
+   "fixed",
+   "resolved",
+   "online"
+  ]
+ },
+ "no-signal": {
+  "set": "telecom",
+  "title": "No signal",
+  "depicts": "Two short bars with an x badge",
+  "use": "No signal / out of range",
+  "tags": [
+   "no signal",
+   "out of range",
+   "no service",
+   "dead zone",
+   "signal"
+  ]
  }
 }
