@@ -2,7 +2,7 @@
 
 ![Sharp UI Icons in outline, filled and duotone](previews/banner.svg)
 
-A free icon set for interfaces: **2,929 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus twenty-six industry sets.
+A free icon set for interfaces: **3,004 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus twenty-seven industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -37,6 +37,7 @@ Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The
 | Marketing & Social Media | 75 | [marketing](previews/marketing.svg) |
 | Cloud & DevOps | 75 | [cloud](previews/cloud.svg) |
 | AI & Machine Learning | 75 | [ai](previews/ai.svg) |
+| Science & Research | 75 | [science](previews/science.svg) |
 | Primitives (arrows, chevrons, check, media controls…) | 114 | [primitives](previews/primitives.svg) |
 
 The industry sets cover the actions and states products in each field actually show (`prescription-refill`, `shipment-delayed`, `card-freeze`), as well as the classic objects.

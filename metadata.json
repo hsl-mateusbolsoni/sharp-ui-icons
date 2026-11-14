@@ -38007,5 +38007,980 @@
    "governance",
    "terms"
   ]
+ },
+ "round-flask": {
+  "set": "science",
+  "title": "Round-bottom flask",
+  "depicts": "Round flask with a liquid line",
+  "use": "Round-bottom flask / chemistry",
+  "tags": [
+   "round-bottom flask",
+   "flask",
+   "chemistry",
+   "glassware",
+   "reaction"
+  ]
+ },
+ "titration": {
+  "set": "science",
+  "title": "Titration",
+  "depicts": "Burette dripping into a flask",
+  "use": "Titration / analysis",
+  "tags": [
+   "titration",
+   "burette",
+   "analysis",
+   "chemistry",
+   "drip"
+  ]
+ },
+ "graduated-cylinder": {
+  "set": "science",
+  "title": "Graduated cylinder",
+  "depicts": "Tall cylinder with marks",
+  "use": "Graduated cylinder / measure liquid",
+  "tags": [
+   "graduated cylinder",
+   "measure",
+   "volume",
+   "glassware",
+   "liquid"
+  ]
+ },
+ "sample-vial": {
+  "set": "science",
+  "title": "Sample vial",
+  "depicts": "Capped vial with a liquid line",
+  "use": "Sample vial / specimen tube",
+  "tags": [
+   "sample vial",
+   "vial",
+   "tube",
+   "sample",
+   "specimen"
+  ]
+ },
+ "condenser": {
+  "set": "science",
+  "title": "Condenser",
+  "depicts": "Tube with a coil and two ports",
+  "use": "Condenser / distillation",
+  "tags": [
+   "condenser",
+   "distillation",
+   "cooling",
+   "glassware",
+   "reflux"
+  ]
+ },
+ "microscope-slide": {
+  "set": "science",
+  "title": "Microscope slide",
+  "depicts": "Glass slide with a sample",
+  "use": "Microscope slide / specimen",
+  "tags": [
+   "microscope slide",
+   "slide",
+   "specimen",
+   "sample",
+   "microscopy"
+  ]
+ },
+ "well-plate": {
+  "set": "science",
+  "title": "Well plate",
+  "depicts": "Plate with a grid of wells",
+  "use": "Well plate / assay",
+  "tags": [
+   "well plate",
+   "microplate",
+   "96-well",
+   "assay",
+   "samples"
+  ]
+ },
+ "swab": {
+  "set": "science",
+  "title": "Swab",
+  "depicts": "Swab standing in a tube",
+  "use": "Swab / sample collection",
+  "tags": [
+   "swab",
+   "cotton swab",
+   "sample collection",
+   "test",
+   "specimen"
+  ]
+ },
+ "centrifuge": {
+  "set": "science",
+  "title": "Centrifuge",
+  "depicts": "Rotor with four tubes radiating",
+  "use": "Centrifuge / spin samples",
+  "tags": [
+   "centrifuge",
+   "spin",
+   "rotor",
+   "separate",
+   "lab"
+  ]
+ },
+ "micropipette": {
+  "set": "science",
+  "title": "Micropipette",
+  "depicts": "Pipette tip over a tube",
+  "use": "Micropipette / dispense",
+  "tags": [
+   "micropipette",
+   "pipette",
+   "dispense",
+   "liquid handling",
+   "lab"
+  ]
+ },
+ "bunsen-burner": {
+  "set": "science",
+  "title": "Bunsen burner",
+  "depicts": "Burner tube with a flame",
+  "use": "Bunsen burner / heat",
+  "tags": [
+   "bunsen burner",
+   "burner",
+   "flame",
+   "heat",
+   "chemistry"
+  ]
+ },
+ "spectrometer": {
+  "set": "science",
+  "title": "Spectrometer",
+  "depicts": "Box splitting a beam",
+  "use": "Spectrometer / spectroscopy",
+  "tags": [
+   "spectrometer",
+   "spectroscopy",
+   "spectrum",
+   "analysis",
+   "light"
+  ]
+ },
+ "analytical-balance": {
+  "set": "science",
+  "title": "Analytical balance",
+  "depicts": "Balance with a glass case",
+  "use": "Analytical balance / weigh",
+  "tags": [
+   "analytical balance",
+   "balance",
+   "weigh",
+   "mass",
+   "precision"
+  ]
+ },
+ "oscilloscope": {
+  "set": "science",
+  "title": "Oscilloscope",
+  "depicts": "Screen with a wave and knobs",
+  "use": "Oscilloscope / signal",
+  "tags": [
+   "oscilloscope",
+   "signal",
+   "waveform",
+   "electronics",
+   "measure"
+  ]
+ },
+ "lab-timer": {
+  "set": "science",
+  "title": "Lab timer",
+  "depicts": "Digital timer with a button",
+  "use": "Lab timer / countdown",
+  "tags": [
+   "lab timer",
+   "timer",
+   "countdown",
+   "interval",
+   "experiment"
+  ]
+ },
+ "fume-hood": {
+  "set": "science",
+  "title": "Fume hood",
+  "depicts": "Cabinet with a raised sash",
+  "use": "Fume hood / extraction",
+  "tags": [
+   "fume hood",
+   "extraction",
+   "ventilation",
+   "safety",
+   "lab"
+  ]
+ },
+ "glovebox": {
+  "set": "science",
+  "title": "Glovebox",
+  "depicts": "Box with two glove ports",
+  "use": "Glovebox / sealed chamber",
+  "tags": [
+   "glovebox",
+   "sealed chamber",
+   "isolator",
+   "inert",
+   "lab"
+  ]
+ },
+ "autoclave": {
+  "set": "science",
+  "title": "Autoclave",
+  "depicts": "Machine with a round door and a gauge",
+  "use": "Autoclave / sterilise",
+  "tags": [
+   "autoclave",
+   "sterilise",
+   "steriliser",
+   "pressure",
+   "lab"
+  ]
+ },
+ "hot-plate": {
+  "set": "science",
+  "title": "Hot plate",
+  "depicts": "Plate with heat rising",
+  "use": "Hot plate / heating",
+  "tags": [
+   "hot plate",
+   "heating",
+   "stirrer",
+   "heat",
+   "lab"
+  ]
+ },
+ "lab-stand": {
+  "set": "science",
+  "title": "Lab stand",
+  "depicts": "Rod on a base with a clamp ring",
+  "use": "Retort stand / clamp",
+  "tags": [
+   "lab stand",
+   "retort stand",
+   "clamp",
+   "ring stand",
+   "support"
+  ]
+ },
+ "cryo-storage": {
+  "set": "science",
+  "title": "Cryo storage",
+  "depicts": "Tank with a snowflake",
+  "use": "Cryogenic storage / freeze samples",
+  "tags": [
+   "cryo storage",
+   "cryogenic",
+   "liquid nitrogen",
+   "freeze",
+   "dewar"
+  ]
+ },
+ "mortar-pestle": {
+  "set": "science",
+  "title": "Mortar and pestle",
+  "depicts": "Bowl with a pestle",
+  "use": "Mortar and pestle / grind",
+  "tags": [
+   "mortar and pestle",
+   "grind",
+   "crush",
+   "prepare",
+   "pharmacy"
+  ]
+ },
+ "sharps-bin": {
+  "set": "science",
+  "title": "Sharps bin",
+  "depicts": "Bin with a slotted lid and a needle",
+  "use": "Sharps bin / needle disposal",
+  "tags": [
+   "sharps bin",
+   "needle disposal",
+   "sharps",
+   "biohazard",
+   "waste"
+  ]
+ },
+ "lab-coat": {
+  "set": "science",
+  "title": "Lab coat",
+  "depicts": "Coat with lapels and a pocket",
+  "use": "Lab coat / researcher",
+  "tags": [
+   "lab coat",
+   "researcher",
+   "scientist",
+   "ppe",
+   "lab"
+  ]
+ },
+ "lab-mouse": {
+  "set": "science",
+  "title": "Lab mouse",
+  "depicts": "Mouse in profile with a curled tail",
+  "use": "Lab mouse / animal research",
+  "tags": [
+   "lab mouse",
+   "animal research",
+   "mouse",
+   "model organism",
+   "rodent"
+  ]
+ },
+ "molecule": {
+  "set": "science",
+  "title": "Molecule",
+  "depicts": "Three linked atoms",
+  "use": "Molecule / chemistry",
+  "tags": [
+   "molecule",
+   "chemistry",
+   "compound",
+   "bond",
+   "atoms"
+  ]
+ },
+ "cell": {
+  "set": "science",
+  "title": "Cell",
+  "depicts": "Cell with a nucleus and organelles",
+  "use": "Cell / biology",
+  "tags": [
+   "cell",
+   "biology",
+   "nucleus",
+   "organism",
+   "life science"
+  ]
+ },
+ "bacteria": {
+  "set": "science",
+  "title": "Bacteria",
+  "depicts": "Rod with dots and tails",
+  "use": "Bacteria / microbiology",
+  "tags": [
+   "bacteria",
+   "microbe",
+   "microbiology",
+   "germ",
+   "culture"
+  ]
+ },
+ "genome": {
+  "set": "science",
+  "title": "Genome",
+  "depicts": "Circular plasmid with marked segments",
+  "use": "Genome / gene sequence",
+  "tags": [
+   "genome",
+   "gene sequence",
+   "sequencing",
+   "genetics",
+   "bands"
+  ]
+ },
+ "protein": {
+  "set": "science",
+  "title": "Protein",
+  "depicts": "Folded chain",
+  "use": "Protein / folding",
+  "tags": [
+   "protein",
+   "folding",
+   "amino acids",
+   "chain",
+   "biochemistry"
+  ]
+ },
+ "chromosome": {
+  "set": "science",
+  "title": "Chromosome",
+  "depicts": "Two parallel chromatids with bands",
+  "use": "Chromosome / genetics",
+  "tags": [
+   "chromosome",
+   "genetics",
+   "dna",
+   "heredity",
+   "karyotype"
+  ]
+ },
+ "neuron": {
+  "set": "science",
+  "title": "Neuron",
+  "depicts": "Cell body with dendrites and an axon",
+  "use": "Neuron / neuroscience",
+  "tags": [
+   "neuron",
+   "neuroscience",
+   "nerve",
+   "brain cell",
+   "synapse"
+  ]
+ },
+ "fossil": {
+  "set": "science",
+  "title": "Fossil",
+  "depicts": "Ammonite spiral",
+  "use": "Fossil / palaeontology",
+  "tags": [
+   "fossil",
+   "palaeontology",
+   "ammonite",
+   "prehistoric",
+   "geology"
+  ]
+ },
+ "rock-sample": {
+  "set": "science",
+  "title": "Rock sample",
+  "depicts": "Faceted rock",
+  "use": "Rock sample / geology",
+  "tags": [
+   "rock sample",
+   "geology",
+   "mineral",
+   "stone",
+   "specimen"
+  ]
+ },
+ "crystal": {
+  "set": "science",
+  "title": "Crystal",
+  "depicts": "Tall crystal with a smaller one beside",
+  "use": "Crystal / mineralogy",
+  "tags": [
+   "crystal",
+   "mineral",
+   "quartz",
+   "geology",
+   "mineralogy"
+  ]
+ },
+ "volcano": {
+  "set": "science",
+  "title": "Volcano",
+  "depicts": "Mountain with a crater and smoke",
+  "use": "Volcano / volcanology",
+  "tags": [
+   "volcano",
+   "eruption",
+   "volcanology",
+   "geology",
+   "lava"
+  ]
+ },
+ "seismograph": {
+  "set": "science",
+  "title": "Seismograph",
+  "depicts": "Line with sharp spikes",
+  "use": "Seismograph / seismic activity",
+  "tags": [
+   "seismograph",
+   "seismic",
+   "earthquake",
+   "tremor",
+   "readings"
+  ]
+ },
+ "weather-balloon": {
+  "set": "science",
+  "title": "Weather balloon",
+  "depicts": "Balloon with a payload box",
+  "use": "Weather balloon / atmosphere",
+  "tags": [
+   "weather balloon",
+   "radiosonde",
+   "atmosphere",
+   "meteorology",
+   "launch"
+  ]
+ },
+ "water-sample": {
+  "set": "science",
+  "title": "Water sample",
+  "depicts": "Bottle with a drop inside",
+  "use": "Water sample / testing",
+  "tags": [
+   "water sample",
+   "water testing",
+   "sample",
+   "quality",
+   "environment"
+  ]
+ },
+ "prism": {
+  "set": "science",
+  "title": "Prism",
+  "depicts": "Triangle splitting a beam",
+  "use": "Prism / optics",
+  "tags": [
+   "prism",
+   "optics",
+   "refraction",
+   "light",
+   "rainbow"
+  ]
+ },
+ "laser-beam": {
+  "set": "science",
+  "title": "Laser",
+  "depicts": "Emitter with a beam to a dot",
+  "use": "Laser / photonics",
+  "tags": [
+   "laser",
+   "beam",
+   "photonics",
+   "light",
+   "optics"
+  ]
+ },
+ "lens-optics": {
+  "set": "science",
+  "title": "Lens",
+  "depicts": "Lens with rays meeting at a focus",
+  "use": "Lens / optics",
+  "tags": [
+   "lens",
+   "optics",
+   "focus",
+   "refraction",
+   "physics"
+  ]
+ },
+ "sine-wave": {
+  "set": "science",
+  "title": "Wave",
+  "depicts": "Sine wave",
+  "use": "Wave / physics",
+  "tags": [
+   "wave",
+   "sine wave",
+   "frequency",
+   "oscillation",
+   "physics"
+  ]
+ },
+ "qubit": {
+  "set": "science",
+  "title": "Qubit",
+  "depicts": "Sphere with an equator and an arrow",
+  "use": "Qubit / quantum computing",
+  "tags": [
+   "qubit",
+   "quantum",
+   "bloch sphere",
+   "superposition",
+   "computing"
+  ]
+ },
+ "particle-collision": {
+  "set": "science",
+  "title": "Particle collision",
+  "depicts": "Two arrows meeting in a burst",
+  "use": "Particle collision / physics",
+  "tags": [
+   "particle collision",
+   "collider",
+   "particle physics",
+   "impact",
+   "energy"
+  ]
+ },
+ "periodic-element": {
+  "set": "science",
+  "title": "Element",
+  "depicts": "Tile with an H",
+  "use": "Chemical element / periodic table",
+  "tags": [
+   "element",
+   "periodic table",
+   "chemistry",
+   "symbol",
+   "atom"
+  ]
+ },
+ "space-probe": {
+  "set": "science",
+  "title": "Space probe",
+  "depicts": "Probe body with a dish and a boom",
+  "use": "Space probe / exploration",
+  "tags": [
+   "space probe",
+   "spacecraft",
+   "exploration",
+   "deep space",
+   "astronomy"
+  ]
+ },
+ "black-hole": {
+  "set": "science",
+  "title": "Black hole",
+  "depicts": "Dark core with a disc around it",
+  "use": "Black hole / astrophysics",
+  "tags": [
+   "black hole",
+   "astrophysics",
+   "gravity",
+   "space",
+   "singularity"
+  ]
+ },
+ "spectrum": {
+  "set": "science",
+  "title": "Spectrum",
+  "depicts": "Strip with spectral lines",
+  "use": "Spectrum / spectral lines",
+  "tags": [
+   "spectrum",
+   "spectral lines",
+   "wavelength",
+   "light",
+   "analysis"
+  ]
+ },
+ "comet": {
+  "set": "science",
+  "title": "Comet",
+  "depicts": "Head with a streaming tail",
+  "use": "Comet / astronomy",
+  "tags": [
+   "comet",
+   "astronomy",
+   "space",
+   "meteor",
+   "tail"
+  ]
+ },
+ "hypothesis": {
+  "set": "science",
+  "title": "Hypothesis",
+  "depicts": "Light bulb with a question mark",
+  "use": "Hypothesis / idea to test",
+  "tags": [
+   "hypothesis",
+   "idea",
+   "theory",
+   "question",
+   "research"
+  ]
+ },
+ "research-question": {
+  "set": "science",
+  "title": "Research question",
+  "depicts": "Magnifier with a question mark",
+  "use": "Research question / inquiry",
+  "tags": [
+   "research question",
+   "inquiry",
+   "question",
+   "investigate",
+   "study"
+  ]
+ },
+ "protocol": {
+  "set": "science",
+  "title": "Protocol",
+  "depicts": "Page of numbered steps",
+  "use": "Protocol / method",
+  "tags": [
+   "protocol",
+   "method",
+   "procedure",
+   "steps",
+   "sop"
+  ]
+ },
+ "ethics-approval": {
+  "set": "science",
+  "title": "Ethics approval",
+  "depicts": "Page with a check seal",
+  "use": "Ethics approval / IRB",
+  "tags": [
+   "ethics approval",
+   "irb",
+   "consent",
+   "approved",
+   "compliance"
+  ]
+ },
+ "grant": {
+  "set": "science",
+  "title": "Grant",
+  "depicts": "Page with a coin badge",
+  "use": "Research grant / funding",
+  "tags": [
+   "grant",
+   "funding",
+   "research funding",
+   "award",
+   "budget"
+  ]
+ },
+ "control-group": {
+  "set": "science",
+  "title": "Control group",
+  "depicts": "Empty flask beside a filled one",
+  "use": "Control group / comparison",
+  "tags": [
+   "control group",
+   "comparison",
+   "trial",
+   "cohort",
+   "experiment"
+  ]
+ },
+ "experiment-log": {
+  "set": "science",
+  "title": "Experiment log",
+  "depicts": "Clipboard with a flask",
+  "use": "Experiment log / lab record",
+  "tags": [
+   "experiment log",
+   "lab record",
+   "log",
+   "clipboard",
+   "experiment"
+  ]
+ },
+ "lab-notebook": {
+  "set": "science",
+  "title": "Lab notebook",
+  "depicts": "Spiral notebook with a flask",
+  "use": "Lab notebook / ELN",
+  "tags": [
+   "lab notebook",
+   "eln",
+   "notebook",
+   "notes",
+   "experiment"
+  ]
+ },
+ "sample-id": {
+  "set": "science",
+  "title": "Sample ID",
+  "depicts": "Barcode label",
+  "use": "Sample ID / tracking",
+  "tags": [
+   "sample id",
+   "barcode",
+   "label",
+   "tracking",
+   "specimen"
+  ]
+ },
+ "reproducibility": {
+  "set": "science",
+  "title": "Reproducibility",
+  "depicts": "Two flasks with an equals sign",
+  "use": "Reproducibility / replicate",
+  "tags": [
+   "reproducibility",
+   "replicate",
+   "repeat",
+   "verify",
+   "consistency"
+  ]
+ },
+ "lab-safety": {
+  "set": "science",
+  "title": "Lab safety",
+  "depicts": "Shield with a flask",
+  "use": "Lab safety / hazard rules",
+  "tags": [
+   "lab safety",
+   "safety",
+   "hazard",
+   "rules",
+   "ppe"
+  ]
+ },
+ "specimen": {
+  "set": "science",
+  "title": "Specimen",
+  "depicts": "Lidded jar with a leaf inside",
+  "use": "Specimen / preserved sample",
+  "tags": [
+   "specimen",
+   "sample",
+   "jar",
+   "preserved",
+   "collection"
+  ]
+ },
+ "data-collection": {
+  "set": "science",
+  "title": "Data collection",
+  "depicts": "Database with a down badge",
+  "use": "Data collection / gather data",
+  "tags": [
+   "data collection",
+   "gather data",
+   "collect",
+   "records",
+   "dataset"
+  ]
+ },
+ "observation": {
+  "set": "science",
+  "title": "Observation",
+  "depicts": "Eye with a clock badge",
+  "use": "Observation / watch over time",
+  "tags": [
+   "observation",
+   "observe",
+   "watch",
+   "monitor",
+   "study"
+  ]
+ },
+ "field-study": {
+  "set": "science",
+  "title": "Field study",
+  "depicts": "Magnifier over a leaf",
+  "use": "Field study / fieldwork",
+  "tags": [
+   "field study",
+   "fieldwork",
+   "ecology",
+   "nature",
+   "survey"
+  ]
+ },
+ "field-notes": {
+  "set": "science",
+  "title": "Field notes",
+  "depicts": "Notebook with a pencil",
+  "use": "Field notes / jot down",
+  "tags": [
+   "field notes",
+   "notes",
+   "notebook",
+   "record",
+   "observe"
+  ]
+ },
+ "research-paper": {
+  "set": "science",
+  "title": "Research paper",
+  "depicts": "Page with a title and two columns",
+  "use": "Research paper / article",
+  "tags": [
+   "research paper",
+   "paper",
+   "article",
+   "journal",
+   "study"
+  ]
+ },
+ "publication": {
+  "set": "science",
+  "title": "Publication",
+  "depicts": "Journal with a ribbon",
+  "use": "Publication / journal",
+  "tags": [
+   "publication",
+   "journal",
+   "published",
+   "issue",
+   "research"
+  ]
+ },
+ "preprint": {
+  "set": "science",
+  "title": "Preprint",
+  "depicts": "Dashed page with lines",
+  "use": "Preprint / draft paper",
+  "tags": [
+   "preprint",
+   "draft",
+   "arxiv",
+   "manuscript",
+   "unreviewed"
+  ]
+ },
+ "abstract": {
+  "set": "science",
+  "title": "Abstract",
+  "depicts": "Page with a boxed summary",
+  "use": "Abstract / summary",
+  "tags": [
+   "abstract",
+   "summary",
+   "overview",
+   "paper",
+   "tl;dr"
+  ]
+ },
+ "findings": {
+  "set": "science",
+  "title": "Findings",
+  "depicts": "Page with a highlighted line",
+  "use": "Findings / key results",
+  "tags": [
+   "findings",
+   "results",
+   "key results",
+   "highlight",
+   "conclusion"
+  ]
+ },
+ "bibliography": {
+  "set": "science",
+  "title": "Bibliography",
+  "depicts": "Bracketed reference rows",
+  "use": "Bibliography / references",
+  "tags": [
+   "bibliography",
+   "references",
+   "sources",
+   "citations",
+   "works cited"
+  ]
+ },
+ "conference-talk": {
+  "set": "science",
+  "title": "Conference talk",
+  "depicts": "Speaker behind a podium with a mic",
+  "use": "Conference talk / presentation",
+  "tags": [
+   "conference talk",
+   "presentation",
+   "keynote",
+   "talk",
+   "symposium"
+  ]
+ },
+ "poster-session": {
+  "set": "science",
+  "title": "Poster session",
+  "depicts": "Poster on an easel",
+  "use": "Poster session / research poster",
+  "tags": [
+   "poster session",
+   "poster",
+   "research poster",
+   "conference",
+   "present"
+  ]
+ },
+ "research-team": {
+  "set": "science",
+  "title": "Research team",
+  "depicts": "Two busts in lab coats, one behind",
+  "use": "Research team / lab group",
+  "tags": [
+   "research team",
+   "lab group",
+   "scientists",
+   "team",
+   "collaborators"
+  ]
  }
 }
