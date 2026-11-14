@@ -42882,5 +42882,980 @@
    "seamanship",
    "rope"
   ]
+ },
+ "salon-chair": {
+  "set": "beauty",
+  "title": "Salon chair",
+  "depicts": "Styling chair on a pump base",
+  "use": "Salon chair / styling station",
+  "tags": [
+   "salon chair",
+   "styling chair",
+   "barber chair",
+   "salon",
+   "hairdresser"
+  ]
+ },
+ "barber-pole": {
+  "set": "beauty",
+  "title": "Barber pole",
+  "depicts": "Striped pole with caps",
+  "use": "Barber / barbershop",
+  "tags": [
+   "barber pole",
+   "barber",
+   "barbershop",
+   "mens grooming",
+   "salon"
+  ]
+ },
+ "hair-dryer": {
+  "set": "beauty",
+  "title": "Hair dryer",
+  "depicts": "Dryer with a barrel and handle",
+  "use": "Hair dryer / blow-dry",
+  "tags": [
+   "hair dryer",
+   "blow dry",
+   "blowout",
+   "dryer",
+   "styling"
+  ]
+ },
+ "hair-straightener": {
+  "set": "beauty",
+  "title": "Hair straightener",
+  "depicts": "Two plates on a hinge with a cord",
+  "use": "Hair straightener / flat iron",
+  "tags": [
+   "hair straightener",
+   "flat iron",
+   "straighten",
+   "styling",
+   "heat"
+  ]
+ },
+ "curling-iron": {
+  "set": "beauty",
+  "title": "Curling iron",
+  "depicts": "Barrel with a clamp on a handle",
+  "use": "Curling iron / curls",
+  "tags": [
+   "curling iron",
+   "curling wand",
+   "curls",
+   "styling",
+   "heat"
+  ]
+ },
+ "comb": {
+  "set": "beauty",
+  "title": "Comb",
+  "depicts": "Comb with a row of teeth",
+  "use": "Comb / grooming",
+  "tags": [
+   "comb",
+   "grooming",
+   "hair",
+   "detangle",
+   "barber"
+  ]
+ },
+ "hairbrush": {
+  "set": "beauty",
+  "title": "Hairbrush",
+  "depicts": "Paddle brush with bristles",
+  "use": "Hairbrush / brushing",
+  "tags": [
+   "hairbrush",
+   "brush",
+   "paddle brush",
+   "detangle",
+   "hair"
+  ]
+ },
+ "straight-razor": {
+  "set": "beauty",
+  "title": "Straight razor",
+  "depicts": "Open razor on its pivot",
+  "use": "Straight razor / shave",
+  "tags": [
+   "straight razor",
+   "cut-throat razor",
+   "shave",
+   "barber",
+   "wet shave"
+  ]
+ },
+ "electric-shaver": {
+  "set": "beauty",
+  "title": "Electric shaver",
+  "depicts": "Shaver with a foil head and a button",
+  "use": "Electric shaver / trimmer",
+  "tags": [
+   "electric shaver",
+   "trimmer",
+   "shaver",
+   "grooming",
+   "mens"
+  ]
+ },
+ "beard": {
+  "set": "beauty",
+  "title": "Beard",
+  "depicts": "Curled handlebar moustache",
+  "use": "Beard / beard grooming",
+  "tags": [
+   "beard",
+   "moustache",
+   "facial hair",
+   "barber",
+   "beard grooming"
+  ]
+ },
+ "hair-color": {
+  "set": "beauty",
+  "title": "Hair colour",
+  "depicts": "Dye bowl with a tint brush",
+  "use": "Hair colour / dye",
+  "tags": [
+   "hair colour",
+   "hair dye",
+   "tint",
+   "highlights",
+   "colourist"
+  ]
+ },
+ "hair-wash": {
+  "set": "beauty",
+  "title": "Hair wash",
+  "depicts": "Head under falling drops",
+  "use": "Hair wash / shampoo service",
+  "tags": [
+   "hair wash",
+   "shampoo",
+   "rinse",
+   "basin",
+   "salon"
+  ]
+ },
+ "hair-clip": {
+  "set": "beauty",
+  "title": "Hair clip",
+  "depicts": "Claw clip with interlocking teeth",
+  "use": "Hair clip / claw clip",
+  "tags": [
+   "hair clip",
+   "claw clip",
+   "barrette",
+   "accessory",
+   "hair"
+  ]
+ },
+ "wig": {
+  "set": "beauty",
+  "title": "Wig",
+  "depicts": "Wig on a stand",
+  "use": "Wig / hairpiece",
+  "tags": [
+   "wig",
+   "hairpiece",
+   "extensions",
+   "hair",
+   "costume"
+  ]
+ },
+ "braid": {
+  "set": "beauty",
+  "title": "Braid",
+  "depicts": "Chain of alternating links",
+  "use": "Braid / plait",
+  "tags": [
+   "braid",
+   "plait",
+   "hairstyle",
+   "updo",
+   "hair"
+  ]
+ },
+ "haircut": {
+  "set": "beauty",
+  "title": "Haircut",
+  "depicts": "Scissors over a comb",
+  "use": "Haircut / trim",
+  "tags": [
+   "haircut",
+   "trim",
+   "cut",
+   "hairdresser",
+   "barber"
+  ]
+ },
+ "shampoo": {
+  "set": "beauty",
+  "title": "Shampoo",
+  "depicts": "Pump bottle with a label",
+  "use": "Shampoo / hair care",
+  "tags": [
+   "shampoo",
+   "conditioner",
+   "hair care",
+   "pump bottle",
+   "product"
+  ]
+ },
+ "hair-tie": {
+  "set": "beauty",
+  "title": "Hair tie",
+  "depicts": "Elastic ring with a bead",
+  "use": "Hair tie / scrunchie",
+  "tags": [
+   "hair tie",
+   "scrunchie",
+   "elastic",
+   "ponytail",
+   "accessory"
+  ]
+ },
+ "hand-mirror": {
+  "set": "beauty",
+  "title": "Hand mirror",
+  "depicts": "Round mirror with a handle",
+  "use": "Hand mirror / reflection",
+  "tags": [
+   "hand mirror",
+   "mirror",
+   "reflection",
+   "vanity",
+   "look"
+  ]
+ },
+ "stylist": {
+  "set": "beauty",
+  "title": "Stylist",
+  "depicts": "Person with a comb",
+  "use": "Stylist / hairdresser",
+  "tags": [
+   "stylist",
+   "hairdresser",
+   "barber",
+   "professional",
+   "salon"
+  ]
+ },
+ "salon-booking": {
+  "set": "beauty",
+  "title": "Salon booking",
+  "depicts": "Calendar with scissors",
+  "use": "Salon booking / appointment",
+  "tags": [
+   "salon booking",
+   "appointment",
+   "book",
+   "hairdresser",
+   "schedule"
+  ]
+ },
+ "beard-oil": {
+  "set": "beauty",
+  "title": "Beard oil",
+  "depicts": "Dropper bottle with a drop",
+  "use": "Beard oil / grooming oil",
+  "tags": [
+   "beard oil",
+   "grooming oil",
+   "dropper",
+   "conditioning",
+   "mens"
+  ]
+ },
+ "hair-roller": {
+  "set": "beauty",
+  "title": "Hair roller",
+  "depicts": "Two rollers with holes",
+  "use": "Hair roller / curlers",
+  "tags": [
+   "hair roller",
+   "curlers",
+   "rollers",
+   "volume",
+   "set"
+  ]
+ },
+ "scalp-care": {
+  "set": "beauty",
+  "title": "Scalp care",
+  "depicts": "Head top with follicles and a drop",
+  "use": "Scalp care / scalp treatment",
+  "tags": [
+   "scalp care",
+   "scalp treatment",
+   "hair loss",
+   "follicles",
+   "treatment"
+  ]
+ },
+ "hair-spray": {
+  "set": "beauty",
+  "title": "Hair spray",
+  "depicts": "Aerosol can with a mist",
+  "use": "Hair spray / setting spray",
+  "tags": [
+   "hair spray",
+   "setting spray",
+   "aerosol",
+   "hold",
+   "styling"
+  ]
+ },
+ "makeup-bag": {
+  "set": "beauty",
+  "title": "Makeup bag",
+  "depicts": "Pouch with a zip and a pull",
+  "use": "Makeup bag / cosmetics pouch",
+  "tags": [
+   "makeup bag",
+   "cosmetics pouch",
+   "toiletry bag",
+   "travel",
+   "kit"
+  ]
+ },
+ "makeup-brush": {
+  "set": "beauty",
+  "title": "Makeup brush",
+  "depicts": "Brush with a domed head and a ferrule",
+  "use": "Makeup brush / apply",
+  "tags": [
+   "makeup brush",
+   "powder brush",
+   "apply",
+   "cosmetics",
+   "blend"
+  ]
+ },
+ "compact-powder": {
+  "set": "beauty",
+  "title": "Compact powder",
+  "depicts": "Open compact with a mirror lid",
+  "use": "Compact powder / pressed powder",
+  "tags": [
+   "compact powder",
+   "pressed powder",
+   "compact",
+   "makeup",
+   "touch up"
+  ]
+ },
+ "eyeshadow-palette": {
+  "set": "beauty",
+  "title": "Eyeshadow palette",
+  "depicts": "Case with six pans",
+  "use": "Eyeshadow palette / colours",
+  "tags": [
+   "eyeshadow palette",
+   "eyeshadow",
+   "palette",
+   "colours",
+   "makeup"
+  ]
+ },
+ "mascara": {
+  "set": "beauty",
+  "title": "Mascara",
+  "depicts": "Wand with a bristle brush over its tube",
+  "use": "Mascara / lashes",
+  "tags": [
+   "mascara",
+   "lashes",
+   "wand",
+   "volume",
+   "makeup"
+  ]
+ },
+ "eyelash": {
+  "set": "beauty",
+  "title": "Eyelash",
+  "depicts": "Closed eye with lashes",
+  "use": "Eyelash / lash extensions",
+  "tags": [
+   "eyelash",
+   "lash extensions",
+   "lashes",
+   "lash lift",
+   "eye"
+  ]
+ },
+ "eyebrow": {
+  "set": "beauty",
+  "title": "Eyebrow",
+  "depicts": "Arched brow over an eye",
+  "use": "Eyebrow / brow shaping",
+  "tags": [
+   "eyebrow",
+   "brow shaping",
+   "brows",
+   "threading",
+   "tint"
+  ]
+ },
+ "concealer": {
+  "set": "beauty",
+  "title": "Concealer",
+  "depicts": "Stick with an angled tip",
+  "use": "Concealer / cover",
+  "tags": [
+   "concealer",
+   "cover",
+   "stick",
+   "correct",
+   "makeup"
+  ]
+ },
+ "blush": {
+  "set": "beauty",
+  "title": "Blush",
+  "depicts": "Round compact with brush strokes",
+  "use": "Blush / cheeks",
+  "tags": [
+   "blush",
+   "cheeks",
+   "rouge",
+   "glow",
+   "makeup"
+  ]
+ },
+ "nail-polish": {
+  "set": "beauty",
+  "title": "Nail polish",
+  "depicts": "Bottle with a tall cap",
+  "use": "Nail polish / varnish",
+  "tags": [
+   "nail polish",
+   "varnish",
+   "lacquer",
+   "nails",
+   "manicure"
+  ]
+ },
+ "manicure": {
+  "set": "beauty",
+  "title": "Manicure",
+  "depicts": "Fingertip with a painted nail",
+  "use": "Manicure / nails",
+  "tags": [
+   "manicure",
+   "nails",
+   "nail salon",
+   "gel",
+   "nail art"
+  ]
+ },
+ "pedicure": {
+  "set": "beauty",
+  "title": "Pedicure",
+  "depicts": "Toes and a polish bottle",
+  "use": "Pedicure / foot care",
+  "tags": [
+   "pedicure",
+   "foot care",
+   "toes",
+   "nails",
+   "spa"
+  ]
+ },
+ "nail-file": {
+  "set": "beauty",
+  "title": "Nail file",
+  "depicts": "Slim file with a gritty face",
+  "use": "Nail file / shape nails",
+  "tags": [
+   "nail file",
+   "emery board",
+   "shape",
+   "nails",
+   "manicure"
+  ]
+ },
+ "lip-balm": {
+  "set": "beauty",
+  "title": "Lip balm",
+  "depicts": "Stick with a domed balm",
+  "use": "Lip balm / lip care",
+  "tags": [
+   "lip balm",
+   "lip care",
+   "chapstick",
+   "moisturise",
+   "lips"
+  ]
+ },
+ "tweezers": {
+  "set": "beauty",
+  "title": "Tweezers",
+  "depicts": "Two arms joined at the top",
+  "use": "Tweezers / brow plucking",
+  "tags": [
+   "tweezers",
+   "plucking",
+   "brows",
+   "precision",
+   "grooming"
+  ]
+ },
+ "waxing": {
+  "set": "beauty",
+  "title": "Waxing",
+  "depicts": "Wax pot with a spatula",
+  "use": "Waxing / hair removal",
+  "tags": [
+   "waxing",
+   "hair removal",
+   "wax strip",
+   "smooth",
+   "body"
+  ]
+ },
+ "face-cream": {
+  "set": "beauty",
+  "title": "Face cream",
+  "depicts": "Jar with a lid",
+  "use": "Face cream / moisturiser",
+  "tags": [
+   "face cream",
+   "moisturiser",
+   "jar",
+   "skincare",
+   "hydrate"
+  ]
+ },
+ "serum": {
+  "set": "beauty",
+  "title": "Serum",
+  "depicts": "Slim dropper bottle with a sparkle badge",
+  "use": "Serum / active skincare",
+  "tags": [
+   "serum",
+   "skincare",
+   "dropper",
+   "active",
+   "glow"
+  ]
+ },
+ "sheet-mask": {
+  "set": "beauty",
+  "title": "Sheet mask",
+  "depicts": "Face shape with eye and mouth holes",
+  "use": "Sheet mask / facial",
+  "tags": [
+   "sheet mask",
+   "facial",
+   "face mask",
+   "skincare",
+   "treatment"
+  ]
+ },
+ "cleanser": {
+  "set": "beauty",
+  "title": "Cleanser",
+  "depicts": "Tube with foam bubbles",
+  "use": "Cleanser / face wash",
+  "tags": [
+   "cleanser",
+   "face wash",
+   "foam",
+   "cleanse",
+   "skincare"
+  ]
+ },
+ "sunscreen": {
+  "set": "beauty",
+  "title": "Sunscreen",
+  "depicts": "Tube with a sun beside",
+  "use": "Sunscreen / SPF",
+  "tags": [
+   "sunscreen",
+   "spf",
+   "sun protection",
+   "uv",
+   "skincare"
+  ]
+ },
+ "cotton-pad": {
+  "set": "beauty",
+  "title": "Cotton pad",
+  "depicts": "Round pad with a quilted pattern",
+  "use": "Cotton pad / remover",
+  "tags": [
+   "cotton pad",
+   "remover",
+   "toner",
+   "cleanse",
+   "skincare"
+  ]
+ },
+ "skin-analysis": {
+  "set": "beauty",
+  "title": "Skin analysis",
+  "depicts": "Face in scan brackets",
+  "use": "Skin analysis / skin check",
+  "tags": [
+   "skin analysis",
+   "skin check",
+   "dermatology",
+   "diagnosis",
+   "skin type"
+  ]
+ },
+ "tattoo": {
+  "set": "beauty",
+  "title": "Tattoo",
+  "depicts": "Tattoo machine with a needle",
+  "use": "Tattoo / tattoo studio",
+  "tags": [
+   "tattoo",
+   "tattoo studio",
+   "ink",
+   "body art",
+   "artist"
+  ]
+ },
+ "piercing": {
+  "set": "beauty",
+  "title": "Piercing",
+  "depicts": "Pair of hoops",
+  "use": "Piercing / earrings",
+  "tags": [
+   "piercing",
+   "earrings",
+   "hoop",
+   "stud",
+   "jewellery"
+  ]
+ },
+ "massage": {
+  "set": "beauty",
+  "title": "Massage",
+  "depicts": "Person lying on a table",
+  "use": "Massage / body treatment",
+  "tags": [
+   "massage",
+   "body treatment",
+   "therapist",
+   "relax",
+   "spa"
+  ]
+ },
+ "hot-stone": {
+  "set": "beauty",
+  "title": "Hot stone",
+  "depicts": "Two big stones with steam",
+  "use": "Hot stone massage",
+  "tags": [
+   "hot stone",
+   "stone massage",
+   "basalt",
+   "heat therapy",
+   "spa"
+  ]
+ },
+ "zen-stones": {
+  "set": "beauty",
+  "title": "Zen stones",
+  "depicts": "Three stones balanced in a stack",
+  "use": "Zen stones / balance",
+  "tags": [
+   "zen stones",
+   "balance",
+   "calm",
+   "cairn",
+   "wellbeing"
+  ]
+ },
+ "aromatherapy": {
+  "set": "beauty",
+  "title": "Aromatherapy",
+  "depicts": "Diffuser with rising mist",
+  "use": "Aromatherapy / scent",
+  "tags": [
+   "aromatherapy",
+   "diffuser",
+   "scent",
+   "essential oils",
+   "calm"
+  ]
+ },
+ "reed-diffuser": {
+  "set": "beauty",
+  "title": "Reed diffuser",
+  "depicts": "Bottle with reeds fanning out",
+  "use": "Reed diffuser / home fragrance",
+  "tags": [
+   "reed diffuser",
+   "fragrance",
+   "scent",
+   "essential oil",
+   "home"
+  ]
+ },
+ "candle": {
+  "set": "beauty",
+  "title": "Candle",
+  "depicts": "Candle with a flame",
+  "use": "Candle / ambience",
+  "tags": [
+   "candle",
+   "ambience",
+   "flame",
+   "calm",
+   "spa"
+  ]
+ },
+ "incense": {
+  "set": "beauty",
+  "title": "Incense",
+  "depicts": "Stick in a holder with smoke",
+  "use": "Incense / fragrance",
+  "tags": [
+   "incense",
+   "fragrance",
+   "smoke",
+   "ritual",
+   "calm"
+  ]
+ },
+ "sauna": {
+  "set": "beauty",
+  "title": "Sauna",
+  "depicts": "Slatted bench with steam above",
+  "use": "Sauna / heat room",
+  "tags": [
+   "sauna",
+   "heat room",
+   "finnish sauna",
+   "steam",
+   "wellness"
+  ]
+ },
+ "steam-room": {
+  "set": "beauty",
+  "title": "Steam room",
+  "depicts": "Steam curls over drops",
+  "use": "Steam room / hammam",
+  "tags": [
+   "steam room",
+   "hammam",
+   "steam",
+   "humidity",
+   "wellness"
+  ]
+ },
+ "hot-tub": {
+  "set": "beauty",
+  "title": "Hot tub",
+  "depicts": "Round tub with bubbles",
+  "use": "Hot tub / jacuzzi",
+  "tags": [
+   "hot tub",
+   "jacuzzi",
+   "whirlpool",
+   "spa pool",
+   "bubbles"
+  ]
+ },
+ "acupuncture": {
+  "set": "beauty",
+  "title": "Acupuncture",
+  "depicts": "Needles in skin",
+  "use": "Acupuncture / needling",
+  "tags": [
+   "acupuncture",
+   "needles",
+   "traditional medicine",
+   "tcm",
+   "therapy"
+  ]
+ },
+ "reflexology": {
+  "set": "beauty",
+  "title": "Reflexology",
+  "depicts": "Two foot soles with pressure dots",
+  "use": "Reflexology / foot massage",
+  "tags": [
+   "reflexology",
+   "foot massage",
+   "pressure points",
+   "zones",
+   "therapy"
+  ]
+ },
+ "cupping": {
+  "set": "beauty",
+  "title": "Cupping",
+  "depicts": "Three cups on a curved back",
+  "use": "Cupping therapy",
+  "tags": [
+   "cupping",
+   "cupping therapy",
+   "suction",
+   "tcm",
+   "therapy"
+  ]
+ },
+ "gua-sha": {
+  "set": "beauty",
+  "title": "Gua sha",
+  "depicts": "Heart-shaped flat stone",
+  "use": "Gua sha / facial sculpting",
+  "tags": [
+   "gua sha",
+   "facial tool",
+   "sculpting",
+   "stone",
+   "lymphatic"
+  ]
+ },
+ "jade-roller": {
+  "set": "beauty",
+  "title": "Jade roller",
+  "depicts": "Roller with stone veins on a forked handle",
+  "use": "Jade roller / facial massage",
+  "tags": [
+   "jade roller",
+   "face roller",
+   "facial massage",
+   "depuff",
+   "skincare"
+  ]
+ },
+ "bathrobe": {
+  "set": "beauty",
+  "title": "Bathrobe",
+  "depicts": "Robe with a belt",
+  "use": "Bathrobe / spa robe",
+  "tags": [
+   "bathrobe",
+   "robe",
+   "spa robe",
+   "dressing gown",
+   "relax"
+  ]
+ },
+ "slippers": {
+  "set": "beauty",
+  "title": "Slippers",
+  "depicts": "Two slippers with straps",
+  "use": "Slippers / spa slippers",
+  "tags": [
+   "slippers",
+   "spa slippers",
+   "sandals",
+   "comfort",
+   "relax"
+  ]
+ },
+ "rolled-towel": {
+  "set": "beauty",
+  "title": "Rolled towels",
+  "depicts": "Two rolled towels stacked",
+  "use": "Rolled towels / spa linen",
+  "tags": [
+   "rolled towels",
+   "towel",
+   "linen",
+   "spa",
+   "fresh"
+  ]
+ },
+ "bath-salts": {
+  "set": "beauty",
+  "title": "Bath salts",
+  "depicts": "Jar with crystals and a scoop",
+  "use": "Bath salts / soak",
+  "tags": [
+   "bath salts",
+   "soak",
+   "epsom salt",
+   "minerals",
+   "bath"
+  ]
+ },
+ "bath-mitt": {
+  "set": "beauty",
+  "title": "Bath mitt",
+  "depicts": "Scrub mitt with texture",
+  "use": "Body scrub / exfoliating mitt",
+  "tags": [
+   "bath mitt",
+   "body scrub",
+   "exfoliate",
+   "kessa",
+   "scrub"
+  ]
+ },
+ "spa-voucher": {
+  "set": "beauty",
+  "title": "Spa voucher",
+  "depicts": "Ticket with a sparkle badge",
+  "use": "Spa voucher / gift",
+  "tags": [
+   "spa voucher",
+   "gift voucher",
+   "treat",
+   "gift",
+   "spa day"
+  ]
+ },
+ "wellness-retreat": {
+  "set": "beauty",
+  "title": "Wellness retreat",
+  "depicts": "House with a leaf",
+  "use": "Wellness retreat / spa resort",
+  "tags": [
+   "wellness retreat",
+   "spa resort",
+   "retreat",
+   "getaway",
+   "wellbeing"
+  ]
+ },
+ "detox-drink": {
+  "set": "beauty",
+  "title": "Detox drink",
+  "depicts": "Glass with a straw and a slice",
+  "use": "Detox drink / juice",
+  "tags": [
+   "detox drink",
+   "juice",
+   "smoothie",
+   "cleanse",
+   "healthy"
+  ]
+ },
+ "meditation": {
+  "set": "beauty",
+  "title": "Meditation",
+  "depicts": "Seated figure with arms resting",
+  "use": "Meditation / mindfulness",
+  "tags": [
+   "meditation",
+   "mindfulness",
+   "calm",
+   "breath",
+   "wellbeing"
+  ]
+ },
+ "breathing": {
+  "set": "beauty",
+  "title": "Breathing",
+  "depicts": "Square path with arrows",
+  "use": "Box breathing / breathwork",
+  "tags": [
+   "breathing",
+   "breathwork",
+   "box breathing",
+   "calm",
+   "anxiety"
+  ]
  }
 }
