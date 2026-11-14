@@ -38982,5 +38982,980 @@
    "team",
    "collaborators"
   ]
+ },
+ "id-renewal": {
+  "set": "government",
+  "title": "ID renewal",
+  "depicts": "ID card with a refresh badge",
+  "use": "Renew ID / identity card",
+  "tags": [
+   "id renewal",
+   "renew id",
+   "identity card",
+   "national id",
+   "expiry"
+  ]
+ },
+ "passport-renewal": {
+  "set": "government",
+  "title": "Passport renewal",
+  "depicts": "Old passport behind a new one",
+  "use": "Renew passport / apply",
+  "tags": [
+   "passport renewal",
+   "renew passport",
+   "passport application",
+   "travel document",
+   "apply"
+  ]
+ },
+ "drivers-license": {
+  "set": "government",
+  "title": "Driver's licence",
+  "depicts": "Card with a steering wheel",
+  "use": "Driver's licence / driving permit",
+  "tags": [
+   "driver's licence",
+   "driving licence",
+   "driver license",
+   "permit",
+   "id"
+  ]
+ },
+ "residence-permit": {
+  "set": "government",
+  "title": "Residence permit",
+  "depicts": "Card with a house and lines",
+  "use": "Residence permit / residency card",
+  "tags": [
+   "residence permit",
+   "residency",
+   "resident card",
+   "leave to remain",
+   "visa"
+  ]
+ },
+ "voter-card": {
+  "set": "government",
+  "title": "Voter card",
+  "depicts": "Card with a ticked box",
+  "use": "Voter card / voter registration",
+  "tags": [
+   "voter card",
+   "voter registration",
+   "register to vote",
+   "elector",
+   "id"
+  ]
+ },
+ "digital-id": {
+  "set": "government",
+  "title": "Digital ID",
+  "depicts": "Phone with a profile",
+  "use": "Digital ID / mobile identity",
+  "tags": [
+   "digital id",
+   "mobile id",
+   "e-id",
+   "identity app",
+   "verify"
+  ]
+ },
+ "citizenship": {
+  "set": "government",
+  "title": "Citizenship",
+  "depicts": "Bust with a flag",
+  "use": "Citizenship / naturalisation",
+  "tags": [
+   "citizenship",
+   "naturalisation",
+   "citizen",
+   "nationality",
+   "oath"
+  ]
+ },
+ "birth-certificate": {
+  "set": "government",
+  "title": "Birth certificate",
+  "depicts": "Page with a pram",
+  "use": "Birth certificate / register a birth",
+  "tags": [
+   "birth certificate",
+   "register birth",
+   "newborn",
+   "certificate",
+   "records"
+  ]
+ },
+ "marriage-certificate": {
+  "set": "government",
+  "title": "Marriage certificate",
+  "depicts": "Page with two linked rings",
+  "use": "Marriage certificate / register a marriage",
+  "tags": [
+   "marriage certificate",
+   "wedding",
+   "civil partnership",
+   "certificate",
+   "records"
+  ]
+ },
+ "benefits-claim": {
+  "set": "government",
+  "title": "Benefits claim",
+  "depicts": "Form with a heart badge",
+  "use": "Claim benefits / welfare",
+  "tags": [
+   "benefits claim",
+   "welfare",
+   "claim",
+   "support",
+   "social security"
+  ]
+ },
+ "social-security": {
+  "set": "government",
+  "title": "Social security",
+  "depicts": "Shield with a person",
+  "use": "Social security / national insurance",
+  "tags": [
+   "social security",
+   "national insurance",
+   "safety net",
+   "protection",
+   "welfare"
+  ]
+ },
+ "child-benefit": {
+  "set": "government",
+  "title": "Child benefit",
+  "depicts": "Small child with a coin badge",
+  "use": "Child benefit / family support",
+  "tags": [
+   "child benefit",
+   "family allowance",
+   "child support",
+   "family",
+   "welfare"
+  ]
+ },
+ "tax-office": {
+  "set": "government",
+  "title": "Tax office",
+  "depicts": "Government building with a coin badge",
+  "use": "Tax office / revenue service",
+  "tags": [
+   "tax office",
+   "revenue service",
+   "irs",
+   "hmrc",
+   "tax authority"
+  ]
+ },
+ "tax-refund": {
+  "set": "government",
+  "title": "Tax refund",
+  "depicts": "Receipt with a down badge",
+  "use": "Tax refund / rebate",
+  "tags": [
+   "tax refund",
+   "rebate",
+   "money back",
+   "return",
+   "tax"
+  ]
+ },
+ "local-tax": {
+  "set": "government",
+  "title": "Local tax",
+  "depicts": "Receipt with a house",
+  "use": "Local tax / council tax",
+  "tags": [
+   "local tax",
+   "council tax",
+   "municipal tax",
+   "rates",
+   "bill"
+  ]
+ },
+ "parking-fine": {
+  "set": "government",
+  "title": "Parking fine",
+  "depicts": "P sign with an alert badge",
+  "use": "Parking fine / penalty notice",
+  "tags": [
+   "parking fine",
+   "penalty notice",
+   "parking ticket",
+   "fine",
+   "pcn"
+  ]
+ },
+ "speeding-ticket": {
+  "set": "government",
+  "title": "Speeding ticket",
+  "depicts": "Speedometer with an alert badge",
+  "use": "Speeding ticket / traffic fine",
+  "tags": [
+   "speeding ticket",
+   "traffic fine",
+   "speeding",
+   "camera fine",
+   "penalty"
+  ]
+ },
+ "building-permit": {
+  "set": "government",
+  "title": "Building permit",
+  "depicts": "Page with a house and a check badge",
+  "use": "Building permit / planning permission",
+  "tags": [
+   "building permit",
+   "planning permission",
+   "construction permit",
+   "approval",
+   "permit"
+  ]
+ },
+ "business-license": {
+  "set": "government",
+  "title": "Business licence",
+  "depicts": "Page with a briefcase",
+  "use": "Business licence / trading permit",
+  "tags": [
+   "business licence",
+   "trading licence",
+   "company registration",
+   "permit",
+   "business"
+  ]
+ },
+ "gov-appointment": {
+  "set": "government",
+  "title": "Government appointment",
+  "depicts": "Calendar with a government building",
+  "use": "Book a government appointment",
+  "tags": [
+   "government appointment",
+   "book appointment",
+   "service centre",
+   "visit",
+   "calendar"
+  ]
+ },
+ "queue-ticket": {
+  "set": "government",
+  "title": "Queue ticket",
+  "depicts": "Ticket with a hash sign",
+  "use": "Queue ticket / take a number",
+  "tags": [
+   "queue ticket",
+   "take a number",
+   "waiting",
+   "turn",
+   "service desk"
+  ]
+ },
+ "public-records": {
+  "set": "government",
+  "title": "Public records",
+  "depicts": "Filing cabinet with three drawers",
+  "use": "Public records / archives",
+  "tags": [
+   "public records",
+   "archives",
+   "registry",
+   "filing",
+   "records office"
+  ]
+ },
+ "foi-request": {
+  "set": "government",
+  "title": "FOI request",
+  "depicts": "Page with a question mark",
+  "use": "Freedom of information request",
+  "tags": [
+   "foi request",
+   "freedom of information",
+   "request",
+   "transparency",
+   "records"
+  ]
+ },
+ "gov-portal": {
+  "set": "government",
+  "title": "Government portal",
+  "depicts": "Window with a government building",
+  "use": "Government portal / online services",
+  "tags": [
+   "government portal",
+   "gov.uk",
+   "online services",
+   "e-government",
+   "website"
+  ]
+ },
+ "census": {
+  "set": "government",
+  "title": "Census",
+  "depicts": "Clipboard with a row of heads",
+  "use": "Census / population count",
+  "tags": [
+   "census",
+   "population",
+   "count",
+   "survey",
+   "statistics"
+  ]
+ },
+ "voting": {
+  "set": "government",
+  "title": "Voting",
+  "depicts": "Ballot going into a box",
+  "use": "Vote / cast a ballot",
+  "tags": [
+   "voting",
+   "vote",
+   "cast ballot",
+   "election",
+   "democracy"
+  ]
+ },
+ "ballot": {
+  "set": "government",
+  "title": "Ballot",
+  "depicts": "Paper with checkboxes, one ticked",
+  "use": "Ballot paper / options",
+  "tags": [
+   "ballot",
+   "ballot paper",
+   "options",
+   "candidates",
+   "vote"
+  ]
+ },
+ "ballot-box": {
+  "set": "government",
+  "title": "Ballot box",
+  "depicts": "Box with a slot and a label",
+  "use": "Ballot box / polls",
+  "tags": [
+   "ballot box",
+   "polls",
+   "vote",
+   "box",
+   "election"
+  ]
+ },
+ "election": {
+  "set": "government",
+  "title": "Election",
+  "depicts": "Ballot over a box with a star",
+  "use": "Election / election day",
+  "tags": [
+   "election",
+   "election day",
+   "polls",
+   "vote",
+   "democracy"
+  ]
+ },
+ "referendum": {
+  "set": "government",
+  "title": "Referendum",
+  "depicts": "Two boxes, one ticked and one crossed",
+  "use": "Referendum / yes or no",
+  "tags": [
+   "referendum",
+   "yes or no",
+   "plebiscite",
+   "vote",
+   "question"
+  ]
+ },
+ "polling-station": {
+  "set": "government",
+  "title": "Polling station",
+  "depicts": "Civic building with a ballot box",
+  "use": "Polling station / where to vote",
+  "tags": [
+   "polling station",
+   "polling place",
+   "where to vote",
+   "booth",
+   "election"
+  ]
+ },
+ "petition": {
+  "set": "government",
+  "title": "Petition",
+  "depicts": "Clipboard of signatures",
+  "use": "Petition / sign a petition",
+  "tags": [
+   "petition",
+   "signatures",
+   "campaign",
+   "sign",
+   "cause"
+  ]
+ },
+ "coalition": {
+  "set": "government",
+  "title": "Coalition",
+  "depicts": "Three overlapping circles",
+  "use": "Coalition / alliance",
+  "tags": [
+   "coalition",
+   "alliance",
+   "partnership",
+   "parties",
+   "union"
+  ]
+ },
+ "veto": {
+  "set": "government",
+  "title": "Veto",
+  "depicts": "Page with a big X",
+  "use": "Veto / reject",
+  "tags": [
+   "veto",
+   "reject",
+   "block",
+   "overrule",
+   "no"
+  ]
+ },
+ "town-hall": {
+  "set": "government",
+  "title": "Town hall",
+  "depicts": "Building with a clock tower",
+  "use": "Town hall / city hall",
+  "tags": [
+   "town hall",
+   "city hall",
+   "council offices",
+   "municipal",
+   "civic centre"
+  ]
+ },
+ "capitol": {
+  "set": "government",
+  "title": "Capitol",
+  "depicts": "Domed building with columns",
+  "use": "Capitol / legislature building",
+  "tags": [
+   "capitol",
+   "legislature",
+   "congress",
+   "dome",
+   "government"
+  ]
+ },
+ "senate": {
+  "set": "government",
+  "title": "Senate",
+  "depicts": "Columns under a pediment",
+  "use": "Senate / upper house",
+  "tags": [
+   "senate",
+   "upper house",
+   "government building",
+   "legislature",
+   "institution"
+  ]
+ },
+ "parliament": {
+  "set": "government",
+  "title": "Parliament",
+  "depicts": "Hemicycle of seats",
+  "use": "Parliament / chamber",
+  "tags": [
+   "parliament",
+   "chamber",
+   "assembly",
+   "seats",
+   "legislature"
+  ]
+ },
+ "council": {
+  "set": "government",
+  "title": "Council",
+  "depicts": "Round table with seats",
+  "use": "Council / council meeting",
+  "tags": [
+   "council",
+   "council meeting",
+   "committee",
+   "board",
+   "round table"
+  ]
+ },
+ "national-emblem": {
+  "set": "government",
+  "title": "National emblem",
+  "depicts": "Shield with a star under a crown",
+  "use": "National emblem / coat of arms",
+  "tags": [
+   "national emblem",
+   "coat of arms",
+   "crest",
+   "state",
+   "heraldry"
+  ]
+ },
+ "treaty": {
+  "set": "government",
+  "title": "Treaty",
+  "depicts": "Page with two signatures",
+  "use": "Treaty / agreement between states",
+  "tags": [
+   "treaty",
+   "accord",
+   "agreement",
+   "pact",
+   "diplomacy"
+  ]
+ },
+ "public-notice": {
+  "set": "government",
+  "title": "Public notice",
+  "depicts": "Board with a pinned sheet",
+  "use": "Public notice / announcement",
+  "tags": [
+   "public notice",
+   "announcement",
+   "notice board",
+   "bulletin",
+   "consultation"
+  ]
+ },
+ "flag-pole": {
+  "set": "government",
+  "title": "Flag pole",
+  "depicts": "Flag on a pole with a base",
+  "use": "Flag / national flag",
+  "tags": [
+   "flag pole",
+   "national flag",
+   "state",
+   "country",
+   "flag"
+  ]
+ },
+ "national-anthem": {
+  "set": "government",
+  "title": "National anthem",
+  "depicts": "Flag with a music note",
+  "use": "National anthem",
+  "tags": [
+   "national anthem",
+   "anthem",
+   "song",
+   "country",
+   "ceremony"
+  ]
+ },
+ "press-briefing": {
+  "set": "government",
+  "title": "Press briefing",
+  "depicts": "Podium with a mic and a flag behind",
+  "use": "Press briefing / statement",
+  "tags": [
+   "press briefing",
+   "statement",
+   "press conference",
+   "podium",
+   "announcement"
+  ]
+ },
+ "debate": {
+  "set": "government",
+  "title": "Debate",
+  "depicts": "Two speech bubbles facing",
+  "use": "Debate / discussion",
+  "tags": [
+   "debate",
+   "discussion",
+   "argument",
+   "hustings",
+   "dialogue"
+  ]
+ },
+ "protest": {
+  "set": "government",
+  "title": "Protest",
+  "depicts": "Placard on a stick",
+  "use": "Protest / demonstration",
+  "tags": [
+   "protest",
+   "demonstration",
+   "rally",
+   "placard",
+   "march"
+  ]
+ },
+ "mayor": {
+  "set": "government",
+  "title": "Mayor",
+  "depicts": "Bust with a chain of office",
+  "use": "Mayor / civic leader",
+  "tags": [
+   "mayor",
+   "civic leader",
+   "chain of office",
+   "official",
+   "council"
+  ]
+ },
+ "minister": {
+  "set": "government",
+  "title": "Minister",
+  "depicts": "Bust with a tie",
+  "use": "Minister / government official",
+  "tags": [
+   "minister",
+   "secretary",
+   "official",
+   "politician",
+   "cabinet"
+  ]
+ },
+ "jury-duty": {
+  "set": "government",
+  "title": "Jury duty",
+  "depicts": "Three people behind a rail",
+  "use": "Jury duty / jury summons",
+  "tags": [
+   "jury duty",
+   "jury",
+   "summons",
+   "civic duty",
+   "court"
+  ]
+ },
+ "police-station": {
+  "set": "government",
+  "title": "Police station",
+  "depicts": "Civic building with a star",
+  "use": "Police station",
+  "tags": [
+   "police station",
+   "police",
+   "precinct",
+   "law enforcement",
+   "station"
+  ]
+ },
+ "fire-station": {
+  "set": "government",
+  "title": "Fire station",
+  "depicts": "Civic building with a flame",
+  "use": "Fire station",
+  "tags": [
+   "fire station",
+   "fire service",
+   "firehouse",
+   "fire brigade",
+   "station"
+  ]
+ },
+ "fire-truck": {
+  "set": "government",
+  "title": "Fire truck",
+  "depicts": "Truck with a ladder on top",
+  "use": "Fire truck / fire engine",
+  "tags": [
+   "fire truck",
+   "fire engine",
+   "appliance",
+   "emergency vehicle",
+   "firefighters"
+  ]
+ },
+ "police-car": {
+  "set": "government",
+  "title": "Police car",
+  "depicts": "Car with a light bar",
+  "use": "Police car / patrol",
+  "tags": [
+   "police car",
+   "patrol car",
+   "squad car",
+   "emergency vehicle",
+   "police"
+  ]
+ },
+ "disaster-relief": {
+  "set": "government",
+  "title": "Disaster relief",
+  "depicts": "Box with a heart badge",
+  "use": "Disaster relief / aid",
+  "tags": [
+   "disaster relief",
+   "aid",
+   "humanitarian",
+   "supplies",
+   "donation"
+  ]
+ },
+ "emergency-shelter": {
+  "set": "government",
+  "title": "Emergency shelter",
+  "depicts": "Roof over a person",
+  "use": "Emergency shelter / refuge",
+  "tags": [
+   "emergency shelter",
+   "refuge",
+   "shelter",
+   "housing",
+   "evacuees"
+  ]
+ },
+ "evacuation-route": {
+  "set": "government",
+  "title": "Evacuation route",
+  "depicts": "Bent arrow to a door",
+  "use": "Evacuation route / exit",
+  "tags": [
+   "evacuation route",
+   "exit",
+   "escape route",
+   "evacuate",
+   "way out"
+  ]
+ },
+ "flood-warning": {
+  "set": "government",
+  "title": "Flood warning",
+  "depicts": "Waves with an alert badge",
+  "use": "Flood warning / alert",
+  "tags": [
+   "flood warning",
+   "flood",
+   "alert",
+   "high water",
+   "weather warning"
+  ]
+ },
+ "civil-defense": {
+  "set": "government",
+  "title": "Civil defence",
+  "depicts": "Triangle in a circle",
+  "use": "Civil defence / civil protection",
+  "tags": [
+   "civil defence",
+   "civil protection",
+   "emergency management",
+   "preparedness",
+   "sign"
+  ]
+ },
+ "animal-control": {
+  "set": "government",
+  "title": "Animal control",
+  "depicts": "Shield with a paw",
+  "use": "Animal control / animal services",
+  "tags": [
+   "animal control",
+   "animal services",
+   "stray",
+   "warden",
+   "pets"
+  ]
+ },
+ "post-office": {
+  "set": "government",
+  "title": "Post office",
+  "depicts": "Civic building with an envelope",
+  "use": "Post office",
+  "tags": [
+   "post office",
+   "postal service",
+   "mail",
+   "parcels",
+   "postage"
+  ]
+ },
+ "public-library": {
+  "set": "government",
+  "title": "Public library",
+  "depicts": "Civic building with an open book",
+  "use": "Public library",
+  "tags": [
+   "public library",
+   "library",
+   "books",
+   "reading",
+   "lending"
+  ]
+ },
+ "community-center": {
+  "set": "government",
+  "title": "Community centre",
+  "depicts": "Civic building with a heart",
+  "use": "Community centre / hall",
+  "tags": [
+   "community centre",
+   "community center",
+   "hall",
+   "meeting place",
+   "neighbourhood"
+  ]
+ },
+ "recycling-centre": {
+  "set": "government",
+  "title": "Recycling centre",
+  "depicts": "Three arrows chasing round a triangle",
+  "use": "Recycling centre / recycle",
+  "tags": [
+   "recycling centre",
+   "recycling",
+   "recycle",
+   "waste",
+   "tip"
+  ]
+ },
+ "cemetery": {
+  "set": "government",
+  "title": "Cemetery",
+  "depicts": "Headstone with a cross",
+  "use": "Cemetery / burial ground",
+  "tags": [
+   "cemetery",
+   "graveyard",
+   "burial",
+   "headstone",
+   "memorial"
+  ]
+ },
+ "bin-collection": {
+  "set": "government",
+  "title": "Bin collection",
+  "depicts": "Wheelie bin with a clock badge",
+  "use": "Bin collection / collection day",
+  "tags": [
+   "bin collection",
+   "collection day",
+   "refuse",
+   "rubbish",
+   "waste"
+  ]
+ },
+ "street-cleaning": {
+  "set": "government",
+  "title": "Street cleaning",
+  "depicts": "Broom sweeping beside a kerb",
+  "use": "Street cleaning / sweeping",
+  "tags": [
+   "street cleaning",
+   "street sweeping",
+   "litter",
+   "clean streets",
+   "sweeper"
+  ]
+ },
+ "pothole": {
+  "set": "government",
+  "title": "Pothole",
+  "depicts": "Road with a hole",
+  "use": "Pothole / report road damage",
+  "tags": [
+   "pothole",
+   "road damage",
+   "road repair",
+   "street",
+   "hazard"
+  ]
+ },
+ "report-issue": {
+  "set": "government",
+  "title": "Report an issue",
+  "depicts": "Map pin with an alert badge",
+  "use": "Report an issue / fix my street",
+  "tags": [
+   "report issue",
+   "report a problem",
+   "fix my street",
+   "council",
+   "feedback"
+  ]
+ },
+ "speed-bump": {
+  "set": "government",
+  "title": "Speed bump",
+  "depicts": "Road sign with a hump",
+  "use": "Speed bump / traffic calming",
+  "tags": [
+   "speed bump",
+   "traffic calming",
+   "speed hump",
+   "road",
+   "slow"
+  ]
+ },
+ "playground": {
+  "set": "government",
+  "title": "Playground",
+  "depicts": "Swing on an A-frame",
+  "use": "Playground / play area",
+  "tags": [
+   "playground",
+   "play area",
+   "swing",
+   "park",
+   "children"
+  ]
+ },
+ "public-bench": {
+  "set": "government",
+  "title": "Public bench",
+  "depicts": "Park bench with a backrest",
+  "use": "Public bench / seating",
+  "tags": [
+   "public bench",
+   "park bench",
+   "seating",
+   "rest",
+   "street furniture"
+  ]
+ },
+ "drinking-fountain": {
+  "set": "government",
+  "title": "Drinking fountain",
+  "depicts": "Drop over a cup",
+  "use": "Drinking water / fountain",
+  "tags": [
+   "drinking fountain",
+   "water fountain",
+   "drinking water",
+   "refill",
+   "water"
+  ]
+ },
+ "public-wifi": {
+  "set": "government",
+  "title": "Public Wi-Fi",
+  "depicts": "Wi-Fi arcs on a pole",
+  "use": "Public Wi-Fi / free internet",
+  "tags": [
+   "public wifi",
+   "free wifi",
+   "hotspot",
+   "internet",
+   "connectivity"
+  ]
+ },
+ "tree-planting": {
+  "set": "government",
+  "title": "Tree planting",
+  "depicts": "Sapling on a mound",
+  "use": "Tree planting / greening",
+  "tags": [
+   "tree planting",
+   "plant a tree",
+   "greening",
+   "sapling",
+   "environment"
+  ]
  }
 }
