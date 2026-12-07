@@ -44832,5 +44832,980 @@
    "cardiac",
    "health"
   ]
+ },
+ "emissions": {
+  "set": "environment",
+  "title": "Emissions",
+  "depicts": "CO2 molecule",
+  "use": "Emissions / exhaust",
+  "tags": [
+   "emissions",
+   "exhaust",
+   "pollution",
+   "co2",
+   "tailpipe"
+  ]
+ },
+ "emission-reduction": {
+  "set": "environment",
+  "title": "Emission reduction",
+  "depicts": "Cloud with a down badge",
+  "use": "Emission reduction / cut carbon",
+  "tags": [
+   "emission reduction",
+   "cut carbon",
+   "decarbonise",
+   "reduce",
+   "lower emissions"
+  ]
+ },
+ "carbon-offset": {
+  "set": "environment",
+  "title": "Carbon offset",
+  "depicts": "Cloud with a leaf inside",
+  "use": "Carbon offset / offsetting",
+  "tags": [
+   "carbon offset",
+   "offset",
+   "compensate",
+   "neutral",
+   "credits"
+  ]
+ },
+ "carbon-credit": {
+  "set": "environment",
+  "title": "Carbon credit",
+  "depicts": "Certificate with a leaf seal",
+  "use": "Carbon credit / carbon market",
+  "tags": [
+   "carbon credit",
+   "carbon market",
+   "trading",
+   "offset",
+   "certificate"
+  ]
+ },
+ "carbon-tax": {
+  "set": "environment",
+  "title": "Carbon tax",
+  "depicts": "Cloud with a percent badge",
+  "use": "Carbon tax / carbon price",
+  "tags": [
+   "carbon tax",
+   "carbon price",
+   "levy",
+   "policy",
+   "tax"
+  ]
+ },
+ "carbon-capture": {
+  "set": "environment",
+  "title": "Carbon capture",
+  "depicts": "Cloud with an arrow into the ground",
+  "use": "Carbon capture / sequestration",
+  "tags": [
+   "carbon capture",
+   "sequestration",
+   "ccs",
+   "storage",
+   "remove co2"
+  ]
+ },
+ "net-zero": {
+  "set": "environment",
+  "title": "Net zero",
+  "depicts": "Balanced scale with a cloud and a leaf",
+  "use": "Net zero / carbon neutral",
+  "tags": [
+   "net zero",
+   "carbon neutral",
+   "balance",
+   "target",
+   "climate"
+  ]
+ },
+ "emissions-report": {
+  "set": "environment",
+  "title": "Emissions report",
+  "depicts": "Page with a leaf and falling bars",
+  "use": "Emissions report / ESG report",
+  "tags": [
+   "emissions report",
+   "esg",
+   "sustainability report",
+   "disclosure",
+   "carbon accounting"
+  ]
+ },
+ "climate-goal": {
+  "set": "environment",
+  "title": "Climate goal",
+  "depicts": "Target with a leaf at the centre",
+  "use": "Climate goal / science-based target",
+  "tags": [
+   "climate goal",
+   "target",
+   "sbti",
+   "commitment",
+   "pledge"
+  ]
+ },
+ "climate-protest": {
+  "set": "environment",
+  "title": "Climate protest",
+  "depicts": "Crowd holding a leaf placard",
+  "use": "Climate protest / climate strike",
+  "tags": [
+   "climate protest",
+   "climate strike",
+   "activism",
+   "march",
+   "placard"
+  ]
+ },
+ "climate-change": {
+  "set": "environment",
+  "title": "Climate change",
+  "depicts": "Globe with a thermometer badge",
+  "use": "Climate change / global warming",
+  "tags": [
+   "climate change",
+   "global warming",
+   "climate",
+   "planet",
+   "heating"
+  ]
+ },
+ "climate-risk": {
+  "set": "environment",
+  "title": "Climate risk",
+  "depicts": "Globe with an alert badge",
+  "use": "Climate risk / exposure",
+  "tags": [
+   "climate risk",
+   "exposure",
+   "resilience",
+   "hazard",
+   "scenario"
+  ]
+ },
+ "climate-data": {
+  "set": "environment",
+  "title": "Climate data",
+  "depicts": "Globe beside rising bars",
+  "use": "Climate data / indicators",
+  "tags": [
+   "climate data",
+   "indicators",
+   "monitoring",
+   "dashboard",
+   "statistics"
+  ]
+ },
+ "ozone-layer": {
+  "set": "environment",
+  "title": "Ozone layer",
+  "depicts": "Globe under an arc, sun above",
+  "use": "Ozone layer / UV protection",
+  "tags": [
+   "ozone layer",
+   "uv",
+   "atmosphere",
+   "ozone hole",
+   "protection"
+  ]
+ },
+ "greenhouse-gas": {
+  "set": "environment",
+  "title": "Greenhouse effect",
+  "depicts": "Globe under a glass dome",
+  "use": "Greenhouse effect / greenhouse gases",
+  "tags": [
+   "greenhouse effect",
+   "greenhouse gas",
+   "heat",
+   "atmosphere",
+   "trapped"
+  ]
+ },
+ "sea-level-rise": {
+  "set": "environment",
+  "title": "Sea level rise",
+  "depicts": "Waves rising up a gauge",
+  "use": "Sea level rise / coastal flooding",
+  "tags": [
+   "sea level rise",
+   "rising seas",
+   "coastal",
+   "flooding",
+   "gauge"
+  ]
+ },
+ "melting-ice": {
+  "set": "environment",
+  "title": "Melting ice",
+  "depicts": "Iceberg in water with a drop",
+  "use": "Melting ice / ice loss",
+  "tags": [
+   "melting ice",
+   "glacier",
+   "ice loss",
+   "polar",
+   "arctic"
+  ]
+ },
+ "permafrost": {
+  "set": "environment",
+  "title": "Permafrost",
+  "depicts": "Frozen ground layers under a snowflake",
+  "use": "Permafrost / thawing ground",
+  "tags": [
+   "permafrost",
+   "frozen ground",
+   "thaw",
+   "tundra",
+   "arctic"
+  ]
+ },
+ "heatwave": {
+  "set": "environment",
+  "title": "Heatwave",
+  "depicts": "Sun beside a thermometer",
+  "use": "Heatwave / extreme heat",
+  "tags": [
+   "heatwave",
+   "extreme heat",
+   "hot",
+   "temperature",
+   "summer"
+  ]
+ },
+ "temperature-rise": {
+  "set": "environment",
+  "title": "Temperature rise",
+  "depicts": "Thermometer with an up arrow",
+  "use": "Temperature rise / warming",
+  "tags": [
+   "temperature rise",
+   "warming",
+   "hotter",
+   "degrees",
+   "increase"
+  ]
+ },
+ "drought": {
+  "set": "environment",
+  "title": "Drought",
+  "depicts": "Cracked ground under the sun",
+  "use": "Drought / dry land",
+  "tags": [
+   "drought",
+   "dry",
+   "arid",
+   "water shortage",
+   "desert"
+  ]
+ },
+ "wildfire": {
+  "set": "environment",
+  "title": "Wildfire",
+  "depicts": "Flame in front of a big pine",
+  "use": "Wildfire / forest fire",
+  "tags": [
+   "wildfire",
+   "forest fire",
+   "bushfire",
+   "fire risk",
+   "burn"
+  ]
+ },
+ "deforestation": {
+  "set": "environment",
+  "title": "Deforestation",
+  "depicts": "Stump with an axe in it",
+  "use": "Deforestation / logging",
+  "tags": [
+   "deforestation",
+   "logging",
+   "tree loss",
+   "stump",
+   "forest"
+  ]
+ },
+ "smog": {
+  "set": "environment",
+  "title": "Smog",
+  "depicts": "Haze over city blocks",
+  "use": "Smog / air pollution",
+  "tags": [
+   "smog",
+   "air pollution",
+   "haze",
+   "city",
+   "pm2.5"
+  ]
+ },
+ "acid-rain": {
+  "set": "environment",
+  "title": "Acid rain",
+  "depicts": "Rain cloud with an alert badge",
+  "use": "Acid rain / pollution",
+  "tags": [
+   "acid rain",
+   "pollution",
+   "rain",
+   "damage",
+   "acid"
+  ]
+ },
+ "recycle": {
+  "set": "environment",
+  "title": "Recycle",
+  "depicts": "Three arrows round a triangle",
+  "use": "Recycle / recyclable",
+  "tags": [
+   "recycle",
+   "recyclable",
+   "recycling",
+   "reuse",
+   "green"
+  ]
+ },
+ "circular-economy": {
+  "set": "environment",
+  "title": "Circular economy",
+  "depicts": "Leaf inside two circling arrows",
+  "use": "Circular economy / closed loop",
+  "tags": [
+   "circular economy",
+   "closed loop",
+   "regenerative",
+   "cycle",
+   "reuse"
+  ]
+ },
+ "reuse": {
+  "set": "environment",
+  "title": "Reuse",
+  "depicts": "Bottle with a refresh badge",
+  "use": "Reuse / reusable",
+  "tags": [
+   "reuse",
+   "reusable",
+   "refill",
+   "bottle",
+   "circular"
+  ]
+ },
+ "refill-station": {
+  "set": "environment",
+  "title": "Refill station",
+  "depicts": "Bottle filled from a tap",
+  "use": "Refill station / water refill",
+  "tags": [
+   "refill station",
+   "water refill",
+   "fountain",
+   "refill",
+   "tap"
+  ]
+ },
+ "repair-cafe": {
+  "set": "environment",
+  "title": "Repair",
+  "depicts": "Spanner with a leaf",
+  "use": "Repair / repair caf\u00e9",
+  "tags": [
+   "repair",
+   "repair cafe",
+   "fix",
+   "mend",
+   "right to repair"
+  ]
+ },
+ "upcycle": {
+  "set": "environment",
+  "title": "Upcycle",
+  "depicts": "Box with an arrow up and a sparkle",
+  "use": "Upcycle / repurpose",
+  "tags": [
+   "upcycle",
+   "repurpose",
+   "remake",
+   "creative reuse",
+   "diy"
+  ]
+ },
+ "second-hand": {
+  "set": "environment",
+  "title": "Second hand",
+  "depicts": "Price tag with a refresh badge",
+  "use": "Second hand / pre-loved",
+  "tags": [
+   "second hand",
+   "pre-loved",
+   "thrift",
+   "resale",
+   "vintage"
+  ]
+ },
+ "packaging-free": {
+  "set": "environment",
+  "title": "Packaging free",
+  "depicts": "Box with a line through it",
+  "use": "Packaging free / loose produce",
+  "tags": [
+   "packaging free",
+   "plastic free",
+   "loose",
+   "mesh bag",
+   "refill"
+  ]
+ },
+ "compost": {
+  "set": "environment",
+  "title": "Compost",
+  "depicts": "Bin with a leaf",
+  "use": "Compost / food waste bin",
+  "tags": [
+   "compost",
+   "food waste",
+   "organic waste",
+   "bin",
+   "garden"
+  ]
+ },
+ "vermicompost": {
+  "set": "environment",
+  "title": "Wormery",
+  "depicts": "Cute worm in the soil",
+  "use": "Wormery / vermicompost",
+  "tags": [
+   "wormery",
+   "vermicompost",
+   "worm",
+   "soil",
+   "compost"
+  ]
+ },
+ "glass-recycling": {
+  "set": "environment",
+  "title": "Glass recycling",
+  "depicts": "Bin with a bottle",
+  "use": "Glass recycling / bottle bank",
+  "tags": [
+   "glass recycling",
+   "bottle bank",
+   "glass",
+   "bottles",
+   "recycle"
+  ]
+ },
+ "paper-recycling": {
+  "set": "environment",
+  "title": "Paper recycling",
+  "depicts": "Page with a refresh badge",
+  "use": "Paper recycling",
+  "tags": [
+   "paper recycling",
+   "paper",
+   "cardboard",
+   "newspaper",
+   "recycle"
+  ]
+ },
+ "battery-recycling": {
+  "set": "environment",
+  "title": "Battery recycling",
+  "depicts": "Battery with a refresh badge",
+  "use": "Battery recycling",
+  "tags": [
+   "battery recycling",
+   "batteries",
+   "hazardous waste",
+   "drop off",
+   "recycle"
+  ]
+ },
+ "e-waste": {
+  "set": "environment",
+  "title": "E-waste",
+  "depicts": "Plug leading into a bin",
+  "use": "E-waste / electronics recycling",
+  "tags": [
+   "e-waste",
+   "electronics",
+   "weee",
+   "recycle",
+   "gadgets"
+  ]
+ },
+ "waste-sorting": {
+  "set": "environment",
+  "title": "Waste sorting",
+  "depicts": "Three bins side by side",
+  "use": "Waste sorting / separate bins",
+  "tags": [
+   "waste sorting",
+   "separate",
+   "bins",
+   "segregation",
+   "recycling"
+  ]
+ },
+ "landfill": {
+  "set": "environment",
+  "title": "Landfill",
+  "depicts": "Mound of rubbish",
+  "use": "Landfill / dump",
+  "tags": [
+   "landfill",
+   "dump",
+   "waste",
+   "rubbish tip",
+   "garbage"
+  ]
+ },
+ "food-waste": {
+  "set": "environment",
+  "title": "Food waste",
+  "depicts": "Bin with a fish bone",
+  "use": "Food waste",
+  "tags": [
+   "food waste",
+   "leftovers",
+   "fish bone",
+   "waste",
+   "compost"
+  ]
+ },
+ "biodegradable": {
+  "set": "environment",
+  "title": "Biodegradable",
+  "depicts": "Leaf bag crumbling away",
+  "use": "Biodegradable / breaks down",
+  "tags": [
+   "biodegradable",
+   "breaks down",
+   "compostable",
+   "natural",
+   "decompose"
+  ]
+ },
+ "microplastics": {
+  "set": "environment",
+  "title": "Microplastics",
+  "depicts": "Water drop full of specks",
+  "use": "Microplastics / pollution",
+  "tags": [
+   "microplastics",
+   "plastic pollution",
+   "water",
+   "particles",
+   "contamination"
+  ]
+ },
+ "ocean-plastic": {
+  "set": "environment",
+  "title": "Ocean plastic",
+  "depicts": "Bottle floating on waves",
+  "use": "Ocean plastic / marine litter",
+  "tags": [
+   "ocean plastic",
+   "marine litter",
+   "sea",
+   "pollution",
+   "bottle"
+  ]
+ },
+ "plastic-free": {
+  "set": "environment",
+  "title": "Plastic free",
+  "depicts": "Bottle with a line through it",
+  "use": "Plastic free / no single-use",
+  "tags": [
+   "plastic free",
+   "no plastic",
+   "single use",
+   "ban",
+   "avoid"
+  ]
+ },
+ "bottle-return": {
+  "set": "environment",
+  "title": "Bottle return",
+  "depicts": "Bottle with a circular arrow in the corner",
+  "use": "Bottle return / deposit scheme",
+  "tags": [
+   "bottle return",
+   "deposit",
+   "refund",
+   "drs",
+   "cans"
+  ]
+ },
+ "reusable-cup": {
+  "set": "environment",
+  "title": "Reusable cup",
+  "depicts": "Coffee cup with a leaf",
+  "use": "Reusable cup / keep cup",
+  "tags": [
+   "reusable cup",
+   "keep cup",
+   "coffee",
+   "travel mug",
+   "no single use"
+  ]
+ },
+ "zero-waste": {
+  "set": "environment",
+  "title": "Zero waste",
+  "depicts": "Jar with a leaf",
+  "use": "Zero waste / no waste",
+  "tags": [
+   "zero waste",
+   "jar",
+   "no waste",
+   "bulk",
+   "lifestyle"
+  ]
+ },
+ "waste-audit": {
+  "set": "environment",
+  "title": "Waste audit",
+  "depicts": "Bin under a magnifier",
+  "use": "Waste audit / waste tracking",
+  "tags": [
+   "waste audit",
+   "waste tracking",
+   "measure",
+   "inspect",
+   "report"
+  ]
+ },
+ "wildflowers": {
+  "set": "environment",
+  "title": "Wildflowers",
+  "depicts": "Two flowers",
+  "use": "Wildflowers / pollinators",
+  "tags": [
+   "wildflowers",
+   "pollinators",
+   "meadow",
+   "biodiversity",
+   "bloom"
+  ]
+ },
+ "habitat": {
+  "set": "environment",
+  "title": "Habitat",
+  "depicts": "Birdhouse on a post",
+  "use": "Habitat / nesting box",
+  "tags": [
+   "habitat",
+   "bird box",
+   "nesting",
+   "wildlife",
+   "shelter"
+  ]
+ },
+ "endangered-species": {
+  "set": "environment",
+  "title": "Endangered species",
+  "depicts": "Cute turtle",
+  "use": "Endangered species / conservation",
+  "tags": [
+   "endangered species",
+   "turtle",
+   "conservation",
+   "wildlife",
+   "protect"
+  ]
+ },
+ "ocean-conservation": {
+  "set": "environment",
+  "title": "Ocean conservation",
+  "depicts": "Water drop with a fish",
+  "use": "Ocean conservation / marine life",
+  "tags": [
+   "ocean conservation",
+   "fish",
+   "marine",
+   "sea life",
+   "protect"
+  ]
+ },
+ "coral-reef": {
+  "set": "environment",
+  "title": "Coral reef",
+  "depicts": "Branching coral with a fish",
+  "use": "Coral reef / marine habitat",
+  "tags": [
+   "coral reef",
+   "coral",
+   "reef",
+   "marine",
+   "bleaching"
+  ]
+ },
+ "wetland": {
+  "set": "environment",
+  "title": "Wetland",
+  "depicts": "Bulrushes standing in water",
+  "use": "Wetland / marsh",
+  "tags": [
+   "wetland",
+   "marsh",
+   "reeds",
+   "swamp",
+   "peatland"
+  ]
+ },
+ "rewilding": {
+  "set": "environment",
+  "title": "Rewilding",
+  "depicts": "Sprout growing between paving slabs",
+  "use": "Rewilding / nature recovery",
+  "tags": [
+   "rewilding",
+   "nature recovery",
+   "wild",
+   "meadow",
+   "restore"
+  ]
+ },
+ "tree-canopy": {
+  "set": "environment",
+  "title": "Tree canopy",
+  "depicts": "Person under a tree",
+  "use": "Tree canopy / urban shade",
+  "tags": [
+   "tree canopy",
+   "urban trees",
+   "shade",
+   "green space",
+   "cooling"
+  ]
+ },
+ "reforestation": {
+  "set": "environment",
+  "title": "Reforestation",
+  "depicts": "Three pines growing taller",
+  "use": "Reforestation / restore forests",
+  "tags": [
+   "reforestation",
+   "restore forest",
+   "replant",
+   "trees",
+   "growth"
+  ]
+ },
+ "protected-area": {
+  "set": "environment",
+  "title": "Protected area",
+  "depicts": "Shield with a pine",
+  "use": "Protected area / nature reserve",
+  "tags": [
+   "protected area",
+   "nature reserve",
+   "conservation area",
+   "sanctuary",
+   "reserve"
+  ]
+ },
+ "national-park": {
+  "set": "environment",
+  "title": "National park",
+  "depicts": "Sign with a mountain and pine",
+  "use": "National park / trailhead",
+  "tags": [
+   "national park",
+   "trailhead",
+   "park sign",
+   "outdoors",
+   "hiking"
+  ]
+ },
+ "earth-day": {
+  "set": "environment",
+  "title": "Earth Day",
+  "depicts": "Globe with a sprout on top",
+  "use": "Earth Day / love the planet",
+  "tags": [
+   "earth day",
+   "love the planet",
+   "earth",
+   "climate",
+   "awareness"
+  ]
+ },
+ "clean-air": {
+  "set": "environment",
+  "title": "Clean air",
+  "depicts": "Wind lines with a leaf",
+  "use": "Clean air / air quality",
+  "tags": [
+   "clean air",
+   "air quality",
+   "fresh air",
+   "breathe",
+   "low emission"
+  ]
+ },
+ "water-conservation": {
+  "set": "environment",
+  "title": "Water saving",
+  "depicts": "Drop with a leaf",
+  "use": "Water conservation / save water",
+  "tags": [
+   "water saving",
+   "conservation",
+   "save water",
+   "drought",
+   "efficient"
+  ]
+ },
+ "rainwater-harvesting": {
+  "set": "environment",
+  "title": "Rainwater harvesting",
+  "depicts": "Cloud raining into a tank",
+  "use": "Rainwater harvesting / water butt",
+  "tags": [
+   "rainwater harvesting",
+   "water butt",
+   "rain barrel",
+   "collect rain",
+   "garden"
+  ]
+ },
+ "food-miles": {
+  "set": "environment",
+  "title": "Food miles",
+  "depicts": "Apple with a map pin",
+  "use": "Food miles / local food",
+  "tags": [
+   "food miles",
+   "local food",
+   "seasonal",
+   "farm to table",
+   "distance"
+  ]
+ },
+ "eco-home": {
+  "set": "environment",
+  "title": "Eco home",
+  "depicts": "House with a leaf",
+  "use": "Eco home / sustainable home",
+  "tags": [
+   "eco home",
+   "sustainable home",
+   "green home",
+   "efficient",
+   "passive house"
+  ]
+ },
+ "green-roof": {
+  "set": "environment",
+  "title": "Green roof",
+  "depicts": "Flat roof with plants growing on it",
+  "use": "Green roof / living roof",
+  "tags": [
+   "green roof",
+   "living roof",
+   "rooftop garden",
+   "biodiversity",
+   "building"
+  ]
+ },
+ "green-commute": {
+  "set": "environment",
+  "title": "Green commute",
+  "depicts": "Bicycle with a leaf",
+  "use": "Green commute / cycle to work",
+  "tags": [
+   "green commute",
+   "cycle to work",
+   "bike",
+   "active travel",
+   "low carbon"
+  ]
+ },
+ "car-free": {
+  "set": "environment",
+  "title": "Car free",
+  "depicts": "Car with an x badge",
+  "use": "Car free / no cars",
+  "tags": [
+   "car free",
+   "no cars",
+   "pedestrian",
+   "low traffic",
+   "walkable"
+  ]
+ },
+ "eco-label": {
+  "set": "environment",
+  "title": "Eco label",
+  "depicts": "Tag with a leaf",
+  "use": "Eco label / sustainable product",
+  "tags": [
+   "eco label",
+   "sustainable",
+   "green product",
+   "label",
+   "certified"
+  ]
+ },
+ "eco-friendly": {
+  "set": "environment",
+  "title": "Eco-friendly",
+  "depicts": "Leaf with a check badge",
+  "use": "Eco-friendly / green choice",
+  "tags": [
+   "eco-friendly",
+   "green",
+   "sustainable",
+   "environment",
+   "approved"
+  ]
+ },
+ "ethical-sourcing": {
+  "set": "environment",
+  "title": "Ethical sourcing",
+  "depicts": "Box with a check badge and a leaf",
+  "use": "Ethical sourcing / fair supply chain",
+  "tags": [
+   "ethical sourcing",
+   "fair trade",
+   "supply chain",
+   "responsible",
+   "traceable"
+  ]
+ },
+ "green-certification": {
+  "set": "environment",
+  "title": "Green certification",
+  "depicts": "Rosette with a leaf",
+  "use": "Green certification / eco award",
+  "tags": [
+   "green certification",
+   "eco award",
+   "b corp",
+   "iso 14001",
+   "certified"
+  ]
+ },
+ "light-pollution": {
+  "set": "environment",
+  "title": "Light pollution",
+  "depicts": "Street lamp glowing under a moon",
+  "use": "Light pollution / dark skies",
+  "tags": [
+   "light pollution",
+   "dark sky",
+   "night",
+   "street light",
+   "stars"
+  ]
  }
 }
