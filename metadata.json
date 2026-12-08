@@ -45807,5 +45807,980 @@
    "street light",
    "stars"
   ]
+ },
+ "baby-bottle": {
+  "set": "family",
+  "title": "Baby bottle",
+  "depicts": "Bottle with a teat and markings",
+  "use": "Baby bottle / feeding",
+  "tags": [
+   "baby bottle",
+   "feeding",
+   "formula",
+   "milk",
+   "infant"
+  ]
+ },
+ "feeding-time": {
+  "set": "family",
+  "title": "Feeding time",
+  "depicts": "Baby bottle with a clock badge",
+  "use": "Feeding time / feed schedule",
+  "tags": [
+   "feeding time",
+   "feed schedule",
+   "feeding log",
+   "baby",
+   "routine"
+  ]
+ },
+ "bottle-warmer": {
+  "set": "family",
+  "title": "Bottle warmer",
+  "depicts": "Bottle in a warmer",
+  "use": "Bottle warmer / warm milk",
+  "tags": [
+   "bottle warmer",
+   "warm milk",
+   "heater",
+   "baby",
+   "feeding"
+  ]
+ },
+ "baby-formula": {
+  "set": "family",
+  "title": "Baby formula",
+  "depicts": "Tin with a bottle on it",
+  "use": "Baby formula / milk powder",
+  "tags": [
+   "baby formula",
+   "milk powder",
+   "infant formula",
+   "feeding",
+   "tin"
+  ]
+ },
+ "baby-food": {
+  "set": "family",
+  "title": "Baby food",
+  "depicts": "Jar with a spoon",
+  "use": "Baby food / pur\u00e9e",
+  "tags": [
+   "baby food",
+   "puree",
+   "weaning",
+   "jar",
+   "meal"
+  ]
+ },
+ "sippy-cup": {
+  "set": "family",
+  "title": "Sippy cup",
+  "depicts": "Cup with a spout and two handles",
+  "use": "Sippy cup / toddler cup",
+  "tags": [
+   "sippy cup",
+   "toddler cup",
+   "drink",
+   "spout",
+   "weaning"
+  ]
+ },
+ "bib": {
+  "set": "family",
+  "title": "Bib",
+  "depicts": "Bib with a neck hole and a heart",
+  "use": "Bib / mealtime",
+  "tags": [
+   "bib",
+   "mealtime",
+   "feeding",
+   "baby",
+   "messy"
+  ]
+ },
+ "pacifier": {
+  "set": "family",
+  "title": "Pacifier",
+  "depicts": "Pacifier seen from the side",
+  "use": "Pacifier / dummy",
+  "tags": [
+   "pacifier",
+   "dummy",
+   "soother",
+   "baby",
+   "comfort"
+  ]
+ },
+ "diaper": {
+  "set": "family",
+  "title": "Diaper",
+  "depicts": "Nappy with a heart",
+  "use": "Diaper / nappy change",
+  "tags": [
+   "diaper",
+   "nappy",
+   "change",
+   "baby",
+   "hygiene"
+  ]
+ },
+ "potty": {
+  "set": "family",
+  "title": "Potty",
+  "depicts": "Potty with a smiling face",
+  "use": "Potty training",
+  "tags": [
+   "potty",
+   "potty training",
+   "toilet training",
+   "toddler",
+   "milestone"
+  ]
+ },
+ "changing-table": {
+  "set": "family",
+  "title": "Changing table",
+  "depicts": "Table with a baby lying on top",
+  "use": "Changing table / baby change",
+  "tags": [
+   "changing table",
+   "baby change",
+   "nappy station",
+   "nursery",
+   "changing room"
+  ]
+ },
+ "swaddle": {
+  "set": "family",
+  "title": "Swaddle",
+  "depicts": "Baby wrapped in a blanket",
+  "use": "Swaddle / newborn",
+  "tags": [
+   "swaddle",
+   "newborn",
+   "blanket",
+   "wrap",
+   "baby"
+  ]
+ },
+ "baby-carrier": {
+  "set": "family",
+  "title": "Baby carrier",
+  "depicts": "Parent carrying a baby on the chest",
+  "use": "Baby carrier / babywearing",
+  "tags": [
+   "baby carrier",
+   "sling",
+   "babywearing",
+   "parent",
+   "carry"
+  ]
+ },
+ "night-light": {
+  "set": "family",
+  "title": "Night light",
+  "depicts": "Mushroom lamp with a moon",
+  "use": "Night light / nursery light",
+  "tags": [
+   "night light",
+   "nursery light",
+   "sleep",
+   "dark",
+   "bedtime"
+  ]
+ },
+ "nap-time": {
+  "set": "family",
+  "title": "Nap time",
+  "depicts": "Moon with two stars",
+  "use": "Nap time / sleep schedule",
+  "tags": [
+   "nap time",
+   "sleep",
+   "bedtime",
+   "rest",
+   "schedule"
+  ]
+ },
+ "first-steps": {
+  "set": "family",
+  "title": "First steps",
+  "depicts": "Two baby footprints",
+  "use": "First steps / milestone",
+  "tags": [
+   "first steps",
+   "milestone",
+   "walking",
+   "toddler",
+   "footprints"
+  ]
+ },
+ "rattle": {
+  "set": "family",
+  "title": "Rattle",
+  "depicts": "Round rattle with a handle",
+  "use": "Rattle / baby toy",
+  "tags": [
+   "rattle",
+   "baby toy",
+   "shaker",
+   "play",
+   "sensory"
+  ]
+ },
+ "teething-ring": {
+  "set": "family",
+  "title": "Teething ring",
+  "depicts": "Teether with bunny ears",
+  "use": "Teething ring / teether",
+  "tags": [
+   "teething ring",
+   "teether",
+   "teething",
+   "baby",
+   "soothe"
+  ]
+ },
+ "teddy-bear": {
+  "set": "family",
+  "title": "Teddy bear",
+  "depicts": "Teddy bear face",
+  "use": "Teddy bear / soft toy",
+  "tags": [
+   "teddy bear",
+   "soft toy",
+   "plush",
+   "cuddly",
+   "toy"
+  ]
+ },
+ "rubber-duck": {
+  "set": "family",
+  "title": "Rubber duck",
+  "depicts": "Cute duck with a beak",
+  "use": "Rubber duck / bath toy",
+  "tags": [
+   "rubber duck",
+   "bath toy",
+   "duck",
+   "bath time",
+   "toy"
+  ]
+ },
+ "play-mat": {
+  "set": "family",
+  "title": "Play mat",
+  "depicts": "Interlocking foam tiles",
+  "use": "Play mat / activity gym",
+  "tags": [
+   "play mat",
+   "activity gym",
+   "tummy time",
+   "baby",
+   "play"
+  ]
+ },
+ "baby-walker": {
+  "set": "family",
+  "title": "Baby walker",
+  "depicts": "Baby in a wheeled walker",
+  "use": "Baby walker",
+  "tags": [
+   "baby walker",
+   "walker",
+   "toddler",
+   "walking",
+   "seat"
+  ]
+ },
+ "crib-mobile": {
+  "set": "family",
+  "title": "Crib mobile",
+  "depicts": "Hanging stars and a moon",
+  "use": "Crib mobile / nursery decor",
+  "tags": [
+   "crib mobile",
+   "mobile",
+   "nursery",
+   "hanging toy",
+   "decor"
+  ]
+ },
+ "stacking-rings": {
+  "set": "family",
+  "title": "Stacking rings",
+  "depicts": "Rings stacked on a post",
+  "use": "Stacking rings / toddler toy",
+  "tags": [
+   "stacking rings",
+   "stacker",
+   "toddler toy",
+   "learning",
+   "play"
+  ]
+ },
+ "toy-blocks": {
+  "set": "family",
+  "title": "Toy blocks",
+  "depicts": "Three blocks with shapes",
+  "use": "Toy blocks / play",
+  "tags": [
+   "toy blocks",
+   "blocks",
+   "play",
+   "building",
+   "toddler"
+  ]
+ },
+ "daycare": {
+  "set": "family",
+  "title": "Daycare",
+  "depicts": "House with a child inside",
+  "use": "Daycare / nursery",
+  "tags": [
+   "daycare",
+   "nursery",
+   "childcare",
+   "creche",
+   "preschool"
+  ]
+ },
+ "nanny": {
+  "set": "family",
+  "title": "Nanny",
+  "depicts": "Adult beside a child",
+  "use": "Nanny / childminder",
+  "tags": [
+   "nanny",
+   "childminder",
+   "babysitter",
+   "carer",
+   "au pair"
+  ]
+ },
+ "school-run": {
+  "set": "family",
+  "title": "School run",
+  "depicts": "Backpack with side pockets",
+  "use": "School run / journey to school",
+  "tags": [
+   "school run",
+   "journey to school",
+   "commute",
+   "walk to school",
+   "backpack"
+  ]
+ },
+ "drop-off": {
+  "set": "family",
+  "title": "Drop-off",
+  "depicts": "School with a down badge",
+  "use": "Drop-off / arrival at school",
+  "tags": [
+   "drop-off",
+   "arrival",
+   "school gate",
+   "morning",
+   "check in"
+  ]
+ },
+ "pick-up": {
+  "set": "family",
+  "title": "Pick-up",
+  "depicts": "School with an up badge",
+  "use": "Pick-up / collection from school",
+  "tags": [
+   "pick-up",
+   "collection",
+   "school gate",
+   "home time",
+   "check out"
+  ]
+ },
+ "after-school": {
+  "set": "family",
+  "title": "After school",
+  "depicts": "School with a clock badge",
+  "use": "After-school club / wraparound care",
+  "tags": [
+   "after school",
+   "after-school club",
+   "wraparound care",
+   "extended day",
+   "childcare"
+  ]
+ },
+ "kids-club": {
+  "set": "family",
+  "title": "Kids club",
+  "depicts": "Two children under a star",
+  "use": "Kids club / activity club",
+  "tags": [
+   "kids club",
+   "activity club",
+   "holiday club",
+   "group",
+   "children"
+  ]
+ },
+ "playdate": {
+  "set": "family",
+  "title": "Playdate",
+  "depicts": "Two children with a heart",
+  "use": "Playdate / play together",
+  "tags": [
+   "playdate",
+   "play together",
+   "friends",
+   "meet up",
+   "children"
+  ]
+ },
+ "pediatrician": {
+  "set": "family",
+  "title": "Pediatrician",
+  "depicts": "Child face with a cross badge",
+  "use": "Pediatrician / child health",
+  "tags": [
+   "pediatrician",
+   "paediatrician",
+   "child health",
+   "doctor",
+   "check-up"
+  ]
+ },
+ "first-tooth": {
+  "set": "family",
+  "title": "First tooth",
+  "depicts": "Tooth with a sparkle",
+  "use": "First tooth / teething milestone",
+  "tags": [
+   "first tooth",
+   "teething",
+   "milestone",
+   "tooth",
+   "baby"
+  ]
+ },
+ "growth-chart": {
+  "set": "family",
+  "title": "Growth chart",
+  "depicts": "Height ruler beside a child",
+  "use": "Growth chart / height",
+  "tags": [
+   "growth chart",
+   "height",
+   "measure",
+   "growing",
+   "milestone"
+  ]
+ },
+ "milestone": {
+  "set": "family",
+  "title": "Milestone",
+  "depicts": "Flag on top of steps",
+  "use": "Milestone / achievement",
+  "tags": [
+   "milestone",
+   "achievement",
+   "progress",
+   "development",
+   "step"
+  ]
+ },
+ "lunchbox": {
+  "set": "family",
+  "title": "Lunchbox",
+  "depicts": "Lunchbox with an apple on its lid",
+  "use": "Lunchbox / packed lunch",
+  "tags": [
+   "lunchbox",
+   "packed lunch",
+   "school lunch",
+   "snack",
+   "meal"
+  ]
+ },
+ "homework-help": {
+  "set": "family",
+  "title": "Homework help",
+  "depicts": "Open book with a question badge",
+  "use": "Homework help / tutoring",
+  "tags": [
+   "homework help",
+   "tutoring",
+   "study",
+   "question",
+   "school"
+  ]
+ },
+ "report-card": {
+  "set": "family",
+  "title": "Report card",
+  "depicts": "Page with a star and grades",
+  "use": "Report card / school report",
+  "tags": [
+   "report card",
+   "school report",
+   "grades",
+   "progress",
+   "term"
+  ]
+ },
+ "school-uniform": {
+  "set": "family",
+  "title": "School uniform",
+  "depicts": "Shirt with a tie",
+  "use": "School uniform",
+  "tags": [
+   "school uniform",
+   "uniform",
+   "shirt",
+   "tie",
+   "dress code"
+  ]
+ },
+ "finger-paint": {
+  "set": "family",
+  "title": "Finger paint",
+  "depicts": "Little painted handprint",
+  "use": "Finger painting / arts and crafts",
+  "tags": [
+   "finger paint",
+   "handprint",
+   "arts and crafts",
+   "messy play",
+   "painting"
+  ]
+ },
+ "kid-drawing": {
+  "set": "family",
+  "title": "Child's drawing",
+  "depicts": "Page with a house and a sun drawn on it",
+  "use": "Child's drawing / artwork",
+  "tags": [
+   "child's drawing",
+   "artwork",
+   "kids art",
+   "drawing",
+   "fridge art"
+  ]
+ },
+ "sandbox": {
+  "set": "family",
+  "title": "Sandbox",
+  "depicts": "Bucket and spade",
+  "use": "Sandbox / sand pit",
+  "tags": [
+   "sandbox",
+   "sand pit",
+   "play",
+   "outdoor",
+   "spade"
+  ]
+ },
+ "see-saw": {
+  "set": "family",
+  "title": "See-saw",
+  "depicts": "Plank on a pivot with a child at each end",
+  "use": "See-saw / playground",
+  "tags": [
+   "see-saw",
+   "teeter-totter",
+   "playground",
+   "balance",
+   "play"
+  ]
+ },
+ "slide": {
+  "set": "family",
+  "title": "Slide",
+  "depicts": "Straight slide with a ladder",
+  "use": "Slide / playground",
+  "tags": [
+   "slide",
+   "playground",
+   "play",
+   "park",
+   "children"
+  ]
+ },
+ "summer-camp": {
+  "set": "family",
+  "title": "Summer camp",
+  "depicts": "Tent under a sun",
+  "use": "Summer camp / holiday camp",
+  "tags": [
+   "summer camp",
+   "holiday camp",
+   "camping",
+   "outdoors",
+   "kids"
+  ]
+ },
+ "field-trip": {
+  "set": "family",
+  "title": "Field trip",
+  "depicts": "Signpost with two arrows",
+  "use": "Field trip / school outing",
+  "tags": [
+   "field trip",
+   "school outing",
+   "excursion",
+   "visit",
+   "trip"
+  ]
+ },
+ "story-time": {
+  "set": "family",
+  "title": "Story time",
+  "depicts": "Open book with a sparkle",
+  "use": "Story time / reading",
+  "tags": [
+   "story time",
+   "reading",
+   "bedtime story",
+   "book",
+   "imagination"
+  ]
+ },
+ "lullaby": {
+  "set": "family",
+  "title": "Lullaby",
+  "depicts": "Moon with a music note",
+  "use": "Lullaby / sleep song",
+  "tags": [
+   "lullaby",
+   "sleep song",
+   "bedtime",
+   "music",
+   "calm"
+  ]
+ },
+ "kids-menu": {
+  "set": "family",
+  "title": "Kids menu",
+  "depicts": "Menu with a baby bottle",
+  "use": "Kids' menu / children's meals",
+  "tags": [
+   "kids menu",
+   "children's menu",
+   "kids meal",
+   "restaurant",
+   "family dining"
+  ]
+ },
+ "family": {
+  "set": "family",
+  "title": "Family",
+  "depicts": "Two parents with a child in front",
+  "use": "Family / household",
+  "tags": [
+   "family",
+   "household",
+   "parents",
+   "children",
+   "home"
+  ]
+ },
+ "parent-child": {
+  "set": "family",
+  "title": "Parent and child",
+  "depicts": "Adult with a child in front",
+  "use": "Parent and child",
+  "tags": [
+   "parent and child",
+   "parenting",
+   "mother",
+   "father",
+   "carer"
+  ]
+ },
+ "siblings": {
+  "set": "family",
+  "title": "Siblings",
+  "depicts": "Older and younger child side by side",
+  "use": "Siblings / brothers and sisters",
+  "tags": [
+   "siblings",
+   "brother",
+   "sister",
+   "children",
+   "family"
+  ]
+ },
+ "grandparents": {
+  "set": "family",
+  "title": "Grandparents",
+  "depicts": "Older person with glasses and a cane",
+  "use": "Grandparents / elders",
+  "tags": [
+   "grandparents",
+   "grandma",
+   "grandpa",
+   "elders",
+   "family"
+  ]
+ },
+ "adoption": {
+  "set": "family",
+  "title": "Adoption",
+  "depicts": "Child inside a heart",
+  "use": "Adoption",
+  "tags": [
+   "adoption",
+   "adopt",
+   "family",
+   "welcome",
+   "parenting"
+  ]
+ },
+ "foster-care": {
+  "set": "family",
+  "title": "Foster care",
+  "depicts": "Roof over a child with a heart badge",
+  "use": "Foster care / fostering",
+  "tags": [
+   "foster care",
+   "fostering",
+   "carer",
+   "home",
+   "child"
+  ]
+ },
+ "family-calendar": {
+  "set": "family",
+  "title": "Family calendar",
+  "depicts": "Calendar with a heart",
+  "use": "Family calendar / shared schedule",
+  "tags": [
+   "family calendar",
+   "shared schedule",
+   "planner",
+   "events",
+   "family"
+  ]
+ },
+ "chores": {
+  "set": "family",
+  "title": "Chores",
+  "depicts": "Broom with a sparkle",
+  "use": "Chores / housework",
+  "tags": [
+   "chores",
+   "housework",
+   "cleaning",
+   "tasks",
+   "broom"
+  ]
+ },
+ "chore-chart": {
+  "set": "family",
+  "title": "Chore chart",
+  "depicts": "Board with a grid of stars",
+  "use": "Chore chart / reward chart",
+  "tags": [
+   "chore chart",
+   "reward chart",
+   "stars",
+   "tasks",
+   "kids"
+  ]
+ },
+ "allowance": {
+  "set": "family",
+  "title": "Allowance",
+  "depicts": "Jar with a big coin",
+  "use": "Allowance / pocket money",
+  "tags": [
+   "allowance",
+   "pocket money",
+   "savings",
+   "coins",
+   "kids"
+  ]
+ },
+ "screen-time": {
+  "set": "family",
+  "title": "Screen time",
+  "depicts": "Tablet with a play mark and a clock badge",
+  "use": "Screen time / limits",
+  "tags": [
+   "screen time",
+   "time limit",
+   "device time",
+   "digital wellbeing",
+   "kids"
+  ]
+ },
+ "parental-control": {
+  "set": "family",
+  "title": "Parental control",
+  "depicts": "Tablet with a shield badge",
+  "use": "Parental controls / content filter",
+  "tags": [
+   "parental control",
+   "content filter",
+   "safe browsing",
+   "restrictions",
+   "kids"
+  ]
+ },
+ "kid-tablet": {
+  "set": "family",
+  "title": "Kids tablet",
+  "depicts": "Tablet in a bumper with a play mark",
+  "use": "Kids' tablet / kids mode",
+  "tags": [
+   "kids tablet",
+   "kids mode",
+   "tablet",
+   "learning app",
+   "device"
+  ]
+ },
+ "bedtime": {
+  "set": "family",
+  "title": "Bedtime",
+  "depicts": "Bed with a pillow under a moon",
+  "use": "Bedtime / sleep routine",
+  "tags": [
+   "bedtime",
+   "sleep routine",
+   "bed",
+   "night",
+   "routine"
+  ]
+ },
+ "family-dinner": {
+  "set": "family",
+  "title": "Family dinner",
+  "depicts": "Two people at a table with a bowl",
+  "use": "Family dinner / mealtime",
+  "tags": [
+   "family dinner",
+   "mealtime",
+   "dinner table",
+   "eat together",
+   "meal"
+  ]
+ },
+ "family-trip": {
+  "set": "family",
+  "title": "Family trip",
+  "depicts": "Car with luggage on the roof",
+  "use": "Family trip / road trip",
+  "tags": [
+   "family trip",
+   "road trip",
+   "holiday",
+   "car",
+   "travel"
+  ]
+ },
+ "birthday-party": {
+  "set": "family",
+  "title": "Birthday party",
+  "depicts": "Party hat with confetti",
+  "use": "Birthday party / celebration",
+  "tags": [
+   "birthday party",
+   "party",
+   "celebration",
+   "birthday",
+   "kids"
+  ]
+ },
+ "family-tree": {
+  "set": "family",
+  "title": "Family tree",
+  "depicts": "Tree with three faces on its branches",
+  "use": "Family tree / ancestry",
+  "tags": [
+   "family tree",
+   "ancestry",
+   "genealogy",
+   "relatives",
+   "heritage"
+  ]
+ },
+ "family-photo": {
+  "set": "family",
+  "title": "Family photo",
+  "depicts": "Frame with three heads",
+  "use": "Family photo / portrait",
+  "tags": [
+   "family photo",
+   "portrait",
+   "picture",
+   "memories",
+   "frame"
+  ]
+ },
+ "family-plan": {
+  "set": "family",
+  "title": "Family plan",
+  "depicts": "Card with two adults and a child",
+  "use": "Family plan / shared subscription",
+  "tags": [
+   "family plan",
+   "shared subscription",
+   "household plan",
+   "members",
+   "account"
+  ]
+ },
+ "child-tracker": {
+  "set": "family",
+  "title": "Child tracker",
+  "depicts": "Map pin with a child inside",
+  "use": "Child tracker / location sharing",
+  "tags": [
+   "child tracker",
+   "location sharing",
+   "find my kid",
+   "gps",
+   "safety"
+  ]
+ },
+ "kid-safe": {
+  "set": "family",
+  "title": "Kid safe",
+  "depicts": "Shield with a child",
+  "use": "Kid safe / child safety",
+  "tags": [
+   "kid safe",
+   "child safety",
+   "safeguarding",
+   "protection",
+   "family friendly"
+  ]
+ },
+ "babyproofing": {
+  "set": "family",
+  "title": "Babyproofing",
+  "depicts": "Cabinet doors held shut by a lock strap",
+  "use": "Babyproofing / child locks",
+  "tags": [
+   "babyproofing",
+   "child locks",
+   "cabinet lock",
+   "safety",
+   "home"
+  ]
+ },
+ "tooth-fairy": {
+  "set": "family",
+  "title": "Tooth fairy",
+  "depicts": "Wand with a star and a tooth",
+  "use": "Tooth fairy / lost tooth",
+  "tags": [
+   "tooth fairy",
+   "lost tooth",
+   "milestone",
+   "magic",
+   "kids"
+  ]
  }
 }
