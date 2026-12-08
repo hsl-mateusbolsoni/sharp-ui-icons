@@ -47757,5 +47757,2930 @@
    "timer",
    "launch"
   ]
+ },
+ "bass-guitar": {
+  "set": "music",
+  "title": "Bass guitar",
+  "depicts": "Bass guitar with four pegs",
+  "use": "Bass guitar / bass",
+  "tags": [
+   "bass guitar",
+   "bass",
+   "guitar",
+   "band",
+   "low end"
+  ]
+ },
+ "electric-guitar": {
+  "set": "music",
+  "title": "Electric guitar",
+  "depicts": "Guitar with two horns and pickups",
+  "use": "Electric guitar / rock",
+  "tags": [
+   "electric guitar",
+   "guitar",
+   "rock",
+   "band",
+   "solo"
+  ]
+ },
+ "ukulele": {
+  "set": "music",
+  "title": "Ukulele",
+  "depicts": "Small figure-eight guitar",
+  "use": "Ukulele / acoustic",
+  "tags": [
+   "ukulele",
+   "uke",
+   "acoustic",
+   "strings",
+   "hawaiian"
+  ]
+ },
+ "banjo": {
+  "set": "music",
+  "title": "Banjo",
+  "depicts": "Banjo held at an angle",
+  "use": "Banjo / folk",
+  "tags": [
+   "banjo",
+   "folk",
+   "bluegrass",
+   "country",
+   "strings"
+  ]
+ },
+ "harp": {
+  "set": "music",
+  "title": "Harp",
+  "depicts": "Harp frame with strings",
+  "use": "Harp / classical",
+  "tags": [
+   "harp",
+   "classical",
+   "strings",
+   "orchestra",
+   "folk"
+  ]
+ },
+ "music-stand": {
+  "set": "music",
+  "title": "Music stand",
+  "depicts": "Stand holding a sheet",
+  "use": "Music stand / practice",
+  "tags": [
+   "music stand",
+   "sheet stand",
+   "practice",
+   "rehearsal",
+   "score"
+  ]
+ },
+ "flute": {
+  "set": "music",
+  "title": "Flute",
+  "depicts": "Long tube with keys, held diagonally",
+  "use": "Flute / woodwind",
+  "tags": [
+   "flute",
+   "woodwind",
+   "wind",
+   "orchestra",
+   "classical"
+  ]
+ },
+ "clarinet": {
+  "set": "music",
+  "title": "Clarinet",
+  "depicts": "Straight tube with a flared bell",
+  "use": "Clarinet / woodwind",
+  "tags": [
+   "clarinet",
+   "woodwind",
+   "jazz",
+   "orchestra",
+   "reed"
+  ]
+ },
+ "trombone": {
+  "set": "music",
+  "title": "Trombone",
+  "depicts": "Trombone with its slide",
+  "use": "Trombone / brass",
+  "tags": [
+   "trombone",
+   "brass",
+   "jazz",
+   "band",
+   "orchestra"
+  ]
+ },
+ "french-horn": {
+  "set": "music",
+  "title": "French horn",
+  "depicts": "Round horn with a flared bell and valves",
+  "use": "French horn / brass",
+  "tags": [
+   "french horn",
+   "horn",
+   "brass",
+   "orchestra",
+   "classical"
+  ]
+ },
+ "harmonica": {
+  "set": "music",
+  "title": "Harmonica",
+  "depicts": "Mouth organ with a row of holes",
+  "use": "Harmonica / blues",
+  "tags": [
+   "harmonica",
+   "mouth organ",
+   "blues",
+   "folk",
+   "harp"
+  ]
+ },
+ "accordion": {
+  "set": "music",
+  "title": "Accordion",
+  "depicts": "Accordion with folded bellows",
+  "use": "Accordion / folk",
+  "tags": [
+   "accordion",
+   "squeezebox",
+   "folk",
+   "polka",
+   "bellows"
+  ]
+ },
+ "xylophone": {
+  "set": "music",
+  "title": "Xylophone",
+  "depicts": "Bars of falling height with a mallet",
+  "use": "Xylophone / percussion",
+  "tags": [
+   "xylophone",
+   "glockenspiel",
+   "percussion",
+   "mallet",
+   "kids"
+  ]
+ },
+ "drum-kit": {
+  "set": "music",
+  "title": "Drum kit",
+  "depicts": "Bass drum, tom and cymbal",
+  "use": "Drum kit / drummer",
+  "tags": [
+   "drum kit",
+   "drums",
+   "drummer",
+   "percussion",
+   "band"
+  ]
+ },
+ "cymbal": {
+  "set": "music",
+  "title": "Cymbal",
+  "depicts": "Hi-hat cymbals closed on a stand",
+  "use": "Cymbal / crash",
+  "tags": [
+   "cymbal",
+   "crash",
+   "hi-hat",
+   "percussion",
+   "drums"
+  ]
+ },
+ "tambourine": {
+  "set": "music",
+  "title": "Tambourine",
+  "depicts": "Ring with four jingles",
+  "use": "Tambourine / percussion",
+  "tags": [
+   "tambourine",
+   "jingle",
+   "percussion",
+   "folk",
+   "shaker"
+  ]
+ },
+ "maracas": {
+  "set": "music",
+  "title": "Maracas",
+  "depicts": "Two maracas",
+  "use": "Maracas / shaker",
+  "tags": [
+   "maracas",
+   "shaker",
+   "percussion",
+   "latin",
+   "rhythm"
+  ]
+ },
+ "music-triangle": {
+  "set": "music",
+  "title": "Triangle",
+  "depicts": "Triangle with a beater",
+  "use": "Triangle / percussion",
+  "tags": [
+   "triangle",
+   "percussion",
+   "orchestra",
+   "ding",
+   "chime"
+  ]
+ },
+ "bongos": {
+  "set": "music",
+  "title": "Bongos",
+  "depicts": "Pair of hand drums",
+  "use": "Bongos / hand drums",
+  "tags": [
+   "bongos",
+   "hand drum",
+   "percussion",
+   "latin",
+   "rhythm"
+  ]
+ },
+ "synthesizer": {
+  "set": "music",
+  "title": "Synthesizer",
+  "depicts": "Keyboard with knobs and a slider",
+  "use": "Synthesizer / synth",
+  "tags": [
+   "synthesizer",
+   "synth",
+   "keyboard",
+   "electronic",
+   "keys"
+  ]
+ },
+ "tuning-fork": {
+  "set": "music",
+  "title": "Tuning fork",
+  "depicts": "Two-pronged fork with sound waves",
+  "use": "Tuning fork / pitch",
+  "tags": [
+   "tuning fork",
+   "pitch",
+   "tune",
+   "a440",
+   "reference"
+  ]
+ },
+ "guitar-pick": {
+  "set": "music",
+  "title": "Guitar pick",
+  "depicts": "Rounded triangle pick",
+  "use": "Guitar pick / plectrum",
+  "tags": [
+   "guitar pick",
+   "plectrum",
+   "pick",
+   "strum",
+   "guitar"
+  ]
+ },
+ "sheet-music": {
+  "set": "music",
+  "title": "Sheet music",
+  "depicts": "Page with a staff and a note",
+  "use": "Sheet music / score",
+  "tags": [
+   "sheet music",
+   "score",
+   "notation",
+   "music",
+   "compose"
+  ]
+ },
+ "guitar-tuner": {
+  "set": "music",
+  "title": "Tuner",
+  "depicts": "Clip-on tuner with a needle",
+  "use": "Tuner / tune up",
+  "tags": [
+   "tuner",
+   "tune",
+   "pitch",
+   "guitar",
+   "chromatic"
+  ]
+ },
+ "conductor-baton": {
+  "set": "music",
+  "title": "Conductor",
+  "depicts": "Person raising a baton",
+  "use": "Conductor / orchestra",
+  "tags": [
+   "conductor",
+   "baton",
+   "orchestra",
+   "lead",
+   "direct"
+  ]
+ },
+ "recording-studio": {
+  "set": "music",
+  "title": "Recording studio",
+  "depicts": "Person behind glass above a desk",
+  "use": "Recording studio / session",
+  "tags": [
+   "recording studio",
+   "studio",
+   "session",
+   "record",
+   "booking"
+  ]
+ },
+ "vocal-booth": {
+  "set": "music",
+  "title": "Vocal booth",
+  "depicts": "Booth with a microphone inside",
+  "use": "Vocal booth / iso booth",
+  "tags": [
+   "vocal booth",
+   "iso booth",
+   "vocals",
+   "recording",
+   "voice over"
+  ]
+ },
+ "acoustic-panel": {
+  "set": "music",
+  "title": "Acoustic panel",
+  "depicts": "Panel of wavy foam",
+  "use": "Acoustic treatment / foam",
+  "tags": [
+   "acoustic panel",
+   "foam",
+   "soundproofing",
+   "treatment",
+   "studio"
+  ]
+ },
+ "recording-light": {
+  "set": "music",
+  "title": "Recording light",
+  "depicts": "A lamp box on a bracket",
+  "use": "Recording light / now recording",
+  "tags": [
+   "recording light",
+   "recording",
+   "live",
+   "on air",
+   "quiet"
+  ]
+ },
+ "studio-monitor": {
+  "set": "music",
+  "title": "Studio monitors",
+  "depicts": "Pair of speakers with tweeters and woofers",
+  "use": "Studio monitors / mixing speakers",
+  "tags": [
+   "studio monitor",
+   "monitors",
+   "speakers",
+   "mixing",
+   "nearfield"
+  ]
+ },
+ "audio-interface": {
+  "set": "music",
+  "title": "Audio interface",
+  "depicts": "Box with two knobs and a jack",
+  "use": "Audio interface / sound card",
+  "tags": [
+   "audio interface",
+   "sound card",
+   "preamp",
+   "usb audio",
+   "inputs"
+  ]
+ },
+ "mixing-console": {
+  "set": "music",
+  "title": "Mixing console",
+  "depicts": "Desk with three faders at different levels",
+  "use": "Mixing console / mixing desk",
+  "tags": [
+   "mixing console",
+   "mixing desk",
+   "mixer",
+   "faders",
+   "sound desk"
+  ]
+ },
+ "fader": {
+  "set": "music",
+  "title": "Fader",
+  "depicts": "Slider cap on a track with marks",
+  "use": "Fader / level",
+  "tags": [
+   "fader",
+   "slider",
+   "level",
+   "gain",
+   "volume"
+  ]
+ },
+ "rotary-knob": {
+  "set": "music",
+  "title": "Knob",
+  "depicts": "Knob with a pointer inside a ring of marks",
+  "use": "Knob / dial / gain",
+  "tags": [
+   "knob",
+   "dial",
+   "gain",
+   "rotary",
+   "pot"
+  ]
+ },
+ "patch-cable": {
+  "set": "music",
+  "title": "Patch cable",
+  "depicts": "Cable with a jack plug at each end",
+  "use": "Patch cable / cable",
+  "tags": [
+   "patch cable",
+   "cable",
+   "lead",
+   "jack",
+   "connect"
+  ]
+ },
+ "audio-jack": {
+  "set": "music",
+  "title": "Audio jack",
+  "depicts": "Jack plug on a cable",
+  "use": "Audio jack / input",
+  "tags": [
+   "audio jack",
+   "jack",
+   "plug",
+   "input",
+   "quarter inch"
+  ]
+ },
+ "xlr-cable": {
+  "set": "music",
+  "title": "XLR cable",
+  "depicts": "Round plug with three pins and a cable",
+  "use": "XLR cable / mic cable",
+  "tags": [
+   "xlr",
+   "mic cable",
+   "balanced",
+   "connector",
+   "cable"
+  ]
+ },
+ "midi-controller": {
+  "set": "music",
+  "title": "MIDI",
+  "depicts": "Round MIDI port with five pins",
+  "use": "MIDI / MIDI connection",
+  "tags": [
+   "midi",
+   "midi port",
+   "controller",
+   "din",
+   "connection"
+  ]
+ },
+ "drum-machine": {
+  "set": "music",
+  "title": "Drum machine",
+  "depicts": "Box with eight pads and a knob",
+  "use": "Drum machine / beat maker",
+  "tags": [
+   "drum machine",
+   "beat maker",
+   "pads",
+   "beats",
+   "groovebox"
+  ]
+ },
+ "sampler": {
+  "set": "music",
+  "title": "Sampler",
+  "depicts": "Screen with a waveform above pads",
+  "use": "Sampler / samples",
+  "tags": [
+   "sampler",
+   "samples",
+   "chop",
+   "pads",
+   "mpc"
+  ]
+ },
+ "effects-pedal": {
+  "set": "music",
+  "title": "Effects pedal",
+  "depicts": "Stompbox with knobs and a footswitch",
+  "use": "Effects pedal / stompbox",
+  "tags": [
+   "effects pedal",
+   "stompbox",
+   "guitar pedal",
+   "distortion",
+   "fx"
+  ]
+ },
+ "loop-pedal": {
+  "set": "music",
+  "title": "Loop pedal",
+  "depicts": "Pedal with a circular arrow",
+  "use": "Looper / loop pedal",
+  "tags": [
+   "loop pedal",
+   "looper",
+   "loop",
+   "layer",
+   "live looping"
+  ]
+ },
+ "condenser-mic": {
+  "set": "music",
+  "title": "Condenser mic",
+  "depicts": "Large microphone in a shock mount",
+  "use": "Condenser microphone / vocal mic",
+  "tags": [
+   "condenser mic",
+   "studio mic",
+   "vocal mic",
+   "shock mount",
+   "recording"
+  ]
+ },
+ "pop-filter": {
+  "set": "music",
+  "title": "Pop filter",
+  "depicts": "Round screen on a bent arm",
+  "use": "Pop filter / vocal screen",
+  "tags": [
+   "pop filter",
+   "pop shield",
+   "vocals",
+   "plosives",
+   "screen"
+  ]
+ },
+ "boom-arm": {
+  "set": "music",
+  "title": "Boom arm",
+  "depicts": "Arm holding a microphone",
+  "use": "Boom arm / mic arm",
+  "tags": [
+   "boom arm",
+   "mic arm",
+   "podcast",
+   "stand",
+   "streaming"
+  ]
+ },
+ "reel-to-reel": {
+  "set": "music",
+  "title": "Reel to reel",
+  "depicts": "Tape deck with two reels",
+  "use": "Reel-to-reel / tape machine",
+  "tags": [
+   "reel to reel",
+   "tape machine",
+   "analogue",
+   "tape",
+   "vintage"
+  ]
+ },
+ "vu-meter": {
+  "set": "music",
+  "title": "VU meter",
+  "depicts": "Meter with a swinging needle",
+  "use": "VU meter / levels",
+  "tags": [
+   "vu meter",
+   "levels",
+   "meter",
+   "signal",
+   "analogue"
+  ]
+ },
+ "multitrack": {
+  "set": "music",
+  "title": "Multitrack",
+  "depicts": "Three stacked layers with a waveform",
+  "use": "Multitrack recording / tracks",
+  "tags": [
+   "multitrack",
+   "tracks",
+   "layers",
+   "recording",
+   "daw"
+  ]
+ },
+ "arrangement": {
+  "set": "music",
+  "title": "Arrangement",
+  "depicts": "Clips on three lanes beside a playhead",
+  "use": "Arrangement / song timeline",
+  "tags": [
+   "arrangement",
+   "timeline",
+   "song structure",
+   "clips",
+   "daw"
+  ]
+ },
+ "click-track": {
+  "set": "music",
+  "title": "Click track",
+  "depicts": "Headphones with a beat pulse",
+  "use": "Click track / count-in",
+  "tags": [
+   "click track",
+   "count in",
+   "tempo",
+   "bpm",
+   "metronome"
+  ]
+ },
+ "audio-cut": {
+  "set": "music",
+  "title": "Audio cut",
+  "depicts": "Waveform split by a marker",
+  "use": "Cut / split audio",
+  "tags": [
+   "audio cut",
+   "split",
+   "trim",
+   "edit",
+   "razor"
+  ]
+ },
+ "fade-in": {
+  "set": "music",
+  "title": "Fade in",
+  "depicts": "Waveform bars growing taller",
+  "use": "Fade in",
+  "tags": [
+   "fade in",
+   "ramp up",
+   "volume",
+   "envelope",
+   "intro"
+  ]
+ },
+ "fade-out": {
+  "set": "music",
+  "title": "Fade out",
+  "depicts": "Waveform bars shrinking",
+  "use": "Fade out",
+  "tags": [
+   "fade out",
+   "ramp down",
+   "volume",
+   "envelope",
+   "outro"
+  ]
+ },
+ "compressor": {
+  "set": "music",
+  "title": "Compressor",
+  "depicts": "Arrows squeezing a waveform",
+  "use": "Compressor / dynamics",
+  "tags": [
+   "compressor",
+   "dynamics",
+   "limiter",
+   "squash",
+   "level"
+  ]
+ },
+ "noise-gate": {
+  "set": "music",
+  "title": "Noise gate",
+  "depicts": "A waveform with a silent gap",
+  "use": "Noise gate / gate",
+  "tags": [
+   "noise gate",
+   "gate",
+   "threshold",
+   "noise",
+   "clean up"
+  ]
+ },
+ "reverb": {
+  "set": "music",
+  "title": "Reverb",
+  "depicts": "Sound source with spreading arcs",
+  "use": "Reverb / room",
+  "tags": [
+   "reverb",
+   "room",
+   "space",
+   "echo",
+   "effect"
+  ]
+ },
+ "echo": {
+  "set": "music",
+  "title": "Echo",
+  "depicts": "Three notes getting smaller",
+  "use": "Echo / delay",
+  "tags": [
+   "echo",
+   "delay",
+   "repeat",
+   "effect",
+   "slapback"
+  ]
+ },
+ "pitch-correct": {
+  "set": "music",
+  "title": "Pitch correction",
+  "depicts": "Note with a check badge",
+  "use": "Pitch correction / autotune",
+  "tags": [
+   "pitch correction",
+   "autotune",
+   "tuning",
+   "vocals",
+   "pitch"
+  ]
+ },
+ "stems": {
+  "set": "music",
+  "title": "Stems",
+  "depicts": "One line splitting into three",
+  "use": "Stems / split tracks",
+  "tags": [
+   "stems",
+   "split",
+   "tracks",
+   "separation",
+   "parts"
+  ]
+ },
+ "harmony": {
+  "set": "music",
+  "title": "Harmony",
+  "depicts": "Two notes together",
+  "use": "Harmony / layers",
+  "tags": [
+   "harmony",
+   "layers",
+   "voices",
+   "blend",
+   "chorus"
+  ]
+ },
+ "chord": {
+  "set": "music",
+  "title": "Chord",
+  "depicts": "Three piano keys pressed",
+  "use": "Chord / notes together",
+  "tags": [
+   "chord",
+   "notes",
+   "harmony",
+   "triad",
+   "theory"
+  ]
+ },
+ "vocal-take": {
+  "set": "music",
+  "title": "Vocal take",
+  "depicts": "Microphone beside waveform bars",
+  "use": "Vocal take / recording",
+  "tags": [
+   "vocal take",
+   "take",
+   "recording",
+   "vocals",
+   "record"
+  ]
+ },
+ "mastering": {
+  "set": "music",
+  "title": "Mastering",
+  "depicts": "Waveform with a star badge",
+  "use": "Mastering / final mix",
+  "tags": [
+   "mastering",
+   "final mix",
+   "master",
+   "polish",
+   "loudness"
+  ]
+ },
+ "audio-export": {
+  "set": "music",
+  "title": "Audio export",
+  "depicts": "Waveform with an up badge",
+  "use": "Export / bounce audio",
+  "tags": [
+   "audio export",
+   "bounce",
+   "export",
+   "render",
+   "mixdown"
+  ]
+ },
+ "music-release": {
+  "set": "music",
+  "title": "Music release",
+  "depicts": "Disc in front of its sleeve",
+  "use": "Release / new music",
+  "tags": [
+   "release",
+   "new music",
+   "drop",
+   "single",
+   "album out"
+  ]
+ },
+ "royalties": {
+  "set": "music",
+  "title": "Royalties",
+  "depicts": "Note with a coin badge",
+  "use": "Royalties / earnings",
+  "tags": [
+   "royalties",
+   "earnings",
+   "payout",
+   "rights",
+   "income"
+  ]
+ },
+ "top-chart": {
+  "set": "music",
+  "title": "Top chart",
+  "depicts": "Rising bars with a star",
+  "use": "Charts / top songs",
+  "tags": [
+   "top chart",
+   "charts",
+   "hits",
+   "ranking",
+   "top 10"
+  ]
+ },
+ "sound-library": {
+  "set": "music",
+  "title": "Sound library",
+  "depicts": "Shelf of spines, one leaning",
+  "use": "Sound library / sample packs",
+  "tags": [
+   "sound library",
+   "sample pack",
+   "presets",
+   "collection",
+   "library"
+  ]
+ },
+ "listeners": {
+  "set": "music",
+  "title": "Listeners",
+  "depicts": "Person wearing headphones",
+  "use": "Listeners / audience",
+  "tags": [
+   "listeners",
+   "audience",
+   "fans",
+   "streams",
+   "listen"
+  ]
+ },
+ "musician": {
+  "set": "music",
+  "title": "Musician",
+  "depicts": "Person with a note",
+  "use": "Musician / artist",
+  "tags": [
+   "musician",
+   "artist",
+   "performer",
+   "singer",
+   "player"
+  ]
+ },
+ "band": {
+  "set": "music",
+  "title": "Band",
+  "depicts": "Three people, one in front",
+  "use": "Band / group",
+  "tags": [
+   "band",
+   "group",
+   "ensemble",
+   "members",
+   "act"
+  ]
+ },
+ "songwriter": {
+  "set": "music",
+  "title": "Songwriter",
+  "depicts": "Pencil writing a note",
+  "use": "Songwriter / composer",
+  "tags": [
+   "songwriter",
+   "composer",
+   "write",
+   "lyrics",
+   "compose"
+  ]
+ },
+ "producer": {
+  "set": "music",
+  "title": "Producer",
+  "depicts": "Person with headphones behind a desk",
+  "use": "Producer / beat maker",
+  "tags": [
+   "producer",
+   "beat maker",
+   "engineer",
+   "studio",
+   "mix"
+  ]
+ },
+ "music-collab": {
+  "set": "music",
+  "title": "Music collab",
+  "depicts": "Two people sharing a note",
+  "use": "Collaboration / feature",
+  "tags": [
+   "collab",
+   "collaboration",
+   "feature",
+   "duet",
+   "co-write"
+  ]
+ },
+ "rehearsal": {
+  "set": "music",
+  "title": "Rehearsal",
+  "depicts": "Music stand with a refresh badge",
+  "use": "Rehearsal / practice",
+  "tags": [
+   "rehearsal",
+   "practice",
+   "run through",
+   "repeat",
+   "band"
+  ]
+ },
+ "dslr-camera": {
+  "set": "photo",
+  "title": "DSLR camera",
+  "depicts": "Camera with a prism hump and a big lens",
+  "use": "DSLR / pro camera",
+  "tags": [
+   "dslr",
+   "camera",
+   "pro camera",
+   "photography",
+   "shoot"
+  ]
+ },
+ "mirrorless-camera": {
+  "set": "photo",
+  "title": "Mirrorless camera",
+  "depicts": "Flat camera with an offset lens",
+  "use": "Mirrorless camera",
+  "tags": [
+   "mirrorless",
+   "camera",
+   "compact",
+   "photography",
+   "body"
+  ]
+ },
+ "film-camera": {
+  "set": "photo",
+  "title": "Film roll",
+  "depicts": "Film roll with its strip pulled out",
+  "use": "Film photography / 35mm",
+  "tags": [
+   "film",
+   "35mm",
+   "analogue",
+   "roll",
+   "negative"
+  ]
+ },
+ "instant-camera": {
+  "set": "photo",
+  "title": "Instant camera",
+  "depicts": "Box camera with a photo sliding out",
+  "use": "Instant camera / instant photo",
+  "tags": [
+   "instant camera",
+   "polaroid",
+   "instant photo",
+   "retro",
+   "print"
+  ]
+ },
+ "action-camera": {
+  "set": "photo",
+  "title": "Action camera",
+  "depicts": "Small boxy camera on a mount",
+  "use": "Action camera / POV",
+  "tags": [
+   "action camera",
+   "pov",
+   "sports camera",
+   "adventure",
+   "helmet cam"
+  ]
+ },
+ "camcorder": {
+  "set": "photo",
+  "title": "Camcorder",
+  "depicts": "Handheld camcorder",
+  "use": "Camcorder / home video",
+  "tags": [
+   "camcorder",
+   "video camera",
+   "home video",
+   "handycam",
+   "record"
+  ]
+ },
+ "cinema-camera": {
+  "set": "photo",
+  "title": "Cinema camera",
+  "depicts": "Movie camera with two reels on top",
+  "use": "Cinema camera / film shoot",
+  "tags": [
+   "cinema camera",
+   "film camera",
+   "production",
+   "rig",
+   "shoot"
+  ]
+ },
+ "camera-lens": {
+  "set": "photo",
+  "title": "Camera lens",
+  "depicts": "Lens barrel with a wider front",
+  "use": "Camera lens / glass",
+  "tags": [
+   "camera lens",
+   "lens",
+   "glass",
+   "prime",
+   "optics"
+  ]
+ },
+ "zoom-lens": {
+  "set": "photo",
+  "title": "Zoom lens",
+  "depicts": "Lens barrel extended in three stages",
+  "use": "Zoom lens / telephoto",
+  "tags": [
+   "zoom lens",
+   "telephoto",
+   "zoom",
+   "lens",
+   "focal length"
+  ]
+ },
+ "lens-cap": {
+  "set": "photo",
+  "title": "Lens cap",
+  "depicts": "Cap seen at an angle showing its rim",
+  "use": "Lens cap / cover",
+  "tags": [
+   "lens cap",
+   "cap",
+   "cover",
+   "protect",
+   "lens"
+  ]
+ },
+ "nd-filter": {
+  "set": "photo",
+  "title": "ND filter",
+  "depicts": "Round filter half dark",
+  "use": "ND filter / lens filter",
+  "tags": [
+   "nd filter",
+   "lens filter",
+   "neutral density",
+   "polariser",
+   "filter"
+  ]
+ },
+ "follow-focus": {
+  "set": "photo",
+  "title": "Follow focus",
+  "depicts": "Cinema camera with a gear under the lens",
+  "use": "Follow focus / focus pull",
+  "tags": [
+   "follow focus",
+   "focus pull",
+   "focus puller",
+   "gear",
+   "cinema"
+  ]
+ },
+ "tripod": {
+  "set": "photo",
+  "title": "Tripod",
+  "depicts": "Camera on three legs",
+  "use": "Tripod / stand",
+  "tags": [
+   "tripod",
+   "stand",
+   "support",
+   "steady",
+   "long exposure"
+  ]
+ },
+ "monopod": {
+  "set": "photo",
+  "title": "Monopod",
+  "depicts": "Camera on a single pole with a grip",
+  "use": "Monopod / pole",
+  "tags": [
+   "monopod",
+   "pole",
+   "support",
+   "sports",
+   "stick"
+  ]
+ },
+ "camera-slider": {
+  "set": "photo",
+  "title": "Camera slider",
+  "depicts": "Camera moving along a rail",
+  "use": "Camera slider / dolly shot",
+  "tags": [
+   "camera slider",
+   "slider",
+   "dolly",
+   "motion",
+   "rail"
+  ]
+ },
+ "gimbal": {
+  "set": "photo",
+  "title": "Gimbal",
+  "depicts": "Camera held by an arm on a handle",
+  "use": "Gimbal / stabiliser",
+  "tags": [
+   "gimbal",
+   "stabiliser",
+   "stabilizer",
+   "smooth",
+   "handheld"
+  ]
+ },
+ "camera-drone": {
+  "set": "photo",
+  "title": "Camera drone",
+  "depicts": "Quadcopter with a camera underneath",
+  "use": "Drone / aerial shot",
+  "tags": [
+   "drone",
+   "aerial",
+   "quadcopter",
+   "fpv",
+   "camera"
+  ]
+ },
+ "memory-card": {
+  "set": "photo",
+  "title": "Memory card",
+  "depicts": "SD card with contacts",
+  "use": "Memory card / storage",
+  "tags": [
+   "memory card",
+   "sd card",
+   "storage",
+   "card",
+   "cf express"
+  ]
+ },
+ "camera-battery": {
+  "set": "photo",
+  "title": "Camera battery",
+  "depicts": "Battery pack with two terminals and a bolt",
+  "use": "Camera battery / power",
+  "tags": [
+   "camera battery",
+   "battery",
+   "power",
+   "charge",
+   "spare"
+  ]
+ },
+ "camera-bag": {
+  "set": "photo",
+  "title": "Camera bag",
+  "depicts": "Shoulder bag with a lens on the front",
+  "use": "Camera bag / kit bag",
+  "tags": [
+   "camera bag",
+   "kit bag",
+   "gear bag",
+   "backpack",
+   "travel"
+  ]
+ },
+ "camera-strap": {
+  "set": "photo",
+  "title": "Camera strap",
+  "depicts": "Camera hanging on a person's chest",
+  "use": "Camera strap / neck strap",
+  "tags": [
+   "camera strap",
+   "neck strap",
+   "strap",
+   "carry",
+   "street"
+  ]
+ },
+ "shutter-release": {
+  "set": "photo",
+  "title": "Shutter release",
+  "depicts": "Remote with a button and a cable",
+  "use": "Shutter release / remote",
+  "tags": [
+   "shutter release",
+   "remote",
+   "trigger",
+   "cable release",
+   "timer"
+  ]
+ },
+ "light-meter": {
+  "set": "photo",
+  "title": "Light meter",
+  "depicts": "Handheld meter with a white dome",
+  "use": "Light meter / metering",
+  "tags": [
+   "light meter",
+   "metering",
+   "exposure meter",
+   "incident",
+   "measure"
+  ]
+ },
+ "viewfinder": {
+  "set": "photo",
+  "title": "Viewfinder",
+  "depicts": "Frame corners with a focus cross",
+  "use": "Viewfinder / framing",
+  "tags": [
+   "viewfinder",
+   "framing",
+   "frame",
+   "compose",
+   "focus"
+  ]
+ },
+ "shotgun-mic": {
+  "set": "photo",
+  "title": "Shotgun mic",
+  "depicts": "Microphone on top of a camera",
+  "use": "Shotgun mic / on-camera audio",
+  "tags": [
+   "shotgun mic",
+   "boom mic",
+   "on-camera mic",
+   "audio",
+   "directional"
+  ]
+ },
+ "softbox": {
+  "set": "photo",
+  "title": "Softbox",
+  "depicts": "Square softbox on a stand",
+  "use": "Softbox / studio light",
+  "tags": [
+   "softbox",
+   "studio light",
+   "diffuser",
+   "lighting",
+   "soft light"
+  ]
+ },
+ "ring-light": {
+  "set": "photo",
+  "title": "Ring light",
+  "depicts": "Ring of light with a phone in the middle",
+  "use": "Ring light / selfie light",
+  "tags": [
+   "ring light",
+   "selfie light",
+   "creator",
+   "beauty light",
+   "vlog"
+  ]
+ },
+ "led-panel": {
+  "set": "photo",
+  "title": "LED panel",
+  "depicts": "Flat panel covered in dots",
+  "use": "LED panel / video light",
+  "tags": [
+   "led panel",
+   "video light",
+   "continuous light",
+   "panel",
+   "fill light"
+  ]
+ },
+ "studio-strobe": {
+  "set": "photo",
+  "title": "Studio strobe",
+  "depicts": "Round flash head with a bolt",
+  "use": "Studio strobe / flash",
+  "tags": [
+   "studio strobe",
+   "flash",
+   "monolight",
+   "strobe",
+   "speedlight"
+  ]
+ },
+ "umbrella-light": {
+  "set": "photo",
+  "title": "Umbrella light",
+  "depicts": "Open umbrella with a lamp",
+  "use": "Umbrella light / shoot-through",
+  "tags": [
+   "umbrella light",
+   "umbrella",
+   "lighting",
+   "diffuse",
+   "studio"
+  ]
+ },
+ "light-stand": {
+  "set": "photo",
+  "title": "Barn door light",
+  "depicts": "Lamp with barn doors on a stand",
+  "use": "Continuous light / fresnel",
+  "tags": [
+   "fresnel",
+   "barn doors",
+   "continuous light",
+   "film light",
+   "tungsten"
+  ]
+ },
+ "reflector": {
+  "set": "photo",
+  "title": "Reflector",
+  "depicts": "Round reflector on a stand, half gold",
+  "use": "Reflector / bounce",
+  "tags": [
+   "reflector",
+   "bounce",
+   "fill",
+   "diffuser",
+   "lighting"
+  ]
+ },
+ "color-gel": {
+  "set": "photo",
+  "title": "Color gel",
+  "depicts": "Two filter sheets fanned out",
+  "use": "Color gel / lighting gel",
+  "tags": [
+   "color gel",
+   "gel",
+   "tint",
+   "lighting",
+   "rgb"
+  ]
+ },
+ "lighting-setup": {
+  "set": "photo",
+  "title": "Lighting setup",
+  "depicts": "Two softboxes either side of a person",
+  "use": "Three-point lighting / setup",
+  "tags": [
+   "lighting setup",
+   "three point",
+   "key light",
+   "fill light",
+   "plan"
+  ]
+ },
+ "backdrop": {
+  "set": "photo",
+  "title": "Backdrop",
+  "depicts": "Paper roll hung between two stands",
+  "use": "Backdrop / seamless paper",
+  "tags": [
+   "backdrop",
+   "seamless",
+   "paper roll",
+   "background",
+   "studio"
+  ]
+ },
+ "green-screen": {
+  "set": "photo",
+  "title": "Green screen",
+  "depicts": "Person on a screen with tracking marks",
+  "use": "Green screen / chroma key",
+  "tags": [
+   "green screen",
+   "chroma key",
+   "keying",
+   "composite",
+   "background"
+  ]
+ },
+ "golden-hour": {
+  "set": "photo",
+  "title": "Golden hour",
+  "depicts": "Setting sun with a clock badge",
+  "use": "Golden hour / magic hour",
+  "tags": [
+   "golden hour",
+   "magic hour",
+   "sunset",
+   "natural light",
+   "timing"
+  ]
+ },
+ "photo-shoot": {
+  "set": "photo",
+  "title": "Photo shoot",
+  "depicts": "Person lit by a flash",
+  "use": "Photo shoot / session",
+  "tags": [
+   "photo shoot",
+   "session",
+   "shoot",
+   "model",
+   "booking"
+  ]
+ },
+ "headshot": {
+  "set": "photo",
+  "title": "Headshot",
+  "depicts": "Head and shoulders inside frame corners",
+  "use": "Headshot / portrait",
+  "tags": [
+   "headshot",
+   "portrait",
+   "profile photo",
+   "face",
+   "linkedin"
+  ]
+ },
+ "model-release": {
+  "set": "photo",
+  "title": "Model release",
+  "depicts": "Signed form with a person",
+  "use": "Model release / consent",
+  "tags": [
+   "model release",
+   "consent",
+   "release form",
+   "permission",
+   "legal"
+  ]
+ },
+ "flat-lay": {
+  "set": "photo",
+  "title": "Flat lay",
+  "depicts": "Objects laid out seen from above",
+  "use": "Flat lay / top-down shot",
+  "tags": [
+   "flat lay",
+   "top down",
+   "overhead",
+   "styling",
+   "product"
+  ]
+ },
+ "rule-of-thirds": {
+  "set": "photo",
+  "title": "Rule of thirds",
+  "depicts": "Frame split in thirds with a point",
+  "use": "Rule of thirds / composition",
+  "tags": [
+   "rule of thirds",
+   "composition",
+   "grid",
+   "framing",
+   "guide"
+  ]
+ },
+ "focus-point": {
+  "set": "photo",
+  "title": "Focus point",
+  "depicts": "Frame with a focus square",
+  "use": "Focus point / autofocus",
+  "tags": [
+   "focus point",
+   "autofocus",
+   "af",
+   "focus",
+   "sharp"
+  ]
+ },
+ "exposure": {
+  "set": "photo",
+  "title": "Exposure",
+  "depicts": "Square split into plus and minus",
+  "use": "Exposure / compensation",
+  "tags": [
+   "exposure",
+   "compensation",
+   "ev",
+   "brightness",
+   "meter"
+  ]
+ },
+ "white-balance": {
+  "set": "photo",
+  "title": "White balance",
+  "depicts": "Thermometer beside a sun",
+  "use": "White balance / color temperature",
+  "tags": [
+   "white balance",
+   "color temperature",
+   "kelvin",
+   "warm",
+   "cool"
+  ]
+ },
+ "iso": {
+  "set": "photo",
+  "title": "ISO",
+  "depicts": "Sensor speckled with grain",
+  "use": "ISO / sensitivity",
+  "tags": [
+   "iso",
+   "sensitivity",
+   "grain",
+   "noise",
+   "sensor"
+  ]
+ },
+ "shutter-speed": {
+  "set": "photo",
+  "title": "Shutter speed",
+  "depicts": "Circle racing with speed lines",
+  "use": "Shutter speed / fast shutter",
+  "tags": [
+   "shutter speed",
+   "speed",
+   "freeze motion",
+   "fast",
+   "action"
+  ]
+ },
+ "depth-of-field": {
+  "set": "photo",
+  "title": "Depth of field",
+  "depicts": "Person in the focus zone, points outside it",
+  "use": "Depth of field / bokeh",
+  "tags": [
+   "depth of field",
+   "bokeh",
+   "blur",
+   "background blur",
+   "portrait mode"
+  ]
+ },
+ "burst-mode": {
+  "set": "photo",
+  "title": "Burst mode",
+  "depicts": "Stack of frames",
+  "use": "Burst mode / continuous shooting",
+  "tags": [
+   "burst mode",
+   "continuous",
+   "sequence",
+   "rapid fire",
+   "frames"
+  ]
+ },
+ "long-exposure": {
+  "set": "photo",
+  "title": "Long exposure",
+  "depicts": "Star trails circling a pole star",
+  "use": "Long exposure / star trails",
+  "tags": [
+   "long exposure",
+   "star trails",
+   "night",
+   "slow shutter",
+   "astro"
+  ]
+ },
+ "retouch": {
+  "set": "photo",
+  "title": "Retouch",
+  "depicts": "Photo with a sparkle badge",
+  "use": "Retouch / photo touch-up",
+  "tags": [
+   "retouch",
+   "touch up",
+   "edit photo",
+   "enhance",
+   "skin"
+  ]
+ },
+ "color-grade": {
+  "set": "photo",
+  "title": "Color grading",
+  "depicts": "Three color wheels",
+  "use": "Color grading / color correction",
+  "tags": [
+   "color grading",
+   "color correction",
+   "grade",
+   "wheels",
+   "look"
+  ]
+ },
+ "lut": {
+  "set": "photo",
+  "title": "LUT",
+  "depicts": "Cube showing its three faces",
+  "use": "LUT / color preset",
+  "tags": [
+   "lut",
+   "look up table",
+   "color preset",
+   "cube",
+   "look"
+  ]
+ },
+ "curves": {
+  "set": "photo",
+  "title": "Curves",
+  "depicts": "S-curve inside a square graph",
+  "use": "Curves / tone curve",
+  "tags": [
+   "curves",
+   "tone curve",
+   "contrast",
+   "levels",
+   "adjust"
+  ]
+ },
+ "histogram": {
+  "set": "photo",
+  "title": "Histogram",
+  "depicts": "Bars rising to a peak",
+  "use": "Histogram / exposure graph",
+  "tags": [
+   "histogram",
+   "levels",
+   "exposure",
+   "tones",
+   "graph"
+  ]
+ },
+ "raw-file": {
+  "set": "photo",
+  "title": "RAW file",
+  "depicts": "Page with a lens on it",
+  "use": "RAW file / camera file",
+  "tags": [
+   "raw file",
+   "raw",
+   "dng",
+   "camera file",
+   "negative"
+  ]
+ },
+ "contact-sheet": {
+  "set": "photo",
+  "title": "Contact sheet",
+  "depicts": "Sheet of thumbnails under a loupe",
+  "use": "Contact sheet / selects",
+  "tags": [
+   "contact sheet",
+   "selects",
+   "thumbnails",
+   "proofs",
+   "culling"
+  ]
+ },
+ "photo-print": {
+  "set": "photo",
+  "title": "Photo print",
+  "depicts": "Two photo prints",
+  "use": "Photo print / prints",
+  "tags": [
+   "photo print",
+   "prints",
+   "print",
+   "photo lab",
+   "polaroid"
+  ]
+ },
+ "watermark": {
+  "set": "photo",
+  "title": "Watermark",
+  "depicts": "Photo with a copyright mark",
+  "use": "Watermark / protect photos",
+  "tags": [
+   "watermark",
+   "protect",
+   "copyright",
+   "brand",
+   "overlay"
+  ]
+ },
+ "stock-photo": {
+  "set": "photo",
+  "title": "Stock photo",
+  "depicts": "Photo with a price tag",
+  "use": "Stock photo / buy image",
+  "tags": [
+   "stock photo",
+   "stock image",
+   "license",
+   "buy photo",
+   "library"
+  ]
+ },
+ "storyboard": {
+  "set": "photo",
+  "title": "Storyboard",
+  "depicts": "Four panels with captions",
+  "use": "Storyboard / shot plan",
+  "tags": [
+   "storyboard",
+   "shot plan",
+   "panels",
+   "pre-production",
+   "sketch"
+  ]
+ },
+ "shot-list": {
+  "set": "photo",
+  "title": "Shot list",
+  "depicts": "Clipboard with a checklist",
+  "use": "Shot list / coverage",
+  "tags": [
+   "shot list",
+   "coverage",
+   "checklist",
+   "plan",
+   "scenes"
+  ]
+ },
+ "call-sheet": {
+  "set": "photo",
+  "title": "Call sheet",
+  "depicts": "Page with a clock badge",
+  "use": "Call sheet / call time",
+  "tags": [
+   "call sheet",
+   "call time",
+   "schedule",
+   "crew",
+   "shoot day"
+  ]
+ },
+ "location-scout": {
+  "set": "photo",
+  "title": "Location scout",
+  "depicts": "Map pin with a lens inside",
+  "use": "Location scouting / shoot location",
+  "tags": [
+   "location scout",
+   "location",
+   "recce",
+   "shoot location",
+   "scouting"
+  ]
+ },
+ "rough-cut": {
+  "set": "photo",
+  "title": "Rough cut",
+  "depicts": "Two clips with a cut line between",
+  "use": "Rough cut / assembly edit",
+  "tags": [
+   "rough cut",
+   "assembly",
+   "edit",
+   "first cut",
+   "clips"
+  ]
+ },
+ "b-roll": {
+  "set": "photo",
+  "title": "B-roll",
+  "depicts": "Scenery frame with a play badge",
+  "use": "B-roll / cutaway footage",
+  "tags": [
+   "b-roll",
+   "cutaway",
+   "footage",
+   "stock footage",
+   "scenery"
+  ]
+ },
+ "slow-motion": {
+  "set": "photo",
+  "title": "Slow motion",
+  "depicts": "Cute snail",
+  "use": "Slow motion / slow-mo",
+  "tags": [
+   "slow motion",
+   "slow-mo",
+   "slow",
+   "high frame rate",
+   "speed"
+  ]
+ },
+ "timelapse": {
+  "set": "photo",
+  "title": "Timelapse",
+  "depicts": "Frame with a fast-forward mark",
+  "use": "Timelapse / time-lapse",
+  "tags": [
+   "timelapse",
+   "time-lapse",
+   "sped up",
+   "hyperlapse",
+   "sky"
+  ]
+ },
+ "frame-rate": {
+  "set": "photo",
+  "title": "Frame rate",
+  "depicts": "Three frames in a row with ticks",
+  "use": "Frame rate / fps",
+  "tags": [
+   "frame rate",
+   "fps",
+   "frames",
+   "smooth",
+   "video settings"
+  ]
+ },
+ "aspect-ratio": {
+  "set": "photo",
+  "title": "Aspect ratio",
+  "depicts": "Frame with two corner marks",
+  "use": "Aspect ratio / crop format",
+  "tags": [
+   "aspect ratio",
+   "format",
+   "vertical video",
+   "widescreen",
+   "ratio"
+  ]
+ },
+ "upscale": {
+  "set": "photo",
+  "title": "Upscale",
+  "depicts": "Small square growing into a big one",
+  "use": "Upscale / increase resolution",
+  "tags": [
+   "upscale",
+   "resolution",
+   "enlarge",
+   "super resolution",
+   "4k"
+  ]
+ },
+ "render-queue": {
+  "set": "photo",
+  "title": "Render queue",
+  "depicts": "Three jobs with progress bars",
+  "use": "Render queue / export jobs",
+  "tags": [
+   "render queue",
+   "render",
+   "jobs",
+   "progress",
+   "export"
+  ]
+ },
+ "transcode": {
+  "set": "photo",
+  "title": "Transcode",
+  "depicts": "Video with a refresh badge",
+  "use": "Transcode / convert video",
+  "tags": [
+   "transcode",
+   "convert",
+   "encode",
+   "proxy",
+   "format"
+  ]
+ },
+ "video-export": {
+  "set": "photo",
+  "title": "Video export",
+  "depicts": "Video with an up badge",
+  "use": "Export video / deliver",
+  "tags": [
+   "video export",
+   "export",
+   "deliver",
+   "upload",
+   "master"
+  ]
+ },
+ "client-proof": {
+  "set": "photo",
+  "title": "Client proof",
+  "depicts": "Photo with a check badge",
+  "use": "Client proofing / approval",
+  "tags": [
+   "client proof",
+   "proofing",
+   "approval",
+   "gallery",
+   "select"
+  ]
+ },
+ "donate": {
+  "set": "nonprofit",
+  "title": "Donate",
+  "depicts": "Open hand under a heart",
+  "use": "Donate / give",
+  "tags": [
+   "donate",
+   "give",
+   "donation",
+   "support",
+   "charity"
+  ]
+ },
+ "donation-box": {
+  "set": "nonprofit",
+  "title": "Donation box",
+  "depicts": "Box with a slot and a coin dropping in",
+  "use": "Donation box / collection",
+  "tags": [
+   "donation box",
+   "collection",
+   "donate",
+   "coins",
+   "charity box"
+  ]
+ },
+ "collection-tin": {
+  "set": "nonprofit",
+  "title": "Collection tin",
+  "depicts": "Round tin with a heart label",
+  "use": "Collection tin / street collection",
+  "tags": [
+   "collection tin",
+   "bucket",
+   "street collection",
+   "donate",
+   "coins"
+  ]
+ },
+ "recurring-donation": {
+  "set": "nonprofit",
+  "title": "Recurring donation",
+  "depicts": "Heart with a refresh badge",
+  "use": "Recurring donation / monthly giving",
+  "tags": [
+   "recurring donation",
+   "monthly giving",
+   "regular gift",
+   "subscription",
+   "direct debit"
+  ]
+ },
+ "spare-change": {
+  "set": "nonprofit",
+  "title": "Spare change",
+  "depicts": "Two coins with a heart",
+  "use": "Spare change / round-up giving",
+  "tags": [
+   "spare change",
+   "round up",
+   "micro donation",
+   "coins",
+   "give"
+  ]
+ },
+ "pledge": {
+  "set": "nonprofit",
+  "title": "Pledge",
+  "depicts": "Card with a heart and a signature line",
+  "use": "Pledge / commitment",
+  "tags": [
+   "pledge",
+   "commitment",
+   "promise",
+   "sign up",
+   "support"
+  ]
+ },
+ "matching-gift": {
+  "set": "nonprofit",
+  "title": "Matching gift",
+  "depicts": "Two hearts side by side",
+  "use": "Matching gift / double your donation",
+  "tags": [
+   "matching gift",
+   "match",
+   "double",
+   "employer match",
+   "give"
+  ]
+ },
+ "tax-deductible": {
+  "set": "nonprofit",
+  "title": "Tax deductible",
+  "depicts": "Receipt with a percent badge",
+  "use": "Tax deductible / gift aid",
+  "tags": [
+   "tax deductible",
+   "gift aid",
+   "tax relief",
+   "receipt",
+   "write-off"
+  ]
+ },
+ "donation-receipt": {
+  "set": "nonprofit",
+  "title": "Donation receipt",
+  "depicts": "Torn receipt with a heart",
+  "use": "Donation receipt / thank you",
+  "tags": [
+   "donation receipt",
+   "receipt",
+   "record",
+   "tax",
+   "confirmation"
+  ]
+ },
+ "donor": {
+  "set": "nonprofit",
+  "title": "Donor",
+  "depicts": "Person with a heart badge",
+  "use": "Donor / supporter",
+  "tags": [
+   "donor",
+   "supporter",
+   "giver",
+   "member",
+   "patron"
+  ]
+ },
+ "major-donor": {
+  "set": "nonprofit",
+  "title": "Major donor",
+  "depicts": "Person with a star badge",
+  "use": "Major donor / philanthropist",
+  "tags": [
+   "major donor",
+   "philanthropist",
+   "patron",
+   "vip",
+   "benefactor"
+  ]
+ },
+ "p2p-fundraising": {
+  "set": "nonprofit",
+  "title": "Peer fundraising",
+  "depicts": "Two people sharing a heart",
+  "use": "Peer-to-peer fundraising",
+  "tags": [
+   "peer to peer",
+   "p2p",
+   "fundraise",
+   "team",
+   "friends"
+  ]
+ },
+ "bequest": {
+  "set": "nonprofit",
+  "title": "Legacy gift",
+  "depicts": "Will with a heart seal",
+  "use": "Legacy gift / gift in a will",
+  "tags": [
+   "legacy",
+   "bequest",
+   "will",
+   "in memory",
+   "planned giving"
+  ]
+ },
+ "donor-wall": {
+  "set": "nonprofit",
+  "title": "Donor wall",
+  "depicts": "Wall of name plaques under a heart",
+  "use": "Donor wall / recognition",
+  "tags": [
+   "donor wall",
+   "recognition",
+   "plaque",
+   "thank you",
+   "supporters"
+  ]
+ },
+ "in-kind-donation": {
+  "set": "nonprofit",
+  "title": "In-kind donation",
+  "depicts": "Open box with a heart",
+  "use": "In-kind donation / goods",
+  "tags": [
+   "in-kind",
+   "goods",
+   "donate items",
+   "box",
+   "supplies"
+  ]
+ },
+ "clothing-donation": {
+  "set": "nonprofit",
+  "title": "Clothing donation",
+  "depicts": "T-shirt with a heart",
+  "use": "Clothing donation / clothes bank",
+  "tags": [
+   "clothing donation",
+   "clothes",
+   "clothes bank",
+   "donate",
+   "coat drive"
+  ]
+ },
+ "food-donation": {
+  "set": "nonprofit",
+  "title": "Food donation",
+  "depicts": "Grocery bag with a heart",
+  "use": "Food donation / food drive",
+  "tags": [
+   "food donation",
+   "food drive",
+   "groceries",
+   "donate",
+   "pantry"
+  ]
+ },
+ "toy-donation": {
+  "set": "nonprofit",
+  "title": "Toy donation",
+  "depicts": "Toy box with blocks and a heart",
+  "use": "Toy donation / toy drive",
+  "tags": [
+   "toy donation",
+   "toy drive",
+   "teddy",
+   "kids",
+   "christmas"
+  ]
+ },
+ "fundraiser": {
+  "set": "nonprofit",
+  "title": "Fundraiser",
+  "depicts": "Goal thermometer filling up",
+  "use": "Fundraiser / fundraising goal",
+  "tags": [
+   "fundraiser",
+   "fundraising goal",
+   "target",
+   "progress",
+   "appeal"
+  ]
+ },
+ "crowdfunding": {
+  "set": "nonprofit",
+  "title": "Crowdfunding",
+  "depicts": "Three people above a progress bar",
+  "use": "Crowdfunding / crowd donations",
+  "tags": [
+   "crowdfunding",
+   "crowd",
+   "backers",
+   "campaign",
+   "goal"
+  ]
+ },
+ "charity-run": {
+  "set": "nonprofit",
+  "title": "Charity run",
+  "depicts": "Race bib with a heart",
+  "use": "Charity run / sponsored race",
+  "tags": [
+   "charity run",
+   "sponsored run",
+   "marathon",
+   "race bib",
+   "challenge"
+  ]
+ },
+ "bake-sale": {
+  "set": "nonprofit",
+  "title": "Bake sale",
+  "depicts": "Cupcake with a heart on top",
+  "use": "Bake sale / community fundraiser",
+  "tags": [
+   "bake sale",
+   "cupcake",
+   "cake",
+   "fundraiser",
+   "school"
+  ]
+ },
+ "charity-auction": {
+  "set": "nonprofit",
+  "title": "Charity auction",
+  "depicts": "Gavel with a heart",
+  "use": "Charity auction / silent auction",
+  "tags": [
+   "charity auction",
+   "silent auction",
+   "bid",
+   "gavel",
+   "fundraiser"
+  ]
+ },
+ "raffle": {
+  "set": "nonprofit",
+  "title": "Raffle",
+  "depicts": "Ticket with a heart",
+  "use": "Raffle / prize draw",
+  "tags": [
+   "raffle",
+   "prize draw",
+   "lottery",
+   "ticket",
+   "tombola"
+  ]
+ },
+ "gala-dinner": {
+  "set": "nonprofit",
+  "title": "Gala dinner",
+  "depicts": "Plate with a heart between fork and knife",
+  "use": "Gala dinner / benefit dinner",
+  "tags": [
+   "gala",
+   "benefit dinner",
+   "fundraising dinner",
+   "banquet",
+   "event"
+  ]
+ },
+ "volunteer": {
+  "set": "nonprofit",
+  "title": "Volunteer",
+  "depicts": "Person with a heart on their chest",
+  "use": "Volunteer / helper",
+  "tags": [
+   "volunteer",
+   "helper",
+   "give time",
+   "community",
+   "support"
+  ]
+ },
+ "volunteer-signup": {
+  "set": "nonprofit",
+  "title": "Volunteer sign-up",
+  "depicts": "Clipboard with a heart",
+  "use": "Volunteer sign-up / register",
+  "tags": [
+   "volunteer signup",
+   "register",
+   "sign up",
+   "form",
+   "join"
+  ]
+ },
+ "volunteer-shift": {
+  "set": "nonprofit",
+  "title": "Volunteer shift",
+  "depicts": "Clipboard with a clock badge",
+  "use": "Volunteer shift / rota",
+  "tags": [
+   "volunteer shift",
+   "rota",
+   "schedule",
+   "roster",
+   "slot"
+  ]
+ },
+ "volunteer-hours": {
+  "set": "nonprofit",
+  "title": "Volunteer hours",
+  "depicts": "Heart with a clock badge",
+  "use": "Volunteer hours / time given",
+  "tags": [
+   "volunteer hours",
+   "time given",
+   "hours",
+   "log",
+   "impact"
+  ]
+ },
+ "peer-support": {
+  "set": "nonprofit",
+  "title": "Peer support",
+  "depicts": "Two people, one with an arm around the other",
+  "use": "Peer support / buddy",
+  "tags": [
+   "peer support",
+   "buddy",
+   "befriending",
+   "mentor",
+   "together"
+  ]
+ },
+ "support-group": {
+  "set": "nonprofit",
+  "title": "Support group",
+  "depicts": "Four people around a heart",
+  "use": "Support group / circle",
+  "tags": [
+   "support group",
+   "circle",
+   "group therapy",
+   "meeting",
+   "community"
+  ]
+ },
+ "youth-program": {
+  "set": "nonprofit",
+  "title": "Youth program",
+  "depicts": "Child with a star above",
+  "use": "Youth program / kids club",
+  "tags": [
+   "youth program",
+   "kids club",
+   "young people",
+   "after school",
+   "youth work"
+  ]
+ },
+ "elder-support": {
+  "set": "nonprofit",
+  "title": "Elder support",
+  "depicts": "Rocking chair with a heart",
+  "use": "Elder support / older people",
+  "tags": [
+   "elder support",
+   "older people",
+   "seniors",
+   "befriending",
+   "care"
+  ]
+ },
+ "outreach": {
+  "set": "nonprofit",
+  "title": "Outreach",
+  "depicts": "Hand holding up a person",
+  "use": "Outreach / support services",
+  "tags": [
+   "outreach",
+   "support",
+   "homeless",
+   "services",
+   "help"
+  ]
+ },
+ "helpline": {
+  "set": "nonprofit",
+  "title": "Helpline",
+  "depicts": "Headset with a heart",
+  "use": "Helpline / support line",
+  "tags": [
+   "helpline",
+   "hotline",
+   "support line",
+   "crisis line",
+   "call"
+  ]
+ },
+ "food-bank": {
+  "set": "nonprofit",
+  "title": "Food bank",
+  "depicts": "Shelf of cans above a box with a heart",
+  "use": "Food bank / pantry",
+  "tags": [
+   "food bank",
+   "pantry",
+   "food parcel",
+   "hunger",
+   "groceries"
+  ]
+ },
+ "soup-kitchen": {
+  "set": "nonprofit",
+  "title": "Soup kitchen",
+  "depicts": "Steaming bowl",
+  "use": "Soup kitchen / free meals",
+  "tags": [
+   "soup kitchen",
+   "free meals",
+   "hot meal",
+   "hunger",
+   "food"
+  ]
+ },
+ "meal-delivery": {
+  "set": "nonprofit",
+  "title": "Meal delivery",
+  "depicts": "Covered dish with speed lines",
+  "use": "Meal delivery / meals on wheels",
+  "tags": [
+   "meal delivery",
+   "meals on wheels",
+   "deliver",
+   "food parcel",
+   "drop off"
+  ]
+ },
+ "community-fridge": {
+  "set": "nonprofit",
+  "title": "Community fridge",
+  "depicts": "Fridge with a heart",
+  "use": "Community fridge / free food",
+  "tags": [
+   "community fridge",
+   "free food",
+   "food sharing",
+   "waste",
+   "neighbourhood"
+  ]
+ },
+ "clean-water": {
+  "set": "nonprofit",
+  "title": "Clean water",
+  "depicts": "Tap with a drop",
+  "use": "Clean water / water access",
+  "tags": [
+   "clean water",
+   "water access",
+   "tap",
+   "well",
+   "sanitation"
+  ]
+ },
+ "hygiene-kit": {
+  "set": "nonprofit",
+  "title": "Hygiene kit",
+  "depicts": "Soap with bubbles and a toothbrush",
+  "use": "Hygiene kit / toiletries",
+  "tags": [
+   "hygiene kit",
+   "toiletries",
+   "soap",
+   "toothbrush",
+   "dignity"
+  ]
+ },
+ "care-package": {
+  "set": "nonprofit",
+  "title": "Care package",
+  "depicts": "Parcel with a heart above",
+  "use": "Care package / relief parcel",
+  "tags": [
+   "care package",
+   "relief parcel",
+   "aid box",
+   "hamper",
+   "support"
+  ]
+ },
+ "refugee-aid": {
+  "set": "nonprofit",
+  "title": "Refugee aid",
+  "depicts": "Tent with a door and a heart flag",
+  "use": "Refugee aid / displaced people",
+  "tags": [
+   "refugee aid",
+   "displaced",
+   "asylum",
+   "camp",
+   "humanitarian"
+  ]
+ },
+ "animal-rescue": {
+  "set": "nonprofit",
+  "title": "Animal rescue",
+  "depicts": "Paw print inside a heart",
+  "use": "Animal rescue / shelter",
+  "tags": [
+   "animal rescue",
+   "animal shelter",
+   "adopt",
+   "pets",
+   "welfare"
+  ]
+ },
+ "community-garden": {
+  "set": "nonprofit",
+  "title": "Community garden",
+  "depicts": "Raised bed with three plants",
+  "use": "Community garden / allotment",
+  "tags": [
+   "community garden",
+   "allotment",
+   "grow",
+   "green space",
+   "planting"
+  ]
+ },
+ "litter-pick": {
+  "set": "nonprofit",
+  "title": "Litter pick",
+  "depicts": "Litter grabber holding a can",
+  "use": "Litter pick / clean-up",
+  "tags": [
+   "litter pick",
+   "clean up",
+   "beach clean",
+   "volunteer",
+   "environment"
+  ]
+ },
+ "awareness-ribbon": {
+  "set": "nonprofit",
+  "title": "Awareness ribbon",
+  "depicts": "Looped ribbon",
+  "use": "Awareness ribbon / cause",
+  "tags": [
+   "awareness ribbon",
+   "ribbon",
+   "cause",
+   "support",
+   "campaign"
+  ]
+ },
+ "advocacy": {
+  "set": "nonprofit",
+  "title": "Advocacy",
+  "depicts": "Megaphone with a heart",
+  "use": "Advocacy / campaigning",
+  "tags": [
+   "advocacy",
+   "campaign",
+   "speak up",
+   "awareness",
+   "voice"
+  ]
+ },
+ "mutual-aid": {
+  "set": "nonprofit",
+  "title": "Mutual aid",
+  "depicts": "Heart inside two circling arrows",
+  "use": "Mutual aid / neighbours helping",
+  "tags": [
+   "mutual aid",
+   "neighbours",
+   "solidarity",
+   "share",
+   "community"
+  ]
+ },
+ "education-fund": {
+  "set": "nonprofit",
+  "title": "Education fund",
+  "depicts": "Graduation cap with a coin badge",
+  "use": "Education fund / bursary",
+  "tags": [
+   "education fund",
+   "bursary",
+   "scholarship",
+   "school fees",
+   "learning"
+  ]
+ },
+ "mission": {
+  "set": "nonprofit",
+  "title": "Mission",
+  "depicts": "Target with a heart at the centre",
+  "use": "Mission / purpose",
+  "tags": [
+   "mission",
+   "purpose",
+   "goal",
+   "aim",
+   "values"
+  ]
+ },
+ "theory-of-change": {
+  "set": "nonprofit",
+  "title": "Theory of change",
+  "depicts": "Circle leading to a square leading to a heart",
+  "use": "Theory of change / logic model",
+  "tags": [
+   "theory of change",
+   "logic model",
+   "outcomes",
+   "pathway",
+   "impact"
+  ]
+ },
+ "cause-tag": {
+  "set": "nonprofit",
+  "title": "Cause",
+  "depicts": "Tag with a heart",
+  "use": "Cause / cause area",
+  "tags": [
+   "cause",
+   "cause area",
+   "tag",
+   "category",
+   "issue"
+  ]
+ },
+ "global-goals": {
+  "set": "nonprofit",
+  "title": "Global goals",
+  "depicts": "Globe with a heart badge",
+  "use": "Global goals / international aid",
+  "tags": [
+   "global goals",
+   "sdgs",
+   "international",
+   "worldwide",
+   "aid"
+  ]
+ },
+ "recipient": {
+  "set": "nonprofit",
+  "title": "Recipient",
+  "depicts": "Open hand under a box with a heart",
+  "use": "Recipient / beneficiary",
+  "tags": [
+   "recipient",
+   "beneficiary",
+   "client",
+   "service user",
+   "receives"
+  ]
+ },
+ "ambassador": {
+  "set": "nonprofit",
+  "title": "Ambassador",
+  "depicts": "Person wearing a sash",
+  "use": "Ambassador / patron",
+  "tags": [
+   "ambassador",
+   "patron",
+   "champion",
+   "spokesperson",
+   "celebrity"
+  ]
+ },
+ "grant-application": {
+  "set": "nonprofit",
+  "title": "Grant application",
+  "depicts": "Page with a coin badge",
+  "use": "Grant application / funding bid",
+  "tags": [
+   "grant application",
+   "funding bid",
+   "proposal",
+   "apply",
+   "funder"
+  ]
+ },
+ "grant-award": {
+  "set": "nonprofit",
+  "title": "Grant award",
+  "depicts": "Medal with a heart and ribbon tails",
+  "use": "Grant award / funding awarded",
+  "tags": [
+   "grant award",
+   "funding",
+   "award",
+   "grant",
+   "win"
+  ]
+ },
+ "microloan": {
+  "set": "nonprofit",
+  "title": "Microloan",
+  "depicts": "Hand under a coin",
+  "use": "Microloan / microfinance",
+  "tags": [
+   "microloan",
+   "microfinance",
+   "loan",
+   "growth",
+   "small business"
+  ]
+ },
+ "endowment": {
+  "set": "nonprofit",
+  "title": "Endowment",
+  "depicts": "Columned building with a pediment",
+  "use": "Endowment / foundation",
+  "tags": [
+   "endowment",
+   "foundation",
+   "trust",
+   "invested",
+   "long term"
+  ]
+ },
+ "restricted-fund": {
+  "set": "nonprofit",
+  "title": "Restricted fund",
+  "depicts": "Coin with a shield badge",
+  "use": "Restricted fund / ring-fenced",
+  "tags": [
+   "restricted fund",
+   "ring fenced",
+   "designated",
+   "earmarked",
+   "fund"
+  ]
+ },
+ "fund-allocation": {
+  "set": "nonprofit",
+  "title": "Fund allocation",
+  "depicts": "Pie with one slice filled",
+  "use": "Fund allocation / where money goes",
+  "tags": [
+   "fund allocation",
+   "spending",
+   "breakdown",
+   "budget",
+   "pie"
+  ]
+ },
+ "board-of-trustees": {
+  "set": "nonprofit",
+  "title": "Board of trustees",
+  "depicts": "Six people around a table",
+  "use": "Board of trustees / governance",
+  "tags": [
+   "board of trustees",
+   "trustees",
+   "board",
+   "governance",
+   "directors"
+  ]
+ },
+ "annual-report": {
+  "set": "nonprofit",
+  "title": "Annual report",
+  "depicts": "Bound report with a bar chart",
+  "use": "Annual report / accounts",
+  "tags": [
+   "annual report",
+   "accounts",
+   "report",
+   "review",
+   "trustees report"
+  ]
+ },
+ "charity-registration": {
+  "set": "nonprofit",
+  "title": "Charity registration",
+  "depicts": "Certificate with a rosette",
+  "use": "Charity registration / registered charity",
+  "tags": [
+   "charity registration",
+   "registered charity",
+   "certificate",
+   "status",
+   "nonprofit"
+  ]
+ },
+ "transparency": {
+  "set": "nonprofit",
+  "title": "Transparency",
+  "depicts": "Page with an eye",
+  "use": "Transparency / open accounts",
+  "tags": [
+   "transparency",
+   "open books",
+   "accountability",
+   "trust",
+   "disclosure"
+  ]
+ },
+ "needs-assessment": {
+  "set": "nonprofit",
+  "title": "Needs assessment",
+  "depicts": "Clipboard with a question badge",
+  "use": "Needs assessment / survey",
+  "tags": [
+   "needs assessment",
+   "survey",
+   "research",
+   "consultation",
+   "evaluate"
+  ]
+ },
+ "impact-report": {
+  "set": "nonprofit",
+  "title": "Impact report",
+  "depicts": "Page with bars and a heart",
+  "use": "Impact report / outcomes",
+  "tags": [
+   "impact report",
+   "outcomes",
+   "results",
+   "evaluation",
+   "report"
+  ]
+ },
+ "impact-metrics": {
+  "set": "nonprofit",
+  "title": "Impact metrics",
+  "depicts": "Rising bars with a heart",
+  "use": "Impact metrics / KPIs",
+  "tags": [
+   "impact metrics",
+   "kpi",
+   "measure",
+   "outcomes",
+   "data"
+  ]
+ },
+ "campaign-progress": {
+  "set": "nonprofit",
+  "title": "Campaign progress",
+  "depicts": "Heart inside a ring three quarters full",
+  "use": "Campaign progress / appeal total",
+  "tags": [
+   "campaign progress",
+   "appeal",
+   "progress",
+   "target",
+   "raised"
+  ]
+ },
+ "charity-rating": {
+  "set": "nonprofit",
+  "title": "Charity rating",
+  "depicts": "Heart above three stars",
+  "use": "Charity rating / reviews",
+  "tags": [
+   "charity rating",
+   "rating",
+   "reviews",
+   "trust score",
+   "stars"
+  ]
+ },
+ "donor-database": {
+  "set": "nonprofit",
+  "title": "Donor database",
+  "depicts": "Database with a heart badge",
+  "use": "Donor database / CRM",
+  "tags": [
+   "donor database",
+   "crm",
+   "supporters",
+   "records",
+   "contacts"
+  ]
+ },
+ "donor-thanks": {
+  "set": "nonprofit",
+  "title": "Donor thanks",
+  "depicts": "Card with a heart and a sparkle",
+  "use": "Thank donors / stewardship",
+  "tags": [
+   "thank you",
+   "donor thanks",
+   "stewardship",
+   "card",
+   "gratitude"
+  ]
+ },
+ "partnership": {
+  "set": "nonprofit",
+  "title": "Partnership",
+  "depicts": "Two puzzle pieces joined",
+  "use": "Partnership / collaboration",
+  "tags": [
+   "partnership",
+   "collaboration",
+   "partner",
+   "alliance",
+   "joint"
+  ]
+ },
+ "social-enterprise": {
+  "set": "nonprofit",
+  "title": "Social enterprise",
+  "depicts": "Shop front with a heart",
+  "use": "Social enterprise / charity shop",
+  "tags": [
+   "social enterprise",
+   "charity shop",
+   "shop",
+   "trade",
+   "business for good"
+  ]
  }
 }
