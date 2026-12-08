@@ -13202,7 +13202,7 @@
  "discussion": {
   "set": "education",
   "title": "Discussion",
-  "depicts": "Two overlapping bubbles",
+  "depicts": "Two people under a speech bubble",
   "use": "Forum",
   "tags": [
    "discussion",
@@ -13449,13 +13449,13 @@
  "library-loan": {
   "set": "education",
   "title": "Library loan",
-  "depicts": "Book with a clock",
+  "depicts": "Hand holding out a book",
   "use": "Borrowed items",
   "tags": [
    "library loan",
    "borrow",
    "book",
-   "clock",
+   "hand",
    "due"
   ]
  },
@@ -13839,12 +13839,12 @@
  "study-timer": {
   "set": "education",
   "title": "Study timer",
-  "depicts": "Book with a clock",
+  "depicts": "Stopwatch over an open book",
   "use": "Study timer",
   "tags": [
    "study timer",
    "focus",
-   "clock",
+   "stopwatch",
    "book",
    "pomodoro"
   ]
@@ -14736,7 +14736,7 @@
  "skill-badge": {
   "set": "people-hr",
   "title": "Skill badge",
-  "depicts": "Badge with a ribbon",
+  "depicts": "Rosette with a check",
   "use": "Skill badge",
   "tags": [
    "skill badge",
@@ -15750,12 +15750,12 @@
  "traffic-delay": {
   "set": "transportation",
   "title": "Traffic delay",
-  "depicts": "Two cars with a clock badge",
+  "depicts": "Traffic light with a clock badge",
   "use": "Delays / congestion",
   "tags": [
    "traffic delay",
    "traffic jam",
-   "car",
+   "traffic light",
    "clock",
    "delay"
   ]
@@ -23044,7 +23044,7 @@
  "standing-charge": {
   "set": "energy",
   "title": "Standing charge",
-  "depicts": "Calendar with a coin badge",
+  "depicts": "Bolt beside a coin",
   "use": "Standing / daily charge",
   "tags": [
    "standing charge",
@@ -24305,14 +24305,14 @@
  "divorce": {
   "set": "legal",
   "title": "Divorce",
-  "depicts": "Broken heart",
+  "depicts": "Two rings split by a dashed line",
   "use": "Divorce / separation",
   "tags": [
    "divorce",
    "separation",
    "split",
    "family law",
-   "broken heart"
+   "rings"
   ]
  },
  "custody": {
@@ -29818,7 +29818,7 @@
  "package-detected": {
   "set": "smart-home",
   "title": "Package detected",
-  "depicts": "Box with a bell badge",
+  "depicts": "Parcel at the front door",
   "use": "Package detected / delivery alert",
   "tags": [
    "package detected",
@@ -32003,12 +32003,12 @@
  "machine-guard": {
   "set": "manufacturing",
   "title": "Machine guard",
-  "depicts": "Mesh guard panel",
+  "depicts": "Gear behind a striped barrier",
   "use": "Machine guarding",
   "tags": [
    "machine guard",
    "guarding",
-   "mesh",
+   "barrier",
    "enclosure",
    "safety"
   ]
@@ -34591,7 +34591,7 @@
  "skin": {
   "set": "gaming",
   "title": "Skin",
-  "depicts": "Figure with a sparkle badge",
+  "depicts": "Person half recoloured",
   "use": "Skin / cosmetic",
   "tags": [
    "skin",
@@ -34956,7 +34956,7 @@
  "season-pass": {
   "set": "gaming",
   "title": "Season pass",
-  "depicts": "Ticket with a star",
+  "depicts": "Pass with a star and a progress track",
   "use": "Season pass / battle pass",
   "tags": [
    "season pass",
