@@ -46782,5 +46782,980 @@
    "magic",
    "kids"
   ]
+ },
+ "event-create": {
+  "set": "events",
+  "title": "Create event",
+  "depicts": "Calendar with a sparkle",
+  "use": "Create an event",
+  "tags": [
+   "create event",
+   "new event",
+   "plan",
+   "host",
+   "event"
+  ]
+ },
+ "event-budget": {
+  "set": "events",
+  "title": "Event budget",
+  "depicts": "Calendar with a coin badge",
+  "use": "Event budget / costs",
+  "tags": [
+   "event budget",
+   "costs",
+   "spend",
+   "planning",
+   "finance"
+  ]
+ },
+ "event-reminder": {
+  "set": "events",
+  "title": "Event reminder",
+  "depicts": "Calendar with a bell badge",
+  "use": "Event reminder / notification",
+  "tags": [
+   "event reminder",
+   "reminder",
+   "notification",
+   "alert",
+   "upcoming"
+  ]
+ },
+ "save-the-date": {
+  "set": "events",
+  "title": "Save the date",
+  "depicts": "Calendar with a star",
+  "use": "Save the date / announcement",
+  "tags": [
+   "save the date",
+   "announcement",
+   "wedding",
+   "date",
+   "invite"
+  ]
+ },
+ "session-slot": {
+  "set": "events",
+  "title": "Session slot",
+  "depicts": "Calendar with one highlighted block",
+  "use": "Session slot / time slot",
+  "tags": [
+   "session slot",
+   "time slot",
+   "timetable",
+   "schedule",
+   "booking"
+  ]
+ },
+ "agenda": {
+  "set": "events",
+  "title": "Agenda",
+  "depicts": "Page of time slots with markers",
+  "use": "Agenda / programme",
+  "tags": [
+   "agenda",
+   "programme",
+   "schedule",
+   "timetable",
+   "sessions"
+  ]
+ },
+ "run-of-show": {
+  "set": "events",
+  "title": "Run of show",
+  "depicts": "Cue list with a right badge",
+  "use": "Run of show / cue sheet",
+  "tags": [
+   "run of show",
+   "cue sheet",
+   "running order",
+   "timings",
+   "production"
+  ]
+ },
+ "invitation": {
+  "set": "events",
+  "title": "Invitation",
+  "depicts": "Envelope with a heart seal",
+  "use": "Invitation / invite",
+  "tags": [
+   "invitation",
+   "invite",
+   "card",
+   "party",
+   "wedding"
+  ]
+ },
+ "rsvp": {
+  "set": "events",
+  "title": "RSVP",
+  "depicts": "Card with a tick and a cross",
+  "use": "RSVP / reply to invite",
+  "tags": [
+   "rsvp",
+   "reply",
+   "attending",
+   "yes or no",
+   "invite"
+  ]
+ },
+ "guest-list": {
+  "set": "events",
+  "title": "Guest list",
+  "depicts": "Clipboard with ticked names",
+  "use": "Guest list / attendees",
+  "tags": [
+   "guest list",
+   "attendees",
+   "names",
+   "door list",
+   "checklist"
+  ]
+ },
+ "plus-one": {
+  "set": "events",
+  "title": "Plus one",
+  "depicts": "Two people with a plus between",
+  "use": "Plus one / bring a guest",
+  "tags": [
+   "plus one",
+   "guest",
+   "bring a friend",
+   "companion",
+   "invite"
+  ]
+ },
+ "attendee": {
+  "set": "events",
+  "title": "Attendee",
+  "depicts": "Person wearing a lanyard badge",
+  "use": "Attendee / delegate",
+  "tags": [
+   "attendee",
+   "delegate",
+   "participant",
+   "guest",
+   "lanyard"
+  ]
+ },
+ "organizer": {
+  "set": "events",
+  "title": "Organiser",
+  "depicts": "Person with a clipboard",
+  "use": "Organiser / event host",
+  "tags": [
+   "organiser",
+   "organizer",
+   "host",
+   "planner",
+   "coordinator"
+  ]
+ },
+ "speaker-lineup": {
+  "set": "events",
+  "title": "Speaker line-up",
+  "depicts": "Three people with a star over the middle",
+  "use": "Speaker line-up / headliners",
+  "tags": [
+   "speaker lineup",
+   "line-up",
+   "speakers",
+   "headliners",
+   "panel"
+  ]
+ },
+ "venue": {
+  "set": "events",
+  "title": "Venue",
+  "depicts": "Theatre with a lit sign",
+  "use": "Venue / event space",
+  "tags": [
+   "venue",
+   "event space",
+   "hall",
+   "location",
+   "space"
+  ]
+ },
+ "venue-booking": {
+  "set": "events",
+  "title": "Venue booking",
+  "depicts": "Hall with a check badge",
+  "use": "Venue booking / reserve a space",
+  "tags": [
+   "venue booking",
+   "reserve space",
+   "book venue",
+   "hire",
+   "location"
+  ]
+ },
+ "stage-layout": {
+  "set": "events",
+  "title": "Stage layout",
+  "depicts": "Stage above rows of seats",
+  "use": "Stage layout / room set-up",
+  "tags": [
+   "stage layout",
+   "room setup",
+   "theatre style",
+   "floor plan",
+   "seating"
+  ]
+ },
+ "seating-chart": {
+  "set": "events",
+  "title": "Seating chart",
+  "depicts": "Two round tables with chairs",
+  "use": "Seating chart / table plan",
+  "tags": [
+   "seating chart",
+   "table plan",
+   "tables",
+   "guests",
+   "banquet"
+  ]
+ },
+ "place-card": {
+  "set": "events",
+  "title": "Place card",
+  "depicts": "Folded name card",
+  "use": "Place card / name card",
+  "tags": [
+   "place card",
+   "name card",
+   "table card",
+   "seating",
+   "wedding"
+  ]
+ },
+ "catering": {
+  "set": "events",
+  "title": "Catering",
+  "depicts": "Cloche with steam",
+  "use": "Catering / food service",
+  "tags": [
+   "catering",
+   "food service",
+   "buffet",
+   "meal",
+   "banquet"
+  ]
+ },
+ "event-supplies": {
+  "set": "events",
+  "title": "Event supplies",
+  "depicts": "Box with a sparkle badge",
+  "use": "Event supplies / rentals",
+  "tags": [
+   "event supplies",
+   "rentals",
+   "decor",
+   "equipment",
+   "kit"
+  ]
+ },
+ "bunting": {
+  "set": "events",
+  "title": "Bunting",
+  "depicts": "String of triangle flags",
+  "use": "Bunting / decorations",
+  "tags": [
+   "bunting",
+   "decorations",
+   "flags",
+   "celebration",
+   "garland"
+  ]
+ },
+ "dress-code": {
+  "set": "events",
+  "title": "Dress code",
+  "depicts": "Shirt collar with a tie",
+  "use": "Dress code / attire",
+  "tags": [
+   "dress code",
+   "attire",
+   "black tie",
+   "formal",
+   "smart"
+  ]
+ },
+ "event-cancelled": {
+  "set": "events",
+  "title": "Event cancelled",
+  "depicts": "Ticket with an x badge",
+  "use": "Event cancelled",
+  "tags": [
+   "event cancelled",
+   "cancelled",
+   "called off",
+   "refund",
+   "event"
+  ]
+ },
+ "event-postponed": {
+  "set": "events",
+  "title": "Event postponed",
+  "depicts": "Calendar with a right badge",
+  "use": "Event postponed / rescheduled",
+  "tags": [
+   "event postponed",
+   "rescheduled",
+   "new date",
+   "delayed",
+   "event"
+  ]
+ },
+ "ticket-tier": {
+  "set": "events",
+  "title": "Ticket tiers",
+  "depicts": "Three tickets stacked",
+  "use": "Ticket tiers / price levels",
+  "tags": [
+   "ticket tiers",
+   "price levels",
+   "ticket types",
+   "general",
+   "premium"
+  ]
+ },
+ "vip-ticket": {
+  "set": "events",
+  "title": "VIP ticket",
+  "depicts": "Ticket with a crown",
+  "use": "VIP ticket / premium access",
+  "tags": [
+   "vip ticket",
+   "premium",
+   "vip",
+   "exclusive",
+   "upgrade"
+  ]
+ },
+ "early-bird": {
+  "set": "events",
+  "title": "Early bird",
+  "depicts": "Cute bird on a ticket",
+  "use": "Early bird ticket / discount",
+  "tags": [
+   "early bird",
+   "early access",
+   "discount",
+   "pre-sale",
+   "ticket"
+  ]
+ },
+ "group-ticket": {
+  "set": "events",
+  "title": "Group ticket",
+  "depicts": "Ticket with three heads",
+  "use": "Group ticket / bundle",
+  "tags": [
+   "group ticket",
+   "bundle",
+   "family ticket",
+   "party",
+   "group"
+  ]
+ },
+ "ticket-transfer": {
+  "set": "events",
+  "title": "Ticket transfer",
+  "depicts": "Ticket under an arcing arrow",
+  "use": "Ticket transfer / send ticket",
+  "tags": [
+   "ticket transfer",
+   "send ticket",
+   "gift ticket",
+   "share",
+   "pass on"
+  ]
+ },
+ "resale-ticket": {
+  "set": "events",
+  "title": "Resale ticket",
+  "depicts": "Ticket with a coin badge",
+  "use": "Ticket resale / marketplace",
+  "tags": [
+   "resale",
+   "ticket resale",
+   "marketplace",
+   "sell ticket",
+   "secondary"
+  ]
+ },
+ "ticket-discount": {
+  "set": "events",
+  "title": "Ticket discount",
+  "depicts": "Ticket with a percent badge",
+  "use": "Ticket discount / promo code",
+  "tags": [
+   "ticket discount",
+   "promo code",
+   "offer",
+   "deal",
+   "sale"
+  ]
+ },
+ "event-waitlist": {
+  "set": "events",
+  "title": "Event waitlist",
+  "depicts": "Ticket with a clock badge",
+  "use": "Event waitlist / waiting list",
+  "tags": [
+   "waitlist",
+   "waiting list",
+   "queue",
+   "sold out",
+   "notify"
+  ]
+ },
+ "ticket-refund": {
+  "set": "events",
+  "title": "Ticket refund",
+  "depicts": "Ticket with a return arrow",
+  "use": "Ticket refund / money back",
+  "tags": [
+   "ticket refund",
+   "refund",
+   "money back",
+   "cancel",
+   "return"
+  ]
+ },
+ "event-check-in": {
+  "set": "events",
+  "title": "Event check-in",
+  "depicts": "Ticket with a check badge",
+  "use": "Event check-in / admitted",
+  "tags": [
+   "event check-in",
+   "admitted",
+   "scanned",
+   "entry",
+   "arrived"
+  ]
+ },
+ "sold-out": {
+  "set": "events",
+  "title": "Sold out",
+  "depicts": "Ticket with a band across it",
+  "use": "Sold out / no tickets left",
+  "tags": [
+   "sold out",
+   "no tickets",
+   "full",
+   "capacity",
+   "unavailable"
+  ]
+ },
+ "ticket-scan": {
+  "set": "events",
+  "title": "Ticket scan",
+  "depicts": "Ticket inside scan brackets",
+  "use": "Ticket scan / scan to enter",
+  "tags": [
+   "ticket scan",
+   "scan",
+   "barcode",
+   "validate",
+   "entry"
+  ]
+ },
+ "will-call": {
+  "set": "events",
+  "title": "Will call",
+  "depicts": "Ticket with a name",
+  "use": "Will call / collect at the door",
+  "tags": [
+   "will call",
+   "collect tickets",
+   "guest name",
+   "pickup",
+   "box office"
+  ]
+ },
+ "ticket-window": {
+  "set": "events",
+  "title": "Ticket window",
+  "depicts": "Window with a person behind the counter",
+  "use": "Ticket window / box office",
+  "tags": [
+   "ticket window",
+   "box office",
+   "tickets",
+   "counter",
+   "kiosk"
+  ]
+ },
+ "event-app": {
+  "set": "events",
+  "title": "Event app",
+  "depicts": "Phone with a ticket on its screen",
+  "use": "Event app / mobile pass",
+  "tags": [
+   "event app",
+   "mobile pass",
+   "wallet",
+   "phone ticket",
+   "app"
+  ]
+ },
+ "wristband": {
+  "set": "events",
+  "title": "Wristband",
+  "depicts": "Band loop with a chip",
+  "use": "Wristband / festival band",
+  "tags": [
+   "wristband",
+   "festival band",
+   "entry band",
+   "rfid",
+   "access"
+  ]
+ },
+ "access-pass": {
+  "set": "events",
+  "title": "Access pass",
+  "depicts": "Photo pass on a lanyard",
+  "use": "Access pass / accreditation",
+  "tags": [
+   "access pass",
+   "accreditation",
+   "credential",
+   "lanyard",
+   "all access"
+  ]
+ },
+ "backstage-pass": {
+  "set": "events",
+  "title": "Backstage pass",
+  "depicts": "Lanyard card with a star",
+  "use": "Backstage pass / crew access",
+  "tags": [
+   "backstage pass",
+   "crew",
+   "artist",
+   "all access",
+   "vip"
+  ]
+ },
+ "badge-print": {
+  "set": "events",
+  "title": "Badge printing",
+  "depicts": "Printer with a badge coming out",
+  "use": "Badge printing / on-site badges",
+  "tags": [
+   "badge print",
+   "name badge",
+   "printer",
+   "registration",
+   "on-site"
+  ]
+ },
+ "queue-line": {
+  "set": "events",
+  "title": "Queue line",
+  "depicts": "Posts joined by a rope",
+  "use": "Queue line / stanchions",
+  "tags": [
+   "queue line",
+   "stanchion",
+   "rope barrier",
+   "line",
+   "entry"
+  ]
+ },
+ "turnstile": {
+  "set": "events",
+  "title": "Turnstile",
+  "depicts": "Gate post with two arms",
+  "use": "Turnstile / entry gate",
+  "tags": [
+   "turnstile",
+   "entry gate",
+   "barrier",
+   "access control",
+   "gate"
+  ]
+ },
+ "re-entry": {
+  "set": "events",
+  "title": "Re-entry",
+  "depicts": "Door with a refresh badge",
+  "use": "Re-entry / pass out",
+  "tags": [
+   "re-entry",
+   "pass out",
+   "readmission",
+   "return",
+   "door"
+  ]
+ },
+ "bag-check": {
+  "set": "events",
+  "title": "Bag check",
+  "depicts": "Bag under a magnifier",
+  "use": "Bag check / security",
+  "tags": [
+   "bag check",
+   "security",
+   "search",
+   "screening",
+   "bag policy"
+  ]
+ },
+ "cloakroom": {
+  "set": "events",
+  "title": "Cloakroom",
+  "depicts": "Hanger with a number tag",
+  "use": "Cloakroom / coat check",
+  "tags": [
+   "cloakroom",
+   "coat check",
+   "wardrobe",
+   "hanger",
+   "coats"
+  ]
+ },
+ "capacity-counter": {
+  "set": "events",
+  "title": "Capacity",
+  "depicts": "People beside a nearly full bar",
+  "use": "Capacity / attendance count",
+  "tags": [
+   "capacity",
+   "attendance",
+   "headcount",
+   "occupancy",
+   "limit"
+  ]
+ },
+ "stage": {
+  "set": "events",
+  "title": "Stage",
+  "depicts": "Curtains open over a stage",
+  "use": "Stage / main stage",
+  "tags": [
+   "stage",
+   "main stage",
+   "performance",
+   "show",
+   "theatre"
+  ]
+ },
+ "emcee": {
+  "set": "events",
+  "title": "Emcee",
+  "depicts": "Host holding a microphone",
+  "use": "Emcee / host / MC",
+  "tags": [
+   "emcee",
+   "mc",
+   "host",
+   "presenter",
+   "compere"
+  ]
+ },
+ "keynote": {
+  "set": "events",
+  "title": "Keynote",
+  "depicts": "Speaker beside a big screen",
+  "use": "Keynote / main talk",
+  "tags": [
+   "keynote",
+   "main talk",
+   "presentation",
+   "speaker",
+   "conference"
+  ]
+ },
+ "panel-discussion": {
+  "set": "events",
+  "title": "Panel discussion",
+  "depicts": "Three people behind a table",
+  "use": "Panel discussion / panel",
+  "tags": [
+   "panel discussion",
+   "panel",
+   "debate",
+   "q&a",
+   "speakers"
+  ]
+ },
+ "breakout-room": {
+  "set": "events",
+  "title": "Breakout room",
+  "depicts": "Two rooms with a person in each",
+  "use": "Breakout rooms / sessions",
+  "tags": [
+   "breakout room",
+   "breakout",
+   "sessions",
+   "split",
+   "tracks"
+  ]
+ },
+ "workshop": {
+  "set": "events",
+  "title": "Workshop",
+  "depicts": "Board covered in sticky notes",
+  "use": "Workshop / hands-on session",
+  "tags": [
+   "workshop",
+   "hands-on",
+   "session",
+   "brainstorm",
+   "training"
+  ]
+ },
+ "networking": {
+  "set": "events",
+  "title": "Networking",
+  "depicts": "Three people joined in a network",
+  "use": "Networking / meet attendees",
+  "tags": [
+   "networking",
+   "meet",
+   "connections",
+   "mingle",
+   "contacts"
+  ]
+ },
+ "exhibitor": {
+  "set": "events",
+  "title": "Exhibitor",
+  "depicts": "Person behind a counter",
+  "use": "Exhibitor / expo stand",
+  "tags": [
+   "exhibitor",
+   "expo",
+   "stand",
+   "trade show",
+   "booth"
+  ]
+ },
+ "sponsor": {
+  "set": "events",
+  "title": "Sponsor",
+  "depicts": "Banner with a star",
+  "use": "Sponsor / partner",
+  "tags": [
+   "sponsor",
+   "partner",
+   "backer",
+   "brand",
+   "support"
+  ]
+ },
+ "hybrid-event": {
+  "set": "events",
+  "title": "Hybrid event",
+  "depicts": "Person in front of a screen with another person",
+  "use": "Hybrid event / in person and online",
+  "tags": [
+   "hybrid event",
+   "in person and online",
+   "virtual",
+   "remote",
+   "stream"
+  ]
+ },
+ "event-photographer": {
+  "set": "events",
+  "title": "Event photographer",
+  "depicts": "Camera with a flash",
+  "use": "Event photography / press",
+  "tags": [
+   "event photographer",
+   "photography",
+   "press",
+   "photos",
+   "coverage"
+  ]
+ },
+ "photo-booth": {
+  "set": "events",
+  "title": "Photo booth",
+  "depicts": "Strip of three photos",
+  "use": "Photo booth / photo strip",
+  "tags": [
+   "photo booth",
+   "photo strip",
+   "selfie",
+   "fun",
+   "party"
+  ]
+ },
+ "dance-floor": {
+  "set": "events",
+  "title": "Dance floor",
+  "depicts": "Disco ball on a string",
+  "use": "Dance floor / disco",
+  "tags": [
+   "dance floor",
+   "disco",
+   "party",
+   "dj",
+   "nightlife"
+  ]
+ },
+ "fireworks": {
+  "set": "events",
+  "title": "Fireworks",
+  "depicts": "Firework burst with sparks",
+  "use": "Fireworks / celebration",
+  "tags": [
+   "fireworks",
+   "celebration",
+   "new year",
+   "display",
+   "finale"
+  ]
+ },
+ "award-ceremony": {
+  "set": "events",
+  "title": "Award ceremony",
+  "depicts": "Medal on a ribbon",
+  "use": "Award ceremony / prize",
+  "tags": [
+   "award ceremony",
+   "awards",
+   "prize",
+   "winner",
+   "medal"
+  ]
+ },
+ "after-party": {
+  "set": "events",
+  "title": "After party",
+  "depicts": "Cocktail glass with a sparkle",
+  "use": "After party / drinks",
+  "tags": [
+   "after party",
+   "drinks",
+   "reception",
+   "celebration",
+   "cocktails"
+  ]
+ },
+ "food-stall": {
+  "set": "events",
+  "title": "Food stall",
+  "depicts": "Stall with a scalloped awning",
+  "use": "Food stall / vendor",
+  "tags": [
+   "food stall",
+   "vendor",
+   "food truck",
+   "market",
+   "street food"
+  ]
+ },
+ "info-desk": {
+  "set": "events",
+  "title": "Info desk",
+  "depicts": "Counter under an i sign",
+  "use": "Information desk / help point",
+  "tags": [
+   "info desk",
+   "information",
+   "help point",
+   "help desk",
+   "reception"
+  ]
+ },
+ "event-security": {
+  "set": "events",
+  "title": "Event security",
+  "depicts": "Person with a shield badge",
+  "use": "Event security / steward",
+  "tags": [
+   "event security",
+   "steward",
+   "security",
+   "staff",
+   "safety"
+  ]
+ },
+ "first-aid-tent": {
+  "set": "events",
+  "title": "First aid tent",
+  "depicts": "Open tent with a cross",
+  "use": "First aid tent / medical point",
+  "tags": [
+   "first aid tent",
+   "medical",
+   "first aid",
+   "help",
+   "welfare"
+  ]
+ },
+ "event-map": {
+  "set": "events",
+  "title": "Event map",
+  "depicts": "Map with a star",
+  "use": "Event map / site plan",
+  "tags": [
+   "event map",
+   "site plan",
+   "venue map",
+   "wayfinding",
+   "festival map"
+  ]
+ },
+ "feedback-survey": {
+  "set": "events",
+  "title": "Feedback survey",
+  "depicts": "Smiling face with a star badge",
+  "use": "Feedback survey / rate the event",
+  "tags": [
+   "feedback",
+   "survey",
+   "rating",
+   "satisfaction",
+   "review"
+  ]
+ },
+ "event-recap": {
+  "set": "events",
+  "title": "Event recap",
+  "depicts": "Screen with a play mark and a refresh badge",
+  "use": "Event recap / highlights",
+  "tags": [
+   "event recap",
+   "highlights",
+   "replay",
+   "video",
+   "summary"
+  ]
+ },
+ "event-stats": {
+  "set": "events",
+  "title": "Event stats",
+  "depicts": "Bars with heads on top",
+  "use": "Event stats / attendance",
+  "tags": [
+   "event stats",
+   "attendance",
+   "analytics",
+   "turnout",
+   "report"
+  ]
+ },
+ "countdown": {
+  "set": "events",
+  "title": "Countdown",
+  "depicts": "Stopwatch with a slice left",
+  "use": "Countdown / time left",
+  "tags": [
+   "countdown",
+   "time left",
+   "starts in",
+   "timer",
+   "launch"
+  ]
  }
 }
