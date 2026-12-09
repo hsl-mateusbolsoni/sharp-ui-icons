@@ -57,7 +57,7 @@
  "air-traffic-control": {
   "set": "core",
   "title": "Air traffic control",
-  "depicts": "Control tower",
+  "depicts": "Control tower with cab windows",
   "use": "Airport / control tower",
   "tags": [
    "tower",
@@ -1863,7 +1863,7 @@
  "cloud-moon": {
   "set": "core",
   "title": "Cloud moon",
-  "depicts": "Moon behind a cloud",
+  "depicts": "Crescent moon beside a cloud",
   "use": "Cloudy night",
   "tags": [
    "cloud",
@@ -2007,7 +2007,7 @@
  "color-palette": {
   "set": "core",
   "title": "Color palette",
-  "depicts": "Painter's palette",
+  "depicts": "Palette with a thumb notch",
   "use": "Theme / colors",
   "tags": [
    "palette",
@@ -3787,7 +3787,7 @@
  "galaxy": {
   "set": "core",
   "title": "Galaxy",
-  "depicts": "Spiral galaxy",
+  "depicts": "Spiral galaxy with two stars",
   "use": "Space / universe",
   "tags": [
    "galaxy",
@@ -4048,7 +4048,7 @@
  "goggles": {
   "set": "core",
   "title": "Goggles",
-  "depicts": "Safety goggles",
+  "depicts": "Goggles with a strap",
   "use": "Eye protection / lab",
   "tags": [
    "goggles",
@@ -4450,7 +4450,7 @@
  "hourglass": {
   "set": "core",
   "title": "Hourglass",
-  "depicts": "Hourglass",
+  "depicts": "Hourglass with sand in both halves",
   "use": "Waiting / time left",
   "tags": [
    "hourglass",
@@ -4776,7 +4776,7 @@
  "lectern": {
   "set": "core",
   "title": "Lectern",
-  "depicts": "Speaker's lectern",
+  "depicts": "Lectern with a microphone",
   "use": "Speech / presentation",
   "tags": [
    "lectern",
@@ -5487,7 +5487,7 @@
  "megaphone": {
   "set": "core",
   "title": "Megaphone",
-  "depicts": "Megaphone",
+  "depicts": "Megaphone with a grip",
   "use": "Announcement",
   "tags": [
    "megaphone",
@@ -5941,7 +5941,7 @@
  "pencil-ruler": {
   "set": "core",
   "title": "Pencil ruler",
-  "depicts": "Pencil crossing a ruler",
+  "depicts": "Ruler beside a pencil",
   "use": "Design tools",
   "tags": [
    "pencil",
@@ -7907,7 +7907,7 @@
  "tip-jar": {
   "set": "core",
   "title": "Tip jar",
-  "depicts": "Jar with a heart and a coin above",
+  "depicts": "Jar with a heart and two coins",
   "use": "Tips / gratuity",
   "tags": [
    "tip",
@@ -7959,7 +7959,7 @@
  "toilet-paper": {
   "set": "core",
   "title": "Toilet paper",
-  "depicts": "Roll of toilet paper",
+  "depicts": "Roll with a hanging sheet",
   "use": "Restroom / supplies",
   "tags": [
    "toilet paper",
