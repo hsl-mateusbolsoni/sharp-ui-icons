@@ -13098,7 +13098,7 @@
  "campus-map": {
   "set": "education",
   "title": "Campus map",
-  "depicts": "Map with a cap",
+  "depicts": "Folded map with a cap",
   "use": "Campus map",
   "tags": [
    "campus map",
