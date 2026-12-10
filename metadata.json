@@ -12163,7 +12163,7 @@
  "color-swatch": {
   "set": "commerce",
   "title": "Color swatch",
-  "depicts": "Fanned color swatches",
+  "depicts": "Fanned colour swatches",
   "use": "Color options",
   "tags": [
    "color",
@@ -12371,7 +12371,7 @@
  "installments": {
   "set": "commerce",
   "title": "Installments",
-  "depicts": "Card with a segmented bar",
+  "depicts": "Circle in four parts, one paid",
   "use": "Pay in installments",
   "tags": [
    "installments",
@@ -12449,7 +12449,7 @@
  "open-sign": {
   "set": "commerce",
   "title": "Open sign",
-  "depicts": "Hanging \"open\" sign",
+  "depicts": "Hanging sign",
   "use": "Store open",
   "tags": [
    "open sign",
@@ -12527,7 +12527,7 @@
  "out-of-stock": {
   "set": "commerce",
   "title": "Out of stock",
-  "depicts": "Empty shelf",
+  "depicts": "Shelves with an empty spot",
   "use": "Sold out",
   "tags": [
    "out of stock",
@@ -12553,7 +12553,7 @@
  "perfume": {
   "set": "commerce",
   "title": "Perfume",
-  "depicts": "Perfume bottle",
+  "depicts": "Perfume bottle with a spray",
   "use": "Beauty / fragrance",
   "tags": [
    "perfume",
@@ -12618,7 +12618,7 @@
  "price-scanner": {
   "set": "commerce",
   "title": "Price scanner",
-  "depicts": "Handheld price scanner",
+  "depicts": "Handheld scanner with a beam",
   "use": "Scan a price",
   "tags": [
    "price scanner",
@@ -12644,7 +12644,7 @@
  "product-catalog": {
   "set": "commerce",
   "title": "Product catalog",
-  "depicts": "Grid of tagged items",
+  "depicts": "Open catalog with products",
   "use": "Catalog",
   "tags": [
    "catalog",
@@ -12683,7 +12683,7 @@
  "product-variant": {
   "set": "commerce",
   "title": "Product variant",
-  "depicts": "Three swatches",
+  "depicts": "T-shirt with colour dots",
   "use": "Color / size options",
   "tags": [
    "variant",
@@ -12709,7 +12709,7 @@
  "refund": {
   "set": "commerce",
   "title": "Refund",
-  "depicts": "Coin with a back arrow",
+  "depicts": "Banknote with a back arrow",
   "use": "Refund issued",
   "tags": [
    "refund",
@@ -12864,7 +12864,7 @@
  "stock-low": {
   "set": "commerce",
   "title": "Stock low",
-  "depicts": "Shelf with one item and an alert",
+  "depicts": "Shelves with one item and an alert",
   "use": "Low stock",
   "tags": [
    "low stock",
@@ -12916,7 +12916,7 @@
  "subscription-box": {
   "set": "commerce",
   "title": "Subscription box",
-  "depicts": "Box with a circular arrow",
+  "depicts": "Box inside circular arrows",
   "use": "Subscribe & save",
   "tags": [
    "subscription box",
