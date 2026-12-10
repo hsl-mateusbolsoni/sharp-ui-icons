@@ -10824,7 +10824,7 @@
  "seal-number": {
   "set": "logistics",
   "title": "Seal number",
-  "depicts": "Tag with a number",
+  "depicts": "Numbered seal shaped like a padlock",
   "use": "Seal number",
   "tags": [
    "seal",
