@@ -11500,7 +11500,7 @@
  "joint-account": {
   "set": "finance",
   "title": "Joint account",
-  "depicts": "Two people with a card",
+  "depicts": "Card with two people",
   "use": "Joint account",
   "tags": [
    "joint account",
@@ -11643,7 +11643,7 @@
  "pension": {
   "set": "finance",
   "title": "Pension",
-  "depicts": "Person with a coin",
+  "depicts": "Person with a cane and a coin",
   "use": "Pension / retirement",
   "tags": [
    "pension",
@@ -11734,7 +11734,7 @@
  "round-up": {
   "set": "finance",
   "title": "Round up",
-  "depicts": "Coin with an up arrow",
+  "depicts": "Stack of coins with one more above and an up arrow",
   "use": "Round-up savings",
   "tags": [
    "round up",
