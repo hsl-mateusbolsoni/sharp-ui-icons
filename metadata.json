@@ -11019,7 +11019,7 @@
  "atm": {
   "set": "finance",
   "title": "Atm",
-  "depicts": "Cash machine with a note",
+  "depicts": "Cash machine with a screen, keys and a slot",
   "use": "ATM / cash machine",
   "tags": [
    "atm",
@@ -11136,7 +11136,7 @@
  "cash-withdrawal": {
   "set": "finance",
   "title": "Cash withdrawal",
-  "depicts": "ATM with a banknote",
+  "depicts": "Banknote out of a slot with a down arrow",
   "use": "Withdraw cash",
   "tags": [
    "cash withdrawal",
@@ -11188,7 +11188,7 @@
  "coin": {
   "set": "finance",
   "title": "Coin",
-  "depicts": "Coin with an edge ring",
+  "depicts": "Coin with a milled edge",
   "use": "Money / balance",
   "tags": [
    "coin",
@@ -11201,7 +11201,7 @@
  "coins-stack": {
   "set": "finance",
   "title": "Coins stack",
-  "depicts": "Stacked coins",
+  "depicts": "Two stacks of coins",
   "use": "Savings / balance",
   "tags": [
    "coins",
@@ -11305,7 +11305,7 @@
  "deposit": {
   "set": "finance",
   "title": "Deposit",
-  "depicts": "Coin going into a tray",
+  "depicts": "Coin and an arrow into a tray",
   "use": "Deposit",
   "tags": [
    "deposit",
@@ -11331,7 +11331,7 @@
  "dividend": {
   "set": "finance",
   "title": "Dividend",
-  "depicts": "Pie with a coin badge",
+  "depicts": "Pie chart with a slice pulled out",
   "use": "Dividends",
   "tags": [
    "dividend",
@@ -11370,7 +11370,7 @@
  "gold-bar": {
   "set": "finance",
   "title": "Gold bar",
-  "depicts": "Stacked gold bars",
+  "depicts": "Three stacked gold bars",
   "use": "Gold / assets",
   "tags": [
    "gold",
@@ -11409,7 +11409,7 @@
  "insurance-policy": {
   "set": "finance",
   "title": "Insurance policy",
-  "depicts": "Shield with a coin",
+  "depicts": "Document with a shield",
   "use": "Insurance",
   "tags": [
    "insurance",
@@ -11513,7 +11513,7 @@
  "loan": {
   "set": "finance",
   "title": "Loan",
-  "depicts": "Coin over an open hand with a calendar",
+  "depicts": "Coin and a percent sign above an open hand",
   "use": "Loans",
   "tags": [
    "loan",
@@ -11526,7 +11526,7 @@
  "money-bag": {
   "set": "finance",
   "title": "Money bag",
-  "depicts": "Sack with a knot and a coin",
+  "depicts": "Tied sack with a coin",
   "use": "Funds",
   "tags": [
    "money bag",
@@ -11552,7 +11552,7 @@
  "overdraft": {
   "set": "finance",
   "title": "Overdraft",
-  "depicts": "Card with a minus",
+  "depicts": "Card with a minus badge",
   "use": "Overdraft",
   "tags": [
    "overdraft",
@@ -11721,7 +11721,7 @@
  "request-money": {
   "set": "finance",
   "title": "Request money",
-  "depicts": "Open hand with a coin",
+  "depicts": "Coin above an open hand with a down arrow",
   "use": "Request payment",
   "tags": [
    "request money",
@@ -11773,7 +11773,7 @@
  "scheduled-transfer": {
   "set": "finance",
   "title": "Scheduled transfer",
-  "depicts": "Transfer arrows with a calendar badge",
+  "depicts": "Calendar with an arrow",
   "use": "Scheduled transfer",
   "tags": [
    "scheduled transfer",
@@ -11786,7 +11786,7 @@
  "sepa-transfer": {
   "set": "finance",
   "title": "Sepa transfer",
-  "depicts": "Two arrows between stars",
+  "depicts": "Two arrows inside a ring of stars",
   "use": "SEPA transfer",
   "tags": [
    "sepa",
@@ -11825,7 +11825,7 @@
  "split-bill": {
   "set": "finance",
   "title": "Split bill",
-  "depicts": "Receipt divided in two",
+  "depicts": "Receipt with a splitting arrow",
   "use": "Split expense",
   "tags": [
    "split bill",
@@ -11916,7 +11916,7 @@
  "tip": {
   "set": "finance",
   "title": "Tip",
-  "depicts": "Coin above a hand",
+  "depicts": "Coin and a heart above an open hand",
   "use": "Tip / gratuity",
   "tags": [
    "tip",
