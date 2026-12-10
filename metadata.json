@@ -11955,7 +11955,7 @@
  "virtual-card": {
   "set": "finance",
   "title": "Virtual card",
-  "depicts": "Card with a dashed outline",
+  "depicts": "Card with a globe",
   "use": "Virtual card",
   "tags": [
    "virtual card",
