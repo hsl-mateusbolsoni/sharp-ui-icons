@@ -10486,7 +10486,7 @@
  "load-truck": {
   "set": "logistics",
   "title": "Load truck",
-  "depicts": "Open truck with a box going in",
+  "depicts": "Down arrow into a side-view truck",
   "use": "Loading",
   "tags": [
    "load truck",
