@@ -10097,7 +10097,7 @@
  "cargo-bike": {
   "set": "logistics",
   "title": "Cargo bike",
-  "depicts": "Cargo bike with a front box",
+  "depicts": "Bike with a box over the front wheel",
   "use": "Bike delivery",
   "tags": [
    "cargo bike",
@@ -10226,7 +10226,7 @@
  "delivery-instructions": {
   "set": "logistics",
   "title": "Delivery instructions",
-  "depicts": "Door with a note",
+  "depicts": "Speech bubble with notes and a box",
   "use": "Delivery notes",
   "tags": [
    "delivery instructions",
@@ -10317,7 +10317,7 @@
  "drone-dock": {
   "set": "logistics",
   "title": "Drone dock",
-  "depicts": "Drone on a landing pad",
+  "depicts": "Drone above a landing pad",
   "use": "Drone dock",
   "tags": [
    "drone dock",
@@ -10499,7 +10499,7 @@
  "loading-dock": {
   "set": "logistics",
   "title": "Loading dock",
-  "depicts": "Dock door with a truck rear",
+  "depicts": "Dock door with a truck backed in",
   "use": "Dock schedule",
   "tags": [
    "loading dock",
@@ -10603,7 +10603,7 @@
  "padded-envelope": {
   "set": "logistics",
   "title": "Padded envelope",
-  "depicts": "Padded mailer",
+  "depicts": "Mailer with a sealed flap and bubble wrap",
   "use": "Small parcels",
   "tags": [
    "padded envelope",
@@ -10707,7 +10707,7 @@
  "proof-of-delivery": {
   "set": "logistics",
   "title": "Proof of delivery",
-  "depicts": "Box with a signature line",
+  "depicts": "Box over a signature line",
   "use": "POD capture",
   "tags": [
    "proof of delivery",
@@ -10902,7 +10902,7 @@
  "shock-sensor": {
   "set": "logistics",
   "title": "Shock sensor",
-  "depicts": "Box with a jagged line",
+  "depicts": "Box with shake marks",
   "use": "Shock sensor",
   "tags": [
    "shock sensor",
@@ -10915,7 +10915,7 @@
  "stacking-limit": {
   "set": "logistics",
   "title": "Stacking limit",
-  "depicts": "Boxes with a limit line",
+  "depicts": "Ceiling line pressing on stacked boxes",
   "use": "Stacking limit",
   "tags": [
    "stacking limit",
