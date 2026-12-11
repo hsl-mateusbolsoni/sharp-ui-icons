@@ -9305,7 +9305,7 @@
  "doctor-profile": {
   "set": "healthcare",
   "title": "Doctor profile",
-  "depicts": "Bust with a cross badge",
+  "depicts": "ID badge with a person and a medical cross",
   "use": "Doctor profile",
   "tags": [
    "doctor",
