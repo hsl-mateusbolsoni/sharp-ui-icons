@@ -9227,7 +9227,7 @@
  "consent-form": {
   "set": "healthcare",
   "title": "Consent form",
-  "depicts": "Document with a signature line",
+  "depicts": "Document with a signature",
   "use": "Patient consent",
   "tags": [
    "consent form",
@@ -9409,7 +9409,7 @@
  "inhaler": {
   "set": "healthcare",
   "title": "Inhaler",
-  "depicts": "Inhaler",
+  "depicts": "Inhaler with its canister",
   "use": "Asthma care",
   "tags": [
    "inhaler",
@@ -9643,7 +9643,7 @@
  "pregnancy": {
   "set": "healthcare",
   "title": "Pregnancy",
-  "depicts": "Pregnancy test",
+  "depicts": "Pregnancy test stick",
   "use": "Maternity",
   "tags": [
    "pregnancy",
@@ -9773,7 +9773,7 @@
  "step-counter": {
   "set": "healthcare",
   "title": "Step counter",
-  "depicts": "Footprints",
+  "depicts": "Two footprints",
   "use": "Activity / steps",
   "tags": [
    "step counter",
@@ -9902,7 +9902,7 @@
  "triage": {
   "set": "healthcare",
   "title": "Triage",
-  "depicts": "Stacked levels with a cross",
+  "depicts": "Triage tag with a cross",
   "use": "Triage priority",
   "tags": [
    "triage",
