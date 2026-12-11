@@ -9591,7 +9591,7 @@
  "petri-dish": {
   "set": "healthcare",
   "title": "Petri dish",
-  "depicts": "Petri dish",
+  "depicts": "Petri dish with colonies and a dropper",
   "use": "Lab culture",
   "tags": [
    "petri dish",
@@ -9967,7 +9967,7 @@
  "waiting-room": {
   "set": "healthcare",
   "title": "Waiting room",
-  "depicts": "Chairs with a clock",
+  "depicts": "Person seated on a chair with a clock",
   "use": "Queue / wait time",
   "tags": [
    "waiting room",
