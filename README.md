@@ -2,7 +2,7 @@
 
 ![Sharp UI Icons in outline, filled and duotone](previews/banner.svg)
 
-A free icon set for interfaces: **3,904 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **3,920 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -10,11 +10,11 @@ Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The
 
 | Set | Icons | Preview |
 |---|---|---|
-| Core | 813 | [core](previews/core.svg) |
+| Core | 824 | [core](previews/core.svg) |
 | Healthcare | 82 | [healthcare](previews/healthcare.svg) |
 | Logistics | 81 | [logistics](previews/logistics.svg) |
-| Finance | 82 | [finance](previews/finance.svg) |
-| Commerce | 81 | [commerce](previews/commerce.svg) |
+| Finance | 86 | [finance](previews/finance.svg) |
+| Commerce | 82 | [commerce](previews/commerce.svg) |
 | Education | 81 | [education](previews/education.svg) |
 | People & HR | 80 | [people-hr](previews/people-hr.svg) |
 | Transportation | 80 | [transportation](previews/transportation.svg) |
