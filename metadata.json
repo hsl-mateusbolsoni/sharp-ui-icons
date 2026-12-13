@@ -50682,5 +50682,213 @@
    "trade",
    "business for good"
   ]
+ },
+ "credit-card-check": {
+  "set": "finance",
+  "title": "Card approved",
+  "depicts": "Card with a check",
+  "use": "Payment approved",
+  "tags": [
+   "card",
+   "payment",
+   "approved",
+   "success",
+   "check"
+  ]
+ },
+ "credit-card-x": {
+  "set": "finance",
+  "title": "Card declined",
+  "depicts": "Card with an x",
+  "use": "Payment declined",
+  "tags": [
+   "card",
+   "payment",
+   "declined",
+   "failed",
+   "error"
+  ]
+ },
+ "credit-card-clock": {
+  "set": "finance",
+  "title": "Card pending",
+  "depicts": "Card with a clock",
+  "use": "Payment pending",
+  "tags": [
+   "card",
+   "payment",
+   "pending",
+   "processing",
+   "clock"
+  ]
+ },
+ "credit-card-lock": {
+  "set": "finance",
+  "title": "Secure card",
+  "depicts": "Card with a padlock",
+  "use": "Secure payment",
+  "tags": [
+   "card",
+   "payment",
+   "secure",
+   "lock",
+   "encrypted"
+  ]
+ },
+ "filter-plus": {
+  "set": "core",
+  "title": "Add filter",
+  "depicts": "Funnel with a plus",
+  "use": "Add a filter",
+  "tags": [
+   "filter",
+   "add",
+   "funnel",
+   "refine",
+   "plus"
+  ]
+ },
+ "filter-x": {
+  "set": "core",
+  "title": "Clear filter",
+  "depicts": "Funnel with an x",
+  "use": "Clear filters",
+  "tags": [
+   "filter",
+   "clear",
+   "remove",
+   "reset",
+   "funnel"
+  ]
+ },
+ "filter-check": {
+  "set": "core",
+  "title": "Filter applied",
+  "depicts": "Funnel with a check",
+  "use": "Filter applied",
+  "tags": [
+   "filter",
+   "applied",
+   "active",
+   "funnel",
+   "check"
+  ]
+ },
+ "layers-plus": {
+  "set": "core",
+  "title": "Add layer",
+  "depicts": "Stacked layers with a plus",
+  "use": "Add a layer",
+  "tags": [
+   "layers",
+   "add",
+   "stack",
+   "new layer",
+   "plus"
+  ]
+ },
+ "attachment-plus": {
+  "set": "core",
+  "title": "Attach file",
+  "depicts": "Paperclip with a plus",
+  "use": "Add an attachment",
+  "tags": [
+   "attachment",
+   "attach",
+   "paperclip",
+   "add",
+   "file"
+  ]
+ },
+ "attachment-x": {
+  "set": "core",
+  "title": "Remove attachment",
+  "depicts": "Paperclip with an x",
+  "use": "Remove an attachment",
+  "tags": [
+   "attachment",
+   "remove",
+   "paperclip",
+   "delete",
+   "detach"
+  ]
+ },
+ "send-clock": {
+  "set": "core",
+  "title": "Schedule send",
+  "depicts": "Paper plane with a clock",
+  "use": "Schedule a message",
+  "tags": [
+   "send",
+   "schedule",
+   "later",
+   "clock",
+   "message"
+  ]
+ },
+ "playlist-plus": {
+  "set": "core",
+  "title": "Add to playlist",
+  "depicts": "List lines with a plus",
+  "use": "Add to playlist",
+  "tags": [
+   "playlist",
+   "add",
+   "queue",
+   "music",
+   "plus"
+  ]
+ },
+ "cart-check": {
+  "set": "commerce",
+  "title": "Added to cart",
+  "depicts": "Cart with a check",
+  "use": "Added to cart",
+  "tags": [
+   "cart",
+   "added",
+   "shopping",
+   "basket",
+   "check"
+  ]
+ },
+ "image-x": {
+  "set": "core",
+  "title": "Image error",
+  "depicts": "Picture with an x",
+  "use": "Broken image / failed upload",
+  "tags": [
+   "image",
+   "error",
+   "broken",
+   "failed",
+   "photo"
+  ]
+ },
+ "shield-off": {
+  "set": "core",
+  "title": "Protection off",
+  "depicts": "Shield with a slash",
+  "use": "Protection disabled",
+  "tags": [
+   "shield",
+   "off",
+   "disabled",
+   "unprotected",
+   "security"
+  ]
+ },
+ "download-check": {
+  "set": "core",
+  "title": "Downloaded",
+  "depicts": "Download arrow with a check",
+  "use": "Download complete",
+  "tags": [
+   "download",
+   "complete",
+   "done",
+   "saved",
+   "check"
+  ]
  }
 }
