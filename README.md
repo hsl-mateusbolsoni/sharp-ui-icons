@@ -92,6 +92,25 @@ Every SVG uses `fill="currentColor"`, so the icons take the surrounding text col
 
 They are drawn for 24 px and stay crisp at 16, 20, 32 and 48 px. Strokes are already converted to shapes, so scaling never changes the line weight ratio.
 
+### From a CDN
+
+Every file is also served by jsDelivr, with nothing to install:
+
+```html
+<img src="https://cdn.jsdelivr.net/gh/hsl-mateusbolsoni/sharp-ui-icons@main/icons/sharp/core/outline/send.svg" width="24" height="24" alt="Send">
+```
+
+An `<img>` can't take the text colour. To colour an icon, inline the SVG or use it as a CSS mask:
+
+```css
+.icon-send {
+  width: 24px; height: 24px; background: currentColor;
+  mask: url(https://cdn.jsdelivr.net/gh/hsl-mateusbolsoni/sharp-ui-icons@main/icons/sharp/core/outline/send.svg) center / contain no-repeat;
+}
+```
+
+`@main` always serves the latest drawings. Pin a commit (`@<commit>`) if you need the files to never change under you. Icons are occasionally redrawn; names stay the same.
+
 ## Finding icons
 
 `metadata.json` lists every icon with its set, a title, what it depicts, its typical UI use and search tags:
@@ -112,4 +131,23 @@ The same icons are available as a Figma library. Each icon is a component set wh
 
 ## License
 
-[MIT](LICENSE). Free for personal and commercial use. Keep the license notice when you redistribute the files.
+[MIT](LICENSE). Free for personal and commercial use, including client work, apps, websites, print and merchandise. You can change the icons however you like.
+
+- **Using the icons in a product or design:** no notice or credit is required.
+- **Redistributing the icon files** (in a package, a template, a UI kit or another icon set): include the [LICENSE](LICENSE) file with them.
+
+## Credit
+
+Credit is appreciated, not required. If you'd like to give it:
+
+> Icons by [Sharp UI Icons](https://github.com/hsl-mateusbolsoni/sharp-ui-icons) (MIT)
+
+## Symbols and trademarks
+
+The pack has no company logos. A few icons show symbols that have their own rules:
+
+- **Bluetooth** (`bluetooth`, `bluetooth-*`) and **USB** (`usb`) symbols are trademarks of their owners. Use them to show the feature, not to suggest certification or endorsement.
+- **Medical crosses** (in Healthcare and elsewhere): don't show a cross in red on white. That emblem is protected by the Geneva Conventions; any other colour is fine.
+- **Hazard and safety signs** (`biohazard`, `radioactive`, `hazmat` and similar) are illustrations, not certified safety signage.
+
+Icons are provided as is, without warranty (see the license).
