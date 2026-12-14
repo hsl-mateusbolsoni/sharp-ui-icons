@@ -5,7 +5,7 @@
   <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
 </picture>
 
-A free icon set for interfaces: **3,997 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **4,006 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -72,20 +72,20 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 
 | Set | Icons |
 |---|---|
-| [Core](previews/core.svg) | 884 |
+| [Core](previews/core.svg) | 886 |
 | [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 114 |
 
 <details>
-<summary><b>39 industry sets</b> (2,999 icons)</summary>
+<summary><b>39 industry sets</b> (3,006 icons)</summary>
 
 | Set | Icons |
 |---|---|
 | [Healthcare](previews/healthcare.svg) | 82 |
 | [Logistics](previews/logistics.svg) | 81 |
 | [Finance](previews/finance.svg) | 98 |
-| [Commerce](previews/commerce.svg) | 87 |
-| [Education](previews/education.svg) | 81 |
-| [People & HR](previews/people-hr.svg) | 80 |
+| [Commerce](previews/commerce.svg) | 90 |
+| [Education](previews/education.svg) | 82 |
+| [People & HR](previews/people-hr.svg) | 83 |
 | [Transportation](previews/transportation.svg) | 80 |
 | [Groceries](previews/groceries.svg) | 80 |
 | [Tourism](previews/tourism.svg) | 80 |

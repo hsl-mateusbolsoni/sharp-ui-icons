@@ -51891,5 +51891,122 @@
    "invalid",
    "x"
   ]
+ },
+ "coupon-x": {
+  "set": "commerce",
+  "title": "Invalid code",
+  "depicts": "Coupon with an x",
+  "use": "Promo code not valid",
+  "tags": [
+   "coupon",
+   "invalid",
+   "expired",
+   "promo code",
+   "x"
+  ]
+ },
+ "barcode-x": {
+  "set": "commerce",
+  "title": "Code not found",
+  "depicts": "Barcode with an x",
+  "use": "Barcode not recognised",
+  "tags": [
+   "barcode",
+   "not found",
+   "scan failed",
+   "product code",
+   "x"
+  ]
+ },
+ "barcode-check": {
+  "set": "commerce",
+  "title": "Code scanned",
+  "depicts": "Barcode with a check",
+  "use": "Barcode scanned",
+  "tags": [
+   "barcode",
+   "scanned",
+   "found",
+   "product code",
+   "check"
+  ]
+ },
+ "laptop-check": {
+  "set": "people-hr",
+  "title": "Laptop assigned",
+  "depicts": "Laptop with a check",
+  "use": "Equipment assigned / ready",
+  "tags": [
+   "laptop",
+   "assigned",
+   "equipment",
+   "ready",
+   "check"
+  ]
+ },
+ "laptop-x": {
+  "set": "people-hr",
+  "title": "Laptop returned",
+  "depicts": "Laptop with an x",
+  "use": "Equipment returned / revoked",
+  "tags": [
+   "laptop",
+   "returned",
+   "equipment",
+   "revoked",
+   "x"
+  ]
+ },
+ "cv-plus": {
+  "set": "people-hr",
+  "title": "Upload CV",
+  "depicts": "CV with a plus",
+  "use": "Add / upload a CV",
+  "tags": [
+   "cv",
+   "resume",
+   "upload",
+   "add",
+   "plus"
+  ]
+ },
+ "notes-plus": {
+  "set": "education",
+  "title": "New note",
+  "depicts": "Notebook with a plus",
+  "use": "Add a note",
+  "tags": [
+   "notes",
+   "new",
+   "notebook",
+   "add",
+   "plus"
+  ]
+ },
+ "tablet-check": {
+  "set": "core",
+  "title": "Tablet connected",
+  "depicts": "Tablet with a check",
+  "use": "Tablet paired / synced",
+  "tags": [
+   "tablet",
+   "connected",
+   "device",
+   "synced",
+   "check"
+  ]
+ },
+ "tablet-x": {
+  "set": "core",
+  "title": "Tablet disconnected",
+  "depicts": "Tablet with an x",
+  "use": "Tablet not connected",
+  "tags": [
+   "tablet",
+   "disconnected",
+   "device",
+   "error",
+   "x"
+  ]
  }
 }
