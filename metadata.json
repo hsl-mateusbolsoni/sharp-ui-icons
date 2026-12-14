@@ -52177,5 +52177,44 @@
    "feedback",
    "check"
   ]
+ },
+ "graduation-cap-check": {
+  "set": "education",
+  "title": "Graduated",
+  "depicts": "Mortarboard with a check",
+  "use": "Graduated / course completed",
+  "tags": [
+   "graduation",
+   "graduated",
+   "completed",
+   "degree",
+   "check"
+  ]
+ },
+ "keyboard-check": {
+  "set": "core",
+  "title": "Keyboard connected",
+  "depicts": "Keyboard with a check",
+  "use": "Keyboard connected",
+  "tags": [
+   "keyboard",
+   "connected",
+   "paired",
+   "input",
+   "check"
+  ]
+ },
+ "budget-check": {
+  "set": "finance",
+  "title": "On budget",
+  "depicts": "Pie chart with a check",
+  "use": "Budget on track / approved",
+  "tags": [
+   "budget",
+   "on track",
+   "approved",
+   "spending",
+   "check"
+  ]
  }
 }
