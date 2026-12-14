@@ -51488,5 +51488,31 @@
    "command",
    "check"
   ]
+ },
+ "invoice-x": {
+  "set": "finance",
+  "title": "Void invoice",
+  "depicts": "Invoice with an x",
+  "use": "Void / cancel an invoice",
+  "tags": [
+   "invoice",
+   "void",
+   "cancel",
+   "bill",
+   "x"
+  ]
+ },
+ "terminal-x": {
+  "set": "core",
+  "title": "Command failed",
+  "depicts": "Terminal with an x",
+  "use": "Command or build failed",
+  "tags": [
+   "terminal",
+   "failed",
+   "error",
+   "command",
+   "x"
+  ]
  }
 }
