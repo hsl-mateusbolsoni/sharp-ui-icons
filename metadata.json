@@ -52424,5 +52424,57 @@
    "member",
    "x"
   ]
+ },
+ "newsletter-check": {
+  "set": "core",
+  "title": "Subscribed",
+  "depicts": "Newsletter envelope with a check",
+  "use": "Subscribed to the newsletter",
+  "tags": [
+   "newsletter",
+   "subscribed",
+   "email",
+   "mailing list",
+   "check"
+  ]
+ },
+ "stopwatch-check": {
+  "set": "core",
+  "title": "Time recorded",
+  "depicts": "Stopwatch with a check",
+  "use": "Time recorded / timer done",
+  "tags": [
+   "stopwatch",
+   "recorded",
+   "done",
+   "timer",
+   "check"
+  ]
+ },
+ "flashcards-plus": {
+  "set": "education",
+  "title": "New flashcard",
+  "depicts": "Flashcards with a plus",
+  "use": "Add a flashcard",
+  "tags": [
+   "flashcards",
+   "new",
+   "add",
+   "study",
+   "plus"
+  ]
+ },
+ "flashcards-check": {
+  "set": "education",
+  "title": "Cards learned",
+  "depicts": "Flashcards with a check",
+  "use": "Flashcards learned / deck done",
+  "tags": [
+   "flashcards",
+   "learned",
+   "done",
+   "study",
+   "check"
+  ]
  }
 }
