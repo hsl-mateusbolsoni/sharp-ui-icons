@@ -51514,5 +51514,226 @@
    "command",
    "x"
   ]
+ },
+ "webcam-off": {
+  "set": "core",
+  "title": "Webcam off",
+  "depicts": "Webcam with a slash",
+  "use": "Turn the camera off",
+  "tags": [
+   "webcam",
+   "camera",
+   "off",
+   "video",
+   "disabled"
+  ]
+ },
+ "router-x": {
+  "set": "core",
+  "title": "Router offline",
+  "depicts": "Router with an x",
+  "use": "Router offline / no connection",
+  "tags": [
+   "router",
+   "offline",
+   "network",
+   "no internet",
+   "x"
+  ]
+ },
+ "router-check": {
+  "set": "core",
+  "title": "Router online",
+  "depicts": "Router with a check",
+  "use": "Router connected",
+  "tags": [
+   "router",
+   "online",
+   "network",
+   "connected",
+   "check"
+  ]
+ },
+ "save-check": {
+  "set": "core",
+  "title": "Saved",
+  "depicts": "Floppy disk with a check",
+  "use": "All changes saved",
+  "tags": [
+   "save",
+   "saved",
+   "floppy",
+   "done",
+   "check"
+  ]
+ },
+ "keyboard-off": {
+  "set": "core",
+  "title": "Hide keyboard",
+  "depicts": "Keyboard with a slash",
+  "use": "Hide the on-screen keyboard",
+  "tags": [
+   "keyboard",
+   "hide",
+   "off",
+   "typing",
+   "disabled"
+  ]
+ },
+ "cast-off": {
+  "set": "core",
+  "title": "Stop casting",
+  "depicts": "Cast screen with a slash",
+  "use": "Stop casting",
+  "tags": [
+   "cast",
+   "stop",
+   "off",
+   "screen",
+   "disconnect"
+  ]
+ },
+ "kanban-plus": {
+  "set": "core",
+  "title": "Add board",
+  "depicts": "Kanban board with a plus",
+  "use": "Create a board / add a card",
+  "tags": [
+   "kanban",
+   "board",
+   "add",
+   "new",
+   "plus"
+  ]
+ },
+ "dashboard-plus": {
+  "set": "core",
+  "title": "Add widget",
+  "depicts": "Dashboard with a plus",
+  "use": "Add a widget / new dashboard",
+  "tags": [
+   "dashboard",
+   "widget",
+   "add",
+   "new",
+   "plus"
+  ]
+ },
+ "robot-x": {
+  "set": "core",
+  "title": "Bot error",
+  "depicts": "Robot with an x",
+  "use": "Bot or automation failed",
+  "tags": [
+   "robot",
+   "bot",
+   "failed",
+   "automation",
+   "x"
+  ]
+ },
+ "kanban-check": {
+  "set": "core",
+  "title": "Board done",
+  "depicts": "Kanban board with a check",
+  "use": "All cards done",
+  "tags": [
+   "kanban",
+   "board",
+   "done",
+   "complete",
+   "check"
+  ]
+ },
+ "save-x": {
+  "set": "core",
+  "title": "Save failed",
+  "depicts": "Floppy disk with an x",
+  "use": "Changes not saved",
+  "tags": [
+   "save",
+   "failed",
+   "not saved",
+   "error",
+   "x"
+  ]
+ },
+ "cast-check": {
+  "set": "core",
+  "title": "Casting",
+  "depicts": "Cast screen with a check",
+  "use": "Connected to a screen",
+  "tags": [
+   "cast",
+   "connected",
+   "screen",
+   "casting",
+   "check"
+  ]
+ },
+ "tabs-plus": {
+  "set": "core",
+  "title": "New tab",
+  "depicts": "Tabbed window with a plus",
+  "use": "Open a new tab",
+  "tags": [
+   "tabs",
+   "new tab",
+   "add",
+   "browser",
+   "plus"
+  ]
+ },
+ "window-plus": {
+  "set": "core",
+  "title": "New window",
+  "depicts": "Browser window with a plus",
+  "use": "Open a new window",
+  "tags": [
+   "window",
+   "new window",
+   "add",
+   "browser",
+   "plus"
+  ]
+ },
+ "workflow-check": {
+  "set": "core",
+  "title": "Workflow passed",
+  "depicts": "Workflow with a check",
+  "use": "Automation ran successfully",
+  "tags": [
+   "workflow",
+   "automation",
+   "passed",
+   "success",
+   "check"
+  ]
+ },
+ "workflow-x": {
+  "set": "core",
+  "title": "Workflow failed",
+  "depicts": "Workflow with an x",
+  "use": "Automation failed",
+  "tags": [
+   "workflow",
+   "automation",
+   "failed",
+   "error",
+   "x"
+  ]
+ },
+ "robot-check": {
+  "set": "core",
+  "title": "Bot verified",
+  "depicts": "Robot with a check",
+  "use": "Bot or automation succeeded",
+  "tags": [
+   "robot",
+   "bot",
+   "success",
+   "automation",
+   "check"
+  ]
  }
 }
