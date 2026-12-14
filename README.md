@@ -1,74 +1,13 @@
 # Sharp UI Icons
 
-![Sharp UI Icons in outline, filled and duotone](previews/banner.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="previews/banner-dark.svg">
+  <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
+</picture>
 
 A free icon set for interfaces: **3,920 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
-
-## Sets
-
-| Set | Icons | Preview |
-|---|---|---|
-| Core | 824 | [core](previews/core.svg) |
-| Healthcare | 82 | [healthcare](previews/healthcare.svg) |
-| Logistics | 81 | [logistics](previews/logistics.svg) |
-| Finance | 86 | [finance](previews/finance.svg) |
-| Commerce | 82 | [commerce](previews/commerce.svg) |
-| Education | 81 | [education](previews/education.svg) |
-| People & HR | 80 | [people-hr](previews/people-hr.svg) |
-| Transportation | 80 | [transportation](previews/transportation.svg) |
-| Groceries | 80 | [groceries](previews/groceries.svg) |
-| Tourism | 80 | [tourism](previews/tourism.svg) |
-| Real Estate | 75 | [real-estate](previews/real-estate.svg) |
-| Energy & Utilities | 75 | [energy](previews/energy.svg) |
-| Legal | 75 | [legal](previews/legal.svg) |
-| Construction & Trades | 75 | [construction](previews/construction.svg) |
-| Cybersecurity & IT | 75 | [cybersecurity](previews/cybersecurity.svg) |
-| Restaurants | 75 | [restaurants](previews/restaurants.svg) |
-| Automotive & Car Care | 75 | [automotive](previews/automotive.svg) |
-| Sports & Fitness | 75 | [sports](previews/sports.svg) |
-| Smart Home & IoT | 75 | [smart-home](previews/smart-home.svg) |
-| Insurance | 75 | [insurance](previews/insurance.svg) |
-| Manufacturing & Industry | 75 | [manufacturing](previews/manufacturing.svg) |
-| Agriculture & Farming | 75 | [agriculture](previews/agriculture.svg) |
-| Media & Entertainment | 75 | [media](previews/media.svg) |
-| Gaming & Esports | 75 | [gaming](previews/gaming.svg) |
-| Marketing & Social Media | 75 | [marketing](previews/marketing.svg) |
-| Cloud & DevOps | 75 | [cloud](previews/cloud.svg) |
-| AI & Machine Learning | 75 | [ai](previews/ai.svg) |
-| Science & Research | 75 | [science](previews/science.svg) |
-| Government & Civic | 75 | [government](previews/government.svg) |
-| Telecom & Connectivity | 75 | [telecom](previews/telecom.svg) |
-| Aviation & Airports | 75 | [aviation](previews/aviation.svg) |
-| Maritime & Ports | 75 | [maritime](previews/maritime.svg) |
-| Beauty & Wellness | 75 | [beauty](previews/beauty.svg) |
-| Pets & Veterinary | 75 | [pets](previews/pets.svg) |
-| Environment & Sustainability | 75 | [environment](previews/environment.svg) |
-| Family & Childcare | 75 | [family](previews/family.svg) |
-| Events & Ticketing | 75 | [events](previews/events.svg) |
-| Music & Audio Production | 75 | [music](previews/music.svg) |
-| Photo & Video Production | 75 | [photo](previews/photo.svg) |
-| Nonprofit & Charity | 75 | [nonprofit](previews/nonprofit.svg) |
-| Primitives (arrows, chevrons, check, media controls…) | 114 | [primitives](previews/primitives.svg) |
-
-The industry sets cover the actions and states products in each field actually show (`prescription-refill`, `shipment-delayed`, `card-freeze`), as well as the classic objects.
-
-## Styles
-
-- **Outline:** the default, a 1.5 px line.
-- **Filled:** a solid silhouette, with interior detail cut out.
-- **Duotone:** the outline, plus the main shape tinted at 20% opacity.
-
-## Corners
-
-Every icon comes in three corner variants, each in all three styles:
-
-- **Sharp:** the default. Corners are crisp, and line ends are square.
-- **Soft:** corners and line ends rounded with a radius of 2.
-- **Round:** corners and line ends rounded with a radius of 4, for a friendlier look.
-
-Only the corners change. The drawing, the stroke weight and the 45° geometry stay the same, so the three variants can be swapped without moving anything.
 
 ## Usage
 
@@ -113,6 +52,8 @@ An `<img>` can't take the text colour. To colour an icon, inline the SVG or use 
 
 ## Finding icons
 
+On GitHub, press `t` (or open **Go to file**) and type part of a name, such as `shipment`: it lists every style and corner of that icon.
+
 `metadata.json` lists every icon with its set, a title, what it depicts, its typical UI use and search tags:
 
 ```json
@@ -124,6 +65,80 @@ An `<img>` can't take the text colour. To colour an icon, inline the SVG or use 
   "tags": ["card freeze", "lock card", "snowflake", "credit card", "security"]
 }
 ```
+
+## Sets
+
+Each name opens a sheet of the whole set (outline, sharp corners).
+
+| Set | Icons |
+|---|---|
+| [Core](previews/core.svg) | 824 |
+| [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 114 |
+
+<details>
+<summary><b>39 industry sets</b> (2,982 icons)</summary>
+
+| Set | Icons |
+|---|---|
+| [Healthcare](previews/healthcare.svg) | 82 |
+| [Logistics](previews/logistics.svg) | 81 |
+| [Finance](previews/finance.svg) | 86 |
+| [Commerce](previews/commerce.svg) | 82 |
+| [Education](previews/education.svg) | 81 |
+| [People & HR](previews/people-hr.svg) | 80 |
+| [Transportation](previews/transportation.svg) | 80 |
+| [Groceries](previews/groceries.svg) | 80 |
+| [Tourism](previews/tourism.svg) | 80 |
+| [Real Estate](previews/real-estate.svg) | 75 |
+| [Energy & Utilities](previews/energy.svg) | 75 |
+| [Legal](previews/legal.svg) | 75 |
+| [Construction & Trades](previews/construction.svg) | 75 |
+| [Cybersecurity & IT](previews/cybersecurity.svg) | 75 |
+| [Restaurants](previews/restaurants.svg) | 75 |
+| [Automotive & Car Care](previews/automotive.svg) | 75 |
+| [Sports & Fitness](previews/sports.svg) | 75 |
+| [Smart Home & IoT](previews/smart-home.svg) | 75 |
+| [Insurance](previews/insurance.svg) | 75 |
+| [Manufacturing & Industry](previews/manufacturing.svg) | 75 |
+| [Agriculture & Farming](previews/agriculture.svg) | 75 |
+| [Media & Entertainment](previews/media.svg) | 75 |
+| [Gaming & Esports](previews/gaming.svg) | 75 |
+| [Marketing & Social Media](previews/marketing.svg) | 75 |
+| [Cloud & DevOps](previews/cloud.svg) | 75 |
+| [AI & Machine Learning](previews/ai.svg) | 75 |
+| [Science & Research](previews/science.svg) | 75 |
+| [Government & Civic](previews/government.svg) | 75 |
+| [Telecom & Connectivity](previews/telecom.svg) | 75 |
+| [Aviation & Airports](previews/aviation.svg) | 75 |
+| [Maritime & Ports](previews/maritime.svg) | 75 |
+| [Beauty & Wellness](previews/beauty.svg) | 75 |
+| [Pets & Veterinary](previews/pets.svg) | 75 |
+| [Environment & Sustainability](previews/environment.svg) | 75 |
+| [Family & Childcare](previews/family.svg) | 75 |
+| [Events & Ticketing](previews/events.svg) | 75 |
+| [Music & Audio Production](previews/music.svg) | 75 |
+| [Photo & Video Production](previews/photo.svg) | 75 |
+| [Nonprofit & Charity](previews/nonprofit.svg) | 75 |
+
+</details>
+
+The industry sets cover the actions and states products in each field actually show (`prescription-refill`, `shipment-delayed`, `card-freeze`), as well as the classic objects.
+
+## Styles
+
+- **Outline:** the default, a 1.5 px line.
+- **Filled:** a solid silhouette, with interior detail cut out.
+- **Duotone:** the outline, plus the main shape tinted at 20% opacity.
+
+## Corners
+
+Every icon comes in three corner variants, each in all three styles:
+
+- **Sharp:** the default. Corners are crisp, and line ends are square.
+- **Soft:** corners and line ends rounded with a radius of 2.
+- **Round:** corners and line ends rounded with a radius of 4, for a friendlier look.
+
+Only the corners change. The drawing, the stroke weight and the 45° geometry stay the same, so the three variants can be swapped without moving anything.
 
 ## Figma
 
