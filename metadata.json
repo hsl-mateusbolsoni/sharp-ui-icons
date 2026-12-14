@@ -52567,5 +52567,57 @@
    "locked",
    "check"
   ]
+ },
+ "article-plus": {
+  "set": "core",
+  "title": "New article",
+  "depicts": "Article page with a plus",
+  "use": "Write a new article",
+  "tags": [
+   "article",
+   "new",
+   "post",
+   "write",
+   "plus"
+  ]
+ },
+ "checklist-plus": {
+  "set": "core",
+  "title": "Add item",
+  "depicts": "Checklist with a plus",
+  "use": "Add a checklist item",
+  "tags": [
+   "checklist",
+   "add",
+   "item",
+   "to-do",
+   "plus"
+  ]
+ },
+ "timeline-plus": {
+  "set": "core",
+  "title": "Add event",
+  "depicts": "Timeline with a plus",
+  "use": "Add an event / milestone",
+  "tags": [
+   "timeline",
+   "add",
+   "event",
+   "milestone",
+   "plus"
+  ]
+ },
+ "session-x": {
+  "set": "core",
+  "title": "Session ended",
+  "depicts": "Monitor with a person and an x",
+  "use": "Session ended / signed out",
+  "tags": [
+   "session",
+   "ended",
+   "signed out",
+   "device",
+   "x"
+  ]
  }
 }
