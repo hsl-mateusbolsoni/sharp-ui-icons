@@ -52216,5 +52216,122 @@
    "spending",
    "check"
   ]
+ },
+ "mouse-check": {
+  "set": "core",
+  "title": "Mouse connected",
+  "depicts": "Computer mouse with a check",
+  "use": "Mouse connected",
+  "tags": [
+   "mouse",
+   "connected",
+   "paired",
+   "input",
+   "check"
+  ]
+ },
+ "mouse-x": {
+  "set": "core",
+  "title": "Mouse disconnected",
+  "depicts": "Computer mouse with an x",
+  "use": "Mouse not connected",
+  "tags": [
+   "mouse",
+   "disconnected",
+   "not found",
+   "input",
+   "x"
+  ]
+ },
+ "webcam-check": {
+  "set": "core",
+  "title": "Camera connected",
+  "depicts": "Webcam with a check",
+  "use": "Webcam connected / allowed",
+  "tags": [
+   "webcam",
+   "connected",
+   "allowed",
+   "camera",
+   "check"
+  ]
+ },
+ "router-plus": {
+  "set": "core",
+  "title": "Add router",
+  "depicts": "Router with a plus",
+  "use": "Add a router / network device",
+  "tags": [
+   "router",
+   "add",
+   "network",
+   "device",
+   "plus"
+  ]
+ },
+ "report-plus": {
+  "set": "core",
+  "title": "New report",
+  "depicts": "Report with a plus",
+  "use": "Create a report",
+  "tags": [
+   "report",
+   "new",
+   "create",
+   "document",
+   "plus"
+  ]
+ },
+ "coin-check": {
+  "set": "finance",
+  "title": "Payment received",
+  "depicts": "Coin with a check",
+  "use": "Payment received / paid",
+  "tags": [
+   "coin",
+   "paid",
+   "received",
+   "payment",
+   "check"
+  ]
+ },
+ "atm-x": {
+  "set": "finance",
+  "title": "ATM out of service",
+  "depicts": "Cash machine with an x",
+  "use": "ATM unavailable / out of service",
+  "tags": [
+   "atm",
+   "out of service",
+   "unavailable",
+   "cash machine",
+   "x"
+  ]
+ },
+ "briefcase-check": {
+  "set": "people-hr",
+  "title": "Hired",
+  "depicts": "Briefcase with a check",
+  "use": "Hired / position filled",
+  "tags": [
+   "briefcase",
+   "hired",
+   "job",
+   "position filled",
+   "check"
+  ]
+ },
+ "briefcase-plus": {
+  "set": "people-hr",
+  "title": "New position",
+  "depicts": "Briefcase with a plus",
+  "use": "Add a job / open a position",
+  "tags": [
+   "briefcase",
+   "new job",
+   "position",
+   "opening",
+   "plus"
+  ]
  }
 }
