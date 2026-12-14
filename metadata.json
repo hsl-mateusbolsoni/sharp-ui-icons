@@ -52619,5 +52619,18 @@
    "device",
    "x"
   ]
+ },
+ "goals-check": {
+  "set": "people-hr",
+  "title": "Goal achieved",
+  "depicts": "Target with a check",
+  "use": "Goal achieved / OKR met",
+  "tags": [
+   "goals",
+   "achieved",
+   "target",
+   "okr",
+   "check"
+  ]
  }
 }
