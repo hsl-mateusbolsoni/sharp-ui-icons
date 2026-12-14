@@ -31,12 +31,12 @@ Every SVG uses `fill="currentColor"`, so the icons take the surrounding text col
 
 They are drawn for 24 px and stay crisp at 16, 20, 32 and 48 px. Strokes are already converted to shapes, so scaling never changes the line weight ratio.
 
-### From a CDN
+### By URL
 
-Every file is also served by jsDelivr, with nothing to install:
+Every file is also served from GitHub Pages, with nothing to install:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/hsl-mateusbolsoni/sharp-ui-icons@main/icons/sharp/core/outline/send.svg" width="24" height="24" alt="Send">
+<img src="https://hsl-mateusbolsoni.github.io/sharp-ui-icons/icons/sharp/core/outline/send.svg" width="24" height="24" alt="Send">
 ```
 
 An `<img>` can't take the text colour. To colour an icon, inline the SVG or use it as a CSS mask:
@@ -44,11 +44,11 @@ An `<img>` can't take the text colour. To colour an icon, inline the SVG or use 
 ```css
 .icon-send {
   width: 24px; height: 24px; background: currentColor;
-  mask: url(https://cdn.jsdelivr.net/gh/hsl-mateusbolsoni/sharp-ui-icons@main/icons/sharp/core/outline/send.svg) center / contain no-repeat;
+  mask: url(https://hsl-mateusbolsoni.github.io/sharp-ui-icons/icons/sharp/core/outline/send.svg) center / contain no-repeat;
 }
 ```
 
-`@main` always serves the latest drawings. Pin a commit (`@<commit>`) if you need the files to never change under you. Icons are occasionally redrawn; names stay the same.
+These URLs always serve the latest drawings. Icons are occasionally redrawn; names stay the same. If you need files that never change, copy them into your project.
 
 ## Finding icons
 
