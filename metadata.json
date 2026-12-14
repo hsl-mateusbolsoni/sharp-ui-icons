@@ -51085,5 +51085,18 @@
    "scan",
    "check"
   ]
+ },
+ "alarm-off": {
+  "set": "core",
+  "title": "Alarm off",
+  "depicts": "Alarm clock with a slash",
+  "use": "Turn the alarm off",
+  "tags": [
+   "alarm",
+   "off",
+   "disabled",
+   "silence",
+   "clock"
+  ]
  }
 }
