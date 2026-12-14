@@ -52476,5 +52476,96 @@
    "study",
    "check"
   ]
+ },
+ "toolbox-plus": {
+  "set": "core",
+  "title": "Add tool",
+  "depicts": "Toolbox with a plus",
+  "use": "Add a tool / integration",
+  "tags": [
+   "toolbox",
+   "add",
+   "tools",
+   "integration",
+   "plus"
+  ]
+ },
+ "cpu-check": {
+  "set": "core",
+  "title": "Processor OK",
+  "depicts": "Chip with a check",
+  "use": "Processor healthy / compatible",
+  "tags": [
+   "cpu",
+   "healthy",
+   "compatible",
+   "processor",
+   "check"
+  ]
+ },
+ "review-check": {
+  "set": "commerce",
+  "title": "Verified review",
+  "depicts": "Review bubble with a check",
+  "use": "Verified review",
+  "tags": [
+   "review",
+   "verified",
+   "rating",
+   "feedback",
+   "check"
+  ]
+ },
+ "marketplace-plus": {
+  "set": "commerce",
+  "title": "New seller",
+  "depicts": "Market stall with a plus",
+  "use": "Open a shop / join the marketplace",
+  "tags": [
+   "marketplace",
+   "join",
+   "seller",
+   "stall",
+   "plus"
+  ]
+ },
+ "rubric-check": {
+  "set": "education",
+  "title": "Rubric applied",
+  "depicts": "Rubric with a check",
+  "use": "Rubric scored / approved",
+  "tags": [
+   "rubric",
+   "scored",
+   "approved",
+   "grading",
+   "check"
+  ]
+ },
+ "feedback-plus": {
+  "set": "people-hr",
+  "title": "Give feedback",
+  "depicts": "Feedback bubble with a plus",
+  "use": "Give feedback",
+  "tags": [
+   "feedback",
+   "give",
+   "add",
+   "review",
+   "plus"
+  ]
+ },
+ "vault-check": {
+  "set": "finance",
+  "title": "Vault secured",
+  "depicts": "Vault door with a check",
+  "use": "Vault secured / locked",
+  "tags": [
+   "vault",
+   "secured",
+   "safe",
+   "locked",
+   "check"
+  ]
  }
 }
