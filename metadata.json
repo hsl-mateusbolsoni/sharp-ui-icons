@@ -52632,5 +52632,70 @@
    "okr",
    "check"
   ]
+ },
+ "product-catalog-plus": {
+  "set": "commerce",
+  "title": "Add product",
+  "depicts": "Catalog with a plus",
+  "use": "Add a product to the catalog",
+  "tags": [
+   "catalog",
+   "add",
+   "product",
+   "listing",
+   "plus"
+  ]
+ },
+ "payment-methods-plus": {
+  "set": "commerce",
+  "title": "Add payment method",
+  "depicts": "Cards with a plus",
+  "use": "Add a payment method",
+  "tags": [
+   "payment methods",
+   "add",
+   "card",
+   "wallet",
+   "plus"
+  ]
+ },
+ "lesson-plan-plus": {
+  "set": "education",
+  "title": "New lesson plan",
+  "depicts": "Lesson plan with a plus",
+  "use": "Create a lesson plan",
+  "tags": [
+   "lesson plan",
+   "new",
+   "teacher",
+   "plan",
+   "plus"
+  ]
+ },
+ "timesheet-check": {
+  "set": "people-hr",
+  "title": "Timesheet approved",
+  "depicts": "Timesheet with a check",
+  "use": "Timesheet approved / submitted",
+  "tags": [
+   "timesheet",
+   "approved",
+   "hours",
+   "submitted",
+   "check"
+  ]
+ },
+ "insurance-policy-check": {
+  "set": "finance",
+  "title": "Policy active",
+  "depicts": "Insurance policy with a check",
+  "use": "Insurance policy active / covered",
+  "tags": [
+   "insurance",
+   "active",
+   "covered",
+   "policy",
+   "check"
+  ]
  }
 }
