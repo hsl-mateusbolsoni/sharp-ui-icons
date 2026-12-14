@@ -51735,5 +51735,161 @@
    "automation",
    "check"
   ]
+ },
+ "captions-off": {
+  "set": "core",
+  "title": "Captions off",
+  "depicts": "Caption screen with a slash",
+  "use": "Turn subtitles off",
+  "tags": [
+   "captions",
+   "subtitles",
+   "off",
+   "cc",
+   "disabled"
+  ]
+ },
+ "repeat-off": {
+  "set": "core",
+  "title": "Repeat off",
+  "depicts": "Looping arrows with a slash",
+  "use": "Turn repeat off",
+  "tags": [
+   "repeat",
+   "loop",
+   "off",
+   "playback",
+   "disabled"
+  ]
+ },
+ "flashlight-off": {
+  "set": "core",
+  "title": "Flashlight off",
+  "depicts": "Torch with a slash",
+  "use": "Turn the torch off",
+  "tags": [
+   "flashlight",
+   "torch",
+   "off",
+   "light",
+   "disabled"
+  ]
+ },
+ "vibrate-off": {
+  "set": "core",
+  "title": "Vibration off",
+  "depicts": "Vibrating phone with a slash",
+  "use": "Turn vibration off",
+  "tags": [
+   "vibrate",
+   "vibration",
+   "off",
+   "haptics",
+   "silent"
+  ]
+ },
+ "antenna-off": {
+  "set": "core",
+  "title": "Broadcast off",
+  "depicts": "Antenna with a slash",
+  "use": "Not broadcasting / no signal",
+  "tags": [
+   "antenna",
+   "broadcast",
+   "off",
+   "signal",
+   "disabled"
+  ]
+ },
+ "rss-off": {
+  "set": "core",
+  "title": "Feed off",
+  "depicts": "RSS arcs with a slash",
+  "use": "Unsubscribe from the feed / feed off",
+  "tags": [
+   "rss",
+   "feed",
+   "off",
+   "unsubscribe",
+   "disabled"
+  ]
+ },
+ "workflow-plus": {
+  "set": "core",
+  "title": "New workflow",
+  "depicts": "Workflow with a plus",
+  "use": "Create an automation",
+  "tags": [
+   "workflow",
+   "automation",
+   "new",
+   "add",
+   "plus"
+  ]
+ },
+ "robot-plus": {
+  "set": "core",
+  "title": "New bot",
+  "depicts": "Robot with a plus",
+  "use": "Create a bot / agent",
+  "tags": [
+   "robot",
+   "bot",
+   "new",
+   "agent",
+   "plus"
+  ]
+ },
+ "tabs-x": {
+  "set": "core",
+  "title": "Close tab",
+  "depicts": "Tabbed window with an x",
+  "use": "Close the tab",
+  "tags": [
+   "tabs",
+   "close tab",
+   "browser",
+   "remove",
+   "x"
+  ]
+ },
+ "window-x": {
+  "set": "core",
+  "title": "Close window",
+  "depicts": "Browser window with an x",
+  "use": "Close the window",
+  "tags": [
+   "window",
+   "close window",
+   "browser",
+   "remove",
+   "x"
+  ]
+ },
+ "password-check": {
+  "set": "core",
+  "title": "Password accepted",
+  "depicts": "Password field with a check",
+  "use": "Password correct / strong",
+  "tags": [
+   "password",
+   "correct",
+   "strong",
+   "valid",
+   "check"
+  ]
+ },
+ "password-x": {
+  "set": "core",
+  "title": "Wrong password",
+  "depicts": "Password field with an x",
+  "use": "Password incorrect",
+  "tags": [
+   "password",
+   "wrong",
+   "incorrect",
+   "invalid",
+   "x"
+  ]
  }
 }
