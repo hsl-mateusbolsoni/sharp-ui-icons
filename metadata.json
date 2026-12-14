@@ -52073,5 +52073,57 @@
    "done",
    "check"
   ]
+ },
+ "cheque-check": {
+  "set": "finance",
+  "title": "Cheque cleared",
+  "depicts": "Cheque with a check",
+  "use": "Cheque cleared",
+  "tags": [
+   "cheque",
+   "cleared",
+   "deposited",
+   "paid",
+   "check"
+  ]
+ },
+ "cheque-x": {
+  "set": "finance",
+  "title": "Cheque bounced",
+  "depicts": "Cheque with an x",
+  "use": "Cheque bounced / cancelled",
+  "tags": [
+   "cheque",
+   "bounced",
+   "cancelled",
+   "declined",
+   "x"
+  ]
+ },
+ "iban-check": {
+  "set": "finance",
+  "title": "IBAN verified",
+  "depicts": "Account number card with a check",
+  "use": "Account number verified",
+  "tags": [
+   "iban",
+   "verified",
+   "account number",
+   "bank",
+   "check"
+  ]
+ },
+ "statement-check": {
+  "set": "finance",
+  "title": "Statement reconciled",
+  "depicts": "Statement with a check",
+  "use": "Statement reconciled / checked",
+  "tags": [
+   "statement",
+   "reconciled",
+   "checked",
+   "account",
+   "check"
+  ]
  }
 }
