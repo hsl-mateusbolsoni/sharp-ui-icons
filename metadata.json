@@ -51306,5 +51306,187 @@
    "basket",
    "x"
   ]
+ },
+ "fingerprint-check": {
+  "set": "core",
+  "title": "Fingerprint verified",
+  "depicts": "Fingerprint with a check",
+  "use": "Biometric check passed",
+  "tags": [
+   "fingerprint",
+   "verified",
+   "biometric",
+   "touch id",
+   "check"
+  ]
+ },
+ "fingerprint-x": {
+  "set": "core",
+  "title": "Fingerprint not recognised",
+  "depicts": "Fingerprint with an x",
+  "use": "Biometric check failed",
+  "tags": [
+   "fingerprint",
+   "failed",
+   "not recognised",
+   "biometric",
+   "x"
+  ]
+ },
+ "invoice-plus": {
+  "set": "finance",
+  "title": "New invoice",
+  "depicts": "Invoice with a plus",
+  "use": "Create an invoice",
+  "tags": [
+   "invoice",
+   "new",
+   "create",
+   "bill",
+   "plus"
+  ]
+ },
+ "gift-plus": {
+  "set": "commerce",
+  "title": "Add gift",
+  "depicts": "Gift box with a plus",
+  "use": "Add gift wrap / add as a gift",
+  "tags": [
+   "gift",
+   "add",
+   "gift wrap",
+   "present",
+   "plus"
+  ]
+ },
+ "gift-check": {
+  "set": "commerce",
+  "title": "Gift redeemed",
+  "depicts": "Gift box with a check",
+  "use": "Gift received / redeemed",
+  "tags": [
+   "gift",
+   "redeemed",
+   "received",
+   "present",
+   "check"
+  ]
+ },
+ "plug-check": {
+  "set": "core",
+  "title": "Connected",
+  "depicts": "Plug with a check",
+  "use": "Integration connected",
+  "tags": [
+   "plug",
+   "connected",
+   "integration",
+   "plugged in",
+   "check"
+  ]
+ },
+ "plug-x": {
+  "set": "core",
+  "title": "Connection failed",
+  "depicts": "Plug with an x",
+  "use": "Integration disconnected with an error",
+  "tags": [
+   "plug",
+   "failed",
+   "disconnected",
+   "integration",
+   "x"
+  ]
+ },
+ "tv-off": {
+  "set": "core",
+  "title": "TV off",
+  "depicts": "Television with a slash",
+  "use": "Turn the TV off / no signal",
+  "tags": [
+   "tv",
+   "off",
+   "television",
+   "screen",
+   "disabled"
+  ]
+ },
+ "flag-plus": {
+  "set": "core",
+  "title": "Add flag",
+  "depicts": "Flag with a plus",
+  "use": "Flag an item / add a marker",
+  "tags": [
+   "flag",
+   "add",
+   "mark",
+   "report",
+   "plus"
+  ]
+ },
+ "table-plus": {
+  "set": "core",
+  "title": "Add table",
+  "depicts": "Table grid with a plus",
+  "use": "Insert a table",
+  "tags": [
+   "table",
+   "add",
+   "insert",
+   "grid",
+   "plus"
+  ]
+ },
+ "receipt-plus": {
+  "set": "finance",
+  "title": "Add receipt",
+  "depicts": "Receipt with a plus",
+  "use": "Upload / add a receipt",
+  "tags": [
+   "receipt",
+   "add",
+   "upload",
+   "expense",
+   "plus"
+  ]
+ },
+ "receipt-check": {
+  "set": "finance",
+  "title": "Receipt verified",
+  "depicts": "Receipt with a check",
+  "use": "Receipt matched / approved",
+  "tags": [
+   "receipt",
+   "verified",
+   "approved",
+   "expense",
+   "check"
+  ]
+ },
+ "receipt-x": {
+  "set": "finance",
+  "title": "Receipt rejected",
+  "depicts": "Receipt with an x",
+  "use": "Receipt rejected / missing",
+  "tags": [
+   "receipt",
+   "rejected",
+   "missing",
+   "expense",
+   "x"
+  ]
+ },
+ "terminal-check": {
+  "set": "core",
+  "title": "Command succeeded",
+  "depicts": "Terminal with a check",
+  "use": "Command or build succeeded",
+  "tags": [
+   "terminal",
+   "success",
+   "done",
+   "command",
+   "check"
+  ]
  }
 }
