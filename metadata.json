@@ -51098,5 +51098,213 @@
    "silence",
    "clock"
   ]
+ },
+ "send-x": {
+  "set": "core",
+  "title": "Not sent",
+  "depicts": "Paper plane with an x",
+  "use": "Message failed to send",
+  "tags": [
+   "send",
+   "failed",
+   "not sent",
+   "message",
+   "x"
+  ]
+ },
+ "qr-code-x": {
+  "set": "core",
+  "title": "Invalid code",
+  "depicts": "QR code with an x",
+  "use": "Scan failed / code not valid",
+  "tags": [
+   "qr code",
+   "invalid",
+   "scan failed",
+   "error",
+   "x"
+  ]
+ },
+ "inbox-clock": {
+  "set": "core",
+  "title": "Snoozed",
+  "depicts": "Tray with a clock",
+  "use": "Snoozed messages",
+  "tags": [
+   "inbox",
+   "snooze",
+   "later",
+   "scheduled",
+   "clock"
+  ]
+ },
+ "timer-plus": {
+  "set": "core",
+  "title": "Add timer",
+  "depicts": "Timer with a plus",
+  "use": "Start a new timer",
+  "tags": [
+   "timer",
+   "add",
+   "new",
+   "countdown",
+   "plus"
+  ]
+ },
+ "timer-check": {
+  "set": "core",
+  "title": "Timer done",
+  "depicts": "Timer with a check",
+  "use": "Countdown finished",
+  "tags": [
+   "timer",
+   "done",
+   "finished",
+   "countdown",
+   "check"
+  ]
+ },
+ "playlist-check": {
+  "set": "core",
+  "title": "Added to playlist",
+  "depicts": "List lines with a check",
+  "use": "Added to playlist",
+  "tags": [
+   "playlist",
+   "added",
+   "queue",
+   "music",
+   "check"
+  ]
+ },
+ "archive-check": {
+  "set": "core",
+  "title": "Archived",
+  "depicts": "Archive box with a check inside",
+  "use": "Item archived",
+  "tags": [
+   "archive",
+   "archived",
+   "done",
+   "box",
+   "check"
+  ]
+ },
+ "attachment-check": {
+  "set": "core",
+  "title": "Attached",
+  "depicts": "Paperclip with a check",
+  "use": "File attached",
+  "tags": [
+   "attachment",
+   "attached",
+   "paperclip",
+   "done",
+   "check"
+  ]
+ },
+ "wallet-lock": {
+  "set": "finance",
+  "title": "Wallet locked",
+  "depicts": "Wallet with a padlock",
+  "use": "Freeze / lock the wallet",
+  "tags": [
+   "wallet",
+   "lock",
+   "freeze",
+   "secure",
+   "padlock"
+  ]
+ },
+ "wallet-check": {
+  "set": "finance",
+  "title": "Paid from wallet",
+  "depicts": "Wallet with a check",
+  "use": "Wallet payment complete",
+  "tags": [
+   "wallet",
+   "paid",
+   "payment",
+   "complete",
+   "check"
+  ]
+ },
+ "banknote-check": {
+  "set": "finance",
+  "title": "Cash received",
+  "depicts": "Banknote with a check",
+  "use": "Cash payment received",
+  "tags": [
+   "banknote",
+   "cash",
+   "paid",
+   "received",
+   "check"
+  ]
+ },
+ "banknote-x": {
+  "set": "finance",
+  "title": "No cash",
+  "depicts": "Banknote with an x",
+  "use": "Cash not accepted",
+  "tags": [
+   "banknote",
+   "cash",
+   "not accepted",
+   "card only",
+   "x"
+  ]
+ },
+ "playlist-x": {
+  "set": "core",
+  "title": "Remove from playlist",
+  "depicts": "List lines with an x",
+  "use": "Remove from playlist",
+  "tags": [
+   "playlist",
+   "remove",
+   "queue",
+   "music",
+   "x"
+  ]
+ },
+ "wallet-x": {
+  "set": "finance",
+  "title": "Wallet payment failed",
+  "depicts": "Wallet with an x",
+  "use": "Wallet payment declined",
+  "tags": [
+   "wallet",
+   "failed",
+   "declined",
+   "payment",
+   "x"
+  ]
+ },
+ "banknote-plus": {
+  "set": "finance",
+  "title": "Add cash",
+  "depicts": "Banknote with a plus",
+  "use": "Record a cash payment / add cash",
+  "tags": [
+   "banknote",
+   "cash",
+   "add",
+   "deposit",
+   "plus"
+  ]
+ },
+ "shopping-bag-x": {
+  "set": "commerce",
+  "title": "Remove from bag",
+  "depicts": "Shopping bag with an x",
+  "use": "Remove from bag",
+  "tags": [
+   "bag",
+   "remove",
+   "shopping",
+   "basket",
+   "x"
+  ]
  }
 }
