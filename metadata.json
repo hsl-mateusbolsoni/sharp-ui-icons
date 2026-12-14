@@ -52125,5 +52125,57 @@
    "account",
    "check"
   ]
+ },
+ "survey-plus": {
+  "set": "people-hr",
+  "title": "New survey",
+  "depicts": "Survey clipboard with a plus",
+  "use": "Create a survey",
+  "tags": [
+   "survey",
+   "new",
+   "create",
+   "feedback",
+   "plus"
+  ]
+ },
+ "storefront-x": {
+  "set": "commerce",
+  "title": "Store closed",
+  "depicts": "Shop with an x",
+  "use": "Store closed / unavailable",
+  "tags": [
+   "storefront",
+   "closed",
+   "shop",
+   "unavailable",
+   "x"
+  ]
+ },
+ "storefront-check": {
+  "set": "commerce",
+  "title": "Store verified",
+  "depicts": "Shop with a check",
+  "use": "Verified store",
+  "tags": [
+   "storefront",
+   "verified",
+   "shop",
+   "trusted",
+   "check"
+  ]
+ },
+ "survey-check": {
+  "set": "people-hr",
+  "title": "Survey completed",
+  "depicts": "Survey clipboard with a check",
+  "use": "Survey completed",
+  "tags": [
+   "survey",
+   "completed",
+   "done",
+   "feedback",
+   "check"
+  ]
  }
 }
