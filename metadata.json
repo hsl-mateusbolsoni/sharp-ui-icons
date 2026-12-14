@@ -52008,5 +52008,70 @@
    "error",
    "x"
   ]
+ },
+ "bank-account-plus": {
+  "set": "finance",
+  "title": "Link account",
+  "depicts": "Bank building with a plus",
+  "use": "Link a bank account",
+  "tags": [
+   "bank account",
+   "link",
+   "add",
+   "bank",
+   "plus"
+  ]
+ },
+ "bank-account-check": {
+  "set": "finance",
+  "title": "Account verified",
+  "depicts": "Bank building with a check",
+  "use": "Bank account verified",
+  "tags": [
+   "bank account",
+   "verified",
+   "linked",
+   "bank",
+   "check"
+  ]
+ },
+ "id-badge-check": {
+  "set": "people-hr",
+  "title": "ID verified",
+  "depicts": "ID badge with a check",
+  "use": "Identity verified",
+  "tags": [
+   "id badge",
+   "verified",
+   "identity",
+   "employee",
+   "check"
+  ]
+ },
+ "quiz-check": {
+  "set": "education",
+  "title": "Quiz passed",
+  "depicts": "Quiz card with a check",
+  "use": "Quiz completed / passed",
+  "tags": [
+   "quiz",
+   "passed",
+   "completed",
+   "test",
+   "check"
+  ]
+ },
+ "calculator-check": {
+  "set": "finance",
+  "title": "Calculated",
+  "depicts": "Calculator with a check",
+  "use": "Calculation done / totals checked",
+  "tags": [
+   "calculator",
+   "calculated",
+   "totals",
+   "done",
+   "check"
+  ]
  }
 }
