@@ -50890,5 +50890,200 @@
    "saved",
    "check"
   ]
+ },
+ "alarm-plus": {
+  "set": "core",
+  "title": "Add alarm",
+  "depicts": "Alarm clock with a plus",
+  "use": "Set a new alarm",
+  "tags": [
+   "alarm",
+   "add",
+   "new",
+   "clock",
+   "wake up"
+  ]
+ },
+ "alarm-check": {
+  "set": "core",
+  "title": "Alarm set",
+  "depicts": "Alarm clock with a check",
+  "use": "Alarm is on",
+  "tags": [
+   "alarm",
+   "set",
+   "on",
+   "clock",
+   "check"
+  ]
+ },
+ "timer-off": {
+  "set": "core",
+  "title": "Timer off",
+  "depicts": "Timer with a slash",
+  "use": "Stop / disable the timer",
+  "tags": [
+   "timer",
+   "off",
+   "stop",
+   "countdown",
+   "disabled"
+  ]
+ },
+ "lightbulb-off": {
+  "set": "core",
+  "title": "Light off",
+  "depicts": "Light bulb with a slash",
+  "use": "Lights off / hide tips",
+  "tags": [
+   "lightbulb",
+   "off",
+   "light",
+   "idea",
+   "disabled"
+  ]
+ },
+ "upload-check": {
+  "set": "core",
+  "title": "Uploaded",
+  "depicts": "Upload arrow with a check",
+  "use": "Upload complete",
+  "tags": [
+   "upload",
+   "complete",
+   "done",
+   "sent",
+   "check"
+  ]
+ },
+ "upload-x": {
+  "set": "core",
+  "title": "Upload failed",
+  "depicts": "Upload arrow with an x",
+  "use": "Upload failed",
+  "tags": [
+   "upload",
+   "failed",
+   "error",
+   "cancel",
+   "x"
+  ]
+ },
+ "upload-clock": {
+  "set": "core",
+  "title": "Upload pending",
+  "depicts": "Upload arrow with a clock",
+  "use": "Upload queued / in progress",
+  "tags": [
+   "upload",
+   "pending",
+   "queued",
+   "waiting",
+   "clock"
+  ]
+ },
+ "download-x": {
+  "set": "core",
+  "title": "Download failed",
+  "depicts": "Download arrow with an x",
+  "use": "Download failed",
+  "tags": [
+   "download",
+   "failed",
+   "error",
+   "cancel",
+   "x"
+  ]
+ },
+ "download-clock": {
+  "set": "core",
+  "title": "Download pending",
+  "depicts": "Download arrow with a clock",
+  "use": "Download queued / in progress",
+  "tags": [
+   "download",
+   "pending",
+   "queued",
+   "waiting",
+   "clock"
+  ]
+ },
+ "send-check": {
+  "set": "core",
+  "title": "Sent",
+  "depicts": "Paper plane with a check",
+  "use": "Message sent",
+  "tags": [
+   "send",
+   "sent",
+   "delivered",
+   "message",
+   "check"
+  ]
+ },
+ "sticky-note-plus": {
+  "set": "core",
+  "title": "Add note",
+  "depicts": "Sticky note with a plus",
+  "use": "Add a note",
+  "tags": [
+   "note",
+   "add",
+   "sticky note",
+   "memo",
+   "plus"
+  ]
+ },
+ "wallet-plus": {
+  "set": "finance",
+  "title": "Add money",
+  "depicts": "Wallet with a plus",
+  "use": "Top up / add funds",
+  "tags": [
+   "wallet",
+   "add money",
+   "top up",
+   "funds",
+   "plus"
+  ]
+ },
+ "shopping-bag-plus": {
+  "set": "commerce",
+  "title": "Add to bag",
+  "depicts": "Shopping bag with a plus",
+  "use": "Add to bag",
+  "tags": [
+   "bag",
+   "add",
+   "shopping",
+   "basket",
+   "plus"
+  ]
+ },
+ "shopping-bag-check": {
+  "set": "commerce",
+  "title": "Added to bag",
+  "depicts": "Shopping bag with a check",
+  "use": "Added to bag",
+  "tags": [
+   "bag",
+   "added",
+   "shopping",
+   "basket",
+   "check"
+  ]
+ },
+ "qr-code-check": {
+  "set": "core",
+  "title": "Code scanned",
+  "depicts": "QR code with a check",
+  "use": "Scan successful / code verified",
+  "tags": [
+   "qr code",
+   "scanned",
+   "verified",
+   "scan",
+   "check"
+  ]
  }
 }
