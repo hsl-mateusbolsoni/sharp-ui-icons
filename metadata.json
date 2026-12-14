@@ -52333,5 +52333,96 @@
    "opening",
    "plus"
   ]
+ },
+ "gallery-plus": {
+  "set": "core",
+  "title": "Add to gallery",
+  "depicts": "Picture grid with a plus",
+  "use": "Add photos / images",
+  "tags": [
+   "gallery",
+   "add",
+   "photos",
+   "images",
+   "plus"
+  ]
+ },
+ "smartwatch-check": {
+  "set": "core",
+  "title": "Watch paired",
+  "depicts": "Smartwatch with a check",
+  "use": "Smartwatch connected / paired",
+  "tags": [
+   "smartwatch",
+   "paired",
+   "connected",
+   "wearable",
+   "check"
+  ]
+ },
+ "desk-check": {
+  "set": "people-hr",
+  "title": "Desk booked",
+  "depicts": "Desk with a check",
+  "use": "Desk booked / reserved",
+  "tags": [
+   "desk",
+   "booked",
+   "reserved",
+   "hot desk",
+   "check"
+  ]
+ },
+ "course-check": {
+  "set": "education",
+  "title": "Course completed",
+  "depicts": "Course book with a check",
+  "use": "Course completed",
+  "tags": [
+   "course",
+   "completed",
+   "done",
+   "learning",
+   "check"
+  ]
+ },
+ "transcript-check": {
+  "set": "education",
+  "title": "Transcript verified",
+  "depicts": "Grade document with a check",
+  "use": "Transcript verified / issued",
+  "tags": [
+   "transcript",
+   "verified",
+   "grades",
+   "record",
+   "check"
+  ]
+ },
+ "membership-check": {
+  "set": "commerce",
+  "title": "Member",
+  "depicts": "Membership card with a check",
+  "use": "Membership active",
+  "tags": [
+   "membership",
+   "active",
+   "member",
+   "subscription",
+   "check"
+  ]
+ },
+ "membership-x": {
+  "set": "commerce",
+  "title": "Membership cancelled",
+  "depicts": "Membership card with an x",
+  "use": "Membership cancelled / expired",
+  "tags": [
+   "membership",
+   "cancelled",
+   "expired",
+   "member",
+   "x"
+  ]
  }
 }
