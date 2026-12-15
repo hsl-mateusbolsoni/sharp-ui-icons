@@ -46344,7 +46344,7 @@
  "finger-paint": {
   "set": "family",
   "title": "Finger paint",
-  "depicts": "Little painted handprint",
+  "depicts": "Open handprint with two paint dabs",
   "use": "Finger painting / arts and crafts",
   "tags": [
    "finger paint",
@@ -61194,6 +61194,1358 @@
   "use": "Transfer connection confirmed / done",
   "tags": [
    "transfer connection",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "finger-paint-check": {
+  "set": "family",
+  "title": "Finger paint confirmed",
+  "depicts": "Finger paint with a check",
+  "use": "Finger paint confirmed / done",
+  "tags": [
+   "finger paint",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "syllabus-check": {
+  "set": "education",
+  "title": "Syllabus confirmed",
+  "depicts": "Syllabus with a check",
+  "use": "Syllabus confirmed / done",
+  "tags": [
+   "syllabus",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "seedling-check": {
+  "set": "agriculture",
+  "title": "Seedling confirmed",
+  "depicts": "Seedling with a check",
+  "use": "Seedling confirmed / done",
+  "tags": [
+   "seedling",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "pumpkin-check": {
+  "set": "agriculture",
+  "title": "Pumpkin confirmed",
+  "depicts": "Pumpkin with a check",
+  "use": "Pumpkin confirmed / done",
+  "tags": [
+   "pumpkin",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "scarecrow-check": {
+  "set": "agriculture",
+  "title": "Scarecrow confirmed",
+  "depicts": "Scarecrow with a check",
+  "use": "Scarecrow confirmed / done",
+  "tags": [
+   "scarecrow",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "synthetic-data-check": {
+  "set": "ai",
+  "title": "Synthetic data confirmed",
+  "depicts": "Synthetic data with a check",
+  "use": "Synthetic data confirmed / done",
+  "tags": [
+   "synthetic data",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "red-team-check": {
+  "set": "ai",
+  "title": "Red team confirmed",
+  "depicts": "Red team with a check",
+  "use": "Red team confirmed / done",
+  "tags": [
+   "red team",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "context-window-check": {
+  "set": "ai",
+  "title": "Context window confirmed",
+  "depicts": "Context window with a check",
+  "use": "Context window confirmed / done",
+  "tags": [
+   "context window",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "windshield-repair-check": {
+  "set": "automotive",
+  "title": "Windshield repair confirmed",
+  "depicts": "Windshield repair with a check",
+  "use": "Windshield repair confirmed / done",
+  "tags": [
+   "windshield repair",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "car-for-sale-check": {
+  "set": "automotive",
+  "title": "Car for sale confirmed",
+  "depicts": "Car for sale with a check",
+  "use": "Car for sale confirmed / done",
+  "tags": [
+   "car for sale",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "keyless-entry-check": {
+  "set": "automotive",
+  "title": "Keyless entry confirmed",
+  "depicts": "Keyless entry with a check",
+  "use": "Keyless entry confirmed / done",
+  "tags": [
+   "keyless entry",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "car-door-check": {
+  "set": "automotive",
+  "title": "Car door confirmed",
+  "depicts": "Car door with a check",
+  "use": "Car door confirmed / done",
+  "tags": [
+   "car door",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "wing-flap-check": {
+  "set": "aviation",
+  "title": "Wing flap confirmed",
+  "depicts": "Wing flap with a check",
+  "use": "Wing flap confirmed / done",
+  "tags": [
+   "wing flap",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "private-jet-check": {
+  "set": "aviation",
+  "title": "Private jet confirmed",
+  "depicts": "Private jet with a check",
+  "use": "Private jet confirmed / done",
+  "tags": [
+   "private jet",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "detox-drink-check": {
+  "set": "beauty",
+  "title": "Detox drink confirmed",
+  "depicts": "Detox drink with a check",
+  "use": "Detox drink confirmed / done",
+  "tags": [
+   "detox drink",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "bath-salts-check": {
+  "set": "beauty",
+  "title": "Bath salts confirmed",
+  "depicts": "Bath salts with a check",
+  "use": "Bath salts confirmed / done",
+  "tags": [
+   "bath salts",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "alert-rule-check": {
+  "set": "cloud",
+  "title": "Alert rule confirmed",
+  "depicts": "Alert rule with a check",
+  "use": "Alert rule confirmed / done",
+  "tags": [
+   "alert rule",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "order-tracking-map-check": {
+  "set": "commerce",
+  "title": "Order tracking map confirmed",
+  "depicts": "Order tracking map with a check",
+  "use": "Order tracking map confirmed / done",
+  "tags": [
+   "order tracking map",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "utility-knife-check": {
+  "set": "construction",
+  "title": "Utility knife confirmed",
+  "depicts": "Utility knife with a check",
+  "use": "Utility knife confirmed / done",
+  "tags": [
+   "utility knife",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "clamp-check": {
+  "set": "construction",
+  "title": "Clamp confirmed",
+  "depicts": "Clamp with a check",
+  "use": "Clamp confirmed / done",
+  "tags": [
+   "clamp",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "crack-check": {
+  "set": "construction",
+  "title": "Crack confirmed",
+  "depicts": "Crack with a check",
+  "use": "Crack confirmed / done",
+  "tags": [
+   "crack",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "chisel-check": {
+  "set": "construction",
+  "title": "Chisel confirmed",
+  "depicts": "Chisel with a check",
+  "use": "Chisel confirmed / done",
+  "tags": [
+   "chisel",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "blocked-site-check": {
+  "set": "cybersecurity",
+  "title": "Blocked site confirmed",
+  "depicts": "Blocked site with a check",
+  "use": "Blocked site confirmed / done",
+  "tags": [
+   "blocked site",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "quarantine-check": {
+  "set": "cybersecurity",
+  "title": "Quarantine confirmed",
+  "depicts": "Quarantine with a check",
+  "use": "Quarantine confirmed / done",
+  "tags": [
+   "quarantine",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "e-reader-check": {
+  "set": "education",
+  "title": "E reader confirmed",
+  "depicts": "E reader with a check",
+  "use": "E reader confirmed / done",
+  "tags": [
+   "e reader",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "reading-progress-check": {
+  "set": "education",
+  "title": "Reading progress confirmed",
+  "depicts": "Reading progress with a check",
+  "use": "Reading progress confirmed / done",
+  "tags": [
+   "reading progress",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "math-compass-check": {
+  "set": "education",
+  "title": "Math compass confirmed",
+  "depicts": "Math compass with a check",
+  "use": "Math compass confirmed / done",
+  "tags": [
+   "math compass",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "streak-check": {
+  "set": "education",
+  "title": "Streak confirmed",
+  "depicts": "Streak with a check",
+  "use": "Streak confirmed / done",
+  "tags": [
+   "streak",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "junction-box-check": {
+  "set": "energy",
+  "title": "Junction box confirmed",
+  "depicts": "Junction box with a check",
+  "use": "Junction box confirmed / done",
+  "tags": [
+   "junction box",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "planned-outage-check": {
+  "set": "energy",
+  "title": "Planned outage confirmed",
+  "depicts": "Planned outage with a check",
+  "use": "Planned outage confirmed / done",
+  "tags": [
+   "planned outage",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "offshore-wind-check": {
+  "set": "energy",
+  "title": "Offshore wind confirmed",
+  "depicts": "Offshore wind with a check",
+  "use": "Offshore wind confirmed / done",
+  "tags": [
+   "offshore wind",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "utility-pole-check": {
+  "set": "energy",
+  "title": "Utility pole confirmed",
+  "depicts": "Utility pole with a check",
+  "use": "Utility pole confirmed / done",
+  "tags": [
+   "utility pole",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "nuclear-plant-check": {
+  "set": "energy",
+  "title": "Nuclear plant confirmed",
+  "depicts": "Nuclear plant with a check",
+  "use": "Nuclear plant confirmed / done",
+  "tags": [
+   "nuclear plant",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "upcycle-check": {
+  "set": "environment",
+  "title": "Upcycle confirmed",
+  "depicts": "Upcycle with a check",
+  "use": "Upcycle confirmed / done",
+  "tags": [
+   "upcycle",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "event-map-check": {
+  "set": "events",
+  "title": "Event map confirmed",
+  "depicts": "Event map with a check",
+  "use": "Event map confirmed / done",
+  "tags": [
+   "event map",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "catering-check": {
+  "set": "events",
+  "title": "Catering confirmed",
+  "depicts": "Catering with a check",
+  "use": "Catering confirmed / done",
+  "tags": [
+   "catering",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "sponsor-check": {
+  "set": "events",
+  "title": "Sponsor confirmed",
+  "depicts": "Sponsor with a check",
+  "use": "Sponsor confirmed / done",
+  "tags": [
+   "sponsor",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "family-plan-check": {
+  "set": "family",
+  "title": "Family plan confirmed",
+  "depicts": "Family plan with a check",
+  "use": "Family plan confirmed / done",
+  "tags": [
+   "family plan",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "allowance-check": {
+  "set": "family",
+  "title": "Allowance confirmed",
+  "depicts": "Allowance with a check",
+  "use": "Allowance confirmed / done",
+  "tags": [
+   "allowance",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "waypoint-check": {
+  "set": "gaming",
+  "title": "Waypoint confirmed",
+  "depicts": "Waypoint with a check",
+  "use": "Waypoint confirmed / done",
+  "tags": [
+   "waypoint",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "early-access-check": {
+  "set": "gaming",
+  "title": "Early access confirmed",
+  "depicts": "Early access with a check",
+  "use": "Early access confirmed / done",
+  "tags": [
+   "early access",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "public-notice-check": {
+  "set": "government",
+  "title": "Public notice confirmed",
+  "depicts": "Public notice with a check",
+  "use": "Public notice confirmed / done",
+  "tags": [
+   "public notice",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "fire-station-check": {
+  "set": "government",
+  "title": "Fire station confirmed",
+  "depicts": "Fire station with a check",
+  "use": "Fire station confirmed / done",
+  "tags": [
+   "fire station",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "produce-check": {
+  "set": "groceries",
+  "title": "Produce confirmed",
+  "depicts": "Produce with a check",
+  "use": "Produce confirmed / done",
+  "tags": [
+   "produce",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "spray-bottle-check": {
+  "set": "groceries",
+  "title": "Spray bottle confirmed",
+  "depicts": "Spray bottle with a check",
+  "use": "Spray bottle confirmed / done",
+  "tags": [
+   "spray bottle",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "spices-check": {
+  "set": "groceries",
+  "title": "Spices confirmed",
+  "depicts": "Spices with a check",
+  "use": "Spices confirmed / done",
+  "tags": [
+   "spices",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "xray-check": {
+  "set": "healthcare",
+  "title": "Xray confirmed",
+  "depicts": "Xray with a check",
+  "use": "Xray confirmed / done",
+  "tags": [
+   "xray",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "step-counter-check": {
+  "set": "healthcare",
+  "title": "Step counter confirmed",
+  "depicts": "Step counter with a check",
+  "use": "Step counter confirmed / done",
+  "tags": [
+   "step counter",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "blood-bag-check": {
+  "set": "healthcare",
+  "title": "Blood bag confirmed",
+  "depicts": "Blood bag with a check",
+  "use": "Blood bag confirmed / done",
+  "tags": [
+   "blood bag",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "vital-signs-check": {
+  "set": "healthcare",
+  "title": "Vital signs confirmed",
+  "depicts": "Vital signs with a check",
+  "use": "Vital signs confirmed / done",
+  "tags": [
+   "vital signs",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "risk-score-check": {
+  "set": "insurance",
+  "title": "Risk score confirmed",
+  "depicts": "Risk score with a check",
+  "use": "Risk score confirmed / done",
+  "tags": [
+   "risk score",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "landlord-insurance-check": {
+  "set": "insurance",
+  "title": "Landlord insurance confirmed",
+  "depicts": "Landlord insurance with a check",
+  "use": "Landlord insurance confirmed / done",
+  "tags": [
+   "landlord insurance",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "patent-check": {
+  "set": "legal",
+  "title": "Patent confirmed",
+  "depicts": "Patent with a check",
+  "use": "Patent confirmed / done",
+  "tags": [
+   "patent",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "pickup-point-check": {
+  "set": "logistics",
+  "title": "Pickup point confirmed",
+  "depicts": "Pickup point with a check",
+  "use": "Pickup point confirmed / done",
+  "tags": [
+   "pickup point",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "last-mile-check": {
+  "set": "logistics",
+  "title": "Last mile confirmed",
+  "depicts": "Last mile with a check",
+  "use": "Last mile confirmed / done",
+  "tags": [
+   "last mile",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "barcode-scan-check": {
+  "set": "logistics",
+  "title": "Barcode scan confirmed",
+  "depicts": "Barcode scan with a check",
+  "use": "Barcode scan confirmed / done",
+  "tags": [
+   "barcode scan",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "segment-check": {
+  "set": "marketing",
+  "title": "Segment confirmed",
+  "depicts": "Segment with a check",
+  "use": "Segment confirmed / done",
+  "tags": [
+   "segment",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "lead-check": {
+  "set": "marketing",
+  "title": "Lead confirmed",
+  "depicts": "Lead with a check",
+  "use": "Lead confirmed / done",
+  "tags": [
+   "lead",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "brand-guidelines-check": {
+  "set": "marketing",
+  "title": "Brand guidelines confirmed",
+  "depicts": "Brand guidelines with a check",
+  "use": "Brand guidelines confirmed / done",
+  "tags": [
+   "brand guidelines",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "story-check": {
+  "set": "marketing",
+  "title": "Story confirmed",
+  "depicts": "Story with a check",
+  "use": "Story confirmed / done",
+  "tags": [
+   "story",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "collab-check": {
+  "set": "marketing",
+  "title": "Collab confirmed",
+  "depicts": "Collab with a check",
+  "use": "Collab confirmed / done",
+  "tags": [
+   "collab",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "critic-review-check": {
+  "set": "media",
+  "title": "Critic review confirmed",
+  "depicts": "Critic review with a check",
+  "use": "Critic review confirmed / done",
+  "tags": [
+   "critic review",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "mic-stand-check": {
+  "set": "media",
+  "title": "Mic stand confirmed",
+  "depicts": "Mic stand with a check",
+  "use": "Mic stand confirmed / done",
+  "tags": [
+   "mic stand",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "press-interview-check": {
+  "set": "media",
+  "title": "Press interview confirmed",
+  "depicts": "Press interview with a check",
+  "use": "Press interview confirmed / done",
+  "tags": [
+   "press interview",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "on-air-check": {
+  "set": "media",
+  "title": "On air confirmed",
+  "depicts": "On air with a check",
+  "use": "On air confirmed / done",
+  "tags": [
+   "on air",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "press-pass-check": {
+  "set": "media",
+  "title": "Press pass confirmed",
+  "depicts": "Press pass with a check",
+  "use": "Press pass confirmed / done",
+  "tags": [
+   "press pass",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "bequest-check": {
+  "set": "nonprofit",
+  "title": "Bequest confirmed",
+  "depicts": "Bequest with a check",
+  "use": "Bequest confirmed / done",
+  "tags": [
+   "bequest",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "cause-tag-check": {
+  "set": "nonprofit",
+  "title": "Cause tag confirmed",
+  "depicts": "Cause tag with a check",
+  "use": "Cause tag confirmed / done",
+  "tags": [
+   "cause tag",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "endowment-check": {
+  "set": "nonprofit",
+  "title": "Endowment confirmed",
+  "depicts": "Endowment with a check",
+  "use": "Endowment confirmed / done",
+  "tags": [
+   "endowment",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "community-fridge-check": {
+  "set": "nonprofit",
+  "title": "Community fridge confirmed",
+  "depicts": "Community fridge with a check",
+  "use": "Community fridge confirmed / done",
+  "tags": [
+   "community fridge",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "donor-wall-check": {
+  "set": "nonprofit",
+  "title": "Donor wall confirmed",
+  "depicts": "Donor wall with a check",
+  "use": "Donor wall confirmed / done",
+  "tags": [
+   "donor wall",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "office-chair-check": {
+  "set": "people-hr",
+  "title": "Office chair confirmed",
+  "depicts": "Office chair with a check",
+  "use": "Office chair confirmed / done",
+  "tags": [
+   "office chair",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "shortlist-check": {
+  "set": "people-hr",
+  "title": "Shortlist confirmed",
+  "depicts": "Shortlist with a check",
+  "use": "Shortlist confirmed / done",
+  "tags": [
+   "shortlist",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "clicker-check": {
+  "set": "pets",
+  "title": "Clicker confirmed",
+  "depicts": "Clicker with a check",
+  "use": "Clicker confirmed / done",
+  "tags": [
+   "clicker",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "depth-of-field-check": {
+  "set": "photo",
+  "title": "Depth of field confirmed",
+  "depicts": "Depth of field with a check",
+  "use": "Depth of field confirmed / done",
+  "tags": [
+   "depth of field",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "shutter-speed-check": {
+  "set": "photo",
+  "title": "Shutter speed confirmed",
+  "depicts": "Shutter speed with a check",
+  "use": "Shutter speed confirmed / done",
+  "tags": [
+   "shutter speed",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "tripod-check": {
+  "set": "photo",
+  "title": "Tripod confirmed",
+  "depicts": "Tripod with a check",
+  "use": "Tripod confirmed / done",
+  "tags": [
+   "tripod",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "balcony-check": {
+  "set": "real-estate",
+  "title": "Balcony confirmed",
+  "depicts": "Balcony with a check",
+  "use": "Balcony confirmed / done",
+  "tags": [
+   "balcony",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "for-rent-sign-check": {
+  "set": "real-estate",
+  "title": "For rent sign confirmed",
+  "depicts": "For rent sign with a check",
+  "use": "For rent sign confirmed / done",
+  "tags": [
+   "for rent sign",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "townhouse-check": {
+  "set": "real-estate",
+  "title": "Townhouse confirmed",
+  "depicts": "Townhouse with a check",
+  "use": "Townhouse confirmed / done",
+  "tags": [
+   "townhouse",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "doorbell-check": {
+  "set": "real-estate",
+  "title": "Doorbell confirmed",
+  "depicts": "Doorbell with a check",
+  "use": "Doorbell confirmed / done",
+  "tags": [
+   "doorbell",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "duplex-check": {
+  "set": "real-estate",
+  "title": "Duplex confirmed",
+  "depicts": "Duplex with a check",
+  "use": "Duplex confirmed / done",
+  "tags": [
+   "duplex",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "roommates-check": {
+  "set": "real-estate",
+  "title": "Roommates confirmed",
+  "depicts": "Roommates with a check",
+  "use": "Roommates confirmed / done",
+  "tags": [
+   "roommates",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "dine-in-check": {
+  "set": "restaurants",
+  "title": "Dine in confirmed",
+  "depicts": "Dine in with a check",
+  "use": "Dine in confirmed / done",
+  "tags": [
+   "dine in",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "tongs-check": {
+  "set": "restaurants",
+  "title": "Tongs confirmed",
+  "depicts": "Tongs with a check",
+  "use": "Tongs confirmed / done",
+  "tags": [
+   "tongs",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "mixing-bowl-check": {
+  "set": "restaurants",
+  "title": "Mixing bowl confirmed",
+  "depicts": "Mixing bowl with a check",
+  "use": "Mixing bowl confirmed / done",
+  "tags": [
+   "mixing bowl",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "table-number-check": {
+  "set": "restaurants",
+  "title": "Table number confirmed",
+  "depicts": "Table number with a check",
+  "use": "Table number confirmed / done",
+  "tags": [
+   "table number",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "sample-id-check": {
+  "set": "science",
+  "title": "Sample id confirmed",
+  "depicts": "Sample id with a check",
+  "use": "Sample id confirmed / done",
+  "tags": [
+   "sample id",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "field-study-check": {
+  "set": "science",
+  "title": "Field study confirmed",
+  "depicts": "Field study with a check",
+  "use": "Field study confirmed / done",
+  "tags": [
+   "field study",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "research-question-check": {
+  "set": "science",
+  "title": "Research question confirmed",
+  "depicts": "Research question with a check",
+  "use": "Research question confirmed / done",
+  "tags": [
+   "research question",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "smart-curtains-check": {
+  "set": "smart-home",
+  "title": "Smart curtains confirmed",
+  "depicts": "Smart curtains with a check",
+  "use": "Smart curtains confirmed / done",
+  "tags": [
+   "smart curtains",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "smart-blinds-check": {
+  "set": "smart-home",
+  "title": "Smart blinds confirmed",
+  "depicts": "Smart blinds with a check",
+  "use": "Smart blinds confirmed / done",
+  "tags": [
+   "smart blinds",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "co-detector-check": {
+  "set": "smart-home",
+  "title": "Co detector confirmed",
+  "depicts": "Co detector with a check",
+  "use": "Co detector confirmed / done",
+  "tags": [
+   "co detector",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "device-group-check": {
+  "set": "smart-home",
+  "title": "Device group confirmed",
+  "depicts": "Device group with a check",
+  "use": "Device group confirmed / done",
+  "tags": [
+   "device group",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "locker-check": {
+  "set": "sports",
+  "title": "Locker confirmed",
+  "depicts": "Locker with a check",
+  "use": "Locker confirmed / done",
+  "tags": [
+   "locker",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "repeater-check": {
+  "set": "telecom",
+  "title": "Repeater confirmed",
+  "depicts": "Repeater with a check",
+  "use": "Repeater confirmed / done",
+  "tags": [
+   "repeater",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "patch-panel-check": {
+  "set": "telecom",
+  "title": "Patch panel confirmed",
+  "depicts": "Patch panel with a check",
+  "use": "Patch panel confirmed / done",
+  "tags": [
+   "patch panel",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "ground-station-check": {
+  "set": "telecom",
+  "title": "Ground station confirmed",
+  "depicts": "Ground station with a check",
+  "use": "Ground station confirmed / done",
+  "tags": [
+   "ground station",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "wifi-extender-check": {
+  "set": "telecom",
+  "title": "Wifi extender confirmed",
+  "depicts": "Wifi extender with a check",
+  "use": "Wifi extender confirmed / done",
+  "tags": [
+   "wifi extender",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "room-service-check": {
+  "set": "tourism",
+  "title": "Room service confirmed",
+  "depicts": "Room service with a check",
+  "use": "Room service confirmed / done",
+  "tags": [
+   "room service",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "embassy-check": {
+  "set": "tourism",
+  "title": "Embassy confirmed",
+  "depicts": "Embassy with a check",
+  "use": "Embassy confirmed / done",
+  "tags": [
+   "embassy",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "sunset-view-check": {
+  "set": "tourism",
+  "title": "Sunset view confirmed",
+  "depicts": "Sunset view with a check",
+  "use": "Sunset view confirmed / done",
+  "tags": [
+   "sunset view",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "parking-meter-check": {
+  "set": "transportation",
+  "title": "Parking meter confirmed",
+  "depicts": "Parking meter with a check",
+  "use": "Parking meter confirmed / done",
+  "tags": [
+   "parking meter",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "accessible-transit-check": {
+  "set": "transportation",
+  "title": "Accessible transit confirmed",
+  "depicts": "Accessible transit with a check",
+  "use": "Accessible transit confirmed / done",
+  "tags": [
+   "accessible transit",
    "confirmed",
    "done",
    "approved",
