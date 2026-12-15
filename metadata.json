@@ -52775,5 +52775,96 @@
    "science",
    "check"
   ]
+ },
+ "clipboard-list-check": {
+  "set": "core",
+  "title": "List done",
+  "depicts": "Clipboard list with a check",
+  "use": "List complete",
+  "tags": [
+   "clipboard",
+   "list",
+   "done",
+   "tasks",
+   "check"
+  ]
+ },
+ "file-zip-check": {
+  "set": "core",
+  "title": "Archive verified",
+  "depicts": "Zip file with a check",
+  "use": "Archive verified / extracted",
+  "tags": [
+   "zip",
+   "archive",
+   "verified",
+   "file",
+   "check"
+  ]
+ },
+ "hard-drive-check": {
+  "set": "core",
+  "title": "Drive healthy",
+  "depicts": "Hard drive with a check",
+  "use": "Drive healthy / backed up",
+  "tags": [
+   "hard drive",
+   "healthy",
+   "backup",
+   "storage",
+   "check"
+  ]
+ },
+ "layout-list-plus": {
+  "set": "core",
+  "title": "Add row",
+  "depicts": "List layout with a plus",
+  "use": "Add a list row",
+  "tags": [
+   "layout",
+   "list",
+   "add",
+   "row",
+   "plus"
+  ]
+ },
+ "list-numbers-plus": {
+  "set": "core",
+  "title": "Add step",
+  "depicts": "Numbered list with a plus",
+  "use": "Add a numbered item",
+  "tags": [
+   "list",
+   "numbered",
+   "add",
+   "step",
+   "plus"
+  ]
+ },
+ "lifebuoy-check": {
+  "set": "core",
+  "title": "Help resolved",
+  "depicts": "Lifebuoy with a check",
+  "use": "Support request resolved",
+  "tags": [
+   "lifebuoy",
+   "help",
+   "resolved",
+   "support",
+   "check"
+  ]
+ },
+ "mail-open-check": {
+  "set": "core",
+  "title": "Read",
+  "depicts": "Open envelope with a check",
+  "use": "Mail read",
+  "tags": [
+   "mail",
+   "open",
+   "read",
+   "email",
+   "check"
+  ]
  }
 }
