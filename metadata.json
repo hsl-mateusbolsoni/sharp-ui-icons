@@ -52866,5 +52866,135 @@
    "email",
    "check"
   ]
+ },
+ "paste-check": {
+  "set": "core",
+  "title": "Pasted",
+  "depicts": "Clipboard paste with a check",
+  "use": "Pasted",
+  "tags": [
+   "paste",
+   "done",
+   "clipboard",
+   "copy",
+   "check"
+  ]
+ },
+ "puzzle-check": {
+  "set": "core",
+  "title": "Plugin active",
+  "depicts": "Puzzle piece with a check",
+  "use": "Extension installed / active",
+  "tags": [
+   "puzzle",
+   "plugin",
+   "extension",
+   "active",
+   "check"
+  ]
+ },
+ "puzzle-plus": {
+  "set": "core",
+  "title": "Add plugin",
+  "depicts": "Puzzle piece with a plus",
+  "use": "Add an extension",
+  "tags": [
+   "puzzle",
+   "plugin",
+   "extension",
+   "add",
+   "plus"
+  ]
+ },
+ "screen-share-x": {
+  "set": "core",
+  "title": "Stop sharing",
+  "depicts": "Screen share with an x",
+  "use": "Stop screen sharing",
+  "tags": [
+   "screen share",
+   "stop",
+   "present",
+   "display",
+   "x"
+  ]
+ },
+ "sidebar-plus": {
+  "set": "core",
+  "title": "Add panel",
+  "depicts": "Sidebar with a plus",
+  "use": "Add a sidebar panel",
+  "tags": [
+   "sidebar",
+   "add",
+   "panel",
+   "layout",
+   "plus"
+  ]
+ },
+ "tags-plus": {
+  "set": "core",
+  "title": "Add tag",
+  "depicts": "Tags with a plus",
+  "use": "Add a tag",
+  "tags": [
+   "tags",
+   "add",
+   "label",
+   "organize",
+   "plus"
+  ]
+ },
+ "usb-check": {
+  "set": "core",
+  "title": "Device connected",
+  "depicts": "USB with a check",
+  "use": "USB device connected",
+  "tags": [
+   "usb",
+   "connected",
+   "device",
+   "plug",
+   "check"
+  ]
+ },
+ "video-call-plus": {
+  "set": "core",
+  "title": "Start call",
+  "depicts": "Video call with a plus",
+  "use": "Start / add to a video call",
+  "tags": [
+   "video call",
+   "start",
+   "add",
+   "meeting",
+   "plus"
+  ]
+ },
+ "poll-plus": {
+  "set": "core",
+  "title": "New poll",
+  "depicts": "Poll with a plus",
+  "use": "Create a poll",
+  "tags": [
+   "poll",
+   "new",
+   "vote",
+   "survey",
+   "plus"
+  ]
+ },
+ "ai-chat-plus": {
+  "set": "core",
+  "title": "New AI chat",
+  "depicts": "AI chat with a plus",
+  "use": "Start an AI chat",
+  "tags": [
+   "ai",
+   "chat",
+   "new",
+   "assistant",
+   "plus"
+  ]
  }
 }
