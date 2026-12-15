@@ -52996,5 +52996,83 @@
    "assistant",
    "plus"
   ]
+ },
+ "user-circle-check": {
+  "set": "core",
+  "title": "Profile verified",
+  "depicts": "User circle with a check",
+  "use": "Profile verified",
+  "tags": [
+   "user",
+   "profile",
+   "verified",
+   "account",
+   "check"
+  ]
+ },
+ "permissions-check": {
+  "set": "core",
+  "title": "Permissions granted",
+  "depicts": "Permissions with a check",
+  "use": "Permissions granted",
+  "tags": [
+   "permissions",
+   "granted",
+   "access",
+   "roles",
+   "check"
+  ]
+ },
+ "scatter-plot-plus": {
+  "set": "core",
+  "title": "Add data point",
+  "depicts": "Scatter plot with a plus",
+  "use": "Add a data point",
+  "tags": [
+   "scatter plot",
+   "add",
+   "data",
+   "chart",
+   "plus"
+  ]
+ },
+ "sofa-check": {
+  "set": "core",
+  "title": "Seat ready",
+  "depicts": "Sofa with a check",
+  "use": "Lounge ready / furniture done",
+  "tags": [
+   "sofa",
+   "ready",
+   "furniture",
+   "living room",
+   "check"
+  ]
+ },
+ "solar-panel-check": {
+  "set": "core",
+  "title": "Panel OK",
+  "depicts": "Solar panel with a check",
+  "use": "Solar panel working",
+  "tags": [
+   "solar panel",
+   "working",
+   "energy",
+   "ok",
+   "check"
+  ]
+ },
+ "wallpaper-check": {
+  "set": "core",
+  "title": "Wallpaper set",
+  "depicts": "Wallpaper with a check",
+  "use": "Wallpaper applied",
+  "tags": [
+   "wallpaper",
+   "applied",
+   "background",
+   "image",
+   "check"
+  ]
  }
 }
