@@ -52697,5 +52697,83 @@
    "policy",
    "check"
   ]
+ },
+ "address-book-plus": {
+  "set": "core",
+  "title": "Add contact",
+  "depicts": "Address book with a plus",
+  "use": "Add a contact",
+  "tags": [
+   "address book",
+   "add",
+   "contact",
+   "people",
+   "plus"
+  ]
+ },
+ "gift-card-check": {
+  "set": "commerce",
+  "title": "Gift card redeemed",
+  "depicts": "Gift card with a check",
+  "use": "Gift card redeemed / applied",
+  "tags": [
+   "gift card",
+   "redeemed",
+   "applied",
+   "voucher",
+   "check"
+  ]
+ },
+ "wishlist-check": {
+  "set": "commerce",
+  "title": "In wishlist",
+  "depicts": "Wishlist with a check",
+  "use": "Saved to wishlist",
+  "tags": [
+   "wishlist",
+   "saved",
+   "favourite",
+   "bookmark",
+   "check"
+  ]
+ },
+ "coupon-plus": {
+  "set": "commerce",
+  "title": "Add coupon",
+  "depicts": "Coupon with a plus",
+  "use": "Add a coupon code",
+  "tags": [
+   "coupon",
+   "add",
+   "code",
+   "discount",
+   "plus"
+  ]
+ },
+ "backpack-check": {
+  "set": "education",
+  "title": "Ready for school",
+  "depicts": "Backpack with a check",
+  "use": "Packed / ready for school",
+  "tags": [
+   "backpack",
+   "ready",
+   "packed",
+   "school",
+   "check"
+  ]
+ },
+ "lab-experiment-check": {
+  "set": "education",
+  "title": "Experiment done",
+  "depicts": "Flask with a check",
+  "use": "Experiment complete",
+  "tags": [
+   "experiment",
+   "complete",
+   "lab",
+   "science",
+   "check"
+  ]
  }
 }
