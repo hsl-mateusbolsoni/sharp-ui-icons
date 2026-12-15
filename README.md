@@ -5,7 +5,7 @@
   <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
 </picture>
 
-A free icon set for interfaces: **4,430 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **4,525 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -76,49 +76,49 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 114 |
 
 <details>
-<summary><b>39 industry sets</b> (3,390 icons)</summary>
+<summary><b>39 industry sets</b> (3,485 icons)</summary>
 
 | Set | Icons |
 |---|---|
-| [Healthcare](previews/healthcare.svg) | 95 |
-| [Logistics](previews/logistics.svg) | 91 |
-| [Finance](previews/finance.svg) | 115 |
-| [Commerce](previews/commerce.svg) | 106 |
-| [Education](previews/education.svg) | 98 |
-| [People & HR](previews/people-hr.svg) | 97 |
-| [Transportation](previews/transportation.svg) | 86 |
-| [Groceries](previews/groceries.svg) | 85 |
-| [Tourism](previews/tourism.svg) | 91 |
+| [Healthcare](previews/healthcare.svg) | 99 |
+| [Logistics](previews/logistics.svg) | 94 |
+| [Finance](previews/finance.svg) | 118 |
+| [Commerce](previews/commerce.svg) | 109 |
+| [Education](previews/education.svg) | 102 |
+| [People & HR](previews/people-hr.svg) | 99 |
+| [Transportation](previews/transportation.svg) | 91 |
+| [Groceries](previews/groceries.svg) | 90 |
+| [Tourism](previews/tourism.svg) | 95 |
 | [Real Estate](previews/real-estate.svg) | 82 |
-| [Energy & Utilities](previews/energy.svg) | 81 |
-| [Legal](previews/legal.svg) | 83 |
-| [Construction & Trades](previews/construction.svg) | 85 |
-| [Cybersecurity & IT](previews/cybersecurity.svg) | 85 |
-| [Restaurants](previews/restaurants.svg) | 84 |
-| [Automotive & Car Care](previews/automotive.svg) | 81 |
-| [Sports & Fitness](previews/sports.svg) | 85 |
-| [Smart Home & IoT](previews/smart-home.svg) | 89 |
-| [Insurance](previews/insurance.svg) | 82 |
-| [Manufacturing & Industry](previews/manufacturing.svg) | 85 |
-| [Agriculture & Farming](previews/agriculture.svg) | 83 |
-| [Media & Entertainment](previews/media.svg) | 86 |
+| [Energy & Utilities](previews/energy.svg) | 86 |
+| [Legal](previews/legal.svg) | 86 |
+| [Construction & Trades](previews/construction.svg) | 86 |
+| [Cybersecurity & IT](previews/cybersecurity.svg) | 86 |
+| [Restaurants](previews/restaurants.svg) | 88 |
+| [Automotive & Car Care](previews/automotive.svg) | 82 |
+| [Sports & Fitness](previews/sports.svg) | 88 |
+| [Smart Home & IoT](previews/smart-home.svg) | 90 |
+| [Insurance](previews/insurance.svg) | 83 |
+| [Manufacturing & Industry](previews/manufacturing.svg) | 87 |
+| [Agriculture & Farming](previews/agriculture.svg) | 88 |
+| [Media & Entertainment](previews/media.svg) | 89 |
 | [Gaming & Esports](previews/gaming.svg) | 83 |
-| [Marketing & Social Media](previews/marketing.svg) | 86 |
-| [Cloud & DevOps](previews/cloud.svg) | 81 |
-| [AI & Machine Learning](previews/ai.svg) | 86 |
-| [Science & Research](previews/science.svg) | 85 |
-| [Government & Civic](previews/government.svg) | 85 |
-| [Telecom & Connectivity](previews/telecom.svg) | 86 |
-| [Aviation & Airports](previews/aviation.svg) | 82 |
-| [Maritime & Ports](previews/maritime.svg) | 81 |
-| [Beauty & Wellness](previews/beauty.svg) | 87 |
-| [Pets & Veterinary](previews/pets.svg) | 84 |
-| [Environment & Sustainability](previews/environment.svg) | 82 |
-| [Family & Childcare](previews/family.svg) | 88 |
-| [Events & Ticketing](previews/events.svg) | 84 |
-| [Music & Audio Production](previews/music.svg) | 85 |
-| [Photo & Video Production](previews/photo.svg) | 85 |
-| [Nonprofit & Charity](previews/nonprofit.svg) | 85 |
+| [Marketing & Social Media](previews/marketing.svg) | 89 |
+| [Cloud & DevOps](previews/cloud.svg) | 83 |
+| [AI & Machine Learning](previews/ai.svg) | 88 |
+| [Science & Research](previews/science.svg) | 87 |
+| [Government & Civic](previews/government.svg) | 86 |
+| [Telecom & Connectivity](previews/telecom.svg) | 87 |
+| [Aviation & Airports](previews/aviation.svg) | 83 |
+| [Maritime & Ports](previews/maritime.svg) | 85 |
+| [Beauty & Wellness](previews/beauty.svg) | 89 |
+| [Pets & Veterinary](previews/pets.svg) | 86 |
+| [Environment & Sustainability](previews/environment.svg) | 84 |
+| [Family & Childcare](previews/family.svg) | 90 |
+| [Events & Ticketing](previews/events.svg) | 86 |
+| [Music & Audio Production](previews/music.svg) | 89 |
+| [Photo & Video Production](previews/photo.svg) | 86 |
+| [Nonprofit & Charity](previews/nonprofit.svg) | 86 |
 
 </details>
 

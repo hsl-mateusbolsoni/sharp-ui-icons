@@ -33056,7 +33056,7 @@
  "organic-cert": {
   "set": "agriculture",
   "title": "Organic certification",
-  "depicts": "Rosette with a leaf",
+  "depicts": "Scalloped seal with a leaf",
   "use": "Organic certification",
   "tags": [
    "organic certification",
@@ -57515,6 +57515,1241 @@
   "use": "Train confirmed / done",
   "tags": [
    "train",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "organic-cert-check": {
+  "set": "agriculture",
+  "title": "Organic cert confirmed",
+  "depicts": "Organic cert with a check",
+  "use": "Organic cert confirmed / done",
+  "tags": [
+   "organic cert",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "bicycle-check": {
+  "set": "transportation",
+  "title": "Bicycle confirmed",
+  "depicts": "Bicycle with a check",
+  "use": "Bicycle confirmed / done",
+  "tags": [
+   "bicycle",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "cheese-check": {
+  "set": "groceries",
+  "title": "Cheese confirmed",
+  "depicts": "Cheese with a check",
+  "use": "Cheese confirmed / done",
+  "tags": [
+   "cheese",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "collection-tin-check": {
+  "set": "nonprofit",
+  "title": "Collection tin confirmed",
+  "depicts": "Collection tin with a check",
+  "use": "Collection tin confirmed / done",
+  "tags": [
+   "collection tin",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "gas-meter-check": {
+  "set": "energy",
+  "title": "Gas meter confirmed",
+  "depicts": "Gas meter with a check",
+  "use": "Gas meter confirmed / done",
+  "tags": [
+   "gas meter",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "helmet-check": {
+  "set": "transportation",
+  "title": "Helmet confirmed",
+  "depicts": "Helmet with a check",
+  "use": "Helmet confirmed / done",
+  "tags": [
+   "helmet",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "status-page-check": {
+  "set": "cloud",
+  "title": "Status page confirmed",
+  "depicts": "Status page with a check",
+  "use": "Status page confirmed / done",
+  "tags": [
+   "status page",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "turntable-check": {
+  "set": "media",
+  "title": "Turntable confirmed",
+  "depicts": "Turntable with a check",
+  "use": "Turntable confirmed / done",
+  "tags": [
+   "turntable",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "wine-glass-check": {
+  "set": "restaurants",
+  "title": "Wine glass confirmed",
+  "depicts": "Wine glass with a check",
+  "use": "Wine glass confirmed / done",
+  "tags": [
+   "wine glass",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "beehive-check": {
+  "set": "agriculture",
+  "title": "Beehive confirmed",
+  "depicts": "Beehive with a check",
+  "use": "Beehive confirmed / done",
+  "tags": [
+   "beehive",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "chicken-coop-check": {
+  "set": "agriculture",
+  "title": "Chicken coop confirmed",
+  "depicts": "Chicken coop with a check",
+  "use": "Chicken coop confirmed / done",
+  "tags": [
+   "chicken coop",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "watering-can-check": {
+  "set": "agriculture",
+  "title": "Watering can confirmed",
+  "depicts": "Watering can with a check",
+  "use": "Watering can confirmed / done",
+  "tags": [
+   "watering can",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "hay-bale-check": {
+  "set": "agriculture",
+  "title": "Hay bale confirmed",
+  "depicts": "Hay bale with a check",
+  "use": "Hay bale confirmed / done",
+  "tags": [
+   "hay bale",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "ai-assistant-check": {
+  "set": "ai",
+  "title": "Ai assistant confirmed",
+  "depicts": "Ai assistant with a check",
+  "use": "Ai assistant confirmed / done",
+  "tags": [
+   "ai assistant",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "dataset-check": {
+  "set": "ai",
+  "title": "Dataset confirmed",
+  "depicts": "Dataset with a check",
+  "use": "Dataset confirmed / done",
+  "tags": [
+   "dataset",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "child-seat-check": {
+  "set": "automotive",
+  "title": "Child seat confirmed",
+  "depicts": "Child seat with a check",
+  "use": "Child seat confirmed / done",
+  "tags": [
+   "child seat",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "baggage-trolley-check": {
+  "set": "aviation",
+  "title": "Baggage trolley confirmed",
+  "depicts": "Baggage trolley with a check",
+  "use": "Baggage trolley confirmed / done",
+  "tags": [
+   "baggage trolley",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "hand-mirror-check": {
+  "set": "beauty",
+  "title": "Hand mirror confirmed",
+  "depicts": "Hand mirror with a check",
+  "use": "Hand mirror confirmed / done",
+  "tags": [
+   "hand mirror",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "slippers-check": {
+  "set": "beauty",
+  "title": "Slippers confirmed",
+  "depicts": "Slippers with a check",
+  "use": "Slippers confirmed / done",
+  "tags": [
+   "slippers",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "load-balancer-check": {
+  "set": "cloud",
+  "title": "Load balancer confirmed",
+  "depicts": "Load balancer with a check",
+  "use": "Load balancer confirmed / done",
+  "tags": [
+   "load balancer",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "hanger-check": {
+  "set": "commerce",
+  "title": "Hanger confirmed",
+  "depicts": "Hanger with a check",
+  "use": "Hanger confirmed / done",
+  "tags": [
+   "hanger",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "price-tag-check": {
+  "set": "commerce",
+  "title": "Price tag confirmed",
+  "depicts": "Price tag with a check",
+  "use": "Price tag confirmed / done",
+  "tags": [
+   "price tag",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "cash-register-check": {
+  "set": "commerce",
+  "title": "Cash register confirmed",
+  "depicts": "Cash register with a check",
+  "use": "Cash register confirmed / done",
+  "tags": [
+   "cash register",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "concrete-mixer-check": {
+  "set": "construction",
+  "title": "Concrete mixer confirmed",
+  "depicts": "Concrete mixer with a check",
+  "use": "Concrete mixer confirmed / done",
+  "tags": [
+   "concrete mixer",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "encryption-check": {
+  "set": "cybersecurity",
+  "title": "Encryption confirmed",
+  "depicts": "Encryption with a check",
+  "use": "Encryption confirmed / done",
+  "tags": [
+   "encryption",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "school-bus-check": {
+  "set": "education",
+  "title": "School bus confirmed",
+  "depicts": "School bus with a check",
+  "use": "School bus confirmed / done",
+  "tags": [
+   "school bus",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "calculator-scientific-check": {
+  "set": "education",
+  "title": "Calculator scientific confirmed",
+  "depicts": "Calculator scientific with a check",
+  "use": "Calculator scientific confirmed / done",
+  "tags": [
+   "calculator scientific",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "projector-check": {
+  "set": "education",
+  "title": "Projector confirmed",
+  "depicts": "Projector with a check",
+  "use": "Projector confirmed / done",
+  "tags": [
+   "projector",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "abacus-check": {
+  "set": "education",
+  "title": "Abacus confirmed",
+  "depicts": "Abacus with a check",
+  "use": "Abacus confirmed / done",
+  "tags": [
+   "abacus",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "power-socket-check": {
+  "set": "energy",
+  "title": "Power socket confirmed",
+  "depicts": "Power socket with a check",
+  "use": "Power socket confirmed / done",
+  "tags": [
+   "power socket",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "gas-cylinder-check": {
+  "set": "energy",
+  "title": "Gas cylinder confirmed",
+  "depicts": "Gas cylinder with a check",
+  "use": "Gas cylinder confirmed / done",
+  "tags": [
+   "gas cylinder",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "generator-check": {
+  "set": "energy",
+  "title": "Generator confirmed",
+  "depicts": "Generator with a check",
+  "use": "Generator confirmed / done",
+  "tags": [
+   "generator",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "wind-turbine-check": {
+  "set": "energy",
+  "title": "Wind turbine confirmed",
+  "depicts": "Wind turbine with a check",
+  "use": "Wind turbine confirmed / done",
+  "tags": [
+   "wind turbine",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "wildflowers-check": {
+  "set": "environment",
+  "title": "Wildflowers confirmed",
+  "depicts": "Wildflowers with a check",
+  "use": "Wildflowers confirmed / done",
+  "tags": [
+   "wildflowers",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "green-roof-check": {
+  "set": "environment",
+  "title": "Green roof confirmed",
+  "depicts": "Green roof with a check",
+  "use": "Green roof confirmed / done",
+  "tags": [
+   "green roof",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "group-ticket-check": {
+  "set": "events",
+  "title": "Group ticket confirmed",
+  "depicts": "Group ticket with a check",
+  "use": "Group ticket confirmed / done",
+  "tags": [
+   "group ticket",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "cloakroom-check": {
+  "set": "events",
+  "title": "Cloakroom confirmed",
+  "depicts": "Cloakroom with a check",
+  "use": "Cloakroom confirmed / done",
+  "tags": [
+   "cloakroom",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "pacifier-check": {
+  "set": "family",
+  "title": "Pacifier confirmed",
+  "depicts": "Pacifier with a check",
+  "use": "Pacifier confirmed / done",
+  "tags": [
+   "pacifier",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "rattle-check": {
+  "set": "family",
+  "title": "Rattle confirmed",
+  "depicts": "Rattle with a check",
+  "use": "Rattle confirmed / done",
+  "tags": [
+   "rattle",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "atm-check": {
+  "set": "finance",
+  "title": "Atm confirmed",
+  "depicts": "Atm with a check",
+  "use": "Atm confirmed / done",
+  "tags": [
+   "atm",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "gold-bar-check": {
+  "set": "finance",
+  "title": "Gold bar confirmed",
+  "depicts": "Gold bar with a check",
+  "use": "Gold bar confirmed / done",
+  "tags": [
+   "gold bar",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "coins-stack-check": {
+  "set": "finance",
+  "title": "Coins stack confirmed",
+  "depicts": "Coins stack with a check",
+  "use": "Coins stack confirmed / done",
+  "tags": [
+   "coins stack",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "fire-truck-check": {
+  "set": "government",
+  "title": "Fire truck confirmed",
+  "depicts": "Fire truck with a check",
+  "use": "Fire truck confirmed / done",
+  "tags": [
+   "fire truck",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "apple-check": {
+  "set": "groceries",
+  "title": "Apple confirmed",
+  "depicts": "Apple with a check",
+  "use": "Apple confirmed / done",
+  "tags": [
+   "apple",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "olive-oil-check": {
+  "set": "groceries",
+  "title": "Olive oil confirmed",
+  "depicts": "Olive oil with a check",
+  "use": "Olive oil confirmed / done",
+  "tags": [
+   "olive oil",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "watermelon-check": {
+  "set": "groceries",
+  "title": "Watermelon confirmed",
+  "depicts": "Watermelon with a check",
+  "use": "Watermelon confirmed / done",
+  "tags": [
+   "watermelon",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "carrot-check": {
+  "set": "groceries",
+  "title": "Carrot confirmed",
+  "depicts": "Carrot with a check",
+  "use": "Carrot confirmed / done",
+  "tags": [
+   "carrot",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "bandage-check": {
+  "set": "healthcare",
+  "title": "Bandage confirmed",
+  "depicts": "Bandage with a check",
+  "use": "Bandage confirmed / done",
+  "tags": [
+   "bandage",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "stethoscope-check": {
+  "set": "healthcare",
+  "title": "Stethoscope confirmed",
+  "depicts": "Stethoscope with a check",
+  "use": "Stethoscope confirmed / done",
+  "tags": [
+   "stethoscope",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "syringe-check": {
+  "set": "healthcare",
+  "title": "Syringe confirmed",
+  "depicts": "Syringe with a check",
+  "use": "Syringe confirmed / done",
+  "tags": [
+   "syringe",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "crutches-check": {
+  "set": "healthcare",
+  "title": "Crutches confirmed",
+  "depicts": "Crutches with a check",
+  "use": "Crutches confirmed / done",
+  "tags": [
+   "crutches",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "boat-insurance-check": {
+  "set": "insurance",
+  "title": "Boat insurance confirmed",
+  "depicts": "Boat insurance with a check",
+  "use": "Boat insurance confirmed / done",
+  "tags": [
+   "boat insurance",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "judge-check": {
+  "set": "legal",
+  "title": "Judge confirmed",
+  "depicts": "Judge with a check",
+  "use": "Judge confirmed / done",
+  "tags": [
+   "judge",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "handcuffs-check": {
+  "set": "legal",
+  "title": "Handcuffs confirmed",
+  "depicts": "Handcuffs with a check",
+  "use": "Handcuffs confirmed / done",
+  "tags": [
+   "handcuffs",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "scales-of-justice-check": {
+  "set": "legal",
+  "title": "Scales of justice confirmed",
+  "depicts": "Scales of justice with a check",
+  "use": "Scales of justice confirmed / done",
+  "tags": [
+   "scales of justice",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "forklift-check": {
+  "set": "logistics",
+  "title": "Forklift confirmed",
+  "depicts": "Forklift with a check",
+  "use": "Forklift confirmed / done",
+  "tags": [
+   "forklift",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "cargo-ship-check": {
+  "set": "logistics",
+  "title": "Cargo ship confirmed",
+  "depicts": "Cargo ship with a check",
+  "use": "Cargo ship confirmed / done",
+  "tags": [
+   "cargo ship",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "hand-truck-check": {
+  "set": "logistics",
+  "title": "Hand truck confirmed",
+  "depicts": "Hand truck with a check",
+  "use": "Hand truck confirmed / done",
+  "tags": [
+   "hand truck",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "robot-arm-check": {
+  "set": "manufacturing",
+  "title": "Robot arm confirmed",
+  "depicts": "Robot arm with a check",
+  "use": "Robot arm confirmed / done",
+  "tags": [
+   "robot arm",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "silo-check": {
+  "set": "manufacturing",
+  "title": "Silo confirmed",
+  "depicts": "Silo with a check",
+  "use": "Silo confirmed / done",
+  "tags": [
+   "silo",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "yacht-check": {
+  "set": "maritime",
+  "title": "Yacht confirmed",
+  "depicts": "Yacht with a check",
+  "use": "Yacht confirmed / done",
+  "tags": [
+   "yacht",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "ferry-check": {
+  "set": "maritime",
+  "title": "Ferry confirmed",
+  "depicts": "Ferry with a check",
+  "use": "Ferry confirmed / done",
+  "tags": [
+   "ferry",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "tugboat-check": {
+  "set": "maritime",
+  "title": "Tugboat confirmed",
+  "depicts": "Tugboat with a check",
+  "use": "Tugboat confirmed / done",
+  "tags": [
+   "tugboat",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "porthole-check": {
+  "set": "maritime",
+  "title": "Porthole confirmed",
+  "depicts": "Porthole with a check",
+  "use": "Porthole confirmed / done",
+  "tags": [
+   "porthole",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "influencer-check": {
+  "set": "marketing",
+  "title": "Influencer confirmed",
+  "depicts": "Influencer with a check",
+  "use": "Influencer confirmed / done",
+  "tags": [
+   "influencer",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "webinar-check": {
+  "set": "marketing",
+  "title": "Webinar confirmed",
+  "depicts": "Webinar with a check",
+  "use": "Webinar confirmed / done",
+  "tags": [
+   "webinar",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "lead-magnet-check": {
+  "set": "marketing",
+  "title": "Lead magnet confirmed",
+  "depicts": "Lead magnet with a check",
+  "use": "Lead magnet confirmed / done",
+  "tags": [
+   "lead magnet",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "clapperboard-check": {
+  "set": "media",
+  "title": "Clapperboard confirmed",
+  "depicts": "Clapperboard with a check",
+  "use": "Clapperboard confirmed / done",
+  "tags": [
+   "clapperboard",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "film-projector-check": {
+  "set": "media",
+  "title": "Film projector confirmed",
+  "depicts": "Film projector with a check",
+  "use": "Film projector confirmed / done",
+  "tags": [
+   "film projector",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "electric-guitar-check": {
+  "set": "music",
+  "title": "Electric guitar confirmed",
+  "depicts": "Electric guitar with a check",
+  "use": "Electric guitar confirmed / done",
+  "tags": [
+   "electric guitar",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "ukulele-check": {
+  "set": "music",
+  "title": "Ukulele confirmed",
+  "depicts": "Ukulele with a check",
+  "use": "Ukulele confirmed / done",
+  "tags": [
+   "ukulele",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "harmonica-check": {
+  "set": "music",
+  "title": "Harmonica confirmed",
+  "depicts": "Harmonica with a check",
+  "use": "Harmonica confirmed / done",
+  "tags": [
+   "harmonica",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "flute-check": {
+  "set": "music",
+  "title": "Flute confirmed",
+  "depicts": "Flute with a check",
+  "use": "Flute confirmed / done",
+  "tags": [
+   "flute",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "coffee-check": {
+  "set": "people-hr",
+  "title": "Coffee confirmed",
+  "depicts": "Coffee with a check",
+  "use": "Coffee confirmed / done",
+  "tags": [
+   "coffee",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "tie-check": {
+  "set": "people-hr",
+  "title": "Tie confirmed",
+  "depicts": "Tie with a check",
+  "use": "Tie confirmed / done",
+  "tags": [
+   "tie",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "litter-box-check": {
+  "set": "pets",
+  "title": "Litter box confirmed",
+  "depicts": "Litter box with a check",
+  "use": "Litter box confirmed / done",
+  "tags": [
+   "litter box",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "kennel-check": {
+  "set": "pets",
+  "title": "Kennel confirmed",
+  "depicts": "Kennel with a check",
+  "use": "Kennel confirmed / done",
+  "tags": [
+   "kennel",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "dslr-camera-check": {
+  "set": "photo",
+  "title": "Dslr camera confirmed",
+  "depicts": "Dslr camera with a check",
+  "use": "Dslr camera confirmed / done",
+  "tags": [
+   "dslr camera",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "whisk-check": {
+  "set": "restaurants",
+  "title": "Whisk confirmed",
+  "depicts": "Whisk with a check",
+  "use": "Whisk confirmed / done",
+  "tags": [
+   "whisk",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "rolling-pin-check": {
+  "set": "restaurants",
+  "title": "Rolling pin confirmed",
+  "depicts": "Rolling pin with a check",
+  "use": "Rolling pin confirmed / done",
+  "tags": [
+   "rolling pin",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "ladle-check": {
+  "set": "restaurants",
+  "title": "Ladle confirmed",
+  "depicts": "Ladle with a check",
+  "use": "Ladle confirmed / done",
+  "tags": [
+   "ladle",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "bacteria-check": {
+  "set": "science",
+  "title": "Bacteria confirmed",
+  "depicts": "Bacteria with a check",
+  "use": "Bacteria confirmed / done",
+  "tags": [
+   "bacteria",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "prism-check": {
+  "set": "science",
+  "title": "Prism confirmed",
+  "depicts": "Prism with a check",
+  "use": "Prism confirmed / done",
+  "tags": [
+   "prism",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "ceiling-fan-check": {
+  "set": "smart-home",
+  "title": "Ceiling fan confirmed",
+  "depicts": "Ceiling fan with a check",
+  "use": "Ceiling fan confirmed / done",
+  "tags": [
+   "ceiling fan",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "tennis-check": {
+  "set": "sports",
+  "title": "Tennis confirmed",
+  "depicts": "Tennis with a check",
+  "use": "Tennis confirmed / done",
+  "tags": [
+   "tennis",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "yoga-mat-check": {
+  "set": "sports",
+  "title": "Yoga mat confirmed",
+  "depicts": "Yoga mat with a check",
+  "use": "Yoga mat confirmed / done",
+  "tags": [
+   "yoga mat",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "darts-check": {
+  "set": "sports",
+  "title": "Darts confirmed",
+  "depicts": "Darts with a check",
+  "use": "Darts confirmed / done",
+  "tags": [
+   "darts",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "cell-tower-check": {
+  "set": "telecom",
+  "title": "Cell tower confirmed",
+  "depicts": "Cell tower with a check",
+  "use": "Cell tower confirmed / done",
+  "tags": [
+   "cell tower",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "compass-check": {
+  "set": "tourism",
+  "title": "Compass confirmed",
+  "depicts": "Compass with a check",
+  "use": "Compass confirmed / done",
+  "tags": [
+   "compass",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "cruise-ship-check": {
+  "set": "tourism",
+  "title": "Cruise ship confirmed",
+  "depicts": "Cruise ship with a check",
+  "use": "Cruise ship confirmed / done",
+  "tags": [
+   "cruise ship",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "hot-air-balloon-check": {
+  "set": "tourism",
+  "title": "Hot air balloon confirmed",
+  "depicts": "Hot air balloon with a check",
+  "use": "Hot air balloon confirmed / done",
+  "tags": [
+   "hot air balloon",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "scuba-tank-check": {
+  "set": "tourism",
+  "title": "Scuba tank confirmed",
+  "depicts": "Scuba tank with a check",
+  "use": "Scuba tank confirmed / done",
+  "tags": [
+   "scuba tank",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "tram-check": {
+  "set": "transportation",
+  "title": "Tram confirmed",
+  "depicts": "Tram with a check",
+  "use": "Tram confirmed / done",
+  "tags": [
+   "tram",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "e-bike-check": {
+  "set": "transportation",
+  "title": "E bike confirmed",
+  "depicts": "E bike with a check",
+  "use": "E bike confirmed / done",
+  "tags": [
+   "e bike",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "motorcycle-check": {
+  "set": "transportation",
+  "title": "Motorcycle confirmed",
+  "depicts": "Motorcycle with a check",
+  "use": "Motorcycle confirmed / done",
+  "tags": [
+   "motorcycle",
    "confirmed",
    "done",
    "approved",
