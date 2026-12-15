@@ -53074,5 +53074,590 @@
    "image",
    "check"
   ]
+ },
+ "prescription-check": {
+  "set": "healthcare",
+  "title": "Prescription confirmed",
+  "depicts": "Prescription with a check",
+  "use": "Prescription confirmed / done",
+  "tags": [
+   "prescription",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "vaccination-check": {
+  "set": "healthcare",
+  "title": "Vaccination confirmed",
+  "depicts": "Vaccination with a check",
+  "use": "Vaccination confirmed / done",
+  "tags": [
+   "vaccination",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "patient-chart-check": {
+  "set": "healthcare",
+  "title": "Patient chart confirmed",
+  "depicts": "Patient chart with a check",
+  "use": "Patient chart confirmed / done",
+  "tags": [
+   "patient chart",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "care-plan-check": {
+  "set": "healthcare",
+  "title": "Care plan confirmed",
+  "depicts": "Care plan with a check",
+  "use": "Care plan confirmed / done",
+  "tags": [
+   "care plan",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "telehealth-plus": {
+  "set": "healthcare",
+  "title": "Add telehealth",
+  "depicts": "Telehealth with a plus",
+  "use": "Add a telehealth",
+  "tags": [
+   "telehealth",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "package-tracking-check": {
+  "set": "logistics",
+  "title": "Package tracking confirmed",
+  "depicts": "Package tracking with a check",
+  "use": "Package tracking confirmed / done",
+  "tags": [
+   "package tracking",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "warehouse-check": {
+  "set": "logistics",
+  "title": "Warehouse confirmed",
+  "depicts": "Warehouse with a check",
+  "use": "Warehouse confirmed / done",
+  "tags": [
+   "warehouse",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "delivery-truck-check": {
+  "set": "logistics",
+  "title": "Delivery truck confirmed",
+  "depicts": "Delivery truck with a check",
+  "use": "Delivery truck confirmed / done",
+  "tags": [
+   "delivery truck",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "container-check": {
+  "set": "logistics",
+  "title": "Container confirmed",
+  "depicts": "Container with a check",
+  "use": "Container confirmed / done",
+  "tags": [
+   "container",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "parcel-locker-check": {
+  "set": "logistics",
+  "title": "Parcel locker confirmed",
+  "depicts": "Parcel locker with a check",
+  "use": "Parcel locker confirmed / done",
+  "tags": [
+   "parcel locker",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "parking-spot-check": {
+  "set": "transportation",
+  "title": "Parking spot confirmed",
+  "depicts": "Parking spot with a check",
+  "use": "Parking spot confirmed / done",
+  "tags": [
+   "parking spot",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "car-rental-check": {
+  "set": "transportation",
+  "title": "Car rental confirmed",
+  "depicts": "Car rental with a check",
+  "use": "Car rental confirmed / done",
+  "tags": [
+   "car rental",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "booking-check": {
+  "set": "tourism",
+  "title": "Booking confirmed",
+  "depicts": "Booking with a check",
+  "use": "Booking confirmed / done",
+  "tags": [
+   "booking",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "boarding-pass-check": {
+  "set": "tourism",
+  "title": "Boarding pass confirmed",
+  "depicts": "Boarding pass with a check",
+  "use": "Boarding pass confirmed / done",
+  "tags": [
+   "boarding pass",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "luggage-check": {
+  "set": "tourism",
+  "title": "Luggage confirmed",
+  "depicts": "Luggage with a check",
+  "use": "Luggage confirmed / done",
+  "tags": [
+   "luggage",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "hotel-checkin-check": {
+  "set": "tourism",
+  "title": "Hotel checkin confirmed",
+  "depicts": "Hotel checkin with a check",
+  "use": "Hotel checkin confirmed / done",
+  "tags": [
+   "hotel checkin",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "floor-plan-check": {
+  "set": "real-estate",
+  "title": "Floor plan confirmed",
+  "depicts": "Floor plan with a check",
+  "use": "Floor plan confirmed / done",
+  "tags": [
+   "floor plan",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "keys-check": {
+  "set": "real-estate",
+  "title": "Keys confirmed",
+  "depicts": "Keys with a check",
+  "use": "Keys confirmed / done",
+  "tags": [
+   "keys",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "smart-meter-check": {
+  "set": "energy",
+  "title": "Smart meter confirmed",
+  "depicts": "Smart meter with a check",
+  "use": "Smart meter confirmed / done",
+  "tags": [
+   "smart meter",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "case-file-plus": {
+  "set": "legal",
+  "title": "Add case file",
+  "depicts": "Case file with a plus",
+  "use": "Add a case file",
+  "tags": [
+   "case file",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "firewall-check": {
+  "set": "cybersecurity",
+  "title": "Firewall confirmed",
+  "depicts": "Firewall with a check",
+  "use": "Firewall confirmed / done",
+  "tags": [
+   "firewall",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "server-rack-check": {
+  "set": "cybersecurity",
+  "title": "Server rack confirmed",
+  "depicts": "Server rack with a check",
+  "use": "Server rack confirmed / done",
+  "tags": [
+   "server rack",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "ssl-certificate-check": {
+  "set": "cybersecurity",
+  "title": "Ssl certificate confirmed",
+  "depicts": "Ssl certificate with a check",
+  "use": "Ssl certificate confirmed / done",
+  "tags": [
+   "ssl certificate",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "table-reservation-check": {
+  "set": "restaurants",
+  "title": "Table reservation confirmed",
+  "depicts": "Table reservation with a check",
+  "use": "Table reservation confirmed / done",
+  "tags": [
+   "table reservation",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "order-ticket-check": {
+  "set": "restaurants",
+  "title": "Order ticket confirmed",
+  "depicts": "Order ticket with a check",
+  "use": "Order ticket confirmed / done",
+  "tags": [
+   "order ticket",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "bill-folder-check": {
+  "set": "restaurants",
+  "title": "Bill folder confirmed",
+  "depicts": "Bill folder with a check",
+  "use": "Bill folder confirmed / done",
+  "tags": [
+   "bill folder",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "thermostat-check": {
+  "set": "smart-home",
+  "title": "Thermostat confirmed",
+  "depicts": "Thermostat with a check",
+  "use": "Thermostat confirmed / done",
+  "tags": [
+   "thermostat",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "smart-plug-check": {
+  "set": "smart-home",
+  "title": "Smart plug confirmed",
+  "depicts": "Smart plug with a check",
+  "use": "Smart plug confirmed / done",
+  "tags": [
+   "smart plug",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "routine-plus": {
+  "set": "smart-home",
+  "title": "Add routine",
+  "depicts": "Routine with a plus",
+  "use": "Add a routine",
+  "tags": [
+   "routine",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "scene-plus": {
+  "set": "smart-home",
+  "title": "Add scene",
+  "depicts": "Scene with a plus",
+  "use": "Add a scene",
+  "tags": [
+   "scene",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "policy-document-check": {
+  "set": "insurance",
+  "title": "Policy document confirmed",
+  "depicts": "Policy document with a check",
+  "use": "Policy document confirmed / done",
+  "tags": [
+   "policy document",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "claim-file-plus": {
+  "set": "insurance",
+  "title": "Add claim file",
+  "depicts": "Claim file with a plus",
+  "use": "Add a claim file",
+  "tags": [
+   "claim file",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "home-insurance-check": {
+  "set": "insurance",
+  "title": "Home insurance confirmed",
+  "depicts": "Home insurance with a check",
+  "use": "Home insurance confirmed / done",
+  "tags": [
+   "home insurance",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "cluster-check": {
+  "set": "cloud",
+  "title": "Cluster confirmed",
+  "depicts": "Cluster with a check",
+  "use": "Cluster confirmed / done",
+  "tags": [
+   "cluster",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "building-permit-check": {
+  "set": "government",
+  "title": "Building permit confirmed",
+  "depicts": "Building permit with a check",
+  "use": "Building permit confirmed / done",
+  "tags": [
+   "building permit",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "digital-id-check": {
+  "set": "government",
+  "title": "Digital id confirmed",
+  "depicts": "Digital id with a check",
+  "use": "Digital id confirmed / done",
+  "tags": [
+   "digital id",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "petition-plus": {
+  "set": "government",
+  "title": "Add petition",
+  "depicts": "Petition with a plus",
+  "use": "Add a petition",
+  "tags": [
+   "petition",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "guest-list-plus": {
+  "set": "events",
+  "title": "Add guest list",
+  "depicts": "Guest list with a plus",
+  "use": "Add a guest list",
+  "tags": [
+   "guest list",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "venue-check": {
+  "set": "events",
+  "title": "Venue confirmed",
+  "depicts": "Venue with a check",
+  "use": "Venue confirmed / done",
+  "tags": [
+   "venue",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "campaign-plus": {
+  "set": "marketing",
+  "title": "Add campaign",
+  "depicts": "Campaign with a plus",
+  "use": "Add a campaign",
+  "tags": [
+   "campaign",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "email-campaign-check": {
+  "set": "marketing",
+  "title": "Email campaign confirmed",
+  "depicts": "Email campaign with a check",
+  "use": "Email campaign confirmed / done",
+  "tags": [
+   "email campaign",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "sim-card-check": {
+  "set": "telecom",
+  "title": "Sim card confirmed",
+  "depicts": "Sim card with a check",
+  "use": "Sim card confirmed / done",
+  "tags": [
+   "sim card",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "data-plan-check": {
+  "set": "telecom",
+  "title": "Data plan confirmed",
+  "depicts": "Data plan with a check",
+  "use": "Data plan confirmed / done",
+  "tags": [
+   "data plan",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "modem-check": {
+  "set": "telecom",
+  "title": "Modem confirmed",
+  "depicts": "Modem with a check",
+  "use": "Modem confirmed / done",
+  "tags": [
+   "modem",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "phone-bill-check": {
+  "set": "telecom",
+  "title": "Phone bill confirmed",
+  "depicts": "Phone bill with a check",
+  "use": "Phone bill confirmed / done",
+  "tags": [
+   "phone bill",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
  }
 }
