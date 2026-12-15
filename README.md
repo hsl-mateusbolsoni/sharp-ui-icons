@@ -5,7 +5,7 @@
   <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
 </picture>
 
-A free icon set for interfaces: **4,133 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **4,199 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -76,7 +76,7 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 114 |
 
 <details>
-<summary><b>39 industry sets</b> (3,093 icons)</summary>
+<summary><b>39 industry sets</b> (3,159 icons)</summary>
 
 | Set | Icons |
 |---|---|
@@ -88,37 +88,37 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [People & HR](previews/people-hr.svg) | 92 |
 | [Transportation](previews/transportation.svg) | 82 |
 | [Groceries](previews/groceries.svg) | 80 |
-| [Tourism](previews/tourism.svg) | 84 |
+| [Tourism](previews/tourism.svg) | 85 |
 | [Real Estate](previews/real-estate.svg) | 77 |
 | [Energy & Utilities](previews/energy.svg) | 76 |
 | [Legal](previews/legal.svg) | 76 |
-| [Construction & Trades](previews/construction.svg) | 75 |
+| [Construction & Trades](previews/construction.svg) | 81 |
 | [Cybersecurity & IT](previews/cybersecurity.svg) | 78 |
 | [Restaurants](previews/restaurants.svg) | 78 |
-| [Automotive & Car Care](previews/automotive.svg) | 75 |
-| [Sports & Fitness](previews/sports.svg) | 75 |
+| [Automotive & Car Care](previews/automotive.svg) | 77 |
+| [Sports & Fitness](previews/sports.svg) | 80 |
 | [Smart Home & IoT](previews/smart-home.svg) | 79 |
 | [Insurance](previews/insurance.svg) | 78 |
-| [Manufacturing & Industry](previews/manufacturing.svg) | 75 |
-| [Agriculture & Farming](previews/agriculture.svg) | 75 |
-| [Media & Entertainment](previews/media.svg) | 75 |
-| [Gaming & Esports](previews/gaming.svg) | 75 |
+| [Manufacturing & Industry](previews/manufacturing.svg) | 82 |
+| [Agriculture & Farming](previews/agriculture.svg) | 76 |
+| [Media & Entertainment](previews/media.svg) | 80 |
+| [Gaming & Esports](previews/gaming.svg) | 77 |
 | [Marketing & Social Media](previews/marketing.svg) | 77 |
 | [Cloud & DevOps](previews/cloud.svg) | 76 |
-| [AI & Machine Learning](previews/ai.svg) | 75 |
-| [Science & Research](previews/science.svg) | 75 |
+| [AI & Machine Learning](previews/ai.svg) | 78 |
+| [Science & Research](previews/science.svg) | 78 |
 | [Government & Civic](previews/government.svg) | 78 |
 | [Telecom & Connectivity](previews/telecom.svg) | 79 |
-| [Aviation & Airports](previews/aviation.svg) | 75 |
-| [Maritime & Ports](previews/maritime.svg) | 75 |
-| [Beauty & Wellness](previews/beauty.svg) | 75 |
-| [Pets & Veterinary](previews/pets.svg) | 75 |
-| [Environment & Sustainability](previews/environment.svg) | 75 |
-| [Family & Childcare](previews/family.svg) | 75 |
-| [Events & Ticketing](previews/events.svg) | 77 |
-| [Music & Audio Production](previews/music.svg) | 75 |
-| [Photo & Video Production](previews/photo.svg) | 75 |
-| [Nonprofit & Charity](previews/nonprofit.svg) | 75 |
+| [Aviation & Airports](previews/aviation.svg) | 79 |
+| [Maritime & Ports](previews/maritime.svg) | 76 |
+| [Beauty & Wellness](previews/beauty.svg) | 77 |
+| [Pets & Veterinary](previews/pets.svg) | 77 |
+| [Environment & Sustainability](previews/environment.svg) | 78 |
+| [Family & Childcare](previews/family.svg) | 79 |
+| [Events & Ticketing](previews/events.svg) | 79 |
+| [Music & Audio Production](previews/music.svg) | 80 |
+| [Photo & Video Production](previews/photo.svg) | 80 |
+| [Nonprofit & Charity](previews/nonprofit.svg) | 78 |
 
 </details>
 

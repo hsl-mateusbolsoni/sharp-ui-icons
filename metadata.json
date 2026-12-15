@@ -53659,5 +53659,863 @@
    "approved",
    "check"
   ]
+ },
+ "agenda-check": {
+  "set": "events",
+  "title": "Agenda confirmed",
+  "depicts": "Agenda with a check",
+  "use": "Agenda confirmed / done",
+  "tags": [
+   "agenda",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "invitation-check": {
+  "set": "events",
+  "title": "Invitation confirmed",
+  "depicts": "Invitation with a check",
+  "use": "Invitation confirmed / done",
+  "tags": [
+   "invitation",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "itinerary-plus": {
+  "set": "tourism",
+  "title": "Add itinerary",
+  "depicts": "Itinerary with a plus",
+  "use": "Add a itinerary",
+  "tags": [
+   "itinerary",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "blueprint-check": {
+  "set": "construction",
+  "title": "Blueprint confirmed",
+  "depicts": "Blueprint with a check",
+  "use": "Blueprint confirmed / done",
+  "tags": [
+   "blueprint",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "site-plan-check": {
+  "set": "construction",
+  "title": "Site plan confirmed",
+  "depicts": "Site plan with a check",
+  "use": "Site plan confirmed / done",
+  "tags": [
+   "site plan",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "scaffolding-check": {
+  "set": "construction",
+  "title": "Scaffolding confirmed",
+  "depicts": "Scaffolding with a check",
+  "use": "Scaffolding confirmed / done",
+  "tags": [
+   "scaffolding",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "safety-vest-check": {
+  "set": "construction",
+  "title": "Safety vest confirmed",
+  "depicts": "Safety vest with a check",
+  "use": "Safety vest confirmed / done",
+  "tags": [
+   "safety vest",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "ladder-check": {
+  "set": "construction",
+  "title": "Ladder confirmed",
+  "depicts": "Ladder with a check",
+  "use": "Ladder confirmed / done",
+  "tags": [
+   "ladder",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "drill-check": {
+  "set": "construction",
+  "title": "Drill confirmed",
+  "depicts": "Drill with a check",
+  "use": "Drill confirmed / done",
+  "tags": [
+   "drill",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "car-seat-check": {
+  "set": "automotive",
+  "title": "Car seat confirmed",
+  "depicts": "Car seat with a check",
+  "use": "Car seat confirmed / done",
+  "tags": [
+   "car seat",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "parts-order-check": {
+  "set": "automotive",
+  "title": "Parts order confirmed",
+  "depicts": "Parts order with a check",
+  "use": "Parts order confirmed / done",
+  "tags": [
+   "parts order",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "jersey-check": {
+  "set": "sports",
+  "title": "Jersey confirmed",
+  "depicts": "Jersey with a check",
+  "use": "Jersey confirmed / done",
+  "tags": [
+   "jersey",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "gym-bag-check": {
+  "set": "sports",
+  "title": "Gym bag confirmed",
+  "depicts": "Gym bag with a check",
+  "use": "Gym bag confirmed / done",
+  "tags": [
+   "gym bag",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "workout-plan-plus": {
+  "set": "sports",
+  "title": "Add workout plan",
+  "depicts": "Workout plan with a plus",
+  "use": "Add a workout plan",
+  "tags": [
+   "workout plan",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "scoreboard-check": {
+  "set": "sports",
+  "title": "Scoreboard confirmed",
+  "depicts": "Scoreboard with a check",
+  "use": "Scoreboard confirmed / done",
+  "tags": [
+   "scoreboard",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "stadium-check": {
+  "set": "sports",
+  "title": "Stadium confirmed",
+  "depicts": "Stadium with a check",
+  "use": "Stadium confirmed / done",
+  "tags": [
+   "stadium",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "work-order-plus": {
+  "set": "manufacturing",
+  "title": "Add work order",
+  "depicts": "Work order with a plus",
+  "use": "Add a work order",
+  "tags": [
+   "work order",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "bill-of-materials-check": {
+  "set": "manufacturing",
+  "title": "Bill of materials confirmed",
+  "depicts": "Bill of materials with a check",
+  "use": "Bill of materials confirmed / done",
+  "tags": [
+   "bill of materials",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "control-panel-check": {
+  "set": "manufacturing",
+  "title": "Control panel confirmed",
+  "depicts": "Control panel with a check",
+  "use": "Control panel confirmed / done",
+  "tags": [
+   "control panel",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "goods-received-check": {
+  "set": "manufacturing",
+  "title": "Goods received confirmed",
+  "depicts": "Goods received with a check",
+  "use": "Goods received confirmed / done",
+  "tags": [
+   "goods received",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "technical-drawing-check": {
+  "set": "manufacturing",
+  "title": "Technical drawing confirmed",
+  "depicts": "Technical drawing with a check",
+  "use": "Technical drawing confirmed / done",
+  "tags": [
+   "technical drawing",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "production-line-check": {
+  "set": "manufacturing",
+  "title": "Production line confirmed",
+  "depicts": "Production line with a check",
+  "use": "Production line confirmed / done",
+  "tags": [
+   "production line",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "kanban-card-plus": {
+  "set": "manufacturing",
+  "title": "Add kanban card",
+  "depicts": "Kanban card with a plus",
+  "use": "Add a kanban card",
+  "tags": [
+   "kanban card",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "seed-bag-check": {
+  "set": "agriculture",
+  "title": "Seed bag confirmed",
+  "depicts": "Seed bag with a check",
+  "use": "Seed bag confirmed / done",
+  "tags": [
+   "seed bag",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "watchlist-plus": {
+  "set": "media",
+  "title": "Add watchlist",
+  "depicts": "Watchlist with a plus",
+  "use": "Add a watchlist",
+  "tags": [
+   "watchlist",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "movie-ticket-check": {
+  "set": "media",
+  "title": "Movie ticket confirmed",
+  "depicts": "Movie ticket with a check",
+  "use": "Movie ticket confirmed / done",
+  "tags": [
+   "movie ticket",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "newspaper-check": {
+  "set": "media",
+  "title": "Newspaper confirmed",
+  "depicts": "Newspaper with a check",
+  "use": "Newspaper confirmed / done",
+  "tags": [
+   "newspaper",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "magazine-check": {
+  "set": "media",
+  "title": "Magazine confirmed",
+  "depicts": "Magazine with a check",
+  "use": "Magazine confirmed / done",
+  "tags": [
+   "magazine",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "setlist-plus": {
+  "set": "media",
+  "title": "Add setlist",
+  "depicts": "Setlist with a plus",
+  "use": "Add a setlist",
+  "tags": [
+   "setlist",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "gamepad-check": {
+  "set": "gaming",
+  "title": "Gamepad confirmed",
+  "depicts": "Gamepad with a check",
+  "use": "Gamepad confirmed / done",
+  "tags": [
+   "gamepad",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "playing-cards-check": {
+  "set": "gaming",
+  "title": "Playing cards confirmed",
+  "depicts": "Playing cards with a check",
+  "use": "Playing cards confirmed / done",
+  "tags": [
+   "playing cards",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "prompt-template-plus": {
+  "set": "ai",
+  "title": "Add prompt template",
+  "depicts": "Prompt template with a plus",
+  "use": "Add a prompt template",
+  "tags": [
+   "prompt template",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "model-card-check": {
+  "set": "ai",
+  "title": "Model card confirmed",
+  "depicts": "Model card with a check",
+  "use": "Model card confirmed / done",
+  "tags": [
+   "model card",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "chatbot-plus": {
+  "set": "ai",
+  "title": "Add chatbot",
+  "depicts": "Chatbot with a plus",
+  "use": "Add a chatbot",
+  "tags": [
+   "chatbot",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "lab-notebook-check": {
+  "set": "science",
+  "title": "Lab notebook confirmed",
+  "depicts": "Lab notebook with a check",
+  "use": "Lab notebook confirmed / done",
+  "tags": [
+   "lab notebook",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "research-paper-check": {
+  "set": "science",
+  "title": "Research paper confirmed",
+  "depicts": "Research paper with a check",
+  "use": "Research paper confirmed / done",
+  "tags": [
+   "research paper",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "well-plate-check": {
+  "set": "science",
+  "title": "Well plate confirmed",
+  "depicts": "Well plate with a check",
+  "use": "Well plate confirmed / done",
+  "tags": [
+   "well plate",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "boarding-gate-check": {
+  "set": "aviation",
+  "title": "Boarding gate confirmed",
+  "depicts": "Boarding gate with a check",
+  "use": "Boarding gate confirmed / done",
+  "tags": [
+   "boarding gate",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "carry-on-check": {
+  "set": "aviation",
+  "title": "Carry on confirmed",
+  "depicts": "Carry on with a check",
+  "use": "Carry on confirmed / done",
+  "tags": [
+   "carry on",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "check-in-desk-check": {
+  "set": "aviation",
+  "title": "Check in desk confirmed",
+  "depicts": "Check in desk with a check",
+  "use": "Check in desk confirmed / done",
+  "tags": [
+   "check in desk",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "airport-lounge-check": {
+  "set": "aviation",
+  "title": "Airport lounge confirmed",
+  "depicts": "Airport lounge with a check",
+  "use": "Airport lounge confirmed / done",
+  "tags": [
+   "airport lounge",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "nautical-chart-check": {
+  "set": "maritime",
+  "title": "Nautical chart confirmed",
+  "depicts": "Nautical chart with a check",
+  "use": "Nautical chart confirmed / done",
+  "tags": [
+   "nautical chart",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "spa-voucher-check": {
+  "set": "beauty",
+  "title": "Spa voucher confirmed",
+  "depicts": "Spa voucher with a check",
+  "use": "Spa voucher confirmed / done",
+  "tags": [
+   "spa voucher",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "bathrobe-check": {
+  "set": "beauty",
+  "title": "Bathrobe confirmed",
+  "depicts": "Bathrobe with a check",
+  "use": "Bathrobe confirmed / done",
+  "tags": [
+   "bathrobe",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "vaccine-card-check": {
+  "set": "pets",
+  "title": "Vaccine card confirmed",
+  "depicts": "Vaccine card with a check",
+  "use": "Vaccine card confirmed / done",
+  "tags": [
+   "vaccine card",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "pet-bowl-check": {
+  "set": "pets",
+  "title": "Pet bowl confirmed",
+  "depicts": "Pet bowl with a check",
+  "use": "Pet bowl confirmed / done",
+  "tags": [
+   "pet bowl",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "recycle-check": {
+  "set": "environment",
+  "title": "Recycle confirmed",
+  "depicts": "Recycle with a check",
+  "use": "Recycle confirmed / done",
+  "tags": [
+   "recycle",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "eco-home-check": {
+  "set": "environment",
+  "title": "Eco home confirmed",
+  "depicts": "Eco home with a check",
+  "use": "Eco home confirmed / done",
+  "tags": [
+   "eco home",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "compost-check": {
+  "set": "environment",
+  "title": "Compost confirmed",
+  "depicts": "Compost with a check",
+  "use": "Compost confirmed / done",
+  "tags": [
+   "compost",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "lunchbox-check": {
+  "set": "family",
+  "title": "Lunchbox confirmed",
+  "depicts": "Lunchbox with a check",
+  "use": "Lunchbox confirmed / done",
+  "tags": [
+   "lunchbox",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "report-card-check": {
+  "set": "family",
+  "title": "Report card confirmed",
+  "depicts": "Report card with a check",
+  "use": "Report card confirmed / done",
+  "tags": [
+   "report card",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "chore-chart-check": {
+  "set": "family",
+  "title": "Chore chart confirmed",
+  "depicts": "Chore chart with a check",
+  "use": "Chore chart confirmed / done",
+  "tags": [
+   "chore chart",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "crib-mobile-check": {
+  "set": "family",
+  "title": "Crib mobile confirmed",
+  "depicts": "Crib mobile with a check",
+  "use": "Crib mobile confirmed / done",
+  "tags": [
+   "crib mobile",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "sheet-music-check": {
+  "set": "music",
+  "title": "Sheet music confirmed",
+  "depicts": "Sheet music with a check",
+  "use": "Sheet music confirmed / done",
+  "tags": [
+   "sheet music",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "drum-kit-check": {
+  "set": "music",
+  "title": "Drum kit confirmed",
+  "depicts": "Drum kit with a check",
+  "use": "Drum kit confirmed / done",
+  "tags": [
+   "drum kit",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "audio-interface-check": {
+  "set": "music",
+  "title": "Audio interface confirmed",
+  "depicts": "Audio interface with a check",
+  "use": "Audio interface confirmed / done",
+  "tags": [
+   "audio interface",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "music-release-check": {
+  "set": "music",
+  "title": "Music release confirmed",
+  "depicts": "Music release with a check",
+  "use": "Music release confirmed / done",
+  "tags": [
+   "music release",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "rehearsal-check": {
+  "set": "music",
+  "title": "Rehearsal confirmed",
+  "depicts": "Rehearsal with a check",
+  "use": "Rehearsal confirmed / done",
+  "tags": [
+   "rehearsal",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "camera-bag-check": {
+  "set": "photo",
+  "title": "Camera bag confirmed",
+  "depicts": "Camera bag with a check",
+  "use": "Camera bag confirmed / done",
+  "tags": [
+   "camera bag",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "memory-card-check": {
+  "set": "photo",
+  "title": "Memory card confirmed",
+  "depicts": "Memory card with a check",
+  "use": "Memory card confirmed / done",
+  "tags": [
+   "memory card",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "call-sheet-check": {
+  "set": "photo",
+  "title": "Call sheet confirmed",
+  "depicts": "Call sheet with a check",
+  "use": "Call sheet confirmed / done",
+  "tags": [
+   "call sheet",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "backdrop-check": {
+  "set": "photo",
+  "title": "Backdrop confirmed",
+  "depicts": "Backdrop with a check",
+  "use": "Backdrop confirmed / done",
+  "tags": [
+   "backdrop",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "storyboard-plus": {
+  "set": "photo",
+  "title": "Add storyboard",
+  "depicts": "Storyboard with a plus",
+  "use": "Add a storyboard",
+  "tags": [
+   "storyboard",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
+ },
+ "food-bank-check": {
+  "set": "nonprofit",
+  "title": "Food bank confirmed",
+  "depicts": "Food bank with a check",
+  "use": "Food bank confirmed / done",
+  "tags": [
+   "food bank",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "volunteer-signup-check": {
+  "set": "nonprofit",
+  "title": "Volunteer signup confirmed",
+  "depicts": "Volunteer signup with a check",
+  "use": "Volunteer signup confirmed / done",
+  "tags": [
+   "volunteer signup",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "fundraiser-plus": {
+  "set": "nonprofit",
+  "title": "Add fundraiser",
+  "depicts": "Fundraiser with a plus",
+  "use": "Add a fundraiser",
+  "tags": [
+   "fundraiser",
+   "add",
+   "new",
+   "create",
+   "plus"
+  ]
  }
 }
