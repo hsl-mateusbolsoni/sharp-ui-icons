@@ -5,7 +5,7 @@
   <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
 </picture>
 
-A free icon set for interfaces: **5,853 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **5,856 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -76,7 +76,7 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 128 |
 
 <details>
-<summary><b>39 industry sets</b> (4,590 icons)</summary>
+<summary><b>39 industry sets</b> (4,593 icons)</summary>
 
 | Set | Icons |
 |---|---|
@@ -96,7 +96,7 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Cybersecurity & IT](previews/cybersecurity.svg) | 106 |
 | [Restaurants](previews/restaurants.svg) | 155 |
 | [Automotive & Car Care](previews/automotive.svg) | 113 |
-| [Sports & Fitness](previews/sports.svg) | 115 |
+| [Sports & Fitness](previews/sports.svg) | 116 |
 | [Smart Home & IoT](previews/smart-home.svg) | 117 |
 | [Insurance](previews/insurance.svg) | 96 |
 | [Manufacturing & Industry](previews/manufacturing.svg) | 102 |
@@ -111,9 +111,9 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Telecom & Connectivity](previews/telecom.svg) | 112 |
 | [Aviation & Airports](previews/aviation.svg) | 102 |
 | [Maritime & Ports](previews/maritime.svg) | 111 |
-| [Beauty & Wellness](previews/beauty.svg) | 117 |
+| [Beauty & Wellness](previews/beauty.svg) | 118 |
 | [Pets & Veterinary](previews/pets.svg) | 108 |
-| [Environment & Sustainability](previews/environment.svg) | 112 |
+| [Environment & Sustainability](previews/environment.svg) | 113 |
 | [Family & Childcare](previews/family.svg) | 122 |
 | [Events & Ticketing](previews/events.svg) | 146 |
 | [Music & Audio Production](previews/music.svg) | 120 |
