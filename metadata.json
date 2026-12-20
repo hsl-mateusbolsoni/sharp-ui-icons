@@ -75265,5 +75265,251 @@
    "storage",
    "cargo"
   ]
+ },
+ "pizza-box": {
+  "set": "restaurants",
+  "title": "Pizza box",
+  "depicts": "Box with a pizza inside",
+  "use": "Takeaway or delivery",
+  "tags": [
+   "pizza box",
+   "takeaway",
+   "delivery",
+   "fast food",
+   "order"
+  ]
+ },
+ "pizza-cutter": {
+  "set": "restaurants",
+  "title": "Pizza cutter",
+  "depicts": "Wheel cutter with a handle",
+  "use": "Pizza tools",
+  "tags": [
+   "pizza cutter",
+   "pizza wheel",
+   "slicer",
+   "kitchen tool"
+  ]
+ },
+ "beer-tap": {
+  "set": "restaurants",
+  "title": "Beer tap",
+  "depicts": "Tap pouring into a glass",
+  "use": "Draught beer or bar",
+  "tags": [
+   "beer tap",
+   "draught beer",
+   "bar",
+   "pub",
+   "on tap"
+  ]
+ },
+ "bar-tray": {
+  "set": "restaurants",
+  "title": "Drinks tray",
+  "depicts": "Tray with two drinks",
+  "use": "Table service",
+  "tags": [
+   "drinks tray",
+   "waiter",
+   "table service",
+   "bar",
+   "drinks"
+  ]
+ },
+ "six-pack": {
+  "set": "groceries",
+  "title": "Six-pack",
+  "depicts": "Bottles in a carrier",
+  "use": "Beer or soda pack",
+  "tags": [
+   "six pack",
+   "beer pack",
+   "bottles",
+   "carrier",
+   "multipack"
+  ]
+ },
+ "coconut-drink": {
+  "set": "restaurants",
+  "title": "Coconut drink",
+  "depicts": "Coconut half with a straw",
+  "use": "Beach bar",
+  "tags": [
+   "coconut drink",
+   "coconut water",
+   "beach bar",
+   "tropical",
+   "cocktail"
+  ]
+ },
+ "champagne-tower": {
+  "set": "events",
+  "title": "Champagne tower",
+  "depicts": "Three stacked coupes",
+  "use": "Wedding or party",
+  "tags": [
+   "champagne tower",
+   "wedding",
+   "party",
+   "toast",
+   "celebration"
+  ]
+ },
+ "bacon": {
+  "set": "groceries",
+  "title": "Bacon",
+  "depicts": "Wavy strip of bacon",
+  "use": "Breakfast or butcher",
+  "tags": [
+   "bacon",
+   "breakfast",
+   "pork",
+   "meat",
+   "butcher"
+  ]
+ },
+ "pomegranate": {
+  "set": "groceries",
+  "title": "Pomegranate",
+  "depicts": "Fruit with a crown and seeds",
+  "use": "Fruit",
+  "tags": [
+   "pomegranate",
+   "fruit",
+   "seeds",
+   "juice",
+   "produce"
+  ]
+ },
+ "chestnut": {
+  "set": "groceries",
+  "title": "Chestnut",
+  "depicts": "Chestnut with a pale base",
+  "use": "Autumn or roasted nuts",
+  "tags": [
+   "chestnut",
+   "nut",
+   "autumn",
+   "roasted",
+   "fall"
+  ]
+ },
+ "swing-set": {
+  "set": "family",
+  "title": "Swing set",
+  "depicts": "Frame with a hanging seat",
+  "use": "Playground",
+  "tags": [
+   "swing",
+   "swing set",
+   "playground",
+   "park",
+   "kids"
+  ]
+ },
+ "bumper-car": {
+  "set": "events",
+  "title": "Bumper car",
+  "depicts": "Bumper car with a pole",
+  "use": "Theme park",
+  "tags": [
+   "bumper car",
+   "dodgem",
+   "theme park",
+   "amusement",
+   "fair"
+  ]
+ },
+ "ski-goggles": {
+  "set": "sports",
+  "title": "Ski goggles",
+  "depicts": "Goggles with a strap",
+  "use": "Skiing or snowboarding",
+  "tags": [
+   "ski goggles",
+   "goggles",
+   "skiing",
+   "snowboard",
+   "winter sport"
+  ]
+ },
+ "playground-slide": {
+  "set": "family",
+  "title": "Playground slide",
+  "depicts": "Ladder with a slide",
+  "use": "Playground",
+  "tags": [
+   "slide",
+   "playground",
+   "park",
+   "kids",
+   "recess"
+  ]
+ },
+ "ice-cream-truck": {
+  "set": "restaurants",
+  "title": "Ice cream truck",
+  "depicts": "Van with a cone on top",
+  "use": "Summer street food",
+  "tags": [
+   "ice cream truck",
+   "ice cream van",
+   "street food",
+   "summer",
+   "dessert"
+  ]
+ },
+ "bunk-bed": {
+  "set": "real-estate",
+  "title": "Bunk bed",
+  "depicts": "Two beds, one above the other",
+  "use": "Hostel or kids room",
+  "tags": [
+   "bunk bed",
+   "hostel",
+   "dorm",
+   "kids room",
+   "sleep"
+  ]
+ },
+ "coffee-grinder": {
+  "set": "restaurants",
+  "title": "Coffee grinder",
+  "depicts": "Hand grinder with a drawer",
+  "use": "Coffee making",
+  "tags": [
+   "coffee grinder",
+   "mill",
+   "beans",
+   "barista",
+   "grind"
+  ]
+ },
+ "folding-chair": {
+  "set": "events",
+  "title": "Folding chair",
+  "depicts": "Side view of a folding chair",
+  "use": "Event seating",
+  "tags": [
+   "folding chair",
+   "event seating",
+   "spare chair",
+   "camping chair",
+   "seat"
+  ]
+ },
+ "bowler-hat": {
+  "set": "core",
+  "title": "Bowler hat",
+  "depicts": "Round hat with a band",
+  "use": "Fashion or costume",
+  "tags": [
+   "bowler hat",
+   "derby",
+   "hat",
+   "costume",
+   "gentleman"
+  ]
  }
 }
