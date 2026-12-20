@@ -72080,5 +72080,356 @@
    "racket sport",
    "padel"
   ]
+ },
+ "salt-shaker": {
+  "set": "restaurants",
+  "title": "Salt shaker",
+  "depicts": "Shaker with a domed top",
+  "use": "Salt or seasoning",
+  "tags": [
+   "salt shaker",
+   "salt",
+   "seasoning",
+   "condiment",
+   "table"
+  ]
+ },
+ "oven-mitt": {
+  "set": "restaurants",
+  "title": "Oven mitt",
+  "depicts": "Mitt with a thumb and cuff",
+  "use": "Hot dish or baking",
+  "tags": [
+   "oven mitt",
+   "oven glove",
+   "baking",
+   "hot",
+   "kitchen"
+  ]
+ },
+ "milkshake": {
+  "set": "restaurants",
+  "title": "Milkshake",
+  "depicts": "Tall glass with cream and a straw",
+  "use": "Milkshake or cold dessert",
+  "tags": [
+   "milkshake",
+   "shake",
+   "smoothie",
+   "cold drink",
+   "dessert"
+  ]
+ },
+ "corkscrew": {
+  "set": "restaurants",
+  "title": "Corkscrew",
+  "depicts": "Handle with a twisted screw",
+  "use": "Open a bottle",
+  "tags": [
+   "corkscrew",
+   "wine opener",
+   "open bottle",
+   "bar tool",
+   "sommelier"
+  ]
+ },
+ "coffee-machine": {
+  "set": "restaurants",
+  "title": "Coffee machine",
+  "depicts": "Machine with a cup under it",
+  "use": "Make coffee",
+  "tags": [
+   "coffee machine",
+   "espresso",
+   "coffee maker",
+   "barista",
+   "break room"
+  ]
+ },
+ "donut": {
+  "set": "restaurants",
+  "title": "Donut",
+  "depicts": "Ring donut with sprinkles",
+  "use": "Sweet snack",
+  "tags": [
+   "donut",
+   "doughnut",
+   "bakery",
+   "dessert",
+   "snack"
+  ]
+ },
+ "french-press": {
+  "set": "restaurants",
+  "title": "French press",
+  "depicts": "Jug with a plunger and handle",
+  "use": "Filter coffee",
+  "tags": [
+   "french press",
+   "cafetiere",
+   "coffee",
+   "brew",
+   "plunger"
+  ]
+ },
+ "ketchup": {
+  "set": "groceries",
+  "title": "Sauce bottle",
+  "depicts": "Squeeze bottle with a nozzle and label",
+  "use": "Ketchup or sauce",
+  "tags": [
+   "ketchup",
+   "sauce",
+   "mustard",
+   "condiment",
+   "squeeze bottle"
+  ]
+ },
+ "chocolate": {
+  "set": "groceries",
+  "title": "Chocolate bar",
+  "depicts": "Chocolate bar in an open wrapper",
+  "use": "Chocolate or sweets",
+  "tags": [
+   "chocolate",
+   "candy bar",
+   "sweets",
+   "snack",
+   "cocoa"
+  ]
+ },
+ "baguette": {
+  "set": "groceries",
+  "title": "Baguette",
+  "depicts": "Long loaf with cuts",
+  "use": "Bakery or fresh bread",
+  "tags": [
+   "baguette",
+   "french bread",
+   "loaf",
+   "bakery",
+   "fresh bread"
+  ]
+ },
+ "soap": {
+  "set": "beauty",
+  "title": "Soap",
+  "depicts": "Bar of soap with bubbles",
+  "use": "Wash or hygiene",
+  "tags": [
+   "soap",
+   "soap bar",
+   "wash",
+   "hygiene",
+   "bubbles"
+  ]
+ },
+ "toothbrush": {
+  "set": "beauty",
+  "title": "Toothbrush",
+  "depicts": "Toothbrush with bristles",
+  "use": "Brush teeth",
+  "tags": [
+   "toothbrush",
+   "brush teeth",
+   "oral care",
+   "dental",
+   "routine"
+  ]
+ },
+ "toothpaste": {
+  "set": "beauty",
+  "title": "Toothpaste",
+  "depicts": "Tube with a cap",
+  "use": "Toothpaste or cream tube",
+  "tags": [
+   "toothpaste",
+   "tube",
+   "oral care",
+   "ointment",
+   "cream"
+  ]
+ },
+ "lotion": {
+  "set": "beauty",
+  "title": "Lotion",
+  "depicts": "Pump bottle",
+  "use": "Lotion or liquid soap",
+  "tags": [
+   "lotion",
+   "pump bottle",
+   "liquid soap",
+   "moisturizer",
+   "hand wash"
+  ]
+ },
+ "potion": {
+  "set": "gaming",
+  "title": "Potion",
+  "depicts": "Round bottle with a heart",
+  "use": "Health potion",
+  "tags": [
+   "potion",
+   "elixir",
+   "health",
+   "magic",
+   "consumable"
+  ]
+ },
+ "domino": {
+  "set": "gaming",
+  "title": "Domino",
+  "depicts": "Domino tile",
+  "use": "Dominoes",
+  "tags": [
+   "domino",
+   "dominoes",
+   "tile",
+   "table game",
+   "chain reaction"
+  ]
+ },
+ "slot-machine": {
+  "set": "gaming",
+  "title": "Slot machine",
+  "depicts": "Machine with three reels and a lever",
+  "use": "Casino or luck",
+  "tags": [
+   "slot machine",
+   "casino",
+   "jackpot",
+   "reels",
+   "luck"
+  ]
+ },
+ "boombox": {
+  "set": "music",
+  "title": "Boombox",
+  "depicts": "Portable stereo with two speakers",
+  "use": "Portable music",
+  "tags": [
+   "boombox",
+   "stereo",
+   "portable radio",
+   "party music",
+   "retro"
+  ]
+ },
+ "octopus": {
+  "set": "maritime",
+  "title": "Octopus",
+  "depicts": "Smiling octopus",
+  "use": "Octopus or sea life",
+  "tags": [
+   "octopus",
+   "squid",
+   "sea life",
+   "tentacles",
+   "cute"
+  ]
+ },
+ "crab": {
+  "set": "maritime",
+  "title": "Crab",
+  "depicts": "Smiling crab with raised claws",
+  "use": "Crab, seafood or beach",
+  "tags": [
+   "crab",
+   "seafood",
+   "shellfish",
+   "beach",
+   "cute"
+  ]
+ },
+ "shark-fin": {
+  "set": "maritime",
+  "title": "Shark fin",
+  "depicts": "Fin above the waves",
+  "use": "Shark warning",
+  "tags": [
+   "shark",
+   "fin",
+   "danger",
+   "beach warning",
+   "sea"
+  ]
+ },
+ "penguin": {
+  "set": "environment",
+  "title": "Penguin",
+  "depicts": "Little penguin",
+  "use": "Penguin or polar wildlife",
+  "tags": [
+   "penguin",
+   "antarctica",
+   "polar",
+   "wildlife",
+   "cute"
+  ]
+ },
+ "flip-flops": {
+  "set": "tourism",
+  "title": "Flip-flops",
+  "depicts": "Pair of beach sandals",
+  "use": "Beach or pool",
+  "tags": [
+   "flip-flops",
+   "sandals",
+   "beach",
+   "pool",
+   "summer"
+  ]
+ },
+ "sandcastle": {
+  "set": "tourism",
+  "title": "Sandcastle",
+  "depicts": "Castle with a flag on top",
+  "use": "Beach or family holiday",
+  "tags": [
+   "sandcastle",
+   "castle",
+   "beach",
+   "kids",
+   "holiday"
+  ]
+ },
+ "palm-tree": {
+  "set": "tourism",
+  "title": "Palm tree",
+  "depicts": "Palm on a small island",
+  "use": "Beach or tropical place",
+  "tags": [
+   "palm tree",
+   "tropical",
+   "island",
+   "beach",
+   "vacation"
+  ]
+ },
+ "lantern": {
+  "set": "tourism",
+  "title": "Lantern",
+  "depicts": "Camping lantern with a flame",
+  "use": "Camping light",
+  "tags": [
+   "lantern",
+   "camping light",
+   "lamp",
+   "outdoor",
+   "night"
+  ]
+ },
+ "igloo": {
+  "set": "tourism",
+  "title": "Igloo",
+  "depicts": "Snow house made of blocks",
+  "use": "Polar travel or winter",
+  "tags": [
+   "igloo",
+   "snow house",
+   "arctic",
+   "winter",
+   "ice hotel"
+  ]
  }
 }
