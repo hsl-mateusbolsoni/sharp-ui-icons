@@ -71677,5 +71677,408 @@
    "device",
    "mobile"
   ]
+ },
+ "brake-disc": {
+  "set": "automotive",
+  "title": "Brake disc",
+  "depicts": "Disc with holes and a brake block",
+  "use": "Brakes",
+  "tags": [
+   "brake disc",
+   "brakes",
+   "rotor",
+   "caliper",
+   "car part"
+  ]
+ },
+ "shock-absorber": {
+  "set": "automotive",
+  "title": "Shock absorber",
+  "depicts": "Spring between two end rings",
+  "use": "Suspension",
+  "tags": [
+   "shock absorber",
+   "suspension",
+   "spring",
+   "damper",
+   "car part"
+  ]
+ },
+ "exhaust-pipe": {
+  "set": "automotive",
+  "title": "Exhaust",
+  "depicts": "Muffler with smoke",
+  "use": "Exhaust or emissions",
+  "tags": [
+   "exhaust",
+   "muffler",
+   "emissions",
+   "smoke",
+   "car part"
+  ]
+ },
+ "piston": {
+  "set": "automotive",
+  "title": "Piston",
+  "depicts": "Piston head on a rod",
+  "use": "Engine part",
+  "tags": [
+   "piston",
+   "engine part",
+   "cylinder",
+   "motor",
+   "rebuild"
+  ]
+ },
+ "jerry-can": {
+  "set": "automotive",
+  "title": "Jerry can",
+  "depicts": "Fuel can with a handle and spout",
+  "use": "Spare fuel",
+  "tags": [
+   "jerry can",
+   "fuel can",
+   "petrol",
+   "spare fuel",
+   "container"
+  ]
+ },
+ "dashcam": {
+  "set": "automotive",
+  "title": "Dashcam",
+  "depicts": "Small camera hanging from a mount",
+  "use": "Dashcam",
+  "tags": [
+   "dashcam",
+   "car camera",
+   "drive recorder",
+   "evidence",
+   "windscreen"
+  ]
+ },
+ "cement-bag": {
+  "set": "construction",
+  "title": "Cement bag",
+  "depicts": "Sack with stitched ends",
+  "use": "Cement or bulk material",
+  "tags": [
+   "cement bag",
+   "sack",
+   "mortar",
+   "plaster",
+   "material"
+  ]
+ },
+ "hex-nut": {
+  "set": "construction",
+  "title": "Nut",
+  "depicts": "Hexagon with a round hole",
+  "use": "Nut or fastener",
+  "tags": [
+   "nut",
+   "hex nut",
+   "fastener",
+   "hardware",
+   "bolt"
+  ]
+ },
+ "hinge": {
+  "set": "construction",
+  "title": "Hinge",
+  "depicts": "Two plates on a pin",
+  "use": "Hinge",
+  "tags": [
+   "hinge",
+   "door hinge",
+   "hardware",
+   "joint",
+   "fitting"
+  ]
+ },
+ "hacksaw": {
+  "set": "construction",
+  "title": "Hacksaw",
+  "depicts": "Saw with a thin blade in a frame",
+  "use": "Cut metal or pipe",
+  "tags": [
+   "hacksaw",
+   "metal saw",
+   "pipe cutter",
+   "blade",
+   "hand tool"
+  ]
+ },
+ "chainsaw": {
+  "set": "construction",
+  "title": "Chainsaw",
+  "depicts": "Motor saw with a long bar",
+  "use": "Cut wood or trees",
+  "tags": [
+   "chainsaw",
+   "tree cutting",
+   "logging",
+   "motor saw",
+   "power tool"
+  ]
+ },
+ "saw-horse": {
+  "set": "construction",
+  "title": "Sawhorse",
+  "depicts": "Beam on angled legs",
+  "use": "Sawhorse or work stand",
+  "tags": [
+   "sawhorse",
+   "work stand",
+   "trestle",
+   "workshop",
+   "support"
+  ]
+ },
+ "wood-stove": {
+  "set": "energy",
+  "title": "Wood stove",
+  "depicts": "Stove with a flame and a pipe",
+  "use": "Heat with wood",
+  "tags": [
+   "wood stove",
+   "log burner",
+   "fireplace",
+   "heating",
+   "flame"
+  ]
+ },
+ "wood-logs": {
+  "set": "energy",
+  "title": "Firewood",
+  "depicts": "Three stacked logs",
+  "use": "Firewood or biomass",
+  "tags": [
+   "firewood",
+   "logs",
+   "wood",
+   "biomass",
+   "fuel"
+  ]
+ },
+ "fuel-tank": {
+  "set": "energy",
+  "title": "Fuel tank",
+  "depicts": "Round tank on legs",
+  "use": "Heating oil or gas tank",
+  "tags": [
+   "fuel tank",
+   "oil tank",
+   "gas tank",
+   "storage",
+   "heating oil"
+  ]
+ },
+ "battery-aa": {
+  "set": "energy",
+  "title": "AA battery",
+  "depicts": "Upright battery with a plus",
+  "use": "Small battery",
+  "tags": [
+   "aa battery",
+   "cell",
+   "alkaline",
+   "rechargeable",
+   "replace battery"
+  ]
+ },
+ "birdhouse": {
+  "set": "pets",
+  "title": "Birdhouse",
+  "depicts": "Small house on a pole with a round hole",
+  "use": "Birdhouse",
+  "tags": [
+   "birdhouse",
+   "nest box",
+   "bird",
+   "garden",
+   "feeder"
+  ]
+ },
+ "frog": {
+  "set": "pets",
+  "title": "Frog",
+  "depicts": "Smiling frog face",
+  "use": "Frog",
+  "tags": [
+   "frog",
+   "toad",
+   "amphibian",
+   "animal",
+   "cute"
+  ]
+ },
+ "wardrobe": {
+  "set": "real-estate",
+  "title": "Wardrobe",
+  "depicts": "Tall cupboard with two doors",
+  "use": "Wardrobe or closet",
+  "tags": [
+   "wardrobe",
+   "closet",
+   "bedroom",
+   "storage",
+   "furniture"
+  ]
+ },
+ "hammock": {
+  "set": "real-estate",
+  "title": "Hammock",
+  "depicts": "Hammock between two posts",
+  "use": "Garden or relaxing",
+  "tags": [
+   "hammock",
+   "relax",
+   "garden",
+   "terrace",
+   "holiday home"
+  ]
+ },
+ "toaster": {
+  "set": "real-estate",
+  "title": "Toaster",
+  "depicts": "Slice of toast popping out of a toaster",
+  "use": "Kitchen appliance",
+  "tags": [
+   "toaster",
+   "toast",
+   "kitchen",
+   "breakfast",
+   "appliance"
+  ]
+ },
+ "kite": {
+  "set": "family",
+  "title": "Kite",
+  "depicts": "Kite with a tail",
+  "use": "Outdoor play",
+  "tags": [
+   "kite",
+   "wind",
+   "play",
+   "outdoor",
+   "toy"
+  ]
+ },
+ "onesie": {
+  "set": "family",
+  "title": "Baby clothes",
+  "depicts": "Baby bodysuit",
+  "use": "Baby clothes",
+  "tags": [
+   "onesie",
+   "bodysuit",
+   "baby clothes",
+   "romper",
+   "newborn"
+  ]
+ },
+ "party-balloon": {
+  "set": "events",
+  "title": "Party balloon",
+  "depicts": "Balloon on a string",
+  "use": "Party or birthday",
+  "tags": [
+   "balloon",
+   "party",
+   "birthday",
+   "celebration",
+   "decoration"
+  ]
+ },
+ "party-hat": {
+  "set": "events",
+  "title": "Party hat",
+  "depicts": "Cone hat with dots and a pom-pom",
+  "use": "Party or birthday",
+  "tags": [
+   "party hat",
+   "birthday",
+   "celebration",
+   "fun",
+   "new year"
+  ]
+ },
+ "disco-ball": {
+  "set": "events",
+  "title": "Disco ball",
+  "depicts": "Mirror ball on a string with a sparkle",
+  "use": "Dancing or nightlife",
+  "tags": [
+   "disco ball",
+   "mirror ball",
+   "nightclub",
+   "dance",
+   "party"
+  ]
+ },
+ "bouquet": {
+  "set": "events",
+  "title": "Bouquet",
+  "depicts": "Three flowers tied in a wrap with stems below",
+  "use": "Flowers as a gift",
+  "tags": [
+   "bouquet",
+   "flowers",
+   "gift",
+   "wedding",
+   "florist"
+  ]
+ },
+ "marquee-tent": {
+  "set": "events",
+  "title": "Event tent",
+  "depicts": "Tent with two posts",
+  "use": "Outdoor event tent",
+  "tags": [
+   "event tent",
+   "marquee",
+   "gazebo",
+   "outdoor",
+   "festival"
+  ]
+ },
+ "walkie-talkie": {
+  "set": "telecom",
+  "title": "Walkie-talkie",
+  "depicts": "Handheld radio with an antenna",
+  "use": "Two-way radio",
+  "tags": [
+   "walkie-talkie",
+   "two-way radio",
+   "handheld",
+   "push to talk",
+   "crew"
+  ]
+ },
+ "fax": {
+  "set": "telecom",
+  "title": "Fax",
+  "depicts": "Machine with a handset, keys and paper",
+  "use": "Fax",
+  "tags": [
+   "fax",
+   "fax machine",
+   "send document",
+   "office",
+   "contact"
+  ]
+ },
+ "tennis-ball": {
+  "set": "sports",
+  "title": "Tennis ball",
+  "depicts": "Ball with two curved seams",
+  "use": "Tennis",
+  "tags": [
+   "tennis ball",
+   "tennis",
+   "court",
+   "racket sport",
+   "padel"
+  ]
  }
 }
