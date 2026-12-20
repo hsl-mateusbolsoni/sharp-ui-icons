@@ -73289,5 +73289,291 @@
    "material",
    "asia"
   ]
+ },
+ "caterpillar": {
+  "set": "core",
+  "title": "Caterpillar",
+  "depicts": "Caterpillar with a big head and a tail of beads",
+  "use": "Garden or growth",
+  "tags": [
+   "caterpillar",
+   "insect",
+   "larva",
+   "garden",
+   "cute"
+  ]
+ },
+ "jellyfish": {
+  "set": "maritime",
+  "title": "Jellyfish",
+  "depicts": "Jellyfish with a scalloped bell and wavy tentacles",
+  "use": "Sea life",
+  "tags": [
+   "jellyfish",
+   "sea life",
+   "ocean",
+   "aquarium",
+   "cute"
+  ]
+ },
+ "mummy": {
+  "set": "events",
+  "title": "Mummy",
+  "depicts": "Mummy head with crossed bandages and a loose end",
+  "use": "Halloween",
+  "tags": [
+   "mummy",
+   "halloween",
+   "bandage",
+   "monster",
+   "cute"
+  ]
+ },
+ "giraffe": {
+  "set": "core",
+  "title": "Giraffe",
+  "depicts": "Giraffe face with horns",
+  "use": "Giraffe or wildlife",
+  "tags": [
+   "giraffe",
+   "animal",
+   "safari",
+   "zoo",
+   "cute"
+  ]
+ },
+ "vest": {
+  "set": "commerce",
+  "title": "Vest",
+  "depicts": "Suit vest with buttons",
+  "use": "Formal wear",
+  "tags": [
+   "vest",
+   "waistcoat",
+   "formal",
+   "suit",
+   "clothing"
+  ]
+ },
+ "overalls": {
+  "set": "commerce",
+  "title": "Overalls",
+  "depicts": "Overalls with straps and a pocket",
+  "use": "Workwear or kids wear",
+  "tags": [
+   "overalls",
+   "dungarees",
+   "workwear",
+   "farmer",
+   "clothing"
+  ]
+ },
+ "picture-frame": {
+  "set": "core",
+  "title": "Picture frame",
+  "depicts": "Framed picture hanging on a nail",
+  "use": "Wall art or gallery",
+  "tags": [
+   "picture frame",
+   "wall art",
+   "gallery",
+   "painting",
+   "decor"
+  ]
+ },
+ "nightstand": {
+  "set": "core",
+  "title": "Nightstand",
+  "depicts": "Nightstand with a small lamp",
+  "use": "Bedroom",
+  "tags": [
+   "nightstand",
+   "bedside table",
+   "bedroom",
+   "furniture",
+   "lamp"
+  ]
+ },
+ "sombrero": {
+  "set": "events",
+  "title": "Sombrero",
+  "depicts": "Sombrero with a wide brim",
+  "use": "Mexican party",
+  "tags": [
+   "sombrero",
+   "mexico",
+   "hat",
+   "fiesta",
+   "party"
+  ]
+ },
+ "pilgrim-hat": {
+  "set": "events",
+  "title": "Pilgrim hat",
+  "depicts": "Tall hat with a buckle",
+  "use": "Thanksgiving",
+  "tags": [
+   "pilgrim hat",
+   "thanksgiving",
+   "buckle",
+   "costume",
+   "hat"
+  ]
+ },
+ "pot-of-gold": {
+  "set": "events",
+  "title": "Pot of gold",
+  "depicts": "Pot filled with coins",
+  "use": "St. Patrick's Day or reward",
+  "tags": [
+   "pot of gold",
+   "st patricks day",
+   "coins",
+   "reward",
+   "lucky"
+  ]
+ },
+ "menorah": {
+  "set": "events",
+  "title": "Menorah",
+  "depicts": "Seven-branch menorah with flames",
+  "use": "Jewish culture",
+  "tags": [
+   "menorah",
+   "jewish",
+   "candles",
+   "culture",
+   "holiday"
+  ]
+ },
+ "dreidel": {
+  "set": "events",
+  "title": "Dreidel",
+  "depicts": "Dreidel with a handle",
+  "use": "Hanukkah",
+  "tags": [
+   "dreidel",
+   "hanukkah",
+   "spinning top",
+   "jewish",
+   "game"
+  ]
+ },
+ "pagoda": {
+  "set": "tourism",
+  "title": "Pagoda",
+  "depicts": "Pagoda with two roofs",
+  "use": "Asian landmark",
+  "tags": [
+   "pagoda",
+   "temple",
+   "asia",
+   "landmark",
+   "japan"
+  ]
+ },
+ "eiffel-tower": {
+  "set": "tourism",
+  "title": "Eiffel Tower",
+  "depicts": "Eiffel Tower",
+  "use": "Paris or France",
+  "tags": [
+   "eiffel tower",
+   "paris",
+   "france",
+   "landmark",
+   "travel"
+  ]
+ },
+ "torii-gate": {
+  "set": "tourism",
+  "title": "Torii gate",
+  "depicts": "Japanese shrine gate",
+  "use": "Japan or shrine",
+  "tags": [
+   "torii gate",
+   "japan",
+   "shrine",
+   "kyoto",
+   "landmark"
+  ]
+ },
+ "waffle": {
+  "set": "restaurants",
+  "title": "Waffle",
+  "depicts": "Round waffle with a grid",
+  "use": "Breakfast or dessert",
+  "tags": [
+   "waffle",
+   "breakfast",
+   "dessert",
+   "belgium",
+   "brunch"
+  ]
+ },
+ "macaron": {
+  "set": "restaurants",
+  "title": "Macaron",
+  "depicts": "Macaron with a cream filling",
+  "use": "Pastry or dessert",
+  "tags": [
+   "macaron",
+   "pastry",
+   "dessert",
+   "france",
+   "sweet"
+  ]
+ },
+ "cake-slice": {
+  "set": "restaurants",
+  "title": "Cake slice",
+  "depicts": "Slice of layer cake",
+  "use": "Dessert or birthday",
+  "tags": [
+   "cake slice",
+   "cake",
+   "dessert",
+   "birthday",
+   "piece of cake"
+  ]
+ },
+ "toast": {
+  "set": "restaurants",
+  "title": "Toast",
+  "depicts": "Slice of toast with butter",
+  "use": "Breakfast",
+  "tags": [
+   "toast",
+   "bread slice",
+   "butter",
+   "breakfast",
+   "brunch"
+  ]
+ },
+ "pea-pod": {
+  "set": "groceries",
+  "title": "Pea pod",
+  "depicts": "Open pea pod with three peas",
+  "use": "Vegetables",
+  "tags": [
+   "pea pod",
+   "peas",
+   "vegetable",
+   "legume",
+   "green"
+  ]
+ },
+ "radish": {
+  "set": "groceries",
+  "title": "Radish",
+  "depicts": "Radish with leaves and a root",
+  "use": "Vegetables",
+  "tags": [
+   "radish",
+   "root vegetable",
+   "salad",
+   "garden",
+   "produce"
+  ]
  }
 }
