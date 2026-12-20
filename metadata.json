@@ -75511,5 +75511,239 @@
    "costume",
    "gentleman"
   ]
+ },
+ "bubble-tea": {
+  "set": "restaurants",
+  "title": "Bubble tea",
+  "depicts": "Cup with a straw and pearls",
+  "use": "Boba or takeaway drinks",
+  "tags": [
+   "bubble tea",
+   "boba",
+   "milk tea",
+   "tapioca",
+   "takeaway drink"
+  ]
+ },
+ "sundae": {
+  "set": "restaurants",
+  "title": "Ice cream sundae",
+  "depicts": "Dessert glass with a cherry",
+  "use": "Dessert menu",
+  "tags": [
+   "sundae",
+   "ice cream",
+   "dessert",
+   "cherry",
+   "parfait"
+  ]
+ },
+ "chocolate-bar": {
+  "set": "groceries",
+  "title": "Chocolate bar",
+  "depicts": "Bar in an open wrapper",
+  "use": "Sweets or snacks",
+  "tags": [
+   "chocolate bar",
+   "chocolate",
+   "candy",
+   "sweets",
+   "snack"
+  ]
+ },
+ "honeycomb": {
+  "set": "agriculture",
+  "title": "Honeycomb",
+  "depicts": "Three honeycomb cells",
+  "use": "Beekeeping or honey",
+  "tags": [
+   "honeycomb",
+   "honey",
+   "beekeeping",
+   "hive",
+   "cells"
+  ]
+ },
+ "pine-tree": {
+  "set": "environment",
+  "title": "Pine tree",
+  "depicts": "Tiered conifer with a trunk",
+  "use": "Forest or winter",
+  "tags": [
+   "pine tree",
+   "conifer",
+   "fir",
+   "forest",
+   "evergreen"
+  ]
+ },
+ "bonsai": {
+  "set": "environment",
+  "title": "Bonsai",
+  "depicts": "Small tree in a tray",
+  "use": "Hobby or calm",
+  "tags": [
+   "bonsai",
+   "small tree",
+   "japan",
+   "zen",
+   "houseplant"
+  ]
+ },
+ "garden-gnome": {
+  "set": "environment",
+  "title": "Garden gnome",
+  "depicts": "Gnome with a pointed hat",
+  "use": "Garden decor",
+  "tags": [
+   "garden gnome",
+   "gnome",
+   "garden",
+   "decor",
+   "lawn"
+  ]
+ },
+ "walrus": {
+  "set": "pets",
+  "title": "Walrus",
+  "depicts": "Walrus face with tusks",
+  "use": "Arctic wildlife",
+  "tags": [
+   "walrus",
+   "arctic",
+   "sea animal",
+   "wildlife",
+   "tusks"
+  ]
+ },
+ "raft": {
+  "set": "maritime",
+  "title": "Raft",
+  "depicts": "Log raft with a square sail",
+  "use": "Adventure or survival",
+  "tags": [
+   "raft",
+   "log raft",
+   "sail",
+   "survival",
+   "river"
+  ]
+ },
+ "cowbell": {
+  "set": "music",
+  "title": "Cowbell",
+  "depicts": "Bell with a handle and clapper",
+  "use": "Percussion or farm",
+  "tags": [
+   "cowbell",
+   "bell",
+   "percussion",
+   "farm",
+   "alpine"
+  ]
+ },
+ "funicular": {
+  "set": "transportation",
+  "title": "Funicular",
+  "depicts": "Slanted railcar on a slope",
+  "use": "Hill railway",
+  "tags": [
+   "funicular",
+   "hill railway",
+   "incline",
+   "cable railway",
+   "transit"
+  ]
+ },
+ "trolleybus": {
+  "set": "transportation",
+  "title": "Trolleybus",
+  "depicts": "Bus with two overhead poles",
+  "use": "Electric transit",
+  "tags": [
+   "trolleybus",
+   "electric bus",
+   "transit",
+   "overhead wire",
+   "city bus"
+  ]
+ },
+ "observatory": {
+  "set": "science",
+  "title": "Observatory",
+  "depicts": "Domed building with a telescope",
+  "use": "Astronomy",
+  "tags": [
+   "observatory",
+   "astronomy",
+   "telescope",
+   "dome",
+   "stars"
+  ]
+ },
+ "paint-tube": {
+  "set": "education",
+  "title": "Paint tube",
+  "depicts": "Tube with a crimped end",
+  "use": "Art class or painting",
+  "tags": [
+   "paint tube",
+   "acrylic",
+   "oil paint",
+   "art",
+   "color"
+  ]
+ },
+ "tape-dispenser": {
+  "set": "core",
+  "title": "Tape dispenser",
+  "depicts": "Desk dispenser with a roll",
+  "use": "Desk supplies",
+  "tags": [
+   "tape dispenser",
+   "sticky tape",
+   "adhesive",
+   "desk",
+   "stationery"
+  ]
+ },
+ "document-scanner": {
+  "set": "core",
+  "title": "Document scanner",
+  "depicts": "Flatbed scanner with open lid",
+  "use": "Scan paper documents",
+  "tags": [
+   "document scanner",
+   "flatbed",
+   "scan",
+   "digitize",
+   "office"
+  ]
+ },
+ "hand-dryer": {
+  "set": "smart-home",
+  "title": "Hand dryer",
+  "depicts": "Wall dryer blowing air",
+  "use": "Restroom",
+  "tags": [
+   "hand dryer",
+   "restroom",
+   "bathroom",
+   "air dryer",
+   "hygiene"
+  ]
+ },
+ "catapult": {
+  "set": "gaming",
+  "title": "Catapult",
+  "depicts": "Siege catapult with a stone",
+  "use": "Strategy games",
+  "tags": [
+   "catapult",
+   "siege",
+   "medieval",
+   "weapon",
+   "strategy"
+  ]
  }
 }
