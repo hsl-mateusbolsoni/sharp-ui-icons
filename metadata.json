@@ -69415,5 +69415,512 @@
    "approved",
    "check"
   ]
+ },
+ "merge-cells": {
+  "set": "core",
+  "title": "Merge cells",
+  "depicts": "Cell with two arrows meeting",
+  "use": "Merge table cells",
+  "tags": [
+   "merge cells",
+   "join",
+   "combine",
+   "table",
+   "spreadsheet"
+  ]
+ },
+ "split-cells": {
+  "set": "core",
+  "title": "Split cells",
+  "depicts": "Cell divided with two arrows pointing out",
+  "use": "Split a table cell",
+  "tags": [
+   "split cells",
+   "divide",
+   "unmerge",
+   "table",
+   "spreadsheet"
+  ]
+ },
+ "column-insert": {
+  "set": "core",
+  "title": "Insert column",
+  "depicts": "Table column with a plus",
+  "use": "Insert a column",
+  "tags": [
+   "insert column",
+   "add column",
+   "table",
+   "spreadsheet",
+   "plus"
+  ]
+ },
+ "column-delete": {
+  "set": "core",
+  "title": "Delete column",
+  "depicts": "Table column with an x",
+  "use": "Delete a column",
+  "tags": [
+   "delete column",
+   "remove column",
+   "table",
+   "spreadsheet",
+   "x"
+  ]
+ },
+ "row-insert": {
+  "set": "core",
+  "title": "Insert row",
+  "depicts": "Table row with a plus",
+  "use": "Insert a row",
+  "tags": [
+   "insert row",
+   "add row",
+   "table",
+   "spreadsheet",
+   "plus"
+  ]
+ },
+ "row-delete": {
+  "set": "core",
+  "title": "Delete row",
+  "depicts": "Table row with an x",
+  "use": "Delete a row",
+  "tags": [
+   "delete row",
+   "remove row",
+   "table",
+   "spreadsheet",
+   "x"
+  ]
+ },
+ "freeze-column": {
+  "set": "core",
+  "title": "Freeze column",
+  "depicts": "Table with a solid first column",
+  "use": "Keep a column in view",
+  "tags": [
+   "freeze column",
+   "pin column",
+   "sticky column",
+   "table",
+   "spreadsheet"
+  ]
+ },
+ "pivot-table": {
+  "set": "core",
+  "title": "Pivot table",
+  "depicts": "Table with a turning arrow",
+  "use": "Pivot table",
+  "tags": [
+   "pivot table",
+   "cross tab",
+   "summarize",
+   "data",
+   "spreadsheet"
+  ]
+ },
+ "bring-forward": {
+  "set": "core",
+  "title": "Bring forward",
+  "depicts": "Layers with an up arrow",
+  "use": "Bring an object forward",
+  "tags": [
+   "bring forward",
+   "bring to front",
+   "layer order",
+   "arrange",
+   "up"
+  ]
+ },
+ "send-backward": {
+  "set": "core",
+  "title": "Send backward",
+  "depicts": "Layers with a down arrow",
+  "use": "Send an object backward",
+  "tags": [
+   "send backward",
+   "send to back",
+   "layer order",
+   "arrange",
+   "down"
+  ]
+ },
+ "group": {
+  "set": "core",
+  "title": "Group",
+  "depicts": "Two shapes inside one frame",
+  "use": "Group objects",
+  "tags": [
+   "group",
+   "combine",
+   "selection",
+   "objects",
+   "arrange"
+  ]
+ },
+ "ungroup": {
+  "set": "core",
+  "title": "Ungroup",
+  "depicts": "Two shapes with a broken frame",
+  "use": "Ungroup objects",
+  "tags": [
+   "ungroup",
+   "separate",
+   "selection",
+   "objects",
+   "arrange"
+  ]
+ },
+ "distribute-horizontal": {
+  "set": "core",
+  "title": "Distribute horizontally",
+  "depicts": "Box between two upright lines",
+  "use": "Space objects evenly across",
+  "tags": [
+   "distribute",
+   "horizontal",
+   "even spacing",
+   "align",
+   "arrange"
+  ]
+ },
+ "distribute-vertical": {
+  "set": "core",
+  "title": "Distribute vertically",
+  "depicts": "Box between two flat lines",
+  "use": "Space objects evenly down",
+  "tags": [
+   "distribute",
+   "vertical",
+   "even spacing",
+   "align",
+   "arrange"
+  ]
+ },
+ "drag-drop": {
+  "set": "core",
+  "title": "Drag and drop",
+  "depicts": "Box moved from a dashed spot",
+  "use": "Drag and drop",
+  "tags": [
+   "drag and drop",
+   "move",
+   "reorder",
+   "drag",
+   "drop"
+  ]
+ },
+ "drop-zone": {
+  "set": "core",
+  "title": "Drop zone",
+  "depicts": "Dashed box with a down arrow",
+  "use": "Drop files here",
+  "tags": [
+   "drop zone",
+   "drop area",
+   "upload",
+   "files",
+   "dashed"
+  ]
+ },
+ "select-all": {
+  "set": "core",
+  "title": "Select all",
+  "depicts": "Dashed box with a solid square",
+  "use": "Select everything",
+  "tags": [
+   "select all",
+   "selection",
+   "marquee",
+   "highlight",
+   "bulk"
+  ]
+ },
+ "slider": {
+  "set": "core",
+  "title": "Slider",
+  "depicts": "Handle on a track above tick marks",
+  "use": "Pick a value on a range",
+  "tags": [
+   "slider",
+   "range",
+   "input",
+   "handle",
+   "form control"
+  ]
+ },
+ "dropdown": {
+  "set": "core",
+  "title": "Dropdown",
+  "depicts": "Field with a down arrow",
+  "use": "Choose from a list",
+  "tags": [
+   "dropdown",
+   "select",
+   "combobox",
+   "menu",
+   "form control"
+  ]
+ },
+ "rename": {
+  "set": "core",
+  "title": "Rename",
+  "depicts": "Field with a text cursor",
+  "use": "Rename an item",
+  "tags": [
+   "rename",
+   "edit name",
+   "text field",
+   "input",
+   "cursor"
+  ]
+ },
+ "modal": {
+  "set": "core",
+  "title": "Modal",
+  "depicts": "Window with a box on top",
+  "use": "Dialog or pop-up",
+  "tags": [
+   "modal",
+   "dialog",
+   "pop-up",
+   "overlay",
+   "window"
+  ]
+ },
+ "breadcrumb": {
+  "set": "core",
+  "title": "Breadcrumb",
+  "depicts": "Home, arrow, then the current page",
+  "use": "Breadcrumb trail",
+  "tags": [
+   "breadcrumb",
+   "path",
+   "navigation",
+   "trail",
+   "hierarchy"
+  ]
+ },
+ "pagination": {
+  "set": "core",
+  "title": "Pagination",
+  "depicts": "Dots between two arrows",
+  "use": "Move between pages",
+  "tags": [
+   "pagination",
+   "pages",
+   "next",
+   "previous",
+   "navigation"
+  ]
+ },
+ "accordion-panel": {
+  "set": "core",
+  "title": "Accordion panel",
+  "depicts": "One closed panel and one open panel",
+  "use": "Expandable sections",
+  "tags": [
+   "accordion",
+   "expand",
+   "collapse",
+   "faq",
+   "panel"
+  ]
+ },
+ "scroll-to-top": {
+  "set": "core",
+  "title": "Back to top",
+  "depicts": "Up arrow under a line",
+  "use": "Scroll back to the top",
+  "tags": [
+   "back to top",
+   "scroll to top",
+   "up",
+   "jump",
+   "page"
+  ]
+ },
+ "command-palette": {
+  "set": "core",
+  "title": "Command palette",
+  "depicts": "Search box over a list with one row picked",
+  "use": "Quick command search",
+  "tags": [
+   "command palette",
+   "quick search",
+   "launcher",
+   "spotlight",
+   "keyboard"
+  ]
+ },
+ "date-range": {
+  "set": "core",
+  "title": "Date range",
+  "depicts": "Calendar with a two-way arrow",
+  "use": "Pick a start and end date",
+  "tags": [
+   "date range",
+   "period",
+   "from to",
+   "calendar",
+   "booking"
+  ]
+ },
+ "clear-formatting": {
+  "set": "core",
+  "title": "Clear formatting",
+  "depicts": "Letter T with an x",
+  "use": "Remove text styles",
+  "tags": [
+   "clear formatting",
+   "remove style",
+   "plain text",
+   "text",
+   "editor"
+  ]
+ },
+ "font-size": {
+  "set": "core",
+  "title": "Font size",
+  "depicts": "Large and small letter T",
+  "use": "Change text size",
+  "tags": [
+   "font size",
+   "text size",
+   "bigger",
+   "smaller",
+   "type"
+  ]
+ },
+ "text-color": {
+  "set": "core",
+  "title": "Text color",
+  "depicts": "Letter A over a color bar",
+  "use": "Change text color",
+  "tags": [
+   "text color",
+   "font color",
+   "letter",
+   "editor",
+   "style"
+  ]
+ },
+ "sort-az": {
+  "set": "primitives",
+  "title": "Sort A to Z",
+  "depicts": "Down arrow with A above Z",
+  "use": "Sort alphabetically",
+  "tags": [
+   "sort a to z",
+   "alphabetical",
+   "ascending",
+   "order",
+   "list"
+  ]
+ },
+ "sort-za": {
+  "set": "primitives",
+  "title": "Sort Z to A",
+  "depicts": "Down arrow with Z above A",
+  "use": "Sort in reverse alphabetical order",
+  "tags": [
+   "sort z to a",
+   "reverse alphabetical",
+   "descending",
+   "order",
+   "list"
+  ]
+ },
+ "play-circle": {
+  "set": "primitives",
+  "title": "Play circle",
+  "depicts": "Play triangle in a circle",
+  "use": "Play",
+  "tags": [
+   "play",
+   "circle",
+   "video",
+   "media",
+   "start"
+  ]
+ },
+ "pause-circle": {
+  "set": "primitives",
+  "title": "Pause circle",
+  "depicts": "Pause bars in a circle",
+  "use": "Pause",
+  "tags": [
+   "pause",
+   "circle",
+   "video",
+   "media",
+   "hold"
+  ]
+ },
+ "stop-circle": {
+  "set": "primitives",
+  "title": "Stop circle",
+  "depicts": "Solid square in a circle",
+  "use": "Stop",
+  "tags": [
+   "stop",
+   "circle",
+   "media",
+   "end",
+   "cancel"
+  ]
+ },
+ "screen-recording": {
+  "set": "core",
+  "title": "Screen recording",
+  "depicts": "Screen with a record dot",
+  "use": "Record the screen",
+  "tags": [
+   "screen recording",
+   "record",
+   "capture",
+   "demo",
+   "video"
+  ]
+ },
+ "treemap": {
+  "set": "core",
+  "title": "Treemap",
+  "depicts": "Box divided into smaller and smaller boxes",
+  "use": "Treemap chart",
+  "tags": [
+   "treemap",
+   "chart",
+   "share",
+   "proportion",
+   "data"
+  ]
+ },
+ "bubble-chart": {
+  "set": "core",
+  "title": "Bubble chart",
+  "depicts": "Axes with circles of different sizes",
+  "use": "Bubble chart",
+  "tags": [
+   "bubble chart",
+   "chart",
+   "correlation",
+   "size",
+   "data"
+  ]
+ },
+ "box-plot": {
+  "set": "core",
+  "title": "Box plot",
+  "depicts": "Axes with a box on an upright line",
+  "use": "Box plot",
+  "tags": [
+   "box plot",
+   "whisker",
+   "distribution",
+   "statistics",
+   "data"
+  ]
  }
 }
