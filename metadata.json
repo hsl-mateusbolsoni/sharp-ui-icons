@@ -72730,5 +72730,291 @@
    "magic",
    "october"
   ]
+ },
+ "elephant": {
+  "set": "core",
+  "title": "Elephant",
+  "depicts": "Little elephant from the side with its trunk down",
+  "use": "Elephant or wildlife",
+  "tags": [
+   "elephant",
+   "animal",
+   "wildlife",
+   "safari",
+   "cute"
+  ]
+ },
+ "high-heel": {
+  "set": "commerce",
+  "title": "High heel",
+  "depicts": "Pump with a tapered heel",
+  "use": "Shoes",
+  "tags": [
+   "high heel",
+   "heels",
+   "shoe",
+   "footwear",
+   "fashion"
+  ]
+ },
+ "snowman": {
+  "set": "events",
+  "title": "Snowman",
+  "depicts": "Snowman with a hat and a scarf",
+  "use": "Winter or snow day",
+  "tags": [
+   "snowman",
+   "winter",
+   "snow",
+   "christmas",
+   "cute"
+  ]
+ },
+ "stocking": {
+  "set": "events",
+  "title": "Christmas stocking",
+  "depicts": "Stocking with a cuff",
+  "use": "Christmas gifts",
+  "tags": [
+   "stocking",
+   "christmas",
+   "gifts",
+   "santa",
+   "holiday"
+  ]
+ },
+ "wreath": {
+  "set": "events",
+  "title": "Wreath",
+  "depicts": "Round wreath with a bow",
+  "use": "Christmas decoration",
+  "tags": [
+   "wreath",
+   "christmas",
+   "door decoration",
+   "advent",
+   "holiday"
+  ]
+ },
+ "gingerbread": {
+  "set": "events",
+  "title": "Gingerbread man",
+  "depicts": "Smiling gingerbread cookie",
+  "use": "Holiday baking",
+  "tags": [
+   "gingerbread",
+   "cookie",
+   "christmas",
+   "baking",
+   "cute"
+  ]
+ },
+ "sleigh": {
+  "set": "events",
+  "title": "Sleigh",
+  "depicts": "Sleigh on a curved runner",
+  "use": "Santa or winter ride",
+  "tags": [
+   "sleigh",
+   "santa",
+   "sled",
+   "christmas",
+   "winter"
+  ]
+ },
+ "easter-egg": {
+  "set": "events",
+  "title": "Easter egg",
+  "depicts": "Egg with a zigzag band",
+  "use": "Easter",
+  "tags": [
+   "easter egg",
+   "easter",
+   "egg hunt",
+   "spring",
+   "decorated egg"
+  ]
+ },
+ "hippo": {
+  "set": "core",
+  "title": "Hippo",
+  "depicts": "Hippo face with a wide snout",
+  "use": "Hippo or wildlife",
+  "tags": [
+   "hippo",
+   "hippopotamus",
+   "animal",
+   "safari",
+   "cute"
+  ]
+ },
+ "dinosaur": {
+  "set": "core",
+  "title": "Dinosaur",
+  "depicts": "Long-necked dinosaur",
+  "use": "Dinosaur or prehistory",
+  "tags": [
+   "dinosaur",
+   "dino",
+   "prehistoric",
+   "museum",
+   "cute"
+  ]
+ },
+ "seashell": {
+  "set": "maritime",
+  "title": "Seashell",
+  "depicts": "Scallop shell with ribs",
+  "use": "Beach or sea",
+  "tags": [
+   "seashell",
+   "shell",
+   "scallop",
+   "beach",
+   "sea"
+  ]
+ },
+ "hoodie": {
+  "set": "commerce",
+  "title": "Hoodie",
+  "depicts": "Hoodie with a hood and two strings",
+  "use": "Hoodies",
+  "tags": [
+   "hoodie",
+   "sweatshirt",
+   "streetwear",
+   "clothing",
+   "merch"
+  ]
+ },
+ "coat": {
+  "set": "commerce",
+  "title": "Coat",
+  "depicts": "Long coat with a collar and buttons",
+  "use": "Coats and jackets",
+  "tags": [
+   "coat",
+   "jacket",
+   "outerwear",
+   "winter",
+   "clothing"
+  ]
+ },
+ "rain-boots": {
+  "set": "commerce",
+  "title": "Rain boot",
+  "depicts": "Tall boot with a sole",
+  "use": "Boots or rainy weather",
+  "tags": [
+   "rain boots",
+   "wellies",
+   "rubber boots",
+   "footwear",
+   "mud"
+  ]
+ },
+ "swimsuit": {
+  "set": "commerce",
+  "title": "Swimsuit",
+  "depicts": "One-piece swimsuit",
+  "use": "Swimwear",
+  "tags": [
+   "swimsuit",
+   "swimwear",
+   "bathing suit",
+   "beach",
+   "pool"
+  ]
+ },
+ "armchair": {
+  "set": "core",
+  "title": "Armchair",
+  "depicts": "Armchair with round arms",
+  "use": "Living room",
+  "tags": [
+   "armchair",
+   "chair",
+   "living room",
+   "furniture",
+   "seat"
+  ]
+ },
+ "shower": {
+  "set": "core",
+  "title": "Shower",
+  "depicts": "Shower head with falling water",
+  "use": "Shower or bathroom",
+  "tags": [
+   "shower",
+   "bathroom",
+   "wash",
+   "water",
+   "amenity"
+  ]
+ },
+ "bucket": {
+  "set": "core",
+  "title": "Bucket",
+  "depicts": "Bucket with a handle",
+  "use": "Cleaning or water",
+  "tags": [
+   "bucket",
+   "pail",
+   "cleaning",
+   "mop",
+   "water"
+  ]
+ },
+ "mirror": {
+  "set": "core",
+  "title": "Mirror",
+  "depicts": "Standing oval mirror",
+  "use": "Mirror or fitting",
+  "tags": [
+   "mirror",
+   "vanity",
+   "dressing",
+   "reflection",
+   "bedroom"
+  ]
+ },
+ "curtain": {
+  "set": "core",
+  "title": "Curtains",
+  "depicts": "Pair of open curtains on a rod",
+  "use": "Window or stage curtain",
+  "tags": [
+   "curtain",
+   "drapes",
+   "window",
+   "stage",
+   "blackout"
+  ]
+ },
+ "desk-lamp": {
+  "set": "core",
+  "title": "Desk lamp",
+  "depicts": "Lamp with a bent arm",
+  "use": "Study or workspace",
+  "tags": [
+   "desk lamp",
+   "lamp",
+   "study",
+   "workspace",
+   "light"
+  ]
+ },
+ "iceberg": {
+  "set": "core",
+  "title": "Iceberg",
+  "depicts": "Iceberg mostly under the water line",
+  "use": "Hidden depth",
+  "tags": [
+   "iceberg",
+   "hidden",
+   "below the surface",
+   "arctic",
+   "root cause"
+  ]
  }
 }
