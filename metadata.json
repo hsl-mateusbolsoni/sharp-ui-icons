@@ -73822,5 +73822,239 @@
    "chores",
    "washing"
   ]
+ },
+ "circus-tent": {
+  "set": "events",
+  "title": "Circus tent",
+  "depicts": "Circus tent with a flag",
+  "use": "Circus or show",
+  "tags": [
+   "circus tent",
+   "circus",
+   "big top",
+   "show",
+   "fair"
+  ]
+ },
+ "clown": {
+  "set": "events",
+  "title": "Clown",
+  "depicts": "Clown face with a big nose",
+  "use": "Circus or kids party",
+  "tags": [
+   "clown",
+   "circus",
+   "funny",
+   "party",
+   "cute"
+  ]
+ },
+ "chess-board": {
+  "set": "gaming",
+  "title": "Chess board",
+  "depicts": "Board with a checker pattern",
+  "use": "Chess or strategy",
+  "tags": [
+   "chess board",
+   "checkers",
+   "board game",
+   "strategy",
+   "draughts"
+  ]
+ },
+ "thread-spool": {
+  "set": "core",
+  "title": "Thread spool",
+  "depicts": "Spool of thread",
+  "use": "Sewing",
+  "tags": [
+   "thread spool",
+   "sewing",
+   "thread",
+   "tailor",
+   "craft"
+  ]
+ },
+ "spray-can": {
+  "set": "construction",
+  "title": "Spray can",
+  "depicts": "Spray can with mist",
+  "use": "Graffiti or coating",
+  "tags": [
+   "spray can",
+   "graffiti",
+   "aerosol",
+   "spray paint",
+   "street art"
+  ]
+ },
+ "hand-fan": {
+  "set": "tourism",
+  "title": "Hand fan",
+  "depicts": "Open folding fan",
+  "use": "Asia or hot weather",
+  "tags": [
+   "hand fan",
+   "folding fan",
+   "japan",
+   "hot weather",
+   "summer"
+  ]
+ },
+ "nesting-doll": {
+  "set": "tourism",
+  "title": "Nesting doll",
+  "depicts": "Matryoshka doll",
+  "use": "Souvenir or layers",
+  "tags": [
+   "nesting doll",
+   "matryoshka",
+   "russian doll",
+   "souvenir",
+   "layers"
+  ]
+ },
+ "tiki-mask": {
+  "set": "tourism",
+  "title": "Tiki mask",
+  "depicts": "Carved tiki mask",
+  "use": "Tropical bar or Hawaii",
+  "tags": [
+   "tiki mask",
+   "tiki bar",
+   "hawaii",
+   "tropical",
+   "totem"
+  ]
+ },
+ "pool-table": {
+  "set": "gaming",
+  "title": "Pool table",
+  "depicts": "Pool table from above",
+  "use": "Game room or bar",
+  "tags": [
+   "pool table",
+   "billiards",
+   "snooker",
+   "game room",
+   "bar"
+  ]
+ },
+ "gift-bag": {
+  "set": "events",
+  "title": "Gift bag",
+  "depicts": "Gift bag with a ribbon",
+  "use": "Gifts or party favors",
+  "tags": [
+   "gift bag",
+   "present",
+   "party favor",
+   "goodie bag",
+   "shopping"
+  ]
+ },
+ "captain-hat": {
+  "set": "maritime",
+  "title": "Captain hat",
+  "depicts": "Peaked captain hat with a badge",
+  "use": "Boat crew",
+  "tags": [
+   "captain hat",
+   "captain",
+   "sailor",
+   "skipper",
+   "crew"
+  ]
+ },
+ "periscope": {
+  "set": "maritime",
+  "title": "Periscope",
+  "depicts": "Periscope above the water",
+  "use": "Submarine or preview",
+  "tags": [
+   "periscope",
+   "submarine",
+   "look",
+   "spy",
+   "surface"
+  ]
+ },
+ "coin-purse": {
+  "set": "finance",
+  "title": "Coin purse",
+  "depicts": "Clasp coin purse",
+  "use": "Cash or savings",
+  "tags": [
+   "coin purse",
+   "purse",
+   "change",
+   "cash",
+   "savings"
+  ]
+ },
+ "receipt-printer": {
+  "set": "commerce",
+  "title": "Receipt printer",
+  "depicts": "Small printer with a receipt",
+  "use": "Checkout",
+  "tags": [
+   "receipt printer",
+   "pos printer",
+   "checkout",
+   "till",
+   "receipt"
+  ]
+ },
+ "pill-organizer": {
+  "set": "healthcare",
+  "title": "Pill organizer",
+  "depicts": "Pill box with four compartments",
+  "use": "Medication schedule",
+  "tags": [
+   "pill organizer",
+   "pill box",
+   "medication",
+   "weekly",
+   "reminder"
+  ]
+ },
+ "safety-goggles": {
+  "set": "science",
+  "title": "Safety goggles",
+  "depicts": "Wrap-around goggles",
+  "use": "Lab or workshop safety",
+  "tags": [
+   "safety goggles",
+   "eye protection",
+   "lab safety",
+   "ppe",
+   "workshop"
+  ]
+ },
+ "lava-lamp": {
+  "set": "core",
+  "title": "Lava lamp",
+  "depicts": "Lava lamp with floating blobs",
+  "use": "Retro decor",
+  "tags": [
+   "lava lamp",
+   "retro",
+   "seventies",
+   "lamp",
+   "decor"
+  ]
+ },
+ "triangle-instrument": {
+  "set": "music",
+  "title": "Triangle",
+  "depicts": "Triangle instrument with a beater",
+  "use": "Percussion",
+  "tags": [
+   "triangle",
+   "percussion",
+   "ding",
+   "orchestra",
+   "music class"
+  ]
  }
 }
