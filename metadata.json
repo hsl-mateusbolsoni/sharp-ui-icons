@@ -12007,7 +12007,7 @@
  "back-order": {
   "set": "commerce",
   "title": "Back order",
-  "depicts": "Cart with a clock badge",
+  "depicts": "Dashed box with a clock",
   "use": "Back order",
   "tags": [
    "back order",
@@ -12228,7 +12228,7 @@
  "delivery-time": {
   "set": "commerce",
   "title": "Delivery time",
-  "depicts": "Box with a clock badge",
+  "depicts": "Clock with a small box",
   "use": "Delivery time",
   "tags": [
    "delivery time",
@@ -12981,7 +12981,7 @@
  "assignment-submitted": {
   "set": "education",
   "title": "Assignment submitted",
-  "depicts": "Document with an outgoing arrow",
+  "depicts": "Page going into a tray",
   "use": "Submitted state",
   "tags": [
    "assignment",
@@ -13241,7 +13241,7 @@
  "exam": {
   "set": "education",
   "title": "Exam",
-  "depicts": "Document with a clock badge",
+  "depicts": "Graded paper with an A plus",
   "use": "Exams",
   "tags": [
    "exam",
@@ -13501,7 +13501,7 @@
  "math-practice": {
   "set": "education",
   "title": "Math practice",
-  "depicts": "Plus, minus, times, divide grid",
+  "depicts": "Exercise sheet with a sum and an answer box",
   "use": "Math",
   "tags": [
    "math practice",
@@ -13722,7 +13722,7 @@
  "scholarship": {
   "set": "education",
   "title": "Scholarship",
-  "depicts": "Cap with a coin",
+  "depicts": "Graduation cap with a star badge",
   "use": "Scholarships",
   "tags": [
    "scholarship",
@@ -14554,7 +14554,7 @@
  "parental-leave": {
   "set": "people-hr",
   "title": "Parental leave",
-  "depicts": "Calendar with a stroller",
+  "depicts": "Calendar with a baby bottle",
   "use": "Parental leave",
   "tags": [
    "parental leave",
@@ -14567,7 +14567,7 @@
  "payroll": {
   "set": "people-hr",
   "title": "Payroll",
-  "depicts": "Calendar with a coin",
+  "depicts": "Pay envelope with a banknote",
   "use": "Pay runs",
   "tags": [
    "payroll",
@@ -14814,7 +14814,7 @@
  "time-off-balance": {
   "set": "people-hr",
   "title": "Time off balance",
-  "depicts": "Calendar with a gauge",
+  "depicts": "Beach umbrella over a part-filled bar",
   "use": "Time-off balance",
   "tags": [
    "time off balance",
@@ -16085,7 +16085,7 @@
  "delivery-slot": {
   "set": "groceries",
   "title": "Delivery slot",
-  "depicts": "Bag with a clock",
+  "depicts": "Calendar with one time window picked",
   "use": "Pick a delivery window",
   "tags": [
    "delivery slot",
@@ -17230,7 +17230,7 @@
  "late-checkout": {
   "set": "tourism",
   "title": "Late checkout",
-  "depicts": "Door with a clock",
+  "depicts": "Suitcase with a clock badge",
   "use": "Late checkout",
   "tags": [
    "late checkout",
@@ -18072,7 +18072,7 @@
  "arrow-turn-left": {
   "set": "primitives",
   "title": "Arrow turn left",
-  "depicts": "Arrow turning left",
+  "depicts": "Arrow sweeping around to the left",
   "use": "Turn left",
   "tags": [
    "arrow",
@@ -18084,7 +18084,7 @@
  "arrow-turn-right": {
   "set": "primitives",
   "title": "Arrow turn right",
-  "depicts": "Arrow turning right",
+  "depicts": "Arrow sweeping around to the right",
   "use": "Turn right",
   "tags": [
    "arrow",
@@ -19087,7 +19087,7 @@
  "sort": {
   "set": "primitives",
   "title": "Sort",
-  "depicts": "Stacked bars of descending length",
+  "depicts": "Bars with an up and down arrow",
   "use": "Sort order",
   "tags": [
    "sort",
@@ -24097,7 +24097,7 @@
  "retainer": {
   "set": "legal",
   "title": "Retainer",
-  "depicts": "Calendar with a coin badge",
+  "depicts": "Briefcase with a coin badge",
   "use": "Retainer / recurring fee",
   "tags": [
    "retainer",
@@ -27308,7 +27308,7 @@
  "vehicle-inspection": {
   "set": "automotive",
   "title": "Vehicle inspection",
-  "depicts": "Car with a check badge",
+  "depicts": "Clipboard with a car",
   "use": "Vehicle inspection / MOT pass",
   "tags": [
    "vehicle inspection",
@@ -27581,7 +27581,7 @@
  "service-history": {
   "set": "automotive",
   "title": "Service history",
-  "depicts": "Book with a wrench",
+  "depicts": "History arrow around a wrench",
   "use": "Service history / logbook",
   "tags": [
    "service history",
@@ -30871,7 +30871,7 @@
  "storm": {
   "set": "insurance",
   "title": "Storm",
-  "depicts": "Tornado funnel",
+  "depicts": "House in a strong wind",
   "use": "Storm / windstorm",
   "tags": [
    "storm",
@@ -31990,7 +31990,7 @@
  "hazard-label": {
   "set": "manufacturing",
   "title": "Hazard label",
-  "depicts": "Diamond with an exclamation mark",
+  "depicts": "Label sheet with a hazard diamond",
   "use": "Hazard label / GHS pictogram",
   "tags": [
    "hazard label",
@@ -33251,7 +33251,7 @@
  "spotlight": {
   "set": "media",
   "title": "Spotlight",
-  "depicts": "Light cone onto a pool of light",
+  "depicts": "Star in a beam of light",
   "use": "Spotlight / featured",
   "tags": [
    "spotlight",
@@ -34813,7 +34813,7 @@
  "team-emblem": {
   "set": "gaming",
   "title": "Team emblem",
-  "depicts": "Shield with a star",
+  "depicts": "Round crest with a chevron",
   "use": "Team emblem / clan",
   "tags": [
    "team emblem",
@@ -35034,7 +35034,7 @@
  "patch-notes": {
   "set": "gaming",
   "title": "Patch notes",
-  "depicts": "Document with a refresh badge",
+  "depicts": "Document with game buttons",
   "use": "Patch notes / update",
   "tags": [
    "patch notes",
@@ -36893,7 +36893,7 @@
  "sla": {
   "set": "cloud",
   "title": "SLA",
-  "depicts": "Document with a clock badge",
+  "depicts": "Document with a percent sign",
   "use": "SLA / service level",
   "tags": [
    "sla",
@@ -37829,7 +37829,7 @@
  "hallucination": {
   "set": "ai",
   "title": "Hallucination",
-  "depicts": "Thought bubble with a question mark",
+  "depicts": "Speech bubble with a swirl",
   "use": "Hallucination / made-up answer",
   "tags": [
    "hallucination",
@@ -38713,7 +38713,7 @@
  "grant": {
   "set": "science",
   "title": "Grant",
-  "depicts": "Page with a coin badge",
+  "depicts": "Flask with a coin badge",
   "use": "Research grant / funding",
   "tags": [
    "grant",
@@ -50270,7 +50270,7 @@
  "animal-rescue": {
   "set": "nonprofit",
   "title": "Animal rescue",
-  "depicts": "Paw print inside a heart",
+  "depicts": "Paw print inside a lifebuoy",
   "use": "Animal rescue / shelter",
   "tags": [
    "animal rescue",
@@ -69358,6 +69358,58 @@
   "use": "Bike parking confirmed / done",
   "tags": [
    "bike parking",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "bedrooms-check": {
+  "set": "real-estate",
+  "title": "Bedrooms confirmed",
+  "depicts": "Bedrooms with a check",
+  "use": "Bedrooms confirmed / done",
+  "tags": [
+   "bedrooms",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "boom-arm-check": {
+  "set": "music",
+  "title": "Boom arm confirmed",
+  "depicts": "Boom arm with a check",
+  "use": "Boom arm confirmed / done",
+  "tags": [
+   "boom arm",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "emergency-call-check": {
+  "set": "healthcare",
+  "title": "Emergency call confirmed",
+  "depicts": "Emergency call with a check",
+  "use": "Emergency call confirmed / done",
+  "tags": [
+   "emergency call",
+   "confirmed",
+   "done",
+   "approved",
+   "check"
+  ]
+ },
+ "speedboat-check": {
+  "set": "maritime",
+  "title": "Speedboat confirmed",
+  "depicts": "Speedboat with a check",
+  "use": "Speedboat confirmed / done",
+  "tags": [
+   "speedboat",
    "confirmed",
    "done",
    "approved",
