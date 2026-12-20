@@ -72431,5 +72431,304 @@
    "winter",
    "ice hotel"
   ]
+ },
+ "teapot": {
+  "set": "restaurants",
+  "title": "Teapot",
+  "depicts": "Round teapot with a wide spout and a handle",
+  "use": "Tea",
+  "tags": [
+   "teapot",
+   "tea",
+   "brew",
+   "hot drink",
+   "afternoon tea"
+  ]
+ },
+ "whale": {
+  "set": "maritime",
+  "title": "Whale",
+  "depicts": "Smiling whale with a curved tail and a water spout",
+  "use": "Whale or ocean life",
+  "tags": [
+   "whale",
+   "ocean",
+   "sea life",
+   "whale watching",
+   "cute"
+  ]
+ },
+ "bear": {
+  "set": "core",
+  "title": "Bear",
+  "depicts": "Bear face with round ears",
+  "use": "Bear or wildlife",
+  "tags": [
+   "bear",
+   "teddy",
+   "animal",
+   "wildlife",
+   "cute"
+  ]
+ },
+ "panda": {
+  "set": "core",
+  "title": "Panda",
+  "depicts": "Panda face with dark eye patches",
+  "use": "Panda or wildlife",
+  "tags": [
+   "panda",
+   "bear",
+   "animal",
+   "wildlife",
+   "cute"
+  ]
+ },
+ "koala": {
+  "set": "core",
+  "title": "Koala",
+  "depicts": "Koala face with big ears and a large nose",
+  "use": "Koala or wildlife",
+  "tags": [
+   "koala",
+   "australia",
+   "animal",
+   "wildlife",
+   "cute"
+  ]
+ },
+ "monkey": {
+  "set": "core",
+  "title": "Monkey",
+  "depicts": "Monkey face with side ears",
+  "use": "Monkey or wildlife",
+  "tags": [
+   "monkey",
+   "ape",
+   "animal",
+   "jungle",
+   "cute"
+  ]
+ },
+ "fox": {
+  "set": "core",
+  "title": "Fox",
+  "depicts": "Fox face with pointed ears",
+  "use": "Fox or wildlife",
+  "tags": [
+   "fox",
+   "animal",
+   "wildlife",
+   "forest",
+   "cute"
+  ]
+ },
+ "owl": {
+  "set": "core",
+  "title": "Owl",
+  "depicts": "Owl with big round eyes",
+  "use": "Night or knowledge",
+  "tags": [
+   "owl",
+   "night",
+   "wisdom",
+   "bird",
+   "cute"
+  ]
+ },
+ "lion": {
+  "set": "core",
+  "title": "Lion",
+  "depicts": "Lion face inside a round mane",
+  "use": "Lion or wildlife",
+  "tags": [
+   "lion",
+   "king",
+   "animal",
+   "safari",
+   "cute"
+  ]
+ },
+ "snail": {
+  "set": "core",
+  "title": "Snail",
+  "depicts": "Snail with a round shell",
+  "use": "Slow",
+  "tags": [
+   "snail",
+   "slow",
+   "garden",
+   "animal",
+   "cute"
+  ]
+ },
+ "ladybug": {
+  "set": "core",
+  "title": "Ladybug",
+  "depicts": "Ladybug with spots",
+  "use": "Garden or luck",
+  "tags": [
+   "ladybug",
+   "ladybird",
+   "insect",
+   "garden",
+   "luck"
+  ]
+ },
+ "spider": {
+  "set": "core",
+  "title": "Spider",
+  "depicts": "Small spider with eight legs",
+  "use": "Spider or web crawler",
+  "tags": [
+   "spider",
+   "web crawler",
+   "insect",
+   "halloween",
+   "phobia"
+  ]
+ },
+ "top-hat": {
+  "set": "commerce",
+  "title": "Top hat",
+  "depicts": "Tall hat with a band",
+  "use": "Formal wear or magic",
+  "tags": [
+   "top hat",
+   "magician",
+   "formal",
+   "gentleman",
+   "costume"
+  ]
+ },
+ "beanie": {
+  "set": "commerce",
+  "title": "Beanie",
+  "depicts": "Knitted hat with a pom-pom",
+  "use": "Winter clothes",
+  "tags": [
+   "beanie",
+   "winter hat",
+   "knit cap",
+   "cold",
+   "clothing"
+  ]
+ },
+ "baseball-cap": {
+  "set": "commerce",
+  "title": "Cap",
+  "depicts": "Baseball cap with a visor",
+  "use": "Caps or sportswear",
+  "tags": [
+   "baseball cap",
+   "cap",
+   "hat",
+   "sportswear",
+   "merch"
+  ]
+ },
+ "skirt": {
+  "set": "commerce",
+  "title": "Skirt",
+  "depicts": "Pleated skirt",
+  "use": "Skirts",
+  "tags": [
+   "skirt",
+   "clothing",
+   "fashion",
+   "womenswear",
+   "apparel"
+  ]
+ },
+ "necklace": {
+  "set": "commerce",
+  "title": "Necklace",
+  "depicts": "Chain with a diamond pendant",
+  "use": "Jewelry",
+  "tags": [
+   "necklace",
+   "pendant",
+   "jewelry",
+   "chain",
+   "accessory"
+  ]
+ },
+ "bow-tie": {
+  "set": "commerce",
+  "title": "Bow tie",
+  "depicts": "Bow tie",
+  "use": "Formal dress code",
+  "tags": [
+   "bow tie",
+   "formal",
+   "dress code",
+   "black tie",
+   "tuxedo"
+  ]
+ },
+ "iron": {
+  "set": "core",
+  "title": "Iron",
+  "depicts": "Clothes iron",
+  "use": "Ironing",
+  "tags": [
+   "iron",
+   "ironing",
+   "laundry",
+   "press clothes",
+   "chores"
+  ]
+ },
+ "christmas-tree": {
+  "set": "events",
+  "title": "Christmas tree",
+  "depicts": "Fir tree with lights",
+  "use": "Christmas",
+  "tags": [
+   "christmas tree",
+   "christmas",
+   "xmas",
+   "holiday",
+   "december"
+  ]
+ },
+ "ornament": {
+  "set": "events",
+  "title": "Christmas ball",
+  "depicts": "Round ornament with a zigzag band",
+  "use": "Christmas decoration",
+  "tags": [
+   "ornament",
+   "bauble",
+   "christmas",
+   "decoration",
+   "holiday"
+  ]
+ },
+ "candy-cane": {
+  "set": "events",
+  "title": "Candy cane",
+  "depicts": "Striped candy cane",
+  "use": "Christmas sweets",
+  "tags": [
+   "candy cane",
+   "christmas",
+   "peppermint",
+   "sweets",
+   "holiday"
+  ]
+ },
+ "witch-hat": {
+  "set": "events",
+  "title": "Witch hat",
+  "depicts": "Pointed hat with a band",
+  "use": "Halloween or costume",
+  "tags": [
+   "witch hat",
+   "halloween",
+   "costume",
+   "magic",
+   "october"
+  ]
  }
 }
