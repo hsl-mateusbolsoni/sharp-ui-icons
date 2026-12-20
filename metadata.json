@@ -73016,5 +73016,278 @@
    "arctic",
    "root cause"
   ]
+ },
+ "reindeer": {
+  "set": "events",
+  "title": "Reindeer",
+  "depicts": "Reindeer with a long face, antlers and a big nose",
+  "use": "Christmas or winter",
+  "tags": [
+   "reindeer",
+   "rudolph",
+   "christmas",
+   "deer",
+   "cute"
+  ]
+ },
+ "tulip": {
+  "set": "core",
+  "title": "Tulip",
+  "depicts": "Tulip with two full leaves",
+  "use": "Flower or spring",
+  "tags": [
+   "tulip",
+   "flower",
+   "spring",
+   "garden",
+   "netherlands"
+  ]
+ },
+ "tiger": {
+  "set": "core",
+  "title": "Tiger",
+  "depicts": "Tiger face with stripes",
+  "use": "Tiger or wildlife",
+  "tags": [
+   "tiger",
+   "animal",
+   "safari",
+   "stripes",
+   "cute"
+  ]
+ },
+ "flamingo": {
+  "set": "core",
+  "title": "Flamingo",
+  "depicts": "Flamingo standing on one leg",
+  "use": "Summer or tropical",
+  "tags": [
+   "flamingo",
+   "bird",
+   "summer",
+   "tropical",
+   "pink"
+  ]
+ },
+ "dragonfly": {
+  "set": "core",
+  "title": "Dragonfly",
+  "depicts": "Dragonfly with four wings",
+  "use": "Nature or pond",
+  "tags": [
+   "dragonfly",
+   "insect",
+   "pond",
+   "nature",
+   "wings"
+  ]
+ },
+ "sweater": {
+  "set": "commerce",
+  "title": "Sweater",
+  "depicts": "Knitted sweater with a zigzag",
+  "use": "Knitwear",
+  "tags": [
+   "sweater",
+   "jumper",
+   "knitwear",
+   "pullover",
+   "winter"
+  ]
+ },
+ "earrings": {
+  "set": "commerce",
+  "title": "Earrings",
+  "depicts": "Pair of drop earrings",
+  "use": "Jewelry",
+  "tags": [
+   "earrings",
+   "jewelry",
+   "accessory",
+   "gift",
+   "fashion"
+  ]
+ },
+ "pillow": {
+  "set": "core",
+  "title": "Pillow",
+  "depicts": "Soft pillow with a button",
+  "use": "Bedding or comfort",
+  "tags": [
+   "pillow",
+   "cushion",
+   "bedding",
+   "sleep",
+   "comfort"
+  ]
+ },
+ "easel": {
+  "set": "core",
+  "title": "Easel",
+  "depicts": "Easel with a canvas",
+  "use": "Painting class",
+  "tags": [
+   "easel",
+   "canvas",
+   "painting",
+   "art class",
+   "studio"
+  ]
+ },
+ "anvil": {
+  "set": "manufacturing",
+  "title": "Anvil",
+  "depicts": "Blacksmith anvil with a horn",
+  "use": "Forging or metalwork",
+  "tags": [
+   "anvil",
+   "blacksmith",
+   "forge",
+   "metalwork",
+   "craft"
+  ]
+ },
+ "swing": {
+  "set": "family",
+  "title": "Swing",
+  "depicts": "Playground swing",
+  "use": "Playground",
+  "tags": [
+   "swing",
+   "playground",
+   "park",
+   "kids",
+   "play"
+  ]
+ },
+ "ufo": {
+  "set": "gaming",
+  "title": "UFO",
+  "depicts": "Flying saucer with light beams",
+  "use": "Space or mystery",
+  "tags": [
+   "ufo",
+   "flying saucer",
+   "space",
+   "sci-fi",
+   "mystery"
+  ]
+ },
+ "cauldron": {
+  "set": "events",
+  "title": "Cauldron",
+  "depicts": "Bubbling cauldron",
+  "use": "Halloween or potion",
+  "tags": [
+   "cauldron",
+   "witch",
+   "potion",
+   "halloween",
+   "brew"
+  ]
+ },
+ "coffin": {
+  "set": "events",
+  "title": "Coffin",
+  "depicts": "Coffin with a cross",
+  "use": "Halloween or funeral",
+  "tags": [
+   "coffin",
+   "casket",
+   "funeral",
+   "halloween",
+   "vampire"
+  ]
+ },
+ "tombstone": {
+  "set": "events",
+  "title": "Tombstone",
+  "depicts": "Tombstone on the ground",
+  "use": "Halloween or cemetery",
+  "tags": [
+   "tombstone",
+   "gravestone",
+   "cemetery",
+   "halloween",
+   "rip"
+  ]
+ },
+ "chopsticks": {
+  "set": "restaurants",
+  "title": "Chopsticks",
+  "depicts": "Bowl with chopsticks",
+  "use": "Asian food",
+  "tags": [
+   "chopsticks",
+   "bowl",
+   "asian food",
+   "noodles",
+   "rice"
+  ]
+ },
+ "colander": {
+  "set": "restaurants",
+  "title": "Colander",
+  "depicts": "Colander with holes",
+  "use": "Draining or rinsing",
+  "tags": [
+   "colander",
+   "strainer",
+   "drain",
+   "pasta",
+   "kitchen"
+  ]
+ },
+ "thermos": {
+  "set": "restaurants",
+  "title": "Thermos",
+  "depicts": "Thermos flask with a cup lid",
+  "use": "Hot drinks to go",
+  "tags": [
+   "thermos",
+   "flask",
+   "hot drink",
+   "camping",
+   "travel mug"
+  ]
+ },
+ "stop-sign": {
+  "set": "transportation",
+  "title": "Stop sign",
+  "depicts": "Octagonal stop sign on a pole",
+  "use": "Stop or road rules",
+  "tags": [
+   "stop sign",
+   "road sign",
+   "traffic",
+   "halt",
+   "driving"
+  ]
+ },
+ "street-lamp": {
+  "set": "government",
+  "title": "Street lamp",
+  "depicts": "Classic street lantern",
+  "use": "Street or park lighting",
+  "tags": [
+   "street lamp",
+   "lamppost",
+   "lantern",
+   "city",
+   "lighting"
+  ]
+ },
+ "bamboo": {
+  "set": "environment",
+  "title": "Bamboo",
+  "depicts": "Bamboo stalk with leaves",
+  "use": "Sustainable material",
+  "tags": [
+   "bamboo",
+   "plant",
+   "sustainable",
+   "material",
+   "asia"
+  ]
  }
 }
