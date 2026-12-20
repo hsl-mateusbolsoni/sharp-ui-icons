@@ -70949,5 +70949,434 @@
    "screen",
    "phone"
   ]
+ },
+ "cursor-arrow": {
+  "set": "core",
+  "title": "Arrow cursor",
+  "depicts": "Arrow mouse pointer",
+  "use": "Mouse pointer",
+  "tags": [
+   "cursor",
+   "mouse pointer",
+   "select",
+   "arrow",
+   "click"
+  ]
+ },
+ "cursor-not-allowed": {
+  "set": "core",
+  "title": "Not allowed cursor",
+  "depicts": "Arrow pointer with a ban sign",
+  "use": "Action not allowed",
+  "tags": [
+   "not allowed",
+   "disabled",
+   "forbidden",
+   "cursor",
+   "blocked"
+  ]
+ },
+ "cursor-wait": {
+  "set": "core",
+  "title": "Wait cursor",
+  "depicts": "Arrow pointer with a clock",
+  "use": "Please wait",
+  "tags": [
+   "wait",
+   "busy",
+   "loading",
+   "cursor",
+   "working"
+  ]
+ },
+ "drag-vertical": {
+  "set": "core",
+  "title": "Drag up or down",
+  "depicts": "Hand beside an up and down arrow",
+  "use": "Drag up or down",
+  "tags": [
+   "drag vertical",
+   "pan",
+   "scroll",
+   "touch",
+   "gesture"
+  ]
+ },
+ "drag-horizontal": {
+  "set": "core",
+  "title": "Drag sideways",
+  "depicts": "Hand under a two-way arrow",
+  "use": "Drag sideways",
+  "tags": [
+   "drag horizontal",
+   "pan",
+   "slide",
+   "touch",
+   "gesture"
+  ]
+ },
+ "pen-tool": {
+  "set": "core",
+  "title": "Pen tool",
+  "depicts": "Pen nib pointing down",
+  "use": "Draw paths",
+  "tags": [
+   "pen tool",
+   "nib",
+   "vector",
+   "draw",
+   "path"
+  ]
+ },
+ "auto-layout": {
+  "set": "core",
+  "title": "Auto layout",
+  "depicts": "Frame with three bars and an arrow",
+  "use": "Arrange items automatically",
+  "tags": [
+   "auto layout",
+   "flex",
+   "row",
+   "arrange",
+   "frame"
+  ]
+ },
+ "zoom-fit": {
+  "set": "core",
+  "title": "Zoom to fit",
+  "depicts": "Magnifier inside corner marks",
+  "use": "Fit everything on screen",
+  "tags": [
+   "zoom to fit",
+   "fit screen",
+   "fit view",
+   "canvas",
+   "magnifier"
+  ]
+ },
+ "background-remove": {
+  "set": "core",
+  "title": "Remove background",
+  "depicts": "Person inside a dashed frame",
+  "use": "Cut out the subject",
+  "tags": [
+   "remove background",
+   "cut out",
+   "subject",
+   "transparent",
+   "photo"
+  ]
+ },
+ "magic-eraser": {
+  "set": "core",
+  "title": "Magic eraser",
+  "depicts": "Eraser with a sparkle",
+  "use": "Erase objects from a photo",
+  "tags": [
+   "magic eraser",
+   "object removal",
+   "clean up",
+   "retouch",
+   "ai edit"
+  ]
+ },
+ "row-height": {
+  "set": "core",
+  "title": "Row height",
+  "depicts": "Up and down arrow between two lines",
+  "use": "Change row height",
+  "tags": [
+   "row height",
+   "density",
+   "table",
+   "spacing",
+   "resize"
+  ]
+ },
+ "column-width": {
+  "set": "core",
+  "title": "Column width",
+  "depicts": "Two-way arrow between two upright lines",
+  "use": "Change column width",
+  "tags": [
+   "column width",
+   "resize column",
+   "fit",
+   "table",
+   "spacing"
+  ]
+ },
+ "radio-group": {
+  "set": "core",
+  "title": "Radio group",
+  "depicts": "Two options with one picked",
+  "use": "Pick one option",
+  "tags": [
+   "radio group",
+   "options",
+   "single choice",
+   "select",
+   "form control"
+  ]
+ },
+ "date-picker": {
+  "set": "core",
+  "title": "Date picker",
+  "depicts": "Field with a small calendar under it",
+  "use": "Pick a date",
+  "tags": [
+   "date picker",
+   "calendar",
+   "input",
+   "choose date",
+   "form control"
+  ]
+ },
+ "time-picker": {
+  "set": "core",
+  "title": "Time picker",
+  "depicts": "Field with a clock under it",
+  "use": "Pick a time",
+  "tags": [
+   "time picker",
+   "clock",
+   "input",
+   "choose time",
+   "form control"
+  ]
+ },
+ "range-slider": {
+  "set": "core",
+  "title": "Range slider",
+  "depicts": "Two markers over a track with ticks",
+  "use": "Pick a lowest and highest value",
+  "tags": [
+   "range slider",
+   "min max",
+   "price range",
+   "two handles",
+   "form control"
+  ]
+ },
+ "raise-hand": {
+  "set": "core",
+  "title": "Raise hand",
+  "depicts": "Open hand",
+  "use": "Ask to speak",
+  "tags": [
+   "raise hand",
+   "hand",
+   "question",
+   "stop",
+   "high five"
+  ]
+ },
+ "speaker-view": {
+  "set": "core",
+  "title": "Speaker view",
+  "depicts": "Large person above three small boxes",
+  "use": "Show the speaker large",
+  "tags": [
+   "speaker view",
+   "spotlight",
+   "video call",
+   "active speaker",
+   "layout"
+  ]
+ },
+ "blur-background": {
+  "set": "core",
+  "title": "Blur background",
+  "depicts": "Person with dots around",
+  "use": "Blur what is behind you",
+  "tags": [
+   "blur background",
+   "video call",
+   "privacy",
+   "soft focus",
+   "camera"
+  ]
+ },
+ "chapters": {
+  "set": "core",
+  "title": "Chapters",
+  "depicts": "Video above a bar cut into parts",
+  "use": "Jump to a part of a video",
+  "tags": [
+   "chapters",
+   "video parts",
+   "sections",
+   "timeline",
+   "player"
+  ]
+ },
+ "home-page": {
+  "set": "core",
+  "title": "Home page",
+  "depicts": "Browser window with a house",
+  "use": "Set or open the home page",
+  "tags": [
+   "home page",
+   "start page",
+   "website",
+   "browser",
+   "main page"
+  ]
+ },
+ "screen-lock": {
+  "set": "core",
+  "title": "Screen lock",
+  "depicts": "Phone with a lock",
+  "use": "Lock the screen",
+  "tags": [
+   "screen lock",
+   "lock screen",
+   "auto lock",
+   "phone",
+   "security"
+  ]
+ },
+ "app-install": {
+  "set": "core",
+  "title": "Install app",
+  "depicts": "Phone with a down arrow to a line",
+  "use": "Install an app",
+  "tags": [
+   "install app",
+   "get the app",
+   "download app",
+   "phone",
+   "add to home screen"
+  ]
+ },
+ "brightness-auto": {
+  "set": "core",
+  "title": "Auto brightness",
+  "depicts": "Sun with the letter A",
+  "use": "Automatic brightness",
+  "tags": [
+   "auto brightness",
+   "automatic",
+   "screen",
+   "theme",
+   "light"
+  ]
+ },
+ "street-view": {
+  "set": "core",
+  "title": "Street view",
+  "depicts": "Person standing on a map tile",
+  "use": "See a place from the street",
+  "tags": [
+   "street view",
+   "map",
+   "look around",
+   "person",
+   "place"
+  ]
+ },
+ "bug-report": {
+  "set": "core",
+  "title": "Report a bug",
+  "depicts": "Message with a bug",
+  "use": "Report a problem",
+  "tags": [
+   "bug report",
+   "report a problem",
+   "issue",
+   "feedback",
+   "support"
+  ]
+ },
+ "feature-request": {
+  "set": "core",
+  "title": "Request a feature",
+  "depicts": "Message with a light bulb",
+  "use": "Suggest an idea",
+  "tags": [
+   "feature request",
+   "suggestion",
+   "idea",
+   "feedback",
+   "support"
+  ]
+ },
+ "draft": {
+  "set": "core",
+  "title": "Draft",
+  "depicts": "Page with a dashed edge",
+  "use": "Not finished yet",
+  "tags": [
+   "draft",
+   "unfinished",
+   "not published",
+   "dashed page",
+   "document"
+  ]
+ },
+ "restore-version": {
+  "set": "core",
+  "title": "Restore version",
+  "depicts": "Document with a turning-back arrow",
+  "use": "Go back to an older version",
+  "tags": [
+   "restore version",
+   "version history",
+   "revert",
+   "roll back",
+   "document"
+  ]
+ },
+ "page-number": {
+  "set": "core",
+  "title": "Page number",
+  "depicts": "Page with a number sign",
+  "use": "Add page numbers",
+  "tags": [
+   "page number",
+   "numbering",
+   "footer",
+   "print",
+   "document"
+  ]
+ },
+ "sync-error": {
+  "set": "core",
+  "title": "Sync error",
+  "depicts": "Turning arrow around an exclamation mark",
+  "use": "Syncing failed",
+  "tags": [
+   "sync error",
+   "sync failed",
+   "retry",
+   "problem",
+   "update failed"
+  ]
+ },
+ "recurring-task": {
+  "set": "core",
+  "title": "Recurring task",
+  "depicts": "Turning arrow around a check",
+  "use": "Task that repeats",
+  "tags": [
+   "recurring task",
+   "repeat",
+   "habit",
+   "routine",
+   "to-do"
+  ]
+ },
+ "unassigned": {
+  "set": "core",
+  "title": "Unassigned",
+  "depicts": "Person with dashed shoulders",
+  "use": "No one assigned yet",
+  "tags": [
+   "unassigned",
+   "no owner",
+   "empty seat",
+   "placeholder person",
+   "task"
+  ]
  }
 }
