@@ -5,7 +5,7 @@
   <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
 </picture>
 
-A free icon set for interfaces: **5,832 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **5,844 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -72,11 +72,11 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 
 | Set | Icons |
 |---|---|
-| [Core](previews/core.svg) | 1132 |
+| [Core](previews/core.svg) | 1135 |
 | [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 128 |
 
 <details>
-<summary><b>39 industry sets</b> (4,572 icons)</summary>
+<summary><b>39 industry sets</b> (4,581 icons)</summary>
 
 | Set | Icons |
 |---|---|
@@ -87,12 +87,12 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Education](previews/education.svg) | 122 |
 | [People & HR](previews/people-hr.svg) | 111 |
 | [Transportation](previews/transportation.svg) | 119 |
-| [Groceries](previews/groceries.svg) | 131 |
+| [Groceries](previews/groceries.svg) | 132 |
 | [Tourism](previews/tourism.svg) | 137 |
 | [Real Estate](previews/real-estate.svg) | 124 |
 | [Energy & Utilities](previews/energy.svg) | 123 |
 | [Legal](previews/legal.svg) | 100 |
-| [Construction & Trades](previews/construction.svg) | 116 |
+| [Construction & Trades](previews/construction.svg) | 117 |
 | [Cybersecurity & IT](previews/cybersecurity.svg) | 106 |
 | [Restaurants](previews/restaurants.svg) | 154 |
 | [Automotive & Car Care](previews/automotive.svg) | 113 |
@@ -106,14 +106,14 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Marketing & Social Media](previews/marketing.svg) | 111 |
 | [Cloud & DevOps](previews/cloud.svg) | 96 |
 | [AI & Machine Learning](previews/ai.svg) | 113 |
-| [Science & Research](previews/science.svg) | 116 |
+| [Science & Research](previews/science.svg) | 117 |
 | [Government & Civic](previews/government.svg) | 118 |
-| [Telecom & Connectivity](previews/telecom.svg) | 110 |
+| [Telecom & Connectivity](previews/telecom.svg) | 112 |
 | [Aviation & Airports](previews/aviation.svg) | 102 |
 | [Maritime & Ports](previews/maritime.svg) | 111 |
 | [Beauty & Wellness](previews/beauty.svg) | 117 |
-| [Pets & Veterinary](previews/pets.svg) | 106 |
-| [Environment & Sustainability](previews/environment.svg) | 110 |
+| [Pets & Veterinary](previews/pets.svg) | 108 |
+| [Environment & Sustainability](previews/environment.svg) | 112 |
 | [Family & Childcare](previews/family.svg) | 122 |
 | [Events & Ticketing](previews/events.svg) | 146 |
 | [Music & Audio Production](previews/music.svg) | 120 |

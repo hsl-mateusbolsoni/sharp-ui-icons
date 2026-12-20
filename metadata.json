@@ -75745,5 +75745,161 @@
    "weapon",
    "strategy"
   ]
+ },
+ "moose": {
+  "set": "pets",
+  "title": "Moose",
+  "depicts": "Moose face with wide antlers",
+  "use": "Nordic wildlife",
+  "tags": [
+   "moose",
+   "elk",
+   "antlers",
+   "wildlife",
+   "nordic"
+  ]
+ },
+ "road-barrier": {
+  "set": "construction",
+  "title": "Road barrier",
+  "depicts": "Striped barrier on two legs",
+  "use": "Road works or closure",
+  "tags": [
+   "road barrier",
+   "road closed",
+   "road works",
+   "detour",
+   "barricade"
+  ]
+ },
+ "weather-vane": {
+  "set": "environment",
+  "title": "Weather vane",
+  "depicts": "Arrow on a pole with a cross",
+  "use": "Wind direction",
+  "tags": [
+   "weather vane",
+   "wind direction",
+   "weathercock",
+   "roof",
+   "wind"
+  ]
+ },
+ "radio-tower": {
+  "set": "telecom",
+  "title": "Radio tower",
+  "depicts": "Lattice mast sending signals",
+  "use": "Broadcast or radio",
+  "tags": [
+   "radio tower",
+   "broadcast",
+   "transmitter",
+   "mast",
+   "signal"
+  ]
+ },
+ "power-bank": {
+  "set": "telecom",
+  "title": "Power bank",
+  "depicts": "Battery pack with a bolt",
+  "use": "Charging on the go",
+  "tags": [
+   "power bank",
+   "portable charger",
+   "battery pack",
+   "charging",
+   "travel"
+  ]
+ },
+ "usb-stick": {
+  "set": "core",
+  "title": "USB stick",
+  "depicts": "Flash drive with a connector",
+  "use": "Files or backup",
+  "tags": [
+   "usb stick",
+   "flash drive",
+   "thumb drive",
+   "storage",
+   "backup"
+  ]
+ },
+ "maple-leaf": {
+  "set": "environment",
+  "title": "Maple leaf",
+  "depicts": "Pointed maple leaf with a stem",
+  "use": "Autumn or Canada",
+  "tags": [
+   "maple leaf",
+   "autumn",
+   "fall",
+   "canada",
+   "leaf"
+  ]
+ },
+ "jam-jar": {
+  "set": "groceries",
+  "title": "Jam jar",
+  "depicts": "Jar with a cloth lid and label",
+  "use": "Preserves or breakfast",
+  "tags": [
+   "jam jar",
+   "jam",
+   "preserves",
+   "breakfast",
+   "homemade"
+  ]
+ },
+ "laundry-line": {
+  "set": "core",
+  "title": "Laundry line",
+  "depicts": "Clothes drying on a line",
+  "use": "Laundry or drying",
+  "tags": [
+   "laundry line",
+   "clothesline",
+   "drying",
+   "laundry",
+   "washing"
+  ]
+ },
+ "umbrella-closed": {
+  "set": "core",
+  "title": "Closed umbrella",
+  "depicts": "Furled umbrella with a hook",
+  "use": "Rain gear or lost property",
+  "tags": [
+   "closed umbrella",
+   "umbrella",
+   "rain",
+   "lost property",
+   "cloakroom"
+  ]
+ },
+ "skunk": {
+  "set": "pets",
+  "title": "Skunk",
+  "depicts": "Skunk face with a white stripe",
+  "use": "Wildlife or bad smell",
+  "tags": [
+   "skunk",
+   "wildlife",
+   "smell",
+   "forest animal",
+   "cute"
+  ]
+ },
+ "moon-lander": {
+  "set": "science",
+  "title": "Moon lander",
+  "depicts": "Lunar module on legs",
+  "use": "Space missions",
+  "tags": [
+   "moon lander",
+   "lunar module",
+   "space mission",
+   "landing",
+   "apollo"
+  ]
  }
 }
