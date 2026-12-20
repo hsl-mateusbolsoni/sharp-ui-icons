@@ -76057,5 +76057,57 @@
    "grooming",
    "barber"
   ]
+ },
+ "file-chart": {
+  "set": "core",
+  "title": "Report file",
+  "depicts": "Document with a pie chart",
+  "use": "Reports or statements",
+  "tags": [
+   "report",
+   "statement",
+   "chart file",
+   "analytics",
+   "summary"
+  ]
+ },
+ "qr-scan": {
+  "set": "core",
+  "title": "Scan QR code",
+  "depicts": "QR code inside scan corners",
+  "use": "Scan to pay, join or check in",
+  "tags": [
+   "scan qr",
+   "qr scanner",
+   "scan to pay",
+   "check in",
+   "camera"
+  ]
+ },
+ "gantt-chart": {
+  "set": "core",
+  "title": "Gantt chart",
+  "depicts": "Staggered bars on a timeline",
+  "use": "Project plans or schedules",
+  "tags": [
+   "gantt chart",
+   "project plan",
+   "schedule",
+   "roadmap",
+   "timeline"
+  ]
+ },
+ "period-tracker": {
+  "set": "healthcare",
+  "title": "Period tracker",
+  "depicts": "Calendar with a drop",
+  "use": "Cycle and period tracking",
+  "tags": [
+   "period tracker",
+   "cycle",
+   "menstruation",
+   "fertility",
+   "womens health"
+  ]
  }
 }
