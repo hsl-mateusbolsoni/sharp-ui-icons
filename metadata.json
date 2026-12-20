@@ -75901,5 +75901,122 @@
    "landing",
    "apollo"
   ]
+ },
+ "suspension-bridge": {
+  "set": "tourism",
+  "title": "Suspension bridge",
+  "depicts": "Two towers with hanging cables",
+  "use": "City landmark or crossing",
+  "tags": [
+   "suspension bridge",
+   "golden gate",
+   "bridge",
+   "landmark",
+   "crossing"
+  ]
+ },
+ "obelisk": {
+  "set": "tourism",
+  "title": "Obelisk",
+  "depicts": "Tall tapered stone pillar",
+  "use": "Monuments or Egypt",
+  "tags": [
+   "obelisk",
+   "monument",
+   "egypt",
+   "memorial",
+   "landmark"
+  ]
+ },
+ "ziggurat": {
+  "set": "tourism",
+  "title": "Step pyramid",
+  "depicts": "Stepped pyramid with a stair",
+  "use": "Ancient sites",
+  "tags": [
+   "step pyramid",
+   "ziggurat",
+   "aztec",
+   "maya",
+   "ancient"
+  ]
+ },
+ "carport": {
+  "set": "real-estate",
+  "title": "Carport",
+  "depicts": "Roof on posts over a car",
+  "use": "Parking at home",
+  "tags": [
+   "carport",
+   "parking",
+   "home",
+   "shelter",
+   "driveway"
+  ]
+ },
+ "beehive-box": {
+  "set": "agriculture",
+  "title": "Beehive box",
+  "depicts": "Stacked hive boxes with a roof",
+  "use": "Beekeeping",
+  "tags": [
+   "beehive",
+   "hive box",
+   "beekeeping",
+   "honey",
+   "apiary"
+  ]
+ },
+ "well-pump": {
+  "set": "agriculture",
+  "title": "Hand pump",
+  "depicts": "Water pump with a handle",
+  "use": "Rural water",
+  "tags": [
+   "hand pump",
+   "water pump",
+   "well",
+   "rural",
+   "farm"
+  ]
+ },
+ "gravy-boat": {
+  "set": "restaurants",
+  "title": "Gravy boat",
+  "depicts": "Sauce jug with a spout",
+  "use": "Sauces or roast dinner",
+  "tags": [
+   "gravy boat",
+   "sauce",
+   "roast dinner",
+   "jug",
+   "dining"
+  ]
+ },
+ "oil-lamp": {
+  "set": "gaming",
+  "title": "Oil lamp",
+  "depicts": "Genie lamp with a flame",
+  "use": "Wishes or fantasy",
+  "tags": [
+   "oil lamp",
+   "genie lamp",
+   "magic lamp",
+   "wish",
+   "fantasy"
+  ]
+ },
+ "portcullis": {
+  "set": "gaming",
+  "title": "Portcullis",
+  "depicts": "Arched gate with iron bars",
+  "use": "Castles or locked areas",
+  "tags": [
+   "portcullis",
+   "castle gate",
+   "medieval",
+   "locked",
+   "fortress"
+  ]
  }
 }

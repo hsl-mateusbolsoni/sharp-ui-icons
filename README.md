@@ -5,7 +5,7 @@
   <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
 </picture>
 
-A free icon set for interfaces: **5,844 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **5,853 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -76,7 +76,7 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 128 |
 
 <details>
-<summary><b>39 industry sets</b> (4,581 icons)</summary>
+<summary><b>39 industry sets</b> (4,590 icons)</summary>
 
 | Set | Icons |
 |---|---|
@@ -88,21 +88,21 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [People & HR](previews/people-hr.svg) | 111 |
 | [Transportation](previews/transportation.svg) | 119 |
 | [Groceries](previews/groceries.svg) | 132 |
-| [Tourism](previews/tourism.svg) | 137 |
-| [Real Estate](previews/real-estate.svg) | 124 |
+| [Tourism](previews/tourism.svg) | 140 |
+| [Real Estate](previews/real-estate.svg) | 125 |
 | [Energy & Utilities](previews/energy.svg) | 123 |
 | [Legal](previews/legal.svg) | 100 |
 | [Construction & Trades](previews/construction.svg) | 117 |
 | [Cybersecurity & IT](previews/cybersecurity.svg) | 106 |
-| [Restaurants](previews/restaurants.svg) | 154 |
+| [Restaurants](previews/restaurants.svg) | 155 |
 | [Automotive & Car Care](previews/automotive.svg) | 113 |
 | [Sports & Fitness](previews/sports.svg) | 115 |
 | [Smart Home & IoT](previews/smart-home.svg) | 117 |
 | [Insurance](previews/insurance.svg) | 96 |
 | [Manufacturing & Industry](previews/manufacturing.svg) | 102 |
-| [Agriculture & Farming](previews/agriculture.svg) | 115 |
+| [Agriculture & Farming](previews/agriculture.svg) | 117 |
 | [Media & Entertainment](previews/media.svg) | 116 |
-| [Gaming & Esports](previews/gaming.svg) | 121 |
+| [Gaming & Esports](previews/gaming.svg) | 123 |
 | [Marketing & Social Media](previews/marketing.svg) | 111 |
 | [Cloud & DevOps](previews/cloud.svg) | 96 |
 | [AI & Machine Learning](previews/ai.svg) | 113 |
