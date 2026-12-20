@@ -74771,5 +74771,252 @@
    "elderly",
    "support"
   ]
+ },
+ "gingerbread-man": {
+  "set": "events",
+  "title": "Gingerbread man",
+  "depicts": "Gingerbread cookie person",
+  "use": "Christmas baking",
+  "tags": [
+   "gingerbread man",
+   "gingerbread",
+   "christmas",
+   "cookie",
+   "cute"
+  ]
+ },
+ "fried-egg": {
+  "set": "restaurants",
+  "title": "Fried egg",
+  "depicts": "Fried egg with a round yolk",
+  "use": "Breakfast",
+  "tags": [
+   "fried egg",
+   "egg",
+   "breakfast",
+   "brunch",
+   "sunny side up"
+  ]
+ },
+ "corn-dog": {
+  "set": "restaurants",
+  "title": "Corn dog",
+  "depicts": "Corn dog with mustard",
+  "use": "Street food or fair",
+  "tags": [
+   "corn dog",
+   "street food",
+   "fair food",
+   "snack",
+   "sausage"
+  ]
+ },
+ "milk-bottle": {
+  "set": "groceries",
+  "title": "Milk bottle",
+  "depicts": "Glass milk bottle",
+  "use": "Dairy or delivery",
+  "tags": [
+   "milk bottle",
+   "milk",
+   "dairy",
+   "delivery",
+   "glass bottle"
+  ]
+ },
+ "soda-can": {
+  "set": "groceries",
+  "title": "Soda can",
+  "depicts": "Drink can with a tab",
+  "use": "Soft drinks",
+  "tags": [
+   "soda can",
+   "can",
+   "soft drink",
+   "cola",
+   "beverage"
+  ]
+ },
+ "beer-bottle": {
+  "set": "restaurants",
+  "title": "Beer bottle",
+  "depicts": "Beer bottle with a label",
+  "use": "Bar or brewery",
+  "tags": [
+   "beer bottle",
+   "beer",
+   "bar",
+   "brewery",
+   "drink"
+  ]
+ },
+ "ironing-board": {
+  "set": "real-estate",
+  "title": "Ironing board",
+  "depicts": "Ironing board with an iron",
+  "use": "Laundry or housekeeping",
+  "tags": [
+   "ironing board",
+   "ironing",
+   "laundry",
+   "housekeeping",
+   "press"
+  ]
+ },
+ "squeegee": {
+  "set": "environment",
+  "title": "Squeegee",
+  "depicts": "Window squeegee",
+  "use": "Window cleaning",
+  "tags": [
+   "squeegee",
+   "window cleaning",
+   "wiper",
+   "cleaning",
+   "glass"
+  ]
+ },
+ "door-knob": {
+  "set": "real-estate",
+  "title": "Door knob",
+  "depicts": "Door plate with a knob and keyhole",
+  "use": "Entry or access",
+  "tags": [
+   "door knob",
+   "door handle",
+   "keyhole",
+   "entry",
+   "access"
+  ]
+ },
+ "key-rack": {
+  "set": "real-estate",
+  "title": "Key rack",
+  "depicts": "Wall rack with a hanging key",
+  "use": "Hallway or key storage",
+  "tags": [
+   "key rack",
+   "key holder",
+   "key hook",
+   "hallway",
+   "keys"
+  ]
+ },
+ "smoke-alarm": {
+  "set": "smart-home",
+  "title": "Smoke alarm",
+  "depicts": "Ceiling alarm sending a signal",
+  "use": "Fire safety",
+  "tags": [
+   "smoke alarm",
+   "smoke detector",
+   "fire safety",
+   "sensor",
+   "alert"
+  ]
+ },
+ "document-tray": {
+  "set": "core",
+  "title": "Document tray",
+  "depicts": "Two-level paper tray",
+  "use": "Office or inbox",
+  "tags": [
+   "document tray",
+   "paper tray",
+   "inbox",
+   "office",
+   "filing"
+  ]
+ },
+ "vanity-mirror": {
+  "set": "beauty",
+  "title": "Vanity mirror",
+  "depicts": "Round mirror on a stand",
+  "use": "Makeup",
+  "tags": [
+   "vanity mirror",
+   "makeup mirror",
+   "dressing table",
+   "beauty",
+   "reflection"
+  ]
+ },
+ "cuckoo-clock": {
+  "set": "tourism",
+  "title": "Cuckoo clock",
+  "depicts": "Cuckoo clock with two weights",
+  "use": "Alps or time",
+  "tags": [
+   "cuckoo clock",
+   "black forest",
+   "alps",
+   "souvenir",
+   "time"
+  ]
+ },
+ "wind-chime": {
+  "set": "core",
+  "title": "Wind chime",
+  "depicts": "Hanging wind chime",
+  "use": "Garden or relaxing sound",
+  "tags": [
+   "wind chime",
+   "garden",
+   "porch",
+   "sound",
+   "relax"
+  ]
+ },
+ "fishbone": {
+  "set": "maritime",
+  "title": "Fishbone",
+  "depicts": "Fish skeleton",
+  "use": "Food waste or allergy",
+  "tags": [
+   "fishbone",
+   "fish skeleton",
+   "food waste",
+   "cat",
+   "leftovers"
+  ]
+ },
+ "knight-helmet": {
+  "set": "gaming",
+  "title": "Knight helmet",
+  "depicts": "Closed knight helmet",
+  "use": "Fantasy or protection",
+  "tags": [
+   "knight helmet",
+   "knight",
+   "medieval",
+   "armor",
+   "protection"
+  ]
+ },
+ "throne": {
+  "set": "gaming",
+  "title": "Throne",
+  "depicts": "Royal chair with a crown back",
+  "use": "Royalty or leaderboard",
+  "tags": [
+   "throne",
+   "king",
+   "royal",
+   "leader",
+   "winner"
+  ]
+ },
+ "dagger": {
+  "set": "gaming",
+  "title": "Dagger",
+  "depicts": "Short blade pointing down",
+  "use": "Game weapon",
+  "tags": [
+   "dagger",
+   "knife",
+   "blade",
+   "rogue",
+   "game weapon"
+  ]
  }
 }
