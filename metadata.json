@@ -69922,5 +69922,525 @@
    "statistics",
    "data"
   ]
+ },
+ "align-left": {
+  "set": "core",
+  "title": "Align left",
+  "depicts": "Two bars against a line on the left",
+  "use": "Align objects left",
+  "tags": [
+   "align left",
+   "objects",
+   "arrange",
+   "layout",
+   "left"
+  ]
+ },
+ "align-right": {
+  "set": "core",
+  "title": "Align right",
+  "depicts": "Two bars against a line on the right",
+  "use": "Align objects right",
+  "tags": [
+   "align right",
+   "objects",
+   "arrange",
+   "layout",
+   "right"
+  ]
+ },
+ "boolean-union": {
+  "set": "core",
+  "title": "Union",
+  "depicts": "Two squares joined into one shape",
+  "use": "Join shapes",
+  "tags": [
+   "union",
+   "boolean",
+   "join",
+   "combine shapes",
+   "vector"
+  ]
+ },
+ "boolean-subtract": {
+  "set": "core",
+  "title": "Subtract",
+  "depicts": "One square with another cut out",
+  "use": "Cut one shape from another",
+  "tags": [
+   "subtract",
+   "boolean",
+   "cut out",
+   "minus front",
+   "vector"
+  ]
+ },
+ "boolean-intersect": {
+  "set": "core",
+  "title": "Intersect",
+  "depicts": "Two squares with the overlap filled",
+  "use": "Keep only the overlap",
+  "tags": [
+   "intersect",
+   "boolean",
+   "overlap",
+   "common area",
+   "vector"
+  ]
+ },
+ "boolean-exclude": {
+  "set": "core",
+  "title": "Exclude",
+  "depicts": "Two squares with the overlap removed",
+  "use": "Remove the overlap",
+  "tags": [
+   "exclude",
+   "boolean",
+   "difference",
+   "xor",
+   "vector"
+  ]
+ },
+ "corner-radius": {
+  "set": "core",
+  "title": "Corner radius",
+  "depicts": "Rounded corner inside a square corner",
+  "use": "Round the corners",
+  "tags": [
+   "corner radius",
+   "rounded",
+   "border radius",
+   "corner",
+   "shape"
+  ]
+ },
+ "border-width": {
+  "set": "core",
+  "title": "Border width",
+  "depicts": "Three lines, each thicker",
+  "use": "Line thickness",
+  "tags": [
+   "border width",
+   "stroke weight",
+   "line thickness",
+   "thick",
+   "thin"
+  ]
+ },
+ "opacity": {
+  "set": "core",
+  "title": "Opacity",
+  "depicts": "Square, half solid and half checkered",
+  "use": "See-through amount",
+  "tags": [
+   "opacity",
+   "transparency",
+   "alpha",
+   "see-through",
+   "checker"
+  ]
+ },
+ "drop-shadow": {
+  "set": "core",
+  "title": "Drop shadow",
+  "depicts": "Square with a solid shadow",
+  "use": "Add a shadow",
+  "tags": [
+   "drop shadow",
+   "shadow",
+   "elevation",
+   "depth",
+   "effect"
+  ]
+ },
+ "gradient": {
+  "set": "core",
+  "title": "Gradient",
+  "depicts": "Square with bars getting thinner",
+  "use": "Color gradient",
+  "tags": [
+   "gradient",
+   "fade",
+   "color blend",
+   "fill",
+   "ramp"
+  ]
+ },
+ "padding": {
+  "set": "core",
+  "title": "Padding",
+  "depicts": "Box held away from its frame on four sides",
+  "use": "Inner spacing",
+  "tags": [
+   "padding",
+   "inner spacing",
+   "inset",
+   "margin",
+   "layout"
+  ]
+ },
+ "component": {
+  "set": "core",
+  "title": "Component",
+  "depicts": "Four diamonds in a diamond",
+  "use": "Reusable component",
+  "tags": [
+   "component",
+   "main component",
+   "reusable",
+   "design system",
+   "symbol"
+  ]
+ },
+ "artboard": {
+  "set": "core",
+  "title": "Artboard",
+  "depicts": "Frame with crossing edges",
+  "use": "Frame or artboard",
+  "tags": [
+   "artboard",
+   "frame",
+   "canvas",
+   "board",
+   "screen"
+  ]
+ },
+ "sidebar-right": {
+  "set": "core",
+  "title": "Right sidebar",
+  "depicts": "Window with a panel on the right",
+  "use": "Show or hide the right panel",
+  "tags": [
+   "sidebar right",
+   "right panel",
+   "inspector",
+   "details",
+   "layout"
+  ]
+ },
+ "card": {
+  "set": "core",
+  "title": "Card",
+  "depicts": "Panel with a picture area over text",
+  "use": "Content card",
+  "tags": [
+   "card",
+   "tile",
+   "preview",
+   "content",
+   "layout"
+  ]
+ },
+ "tooltip": {
+  "set": "core",
+  "title": "Tooltip",
+  "depicts": "Small label pointing at a line",
+  "use": "Hint on hover",
+  "tags": [
+   "tooltip",
+   "hint",
+   "hover",
+   "popover",
+   "label"
+  ]
+ },
+ "search-field": {
+  "set": "core",
+  "title": "Search field",
+  "depicts": "Field with a magnifier",
+  "use": "Search input",
+  "tags": [
+   "search field",
+   "search bar",
+   "input",
+   "find",
+   "form control"
+  ]
+ },
+ "text-area": {
+  "set": "core",
+  "title": "Text area",
+  "depicts": "Text box with a resize corner",
+  "use": "Long text input",
+  "tags": [
+   "text area",
+   "multiline",
+   "input",
+   "resize",
+   "form control"
+  ]
+ },
+ "number-input": {
+  "set": "core",
+  "title": "Number input",
+  "depicts": "Field with up and down steps",
+  "use": "Enter a number",
+  "tags": [
+   "number input",
+   "stepper",
+   "spinner",
+   "amount",
+   "form control"
+  ]
+ },
+ "tag-input": {
+  "set": "core",
+  "title": "Tag input",
+  "depicts": "Field with a tag and a cursor",
+  "use": "Enter tags",
+  "tags": [
+   "tag input",
+   "chips",
+   "tokens",
+   "multi select",
+   "form control"
+  ]
+ },
+ "segmented-control": {
+  "set": "core",
+  "title": "Segmented control",
+  "depicts": "Bar in three parts with one picked",
+  "use": "Switch between views",
+  "tags": [
+   "segmented control",
+   "button group",
+   "switch view",
+   "tabs",
+   "form control"
+  ]
+ },
+ "button": {
+  "set": "core",
+  "title": "Button",
+  "depicts": "Button with a cursor on it",
+  "use": "Button or call to action",
+  "tags": [
+   "button",
+   "click",
+   "call to action",
+   "press",
+   "form control"
+  ]
+ },
+ "waterfall-chart": {
+  "set": "core",
+  "title": "Waterfall chart",
+  "depicts": "Bars stepping up to a total",
+  "use": "Waterfall chart",
+  "tags": [
+   "waterfall chart",
+   "bridge chart",
+   "change",
+   "total",
+   "data"
+  ]
+ },
+ "stacked-bar-chart": {
+  "set": "core",
+  "title": "Stacked bar chart",
+  "depicts": "Bars made of two parts",
+  "use": "Stacked bar chart",
+  "tags": [
+   "stacked bar chart",
+   "breakdown",
+   "parts",
+   "compare",
+   "data"
+  ]
+ },
+ "bar-chart-horizontal": {
+  "set": "core",
+  "title": "Horizontal bar chart",
+  "depicts": "Axes with bars going right",
+  "use": "Compare or rank",
+  "tags": [
+   "horizontal bar chart",
+   "ranking",
+   "compare",
+   "bars",
+   "data"
+  ]
+ },
+ "radar-chart": {
+  "set": "core",
+  "title": "Radar chart",
+  "depicts": "Pentagon with a solid shape inside",
+  "use": "Compare several scores",
+  "tags": [
+   "radar chart",
+   "spider chart",
+   "skills",
+   "scores",
+   "data"
+  ]
+ },
+ "letter-case": {
+  "set": "core",
+  "title": "Letter case",
+  "depicts": "Capital and small letter A",
+  "use": "Change letter case",
+  "tags": [
+   "letter case",
+   "uppercase",
+   "lowercase",
+   "capitals",
+   "text"
+  ]
+ },
+ "page-break": {
+  "set": "core",
+  "title": "Page break",
+  "depicts": "Two page halves with a dashed line between",
+  "use": "Start a new page",
+  "tags": [
+   "page break",
+   "new page",
+   "split",
+   "document",
+   "print"
+  ]
+ },
+ "table-of-contents": {
+  "set": "core",
+  "title": "Table of contents",
+  "depicts": "Indented lines with page marks",
+  "use": "Table of contents",
+  "tags": [
+   "table of contents",
+   "outline",
+   "index",
+   "sections",
+   "document"
+  ]
+ },
+ "code-block": {
+  "set": "core",
+  "title": "Code block",
+  "depicts": "Frame with code brackets",
+  "use": "Insert a code block",
+  "tags": [
+   "code block",
+   "snippet",
+   "code",
+   "embed",
+   "editor"
+  ]
+ },
+ "shift-key": {
+  "set": "primitives",
+  "title": "Shift key",
+  "depicts": "Key with a block arrow up",
+  "use": "Shift key",
+  "tags": [
+   "shift",
+   "key",
+   "keyboard",
+   "shortcut",
+   "uppercase"
+  ]
+ },
+ "option-key": {
+  "set": "primitives",
+  "title": "Option key",
+  "depicts": "Key with the option sign",
+  "use": "Option or alt key",
+  "tags": [
+   "option",
+   "alt",
+   "key",
+   "keyboard",
+   "shortcut"
+  ]
+ },
+ "tab-key": {
+  "set": "primitives",
+  "title": "Tab key",
+  "depicts": "Key with an arrow to a line",
+  "use": "Tab key",
+  "tags": [
+   "tab",
+   "key",
+   "keyboard",
+   "shortcut",
+   "next field"
+  ]
+ },
+ "enter-key": {
+  "set": "primitives",
+  "title": "Enter key",
+  "depicts": "Key with a return arrow",
+  "use": "Enter or return key",
+  "tags": [
+   "enter",
+   "return",
+   "key",
+   "keyboard",
+   "shortcut"
+  ]
+ },
+ "volume-low": {
+  "set": "core",
+  "title": "Low volume",
+  "depicts": "Speaker with one sound wave",
+  "use": "Low volume",
+  "tags": [
+   "volume low",
+   "quiet",
+   "sound",
+   "speaker",
+   "audio"
+  ]
+ },
+ "folder-tree": {
+  "set": "core",
+  "title": "Folder tree",
+  "depicts": "Folder with two branches",
+  "use": "Folder structure",
+  "tags": [
+   "folder tree",
+   "structure",
+   "hierarchy",
+   "directories",
+   "files"
+  ]
+ },
+ "subtask": {
+  "set": "core",
+  "title": "Subtask",
+  "depicts": "Box with a smaller box under it",
+  "use": "Subtask",
+  "tags": [
+   "subtask",
+   "child task",
+   "nested",
+   "to-do",
+   "breakdown"
+  ]
+ },
+ "device-rotate": {
+  "set": "core",
+  "title": "Rotate device",
+  "depicts": "Phone turning on its side",
+  "use": "Turn the phone",
+  "tags": [
+   "rotate device",
+   "landscape",
+   "portrait",
+   "orientation",
+   "phone"
+  ]
+ },
+ "mark-unread": {
+  "set": "core",
+  "title": "Mark as unread",
+  "depicts": "Envelope with a dot",
+  "use": "Mark as unread",
+  "tags": [
+   "mark unread",
+   "unread",
+   "new mail",
+   "dot",
+   "inbox"
+  ]
  }
 }
