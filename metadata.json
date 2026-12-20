@@ -74498,5 +74498,278 @@
    "romance",
    "invitation"
   ]
+ },
+ "floor-lamp": {
+  "set": "real-estate",
+  "title": "Floor lamp",
+  "depicts": "Standing lamp with a shade",
+  "use": "Living room",
+  "tags": [
+   "floor lamp",
+   "standing lamp",
+   "lighting",
+   "living room",
+   "furniture"
+  ]
+ },
+ "dresser": {
+  "set": "real-estate",
+  "title": "Dresser",
+  "depicts": "Chest of drawers",
+  "use": "Bedroom",
+  "tags": [
+   "dresser",
+   "chest of drawers",
+   "bedroom",
+   "furniture",
+   "storage"
+  ]
+ },
+ "clothes-rack": {
+  "set": "commerce",
+  "title": "Clothes rack",
+  "depicts": "Rolling rail with clothes",
+  "use": "Fashion store or wardrobe",
+  "tags": [
+   "clothes rack",
+   "garment rail",
+   "wardrobe",
+   "fashion",
+   "boutique"
+  ]
+ },
+ "cake-stand": {
+  "set": "restaurants",
+  "title": "Cake stand",
+  "depicts": "Cake on a stand",
+  "use": "Bakery or party",
+  "tags": [
+   "cake stand",
+   "bakery",
+   "cake",
+   "dessert table",
+   "party"
+  ]
+ },
+ "stand-mixer": {
+  "set": "restaurants",
+  "title": "Stand mixer",
+  "depicts": "Kitchen mixer with a bowl",
+  "use": "Baking",
+  "tags": [
+   "stand mixer",
+   "mixer",
+   "baking",
+   "dough",
+   "kitchen appliance"
+  ]
+ },
+ "rice-cooker": {
+  "set": "restaurants",
+  "title": "Rice cooker",
+  "depicts": "Rice cooker with a lid",
+  "use": "Kitchen appliance",
+  "tags": [
+   "rice cooker",
+   "multicooker",
+   "slow cooker",
+   "appliance",
+   "rice"
+  ]
+ },
+ "cookie-jar": {
+  "set": "restaurants",
+  "title": "Cookie jar",
+  "depicts": "Jar full of cookies",
+  "use": "Treats or cookie settings",
+  "tags": [
+   "cookie jar",
+   "cookies",
+   "biscuits",
+   "treat",
+   "reward"
+  ]
+ },
+ "egg-timer": {
+  "set": "restaurants",
+  "title": "Egg timer",
+  "depicts": "Egg-shaped kitchen timer",
+  "use": "Cooking time",
+  "tags": [
+   "egg timer",
+   "kitchen timer",
+   "cooking time",
+   "boiled egg",
+   "countdown"
+  ]
+ },
+ "egg-cup": {
+  "set": "restaurants",
+  "title": "Egg cup",
+  "depicts": "Boiled egg in a cup",
+  "use": "Breakfast",
+  "tags": [
+   "egg cup",
+   "boiled egg",
+   "breakfast",
+   "brunch",
+   "hotel"
+  ]
+ },
+ "juice-box": {
+  "set": "groceries",
+  "title": "Juice box",
+  "depicts": "Drink carton with a straw",
+  "use": "Kids lunch",
+  "tags": [
+   "juice box",
+   "drink carton",
+   "kids lunch",
+   "school snack",
+   "straw"
+  ]
+ },
+ "hot-water-bottle": {
+  "set": "healthcare",
+  "title": "Hot water bottle",
+  "depicts": "Hot water bottle with a heart",
+  "use": "Comfort or pain relief",
+  "tags": [
+   "hot water bottle",
+   "comfort",
+   "cramps",
+   "warm",
+   "pain relief"
+  ]
+ },
+ "grandfather-clock": {
+  "set": "real-estate",
+  "title": "Grandfather clock",
+  "depicts": "Tall clock with a pendulum",
+  "use": "Antiques or time",
+  "tags": [
+   "grandfather clock",
+   "longcase clock",
+   "antique",
+   "pendulum",
+   "time"
+  ]
+ },
+ "paper-boat": {
+  "set": "family",
+  "title": "Paper boat",
+  "depicts": "Folded paper boat",
+  "use": "Childhood or origami",
+  "tags": [
+   "paper boat",
+   "origami",
+   "childhood",
+   "fold",
+   "journey"
+  ]
+ },
+ "wishing-well": {
+  "set": "tourism",
+  "title": "Wishing well",
+  "depicts": "Well with a roof and bucket",
+  "use": "Wishes or village",
+  "tags": [
+   "wishing well",
+   "well",
+   "water",
+   "village",
+   "wish"
+  ]
+ },
+ "phone-booth": {
+  "set": "tourism",
+  "title": "Phone booth",
+  "depicts": "Classic phone box",
+  "use": "London or payphone",
+  "tags": [
+   "phone booth",
+   "telephone box",
+   "london",
+   "payphone",
+   "call box"
+  ]
+ },
+ "crystal-ball": {
+  "set": "gaming",
+  "title": "Crystal ball",
+  "depicts": "Crystal ball on a stand",
+  "use": "Prediction or magic",
+  "tags": [
+   "crystal ball",
+   "fortune teller",
+   "prediction",
+   "forecast",
+   "magic"
+  ]
+ },
+ "hockey-stick": {
+  "set": "sports",
+  "title": "Hockey stick",
+  "depicts": "Hockey stick with a puck",
+  "use": "Ice hockey",
+  "tags": [
+   "hockey stick",
+   "ice hockey",
+   "puck",
+   "sport",
+   "rink"
+  ]
+ },
+ "goal-net": {
+  "set": "sports",
+  "title": "Goal net",
+  "depicts": "Goal with a net and a ball",
+  "use": "Football or hockey",
+  "tags": [
+   "goal net",
+   "goal",
+   "football",
+   "soccer",
+   "score"
+  ]
+ },
+ "ring-box": {
+  "set": "events",
+  "title": "Ring box",
+  "depicts": "Diamond ring in a box",
+  "use": "Proposal or engagement",
+  "tags": [
+   "ring box",
+   "engagement ring",
+   "proposal",
+   "wedding",
+   "jewelry"
+  ]
+ },
+ "walking-frame": {
+  "set": "healthcare",
+  "title": "Walking frame",
+  "depicts": "Walking frame with grips",
+  "use": "Elderly care",
+  "tags": [
+   "walking frame",
+   "walker",
+   "mobility",
+   "elderly",
+   "rehab"
+  ]
+ },
+ "walking-stick": {
+  "set": "healthcare",
+  "title": "Walking stick",
+  "depicts": "Cane with a three-foot base",
+  "use": "Mobility aid",
+  "tags": [
+   "walking stick",
+   "cane",
+   "mobility",
+   "elderly",
+   "support"
+  ]
  }
 }
