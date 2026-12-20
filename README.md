@@ -5,7 +5,7 @@
   <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
 </picture>
 
-A free icon set for interfaces: **5,600 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **5,622 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -72,18 +72,18 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 
 | Set | Icons |
 |---|---|
-| [Core](previews/core.svg) | 1097 |
+| [Core](previews/core.svg) | 1107 |
 | [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 128 |
 
 <details>
-<summary><b>39 industry sets</b> (4,375 icons)</summary>
+<summary><b>39 industry sets</b> (4,387 icons)</summary>
 
 | Set | Icons |
 |---|---|
 | [Healthcare](previews/healthcare.svg) | 129 |
 | [Logistics](previews/logistics.svg) | 114 |
 | [Finance](previews/finance.svg) | 127 |
-| [Commerce](previews/commerce.svg) | 126 |
+| [Commerce](previews/commerce.svg) | 131 |
 | [Education](previews/education.svg) | 120 |
 | [People & HR](previews/people-hr.svg) | 111 |
 | [Transportation](previews/transportation.svg) | 115 |
@@ -110,12 +110,12 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 | [Government & Civic](previews/government.svg) | 116 |
 | [Telecom & Connectivity](previews/telecom.svg) | 110 |
 | [Aviation & Airports](previews/aviation.svg) | 102 |
-| [Maritime & Ports](previews/maritime.svg) | 104 |
+| [Maritime & Ports](previews/maritime.svg) | 105 |
 | [Beauty & Wellness](previews/beauty.svg) | 115 |
 | [Pets & Veterinary](previews/pets.svg) | 104 |
 | [Environment & Sustainability](previews/environment.svg) | 104 |
 | [Family & Childcare](previews/family.svg) | 115 |
-| [Events & Ticketing](previews/events.svg) | 118 |
+| [Events & Ticketing](previews/events.svg) | 124 |
 | [Music & Audio Production](previews/music.svg) | 117 |
 | [Photo & Video Production](previews/photo.svg) | 108 |
 | [Nonprofit & Charity](previews/nonprofit.svg) | 108 |
