@@ -5,7 +5,7 @@
   <img src="previews/banner.svg" alt="Calendar, chat, folder and credit card icons in outline, filled and duotone, each with sharp, soft and round corners">
 </picture>
 
-A free icon set for interfaces: **5,856 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
+A free icon set for interfaces: **5,860 icons, each in three styles** (outline, filled and duotone) **and three corners** (sharp, soft and round). It has a core UI set plus thirty-nine industry sets.
 
 Every icon is drawn on a 24 × 24 grid with a 1.5 px stroke and square ends. The geometry is limited to circles and 45° angles, so the whole set reads as one family.
 
@@ -72,15 +72,15 @@ Each name opens a sheet of the whole set (outline, sharp corners).
 
 | Set | Icons |
 |---|---|
-| [Core](previews/core.svg) | 1135 |
+| [Core](previews/core.svg) | 1138 |
 | [Primitives (arrows, chevrons, check, media controls…)](previews/primitives.svg) | 128 |
 
 <details>
-<summary><b>39 industry sets</b> (4,593 icons)</summary>
+<summary><b>39 industry sets</b> (4,594 icons)</summary>
 
 | Set | Icons |
 |---|---|
-| [Healthcare](previews/healthcare.svg) | 134 |
+| [Healthcare](previews/healthcare.svg) | 135 |
 | [Logistics](previews/logistics.svg) | 115 |
 | [Finance](previews/finance.svg) | 128 |
 | [Commerce](previews/commerce.svg) | 143 |
