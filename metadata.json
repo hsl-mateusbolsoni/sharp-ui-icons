@@ -70442,5 +70442,512 @@
    "dot",
    "inbox"
   ]
+ },
+ "flowchart": {
+  "set": "core",
+  "title": "Flowchart",
+  "depicts": "Box, diamond, box and end point joined by lines",
+  "use": "Flowchart",
+  "tags": [
+   "flowchart",
+   "diagram",
+   "process",
+   "steps",
+   "logic"
+  ]
+ },
+ "mind-map": {
+  "set": "core",
+  "title": "Mind map",
+  "depicts": "Box branching out to three dots",
+  "use": "Mind map",
+  "tags": [
+   "mind map",
+   "brainstorm",
+   "ideas",
+   "branches",
+   "diagram"
+  ]
+ },
+ "venn-diagram": {
+  "set": "core",
+  "title": "Venn diagram",
+  "depicts": "Two circles with a solid overlap",
+  "use": "Show what two groups share",
+  "tags": [
+   "venn diagram",
+   "overlap",
+   "shared",
+   "compare",
+   "diagram"
+  ]
+ },
+ "decision-tree": {
+  "set": "core",
+  "title": "Decision tree",
+  "depicts": "Diamond splitting into two boxes",
+  "use": "Choose between paths",
+  "tags": [
+   "decision tree",
+   "if else",
+   "condition",
+   "branch",
+   "diagram"
+  ]
+ },
+ "sequence-diagram": {
+  "set": "core",
+  "title": "Sequence diagram",
+  "depicts": "Two boxes with messages going both ways",
+  "use": "Sequence of messages",
+  "tags": [
+   "sequence diagram",
+   "messages",
+   "request",
+   "response",
+   "diagram"
+  ]
+ },
+ "quadrant": {
+  "set": "core",
+  "title": "Quadrant",
+  "depicts": "Two crossing lines with dots of different sizes",
+  "use": "Priority matrix",
+  "tags": [
+   "quadrant",
+   "matrix",
+   "priority",
+   "four boxes",
+   "compare"
+  ]
+ },
+ "pyramid-chart": {
+  "set": "core",
+  "title": "Pyramid chart",
+  "depicts": "Triangle cut into three levels",
+  "use": "Levels or hierarchy",
+  "tags": [
+   "pyramid chart",
+   "levels",
+   "hierarchy",
+   "tiers",
+   "diagram"
+  ]
+ },
+ "table-relation": {
+  "set": "core",
+  "title": "Table relation",
+  "depicts": "Two tables joined by a line",
+  "use": "Link between database tables",
+  "tags": [
+   "table relation",
+   "schema",
+   "foreign key",
+   "database",
+   "join"
+  ]
+ },
+ "connector-elbow": {
+  "set": "core",
+  "title": "Elbow connector",
+  "depicts": "Two squares joined by a bent line",
+  "use": "Bent connector line",
+  "tags": [
+   "connector",
+   "elbow",
+   "bent line",
+   "link shapes",
+   "diagram"
+  ]
+ },
+ "connector-curve": {
+  "set": "core",
+  "title": "Curved connector",
+  "depicts": "Two circles joined by a curved line",
+  "use": "Curved connector line",
+  "tags": [
+   "connector",
+   "curve",
+   "curved line",
+   "link shapes",
+   "diagram"
+  ]
+ },
+ "diamond": {
+  "set": "primitives",
+  "title": "Diamond",
+  "depicts": "Square standing on its corner",
+  "use": "Diamond shape",
+  "tags": [
+   "diamond",
+   "rhombus",
+   "shape",
+   "decision",
+   "geometry"
+  ]
+ },
+ "parallelogram": {
+  "set": "primitives",
+  "title": "Parallelogram",
+  "depicts": "Slanted rectangle",
+  "use": "Parallelogram shape",
+  "tags": [
+   "parallelogram",
+   "slanted",
+   "shape",
+   "input",
+   "geometry"
+  ]
+ },
+ "trapezoid": {
+  "set": "primitives",
+  "title": "Trapezoid",
+  "depicts": "Shape with a short top and a long base",
+  "use": "Trapezoid shape",
+  "tags": [
+   "trapezoid",
+   "trapezium",
+   "shape",
+   "geometry",
+   "base"
+  ]
+ },
+ "semicircle": {
+  "set": "primitives",
+  "title": "Semicircle",
+  "depicts": "Half a circle",
+  "use": "Half circle shape",
+  "tags": [
+   "semicircle",
+   "half circle",
+   "shape",
+   "dome",
+   "geometry"
+  ]
+ },
+ "quarter-circle": {
+  "set": "primitives",
+  "title": "Quarter circle",
+  "depicts": "Quarter of a circle",
+  "use": "Quarter circle shape",
+  "tags": [
+   "quarter circle",
+   "sector",
+   "shape",
+   "corner",
+   "geometry"
+  ]
+ },
+ "mouse-left-click": {
+  "set": "core",
+  "title": "Left click",
+  "depicts": "Mouse with the left button solid",
+  "use": "Left click",
+  "tags": [
+   "left click",
+   "mouse",
+   "click",
+   "button",
+   "select"
+  ]
+ },
+ "mouse-right-click": {
+  "set": "core",
+  "title": "Right click",
+  "depicts": "Mouse with the right button solid",
+  "use": "Right click",
+  "tags": [
+   "right click",
+   "mouse",
+   "context menu",
+   "button",
+   "options"
+  ]
+ },
+ "mouse-scroll": {
+  "set": "core",
+  "title": "Scroll",
+  "depicts": "Mouse beside an up and down arrow",
+  "use": "Scroll",
+  "tags": [
+   "scroll",
+   "mouse wheel",
+   "up and down",
+   "mouse",
+   "move"
+  ]
+ },
+ "tap": {
+  "set": "core",
+  "title": "Tap",
+  "depicts": "Hand with one touch ring",
+  "use": "Tap",
+  "tags": [
+   "tap",
+   "touch",
+   "press",
+   "finger",
+   "gesture"
+  ]
+ },
+ "double-tap": {
+  "set": "core",
+  "title": "Double tap",
+  "depicts": "Hand with two touch rings",
+  "use": "Double tap",
+  "tags": [
+   "double tap",
+   "tap twice",
+   "touch",
+   "finger",
+   "gesture"
+  ]
+ },
+ "swipe-left": {
+  "set": "core",
+  "title": "Swipe left",
+  "depicts": "Hand under a left arrow",
+  "use": "Swipe left",
+  "tags": [
+   "swipe left",
+   "touch",
+   "finger",
+   "gesture",
+   "left"
+  ]
+ },
+ "swipe-right": {
+  "set": "core",
+  "title": "Swipe right",
+  "depicts": "Hand under a right arrow",
+  "use": "Swipe right",
+  "tags": [
+   "swipe right",
+   "touch",
+   "finger",
+   "gesture",
+   "right"
+  ]
+ },
+ "swipe-up": {
+  "set": "core",
+  "title": "Swipe up",
+  "depicts": "Hand beside an up arrow",
+  "use": "Swipe up",
+  "tags": [
+   "swipe up",
+   "touch",
+   "finger",
+   "gesture",
+   "up"
+  ]
+ },
+ "swipe-down": {
+  "set": "core",
+  "title": "Swipe down",
+  "depicts": "Hand beside a down arrow",
+  "use": "Swipe down",
+  "tags": [
+   "swipe down",
+   "touch",
+   "finger",
+   "gesture",
+   "down"
+  ]
+ },
+ "image-broken": {
+  "set": "core",
+  "title": "Broken image",
+  "depicts": "Picture cracked in two",
+  "use": "Image that did not load",
+  "tags": [
+   "broken image",
+   "failed to load",
+   "missing picture",
+   "crack",
+   "error"
+  ]
+ },
+ "image-gallery": {
+  "set": "core",
+  "title": "Image gallery",
+  "depicts": "Picture in front of another",
+  "use": "Image gallery",
+  "tags": [
+   "gallery",
+   "photos",
+   "album",
+   "pictures",
+   "stack"
+  ]
+ },
+ "image-compare": {
+  "set": "core",
+  "title": "Before and after",
+  "depicts": "Frame split by a slider with two arrows",
+  "use": "Compare before and after",
+  "tags": [
+   "before and after",
+   "compare images",
+   "slider",
+   "difference",
+   "photo"
+  ]
+ },
+ "sticker": {
+  "set": "core",
+  "title": "Sticker",
+  "depicts": "Round smiley with a peeling corner",
+  "use": "Sticker",
+  "tags": [
+   "sticker",
+   "smiley",
+   "peel",
+   "chat sticker",
+   "decal"
+  ]
+ },
+ "heart-broken": {
+  "set": "core",
+  "title": "Broken heart",
+  "depicts": "Heart with a crack",
+  "use": "Unlike or breakup",
+  "tags": [
+   "broken heart",
+   "unlike",
+   "breakup",
+   "sad",
+   "lost love"
+  ]
+ },
+ "day-view": {
+  "set": "core",
+  "title": "Day view",
+  "depicts": "Calendar with one large block",
+  "use": "Show one day",
+  "tags": [
+   "day view",
+   "today",
+   "single day",
+   "calendar",
+   "schedule"
+  ]
+ },
+ "week-view": {
+  "set": "core",
+  "title": "Week view",
+  "depicts": "Calendar split into columns",
+  "use": "Show a week",
+  "tags": [
+   "week view",
+   "columns",
+   "weekly",
+   "calendar",
+   "schedule"
+  ]
+ },
+ "month-view": {
+  "set": "core",
+  "title": "Month view",
+  "depicts": "Calendar split into a grid",
+  "use": "Show a month",
+  "tags": [
+   "month view",
+   "grid",
+   "monthly",
+   "calendar",
+   "schedule"
+  ]
+ },
+ "page-landscape": {
+  "set": "core",
+  "title": "Landscape page",
+  "depicts": "Page lying on its side",
+  "use": "Landscape page",
+  "tags": [
+   "landscape",
+   "page orientation",
+   "wide page",
+   "print",
+   "document"
+  ]
+ },
+ "page-margins": {
+  "set": "core",
+  "title": "Page margins",
+  "depicts": "Page with margin lines",
+  "use": "Set page margins",
+  "tags": [
+   "page margins",
+   "margins",
+   "print area",
+   "page setup",
+   "document"
+  ]
+ },
+ "page-header": {
+  "set": "core",
+  "title": "Page header",
+  "depicts": "Page with a solid bar on top",
+  "use": "Edit the header",
+  "tags": [
+   "page header",
+   "header",
+   "top of page",
+   "layout",
+   "document"
+  ]
+ },
+ "page-footer": {
+  "set": "core",
+  "title": "Page footer",
+  "depicts": "Page with a solid bar at the bottom",
+  "use": "Edit the footer",
+  "tags": [
+   "page footer",
+   "footer",
+   "bottom of page",
+   "layout",
+   "document"
+  ]
+ },
+ "redact": {
+  "set": "core",
+  "title": "Redact",
+  "depicts": "Document with blacked-out lines",
+  "use": "Hide private text",
+  "tags": [
+   "redact",
+   "black out",
+   "censor",
+   "hide text",
+   "privacy"
+  ]
+ },
+ "unplugged": {
+  "set": "core",
+  "title": "Unplugged",
+  "depicts": "Plug pulled away from its socket",
+  "use": "Not connected",
+  "tags": [
+   "unplugged",
+   "disconnected",
+   "offline",
+   "plug",
+   "connection lost"
+  ]
+ },
+ "orientation-lock": {
+  "set": "core",
+  "title": "Orientation lock",
+  "depicts": "Turning arrow around a lock",
+  "use": "Stop the screen from turning",
+  "tags": [
+   "orientation lock",
+   "rotation lock",
+   "portrait lock",
+   "screen",
+   "phone"
+  ]
  }
 }
