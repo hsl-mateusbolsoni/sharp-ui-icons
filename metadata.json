@@ -71378,5 +71378,304 @@
    "placeholder person",
    "task"
   ]
+ },
+ "anchor-point": {
+  "set": "core",
+  "title": "Anchor point",
+  "depicts": "Square with two handles above a curve",
+  "use": "Edit a point on a path",
+  "tags": [
+   "anchor point",
+   "handles",
+   "curve",
+   "bezier",
+   "vector"
+  ]
+ },
+ "snap-grid": {
+  "set": "core",
+  "title": "Snap to grid",
+  "depicts": "Square locked to a grid of dots",
+  "use": "Line things up with the grid",
+  "tags": [
+   "snap to grid",
+   "grid dots",
+   "align",
+   "magnetic",
+   "canvas"
+  ]
+ },
+ "drop-cap": {
+  "set": "core",
+  "title": "Drop cap",
+  "depicts": "Large first letter beside lines of text",
+  "use": "Large first letter",
+  "tags": [
+   "drop cap",
+   "first letter",
+   "typography",
+   "article",
+   "editor"
+  ]
+ },
+ "group-by": {
+  "set": "core",
+  "title": "Group by",
+  "depicts": "Two groups of lines, each with a bracket",
+  "use": "Group a list",
+  "tags": [
+   "group by",
+   "sections",
+   "category",
+   "list",
+   "organize"
+  ]
+ },
+ "primary-key": {
+  "set": "core",
+  "title": "Primary key",
+  "depicts": "Table with a key in the top row",
+  "use": "Main key of a table",
+  "tags": [
+   "primary key",
+   "unique id",
+   "database",
+   "schema",
+   "table"
+  ]
+ },
+ "percent-change": {
+  "set": "core",
+  "title": "Percent change",
+  "depicts": "Percent sign beside an up arrow",
+  "use": "Growth in percent",
+  "tags": [
+   "percent change",
+   "growth",
+   "increase",
+   "rate",
+   "metric"
+  ]
+ },
+ "thread": {
+  "set": "core",
+  "title": "Thread",
+  "depicts": "Two people linked by a line, each with text",
+  "use": "Conversation thread",
+  "tags": [
+   "thread",
+   "replies",
+   "conversation",
+   "discussion",
+   "messages"
+  ]
+ },
+ "stepper": {
+  "set": "core",
+  "title": "Steps",
+  "depicts": "Three circles in a row, the first solid",
+  "use": "Steps in a form or checkout",
+  "tags": [
+   "steps",
+   "wizard",
+   "checkout steps",
+   "onboarding",
+   "progress"
+  ]
+ },
+ "unsaved-changes": {
+  "set": "core",
+  "title": "Unsaved changes",
+  "depicts": "Save disk with a dot",
+  "use": "Changes not saved yet",
+  "tags": [
+   "unsaved",
+   "not saved",
+   "modified",
+   "edited",
+   "dot"
+  ]
+ },
+ "versions": {
+  "set": "core",
+  "title": "Versions",
+  "depicts": "Page with two page edges behind",
+  "use": "All versions of a file",
+  "tags": [
+   "versions",
+   "version history",
+   "revisions",
+   "copies",
+   "stack"
+  ]
+ },
+ "sprint": {
+  "set": "core",
+  "title": "Sprint",
+  "depicts": "Loop that runs on into an arrow",
+  "use": "Work sprint",
+  "tags": [
+   "sprint",
+   "iteration",
+   "scrum",
+   "agile",
+   "cycle"
+  ]
+ },
+ "app-switcher": {
+  "set": "core",
+  "title": "App switcher",
+  "depicts": "Card with card edges on both sides",
+  "use": "Switch between open apps",
+  "tags": [
+   "app switcher",
+   "recent apps",
+   "multitasking",
+   "cards",
+   "switch"
+  ]
+ },
+ "switch-account": {
+  "set": "core",
+  "title": "Switch account",
+  "depicts": "Person with arrows both ways",
+  "use": "Change to another account",
+  "tags": [
+   "switch account",
+   "change user",
+   "profiles",
+   "accounts",
+   "swap"
+  ]
+ },
+ "block-user": {
+  "set": "core",
+  "title": "Block user",
+  "depicts": "Person with a ban sign",
+  "use": "Block someone",
+  "tags": [
+   "block user",
+   "ban",
+   "restrict",
+   "no contact",
+   "safety"
+  ]
+ },
+ "age-limit": {
+  "set": "core",
+  "title": "Age limit",
+  "depicts": "Circle with the number 18",
+  "use": "Adults only",
+  "tags": [
+   "age limit",
+   "18",
+   "adults only",
+   "restricted",
+   "rating"
+  ]
+ },
+ "flash-off": {
+  "set": "core",
+  "title": "Flash off",
+  "depicts": "Lightning bolt with an x",
+  "use": "Camera flash off",
+  "tags": [
+   "flash off",
+   "no flash",
+   "camera",
+   "bolt",
+   "photo"
+  ]
+ },
+ "flash-auto": {
+  "set": "core",
+  "title": "Auto flash",
+  "depicts": "Lightning bolt with the letter A",
+  "use": "Camera flash on automatic",
+  "tags": [
+   "auto flash",
+   "automatic flash",
+   "camera",
+   "bolt",
+   "photo"
+  ]
+ },
+ "panorama": {
+  "set": "core",
+  "title": "Panorama",
+  "depicts": "Wide frame with curved edges and mountains",
+  "use": "Wide photo",
+  "tags": [
+   "panorama",
+   "wide photo",
+   "camera mode",
+   "landscape",
+   "360"
+  ]
+ },
+ "color-filter": {
+  "set": "core",
+  "title": "Color filter",
+  "depicts": "Three overlapping circles",
+  "use": "Photo filters",
+  "tags": [
+   "color filter",
+   "filters",
+   "rgb",
+   "effects",
+   "photo"
+  ]
+ },
+ "usb-drive": {
+  "set": "core",
+  "title": "USB drive",
+  "depicts": "USB stick",
+  "use": "USB stick",
+  "tags": [
+   "usb drive",
+   "flash drive",
+   "memory stick",
+   "thumb drive",
+   "storage"
+  ]
+ },
+ "hdmi-port": {
+  "set": "core",
+  "title": "HDMI port",
+  "depicts": "Wide port with cut lower corners",
+  "use": "HDMI or video port",
+  "tags": [
+   "hdmi",
+   "video port",
+   "connector",
+   "display cable",
+   "tv"
+  ]
+ },
+ "dock": {
+  "set": "core",
+  "title": "Dock",
+  "depicts": "Screen with three apps at the bottom",
+  "use": "App dock or taskbar",
+  "tags": [
+   "dock",
+   "taskbar",
+   "apps",
+   "desktop",
+   "launcher"
+  ]
+ },
+ "fold-phone": {
+  "set": "core",
+  "title": "Folding phone",
+  "depicts": "Phone opening like a book",
+  "use": "Folding phone",
+  "tags": [
+   "folding phone",
+   "foldable",
+   "dual screen",
+   "device",
+   "mobile"
+  ]
  }
 }
