@@ -74056,5 +74056,226 @@
    "orchestra",
    "music class"
   ]
+ },
+ "steam-train": {
+  "set": "transportation",
+  "title": "Steam train",
+  "depicts": "Steam engine with a chimney and a big rear wheel",
+  "use": "Heritage railway or toy",
+  "tags": [
+   "steam train",
+   "locomotive",
+   "railway",
+   "heritage",
+   "toy"
+  ]
+ },
+ "sloth": {
+  "set": "core",
+  "title": "Sloth",
+  "depicts": "Sleepy sloth face",
+  "use": "Slow mode or kids app",
+  "tags": [
+   "sloth",
+   "slow",
+   "lazy",
+   "relax",
+   "cute"
+  ]
+ },
+ "turnip": {
+  "set": "groceries",
+  "title": "Turnip",
+  "depicts": "Turnip with leaves",
+  "use": "Vegetables",
+  "tags": [
+   "turnip",
+   "vegetable",
+   "root",
+   "swede",
+   "produce"
+  ]
+ },
+ "pie": {
+  "set": "restaurants",
+  "title": "Pie",
+  "depicts": "Pie in a dish",
+  "use": "Bakery or dessert",
+  "tags": [
+   "pie",
+   "apple pie",
+   "bakery",
+   "dessert",
+   "baking"
+  ]
+ },
+ "grater": {
+  "set": "restaurants",
+  "title": "Grater",
+  "depicts": "Box grater",
+  "use": "Cooking",
+  "tags": [
+   "grater",
+   "cheese grater",
+   "kitchen tool",
+   "cooking",
+   "shred"
+  ]
+ },
+ "kettle": {
+  "set": "restaurants",
+  "title": "Kettle",
+  "depicts": "Stove kettle with a handle",
+  "use": "Tea or kitchen",
+  "tags": [
+   "kettle",
+   "tea",
+   "boil water",
+   "kitchen",
+   "stove"
+  ]
+ },
+ "log-cabin": {
+  "set": "tourism",
+  "title": "Log cabin",
+  "depicts": "Cabin with log walls",
+  "use": "Holiday rental",
+  "tags": [
+   "log cabin",
+   "cabin",
+   "lodge",
+   "retreat",
+   "holiday home"
+  ]
+ },
+ "jukebox": {
+  "set": "music",
+  "title": "Jukebox",
+  "depicts": "Classic jukebox",
+  "use": "Bar or retro music",
+  "tags": [
+   "jukebox",
+   "retro",
+   "bar",
+   "diner",
+   "music player"
+  ]
+ },
+ "barcode-scanner": {
+  "set": "commerce",
+  "title": "Barcode scanner",
+  "depicts": "Handheld scanner and a barcode",
+  "use": "Checkout or stock count",
+  "tags": [
+   "barcode scanner",
+   "scanner gun",
+   "checkout",
+   "inventory",
+   "scan"
+  ]
+ },
+ "shopping-basket": {
+  "set": "commerce",
+  "title": "Shopping basket",
+  "depicts": "Hand basket",
+  "use": "Cart or grocery order",
+  "tags": [
+   "shopping basket",
+   "basket",
+   "cart",
+   "groceries",
+   "order"
+  ]
+ },
+ "popcorn-machine": {
+  "set": "events",
+  "title": "Popcorn machine",
+  "depicts": "Popcorn cart with a glass box",
+  "use": "Cinema or fair",
+  "tags": [
+   "popcorn machine",
+   "popcorn",
+   "cinema",
+   "fair",
+   "snack bar"
+  ]
+ },
+ "spinning-top": {
+  "set": "family",
+  "title": "Spinning top",
+  "depicts": "Wooden spinning top",
+  "use": "Toy store",
+  "tags": [
+   "spinning top",
+   "toy",
+   "spin",
+   "kids",
+   "classic toy"
+  ]
+ },
+ "pocket-watch": {
+  "set": "core",
+  "title": "Pocket watch",
+  "depicts": "Pocket watch with a ring",
+  "use": "Vintage or time",
+  "tags": [
+   "pocket watch",
+   "vintage",
+   "time",
+   "antique",
+   "heirloom"
+  ]
+ },
+ "mitten": {
+  "set": "commerce",
+  "title": "Mitten",
+  "depicts": "Warm winter mitten",
+  "use": "Winter clothes",
+  "tags": [
+   "mitten",
+   "glove",
+   "winter",
+   "warm",
+   "snow"
+  ]
+ },
+ "iv-bag": {
+  "set": "healthcare",
+  "title": "IV bag",
+  "depicts": "Drip bag with a tube",
+  "use": "Hospital treatment",
+  "tags": [
+   "iv bag",
+   "drip",
+   "infusion",
+   "hospital",
+   "fluids"
+  ]
+ },
+ "astronaut-helmet": {
+  "set": "science",
+  "title": "Astronaut helmet",
+  "depicts": "Space helmet with a visor",
+  "use": "Space or kids game",
+  "tags": [
+   "astronaut helmet",
+   "space",
+   "spacesuit",
+   "explorer",
+   "cosmonaut"
+  ]
+ },
+ "moon-rover": {
+  "set": "science",
+  "title": "Moon rover",
+  "depicts": "Rover with a camera mast",
+  "use": "Space mission",
+  "tags": [
+   "moon rover",
+   "mars rover",
+   "space",
+   "exploration",
+   "robot"
+  ]
  }
 }
