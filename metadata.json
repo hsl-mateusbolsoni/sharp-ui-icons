@@ -74277,5 +74277,226 @@
    "exploration",
    "robot"
   ]
+ },
+ "toucan": {
+  "set": "pets",
+  "title": "Toucan",
+  "depicts": "Toucan head with a big beak",
+  "use": "Tropical or kids app",
+  "tags": [
+   "toucan",
+   "bird",
+   "tropical",
+   "jungle",
+   "cute"
+  ]
+ },
+ "onigiri": {
+  "set": "restaurants",
+  "title": "Onigiri",
+  "depicts": "Rice ball with seaweed",
+  "use": "Japanese food",
+  "tags": [
+   "onigiri",
+   "rice ball",
+   "japanese",
+   "snack",
+   "sushi bar"
+  ]
+ },
+ "tea-bag": {
+  "set": "restaurants",
+  "title": "Tea bag",
+  "depicts": "Tea bag with a tag",
+  "use": "Tea or cafe",
+  "tags": [
+   "tea bag",
+   "tea",
+   "cafe",
+   "hot drink",
+   "brew"
+  ]
+ },
+ "moka-pot": {
+  "set": "restaurants",
+  "title": "Moka pot",
+  "depicts": "Stovetop coffee maker",
+  "use": "Coffee",
+  "tags": [
+   "moka pot",
+   "espresso maker",
+   "coffee",
+   "stovetop",
+   "italian"
+  ]
+ },
+ "food-cart": {
+  "set": "restaurants",
+  "title": "Food cart",
+  "depicts": "Street food cart with an umbrella",
+  "use": "Street food",
+  "tags": [
+   "hot dog stand",
+   "food cart",
+   "street food",
+   "vendor",
+   "market"
+  ]
+ },
+ "beach-ball": {
+  "set": "tourism",
+  "title": "Beach ball",
+  "depicts": "Striped beach ball",
+  "use": "Summer",
+  "tags": [
+   "beach ball",
+   "summer",
+   "pool",
+   "holiday",
+   "play"
+  ]
+ },
+ "bucket-spade": {
+  "set": "tourism",
+  "title": "Bucket and spade",
+  "depicts": "Sand bucket with a spade",
+  "use": "Family beach day",
+  "tags": [
+   "bucket and spade",
+   "beach",
+   "sand",
+   "kids",
+   "holiday"
+  ]
+ },
+ "cooler-box": {
+  "set": "core",
+  "title": "Cooler box",
+  "depicts": "Picnic cooler with a handle",
+  "use": "Picnic or cold delivery",
+  "tags": [
+   "cooler box",
+   "cool box",
+   "ice box",
+   "picnic",
+   "cold chain"
+  ]
+ },
+ "yo-yo": {
+  "set": "family",
+  "title": "Yo-yo",
+  "depicts": "Yo-yo on a string",
+  "use": "Toy or ups and downs",
+  "tags": [
+   "yo-yo",
+   "toy",
+   "string",
+   "classic toy",
+   "up and down"
+  ]
+ },
+ "building-blocks": {
+  "set": "family",
+  "title": "Building blocks",
+  "depicts": "Three toy blocks",
+  "use": "Kids or modules",
+  "tags": [
+   "building blocks",
+   "toy blocks",
+   "modules",
+   "kids",
+   "preschool"
+  ]
+ },
+ "trash-bag": {
+  "set": "environment",
+  "title": "Trash bag",
+  "depicts": "Tied trash bag",
+  "use": "Cleaning or collection",
+  "tags": [
+   "trash bag",
+   "garbage bag",
+   "rubbish",
+   "bin bag",
+   "waste"
+  ]
+ },
+ "plunger": {
+  "set": "construction",
+  "title": "Plunger",
+  "depicts": "Rubber plunger",
+  "use": "Plumbing",
+  "tags": [
+   "plunger",
+   "plumbing",
+   "blocked drain",
+   "toilet",
+   "repair"
+  ]
+ },
+ "soap-dispenser": {
+  "set": "beauty",
+  "title": "Soap dispenser",
+  "depicts": "Pump bottle with a drop",
+  "use": "Bathroom or hygiene",
+  "tags": [
+   "soap dispenser",
+   "hand soap",
+   "pump bottle",
+   "hygiene",
+   "sanitizer"
+  ]
+ },
+ "towel-rack": {
+  "set": "real-estate",
+  "title": "Towel rack",
+  "depicts": "Towel on a rail",
+  "use": "Bathroom or hotel",
+  "tags": [
+   "towel rack",
+   "towel",
+   "bathroom",
+   "hotel",
+   "rail"
+  ]
+ },
+ "swiss-knife": {
+  "set": "core",
+  "title": "Pocket knife",
+  "depicts": "Multi-tool pocket knife",
+  "use": "Utilities or camping",
+  "tags": [
+   "pocket knife",
+   "multi-tool",
+   "swiss knife",
+   "utility",
+   "camping"
+  ]
+ },
+ "rubber-stamp": {
+  "set": "government",
+  "title": "Rubber stamp",
+  "depicts": "Hand stamp with a handle",
+  "use": "Approval or office",
+  "tags": [
+   "rubber stamp",
+   "stamp",
+   "approve",
+   "notary",
+   "office"
+  ]
+ },
+ "love-letter": {
+  "set": "events",
+  "title": "Love letter",
+  "depicts": "Envelope with a heart",
+  "use": "Dating or Valentine",
+  "tags": [
+   "love letter",
+   "valentine",
+   "dating",
+   "romance",
+   "invitation"
+  ]
  }
 }
