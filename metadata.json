@@ -75018,5 +75018,252 @@
    "rogue",
    "game weapon"
   ]
+ },
+ "stonehenge": {
+  "set": "tourism",
+  "title": "Stonehenge",
+  "depicts": "Standing stones with lintels",
+  "use": "England or ancient sites",
+  "tags": [
+   "stonehenge",
+   "standing stones",
+   "england",
+   "ancient",
+   "landmark"
+  ]
+ },
+ "tipi": {
+  "set": "tourism",
+  "title": "Tipi",
+  "depicts": "Tipi with crossed poles",
+  "use": "Glamping or camp",
+  "tags": [
+   "tipi",
+   "teepee",
+   "glamping",
+   "camp",
+   "tent"
+  ]
+ },
+ "moai": {
+  "set": "tourism",
+  "title": "Moai",
+  "depicts": "Easter Island stone head",
+  "use": "Easter Island or statue",
+  "tags": [
+   "moai",
+   "easter island",
+   "statue",
+   "stone head",
+   "landmark"
+  ]
+ },
+ "totem-pole": {
+  "set": "tourism",
+  "title": "Totem pole",
+  "depicts": "Carved pole with three faces",
+  "use": "Indigenous art or culture",
+  "tags": [
+   "totem pole",
+   "totem",
+   "carving",
+   "culture",
+   "native art"
+  ]
+ },
+ "taj-mahal": {
+  "set": "tourism",
+  "title": "Taj Mahal",
+  "depicts": "Domed palace with two towers",
+  "use": "India",
+  "tags": [
+   "taj mahal",
+   "india",
+   "palace",
+   "dome",
+   "landmark"
+  ]
+ },
+ "clock-tower": {
+  "set": "tourism",
+  "title": "Clock tower",
+  "depicts": "Tall tower with a clock",
+  "use": "London or town square",
+  "tags": [
+   "clock tower",
+   "big ben",
+   "london",
+   "town square",
+   "landmark"
+  ]
+ },
+ "ski-lift": {
+  "set": "tourism",
+  "title": "Chairlift",
+  "depicts": "Chair hanging from a cable",
+  "use": "Ski resort",
+  "tags": [
+   "chairlift",
+   "ski lift",
+   "ski resort",
+   "mountain",
+   "winter sport"
+  ]
+ },
+ "curling-stone": {
+  "set": "sports",
+  "title": "Curling stone",
+  "depicts": "Curling stone with a handle",
+  "use": "Curling or winter games",
+  "tags": [
+   "curling stone",
+   "curling",
+   "winter sport",
+   "ice",
+   "olympics"
+  ]
+ },
+ "snow-globe": {
+  "set": "events",
+  "title": "Snow globe",
+  "depicts": "Globe with a tree and snow",
+  "use": "Christmas or souvenir",
+  "tags": [
+   "snow globe",
+   "christmas",
+   "souvenir",
+   "winter",
+   "gift"
+  ]
+ },
+ "skewer": {
+  "set": "restaurants",
+  "title": "Skewer",
+  "depicts": "Grilled pieces on a stick",
+  "use": "Barbecue",
+  "tags": [
+   "skewer",
+   "kebab",
+   "barbecue",
+   "grill",
+   "shashlik"
+  ]
+ },
+ "tagine": {
+  "set": "restaurants",
+  "title": "Tagine",
+  "depicts": "Clay pot with a cone lid",
+  "use": "Moroccan food",
+  "tags": [
+   "tagine",
+   "morocco",
+   "stew",
+   "clay pot",
+   "slow cooking"
+  ]
+ },
+ "bamboo-steamer": {
+  "set": "restaurants",
+  "title": "Bamboo steamer",
+  "depicts": "Two-level bamboo steamer",
+  "use": "Dim sum",
+  "tags": [
+   "bamboo steamer",
+   "dim sum",
+   "dumplings",
+   "chinese food",
+   "steam"
+  ]
+ },
+ "sake-set": {
+  "set": "restaurants",
+  "title": "Sake set",
+  "depicts": "Sake bottle with a cup",
+  "use": "Japanese drinks",
+  "tags": [
+   "sake",
+   "tokkuri",
+   "japanese",
+   "rice wine",
+   "izakaya"
+  ]
+ },
+ "water-jug": {
+  "set": "restaurants",
+  "title": "Water jug",
+  "depicts": "Jug with a handle",
+  "use": "Table water or juice",
+  "tags": [
+   "water jug",
+   "pitcher",
+   "jug",
+   "juice",
+   "table water"
+  ]
+ },
+ "rotary-phone": {
+  "set": "core",
+  "title": "Rotary phone",
+  "depicts": "Old phone with a round dial",
+  "use": "Retro or contact",
+  "tags": [
+   "rotary phone",
+   "telephone",
+   "retro",
+   "landline",
+   "vintage"
+  ]
+ },
+ "tv-antenna": {
+  "set": "media",
+  "title": "TV antenna",
+  "depicts": "Indoor rabbit-ear antenna",
+  "use": "Broadcast or signal",
+  "tags": [
+   "tv antenna",
+   "rabbit ears",
+   "broadcast",
+   "reception",
+   "aerial"
+  ]
+ },
+ "desk-fan": {
+  "set": "real-estate",
+  "title": "Desk fan",
+  "depicts": "Round fan on a stand",
+  "use": "Cooling",
+  "tags": [
+   "desk fan",
+   "fan",
+   "cooling",
+   "summer",
+   "ventilation"
+  ]
+ },
+ "candle-holder": {
+  "set": "real-estate",
+  "title": "Candle holder",
+  "depicts": "Candle in a dish with a ring",
+  "use": "Night or old style",
+  "tags": [
+   "candle holder",
+   "candlestick",
+   "candle",
+   "night",
+   "vintage"
+  ]
+ },
+ "wooden-crate": {
+  "set": "logistics",
+  "title": "Wooden crate",
+  "depicts": "Crate with a diagonal brace",
+  "use": "Freight or storage",
+  "tags": [
+   "wooden crate",
+   "crate",
+   "freight",
+   "storage",
+   "cargo"
+  ]
  }
 }
