@@ -73575,5 +73575,252 @@
    "garden",
    "produce"
   ]
+ },
+ "bat": {
+  "set": "core",
+  "title": "Bat",
+  "depicts": "Flying bat seen from above with a solid head",
+  "use": "Halloween or night",
+  "tags": [
+   "bat",
+   "halloween",
+   "night",
+   "vampire",
+   "wings"
+  ]
+ },
+ "swan": {
+  "set": "core",
+  "title": "Swan",
+  "depicts": "Swan on the water",
+  "use": "Lake or elegance",
+  "tags": [
+   "swan",
+   "bird",
+   "lake",
+   "elegant",
+   "park"
+  ]
+ },
+ "turkey": {
+  "set": "events",
+  "title": "Turkey",
+  "depicts": "Turkey with a fan tail",
+  "use": "Thanksgiving",
+  "tags": [
+   "turkey",
+   "thanksgiving",
+   "bird",
+   "harvest",
+   "cute"
+  ]
+ },
+ "vending-machine": {
+  "set": "commerce",
+  "title": "Vending machine",
+  "depicts": "Vending machine with shelves and buttons",
+  "use": "Snacks or self-service",
+  "tags": [
+   "vending machine",
+   "snacks",
+   "drinks",
+   "self-service",
+   "office"
+  ]
+ },
+ "gumball-machine": {
+  "set": "commerce",
+  "title": "Gumball machine",
+  "depicts": "Gumball machine with a globe",
+  "use": "Candy or retro",
+  "tags": [
+   "gumball machine",
+   "candy",
+   "retro",
+   "arcade",
+   "sweets"
+  ]
+ },
+ "newtons-cradle": {
+  "set": "science",
+  "title": "Newton's cradle",
+  "depicts": "Swinging balls on strings",
+  "use": "Physics or office toy",
+  "tags": [
+   "newtons cradle",
+   "physics",
+   "momentum",
+   "pendulum",
+   "energy"
+  ]
+ },
+ "jetpack": {
+  "set": "gaming",
+  "title": "Jetpack",
+  "depicts": "Two rocket tanks with flames",
+  "use": "Boost or game power-up",
+  "tags": [
+   "jetpack",
+   "boost",
+   "fly",
+   "power-up",
+   "game"
+  ]
+ },
+ "bowling-pin": {
+  "set": "sports",
+  "title": "Bowling pin",
+  "depicts": "Bowling pin with a stripe",
+  "use": "Bowling",
+  "tags": [
+   "bowling pin",
+   "bowling",
+   "strike",
+   "alley",
+   "sport"
+  ]
+ },
+ "boomerang": {
+  "set": "sports",
+  "title": "Boomerang",
+  "depicts": "Curved boomerang",
+  "use": "Return or outdoor play",
+  "tags": [
+   "boomerang",
+   "return",
+   "throw",
+   "australia",
+   "comeback"
+  ]
+ },
+ "slingshot": {
+  "set": "gaming",
+  "title": "Slingshot",
+  "depicts": "Slingshot with a loaded band",
+  "use": "Game or mischief",
+  "tags": [
+   "slingshot",
+   "catapult",
+   "aim",
+   "launch",
+   "game"
+  ]
+ },
+ "sled": {
+  "set": "sports",
+  "title": "Sled",
+  "depicts": "Wooden sled on runners",
+  "use": "Snow play",
+  "tags": [
+   "sled",
+   "toboggan",
+   "snow",
+   "winter",
+   "kids"
+  ]
+ },
+ "belt": {
+  "set": "commerce",
+  "title": "Belt",
+  "depicts": "Belt with a buckle",
+  "use": "Accessories",
+  "tags": [
+   "belt",
+   "buckle",
+   "accessory",
+   "leather",
+   "clothing"
+  ]
+ },
+ "flower-pot": {
+  "set": "agriculture",
+  "title": "Flower pot",
+  "depicts": "Pot with a sprout",
+  "use": "Gardening",
+  "tags": [
+   "flower pot",
+   "gardening",
+   "sprout",
+   "plant pot",
+   "terracotta"
+  ]
+ },
+ "picket-fence": {
+  "set": "real-estate",
+  "title": "Picket fence",
+  "depicts": "Three fence pickets",
+  "use": "Garden or property",
+  "tags": [
+   "picket fence",
+   "fence",
+   "garden",
+   "yard",
+   "property"
+  ]
+ },
+ "lawn-mower": {
+  "set": "agriculture",
+  "title": "Lawn mower",
+  "depicts": "Push mower with a handle",
+  "use": "Lawn care",
+  "tags": [
+   "lawn mower",
+   "lawn care",
+   "garden",
+   "grass",
+   "landscaping"
+  ]
+ },
+ "fishing-hook": {
+  "set": "maritime",
+  "title": "Fishing hook",
+  "depicts": "Fishing hook with a barb",
+  "use": "Fishing",
+  "tags": [
+   "fishing hook",
+   "fishing",
+   "angling",
+   "bait",
+   "tackle"
+  ]
+ },
+ "peanut": {
+  "set": "groceries",
+  "title": "Peanut",
+  "depicts": "Peanut in its shell",
+  "use": "Nuts or allergen",
+  "tags": [
+   "peanut",
+   "nuts",
+   "allergen",
+   "snack",
+   "shell"
+  ]
+ },
+ "pen-holder": {
+  "set": "education",
+  "title": "Pen holder",
+  "depicts": "Cup with pens",
+  "use": "Stationery or desk",
+  "tags": [
+   "pen holder",
+   "pencil cup",
+   "stationery",
+   "desk",
+   "office"
+  ]
+ },
+ "laundry-basket": {
+  "set": "core",
+  "title": "Laundry basket",
+  "depicts": "Basket full of clothes",
+  "use": "Laundry",
+  "tags": [
+   "laundry basket",
+   "laundry",
+   "clothes",
+   "chores",
+   "washing"
+  ]
  }
 }
