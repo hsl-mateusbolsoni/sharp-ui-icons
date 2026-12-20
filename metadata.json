@@ -76018,5 +76018,44 @@
    "locked",
    "fortress"
   ]
+ },
+ "dartboard": {
+  "set": "sports",
+  "title": "Dartboard",
+  "depicts": "Round board with a dart in it",
+  "use": "Darts or hitting a goal",
+  "tags": [
+   "dartboard",
+   "darts",
+   "bullseye",
+   "pub game",
+   "aim"
+  ]
+ },
+ "pond": {
+  "set": "environment",
+  "title": "Pond",
+  "depicts": "Small pond with reeds",
+  "use": "Gardens or wetlands",
+  "tags": [
+   "pond",
+   "wetland",
+   "garden pond",
+   "reeds",
+   "water"
+  ]
+ },
+ "safety-razor": {
+  "set": "beauty",
+  "title": "Safety razor",
+  "depicts": "Razor with a wide head and a handle",
+  "use": "Shaving or grooming",
+  "tags": [
+   "razor",
+   "safety razor",
+   "shaving",
+   "grooming",
+   "barber"
+  ]
  }
 }
