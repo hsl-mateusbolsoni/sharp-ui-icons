@@ -78852,5 +78852,600 @@
    "shimmer",
    "loader"
   ]
+ },
+ "calendar-refresh": {
+  "set": "core",
+  "title": "Sync calendar",
+  "depicts": "Calendar with a refresh arrow",
+  "use": "Sync or refresh a calendar",
+  "tags": [
+   "sync calendar",
+   "calendar sync",
+   "refresh",
+   "update events",
+   "calendar"
+  ]
+ },
+ "mail-bell": {
+  "set": "core",
+  "title": "Mail notifications",
+  "depicts": "Mail with a bell",
+  "use": "New mail alerts or mail notification settings",
+  "tags": [
+   "new mail",
+   "mail notifications",
+   "email alert",
+   "inbox alert",
+   "mail"
+  ]
+ },
+ "file-bell": {
+  "set": "core",
+  "title": "Document updates",
+  "depicts": "File with a bell",
+  "use": "Notify when a document changes",
+  "tags": [
+   "document updates",
+   "file notifications",
+   "watch file",
+   "changes",
+   "file"
+  ]
+ },
+ "folder-bell": {
+  "set": "core",
+  "title": "Folder activity",
+  "depicts": "Folder with a bell",
+  "use": "Notify on folder activity",
+  "tags": [
+   "folder activity",
+   "folder notifications",
+   "watch folder",
+   "shared folder",
+   "folder"
+  ]
+ },
+ "key-cog": {
+  "set": "core",
+  "title": "Key settings",
+  "depicts": "Key with a gear",
+  "use": "Manage keys or access keys",
+  "tags": [
+   "key settings",
+   "manage keys",
+   "api keys",
+   "access",
+   "credentials",
+   "key"
+  ]
+ },
+ "shopping-cart-alert": {
+  "set": "commerce",
+  "title": "Cart problem",
+  "depicts": "Shopping cart with an alert",
+  "use": "Item unavailable or a cart error",
+  "tags": [
+   "cart problem",
+   "item unavailable",
+   "cart error",
+   "checkout issue",
+   "shopping cart"
+  ]
+ },
+ "banknote-off": {
+  "set": "finance",
+  "title": "Cashless",
+  "depicts": "Banknote crossed out",
+  "use": "No cash accepted",
+  "tags": [
+   "cashless",
+   "no cash",
+   "card only",
+   "contactless only",
+   "banknote"
+  ]
+ },
+ "inbox-star": {
+  "set": "core",
+  "title": "Priority inbox",
+  "depicts": "Inbox with a star",
+  "use": "Important or priority messages",
+  "tags": [
+   "priority inbox",
+   "important",
+   "starred",
+   "focused inbox",
+   "inbox"
+  ]
+ },
+ "lock-refresh": {
+  "set": "core",
+  "title": "Reset passcode",
+  "depicts": "Lock with a refresh arrow",
+  "use": "Reset or change a passcode or PIN",
+  "tags": [
+   "reset passcode",
+   "change pin",
+   "reset lock",
+   "new passcode",
+   "lock"
+  ]
+ },
+ "filter-star": {
+  "set": "core",
+  "title": "Saved filter",
+  "depicts": "Filter with a star",
+  "use": "Saved or favourite filter",
+  "tags": [
+   "saved filter",
+   "favourite filter",
+   "saved view",
+   "preset",
+   "filter"
+  ]
+ },
+ "download-pause": {
+  "set": "core",
+  "title": "Download paused",
+  "depicts": "Download with a pause badge",
+  "use": "Paused download",
+  "tags": [
+   "download paused",
+   "pause download",
+   "resume",
+   "queued",
+   "download"
+  ]
+ },
+ "upload-pause": {
+  "set": "core",
+  "title": "Upload paused",
+  "depicts": "Upload with a pause badge",
+  "use": "Paused upload",
+  "tags": [
+   "upload paused",
+   "pause upload",
+   "resume",
+   "waiting",
+   "upload"
+  ]
+ },
+ "piggy-bank-plus": {
+  "set": "finance",
+  "title": "Add to savings",
+  "depicts": "Piggy bank with a plus",
+  "use": "Move money into savings",
+  "tags": [
+   "add to savings",
+   "save money",
+   "top up savings",
+   "deposit",
+   "piggy bank"
+  ]
+ },
+ "delivery-truck-off": {
+  "set": "logistics",
+  "title": "No delivery",
+  "depicts": "Delivery truck crossed out",
+  "use": "Delivery not available",
+  "tags": [
+   "no delivery",
+   "pickup only",
+   "not delivering",
+   "delivery unavailable",
+   "delivery truck"
+  ]
+ },
+ "shopping-cart-percent": {
+  "set": "commerce",
+  "title": "Cart discount",
+  "depicts": "Shopping cart with a percent badge",
+  "use": "Discount applied to the cart",
+  "tags": [
+   "cart discount",
+   "promo applied",
+   "savings",
+   "percent off",
+   "shopping cart"
+  ]
+ },
+ "video-search": {
+  "set": "core",
+  "title": "Search videos",
+  "depicts": "Video with a magnifier",
+  "use": "Find a video",
+  "tags": [
+   "search videos",
+   "find video",
+   "video library",
+   "video"
+  ]
+ },
+ "shield-question": {
+  "set": "core",
+  "title": "Security questions",
+  "depicts": "Shield with a question mark",
+  "use": "Security questions or security help",
+  "tags": [
+   "security questions",
+   "account recovery",
+   "security help",
+   "shield"
+  ]
+ },
+ "receipt-search": {
+  "set": "finance",
+  "title": "Find receipt",
+  "depicts": "Receipt with a magnifier",
+  "use": "Search receipts",
+  "tags": [
+   "find receipt",
+   "search receipts",
+   "expense lookup",
+   "receipt"
+  ]
+ },
+ "map-refresh": {
+  "set": "core",
+  "title": "Reroute",
+  "depicts": "Map with a refresh arrow",
+  "use": "Recalculate a route",
+  "tags": [
+   "reroute",
+   "recalculate route",
+   "new route",
+   "update map",
+   "map"
+  ]
+ },
+ "microphone-refresh": {
+  "set": "core",
+  "title": "Re-record",
+  "depicts": "Microphone with a refresh arrow",
+  "use": "Record again",
+  "tags": [
+   "re-record",
+   "record again",
+   "retake",
+   "redo recording",
+   "microphone"
+  ]
+ },
+ "timer-cog": {
+  "set": "core",
+  "title": "Timer settings",
+  "depicts": "Timer with a gear",
+  "use": "Timer or interval settings",
+  "tags": [
+   "timer settings",
+   "interval",
+   "duration setup",
+   "timer"
+  ]
+ },
+ "gift-refresh": {
+  "set": "commerce",
+  "title": "Exchange gift",
+  "depicts": "Gift with a refresh arrow",
+  "use": "Exchange a gift",
+  "tags": [
+   "exchange gift",
+   "gift return",
+   "swap gift",
+   "gift"
+  ]
+ },
+ "filter-refresh": {
+  "set": "core",
+  "title": "Reset filters",
+  "depicts": "Filter with a refresh arrow",
+  "use": "Reset filters to default",
+  "tags": [
+   "reset filters",
+   "default filters",
+   "clear all",
+   "filter"
+  ]
+ },
+ "download-cog": {
+  "set": "core",
+  "title": "Download settings",
+  "depicts": "Download with a gear",
+  "use": "Download location or quality settings",
+  "tags": [
+   "download settings",
+   "download quality",
+   "storage location",
+   "download"
+  ]
+ },
+ "download-refresh": {
+  "set": "core",
+  "title": "Retry download",
+  "depicts": "Download with a refresh arrow",
+  "use": "Retry a failed download",
+  "tags": [
+   "retry download",
+   "download again",
+   "resume",
+   "download"
+  ]
+ },
+ "upload-refresh": {
+  "set": "core",
+  "title": "Retry upload",
+  "depicts": "Upload with a refresh arrow",
+  "use": "Retry a failed upload",
+  "tags": [
+   "retry upload",
+   "upload again",
+   "resend",
+   "upload"
+  ]
+ },
+ "lightbulb-plus": {
+  "set": "smart-home",
+  "title": "Add light",
+  "depicts": "Lightbulb with a plus",
+  "use": "Add a smart light",
+  "tags": [
+   "add light",
+   "add bulb",
+   "new light",
+   "pair light",
+   "lightbulb"
+  ]
+ },
+ "invoice-refresh": {
+  "set": "finance",
+  "title": "Recurring invoice",
+  "depicts": "Invoice with a refresh arrow",
+  "use": "Repeat invoice on a schedule",
+  "tags": [
+   "recurring invoice",
+   "repeat invoice",
+   "subscription billing",
+   "invoice"
+  ]
+ },
+ "archive-clock": {
+  "set": "core",
+  "title": "Auto-archive",
+  "depicts": "Archive with a clock",
+  "use": "Archive after a time",
+  "tags": [
+   "auto-archive",
+   "archive later",
+   "retention",
+   "archive"
+  ]
+ },
+ "coupon-clock": {
+  "set": "commerce",
+  "title": "Coupon expiring",
+  "depicts": "Coupon with a clock",
+  "use": "Coupon about to expire",
+  "tags": [
+   "coupon expiring",
+   "offer ends",
+   "valid until",
+   "coupon"
+  ]
+ },
+ "qr-code-refresh": {
+  "set": "core",
+  "title": "New QR code",
+  "depicts": "QR code with a refresh arrow",
+  "use": "Regenerate a QR code",
+  "tags": [
+   "regenerate qr",
+   "refresh code",
+   "new qr code",
+   "qr code"
+  ]
+ },
+ "fingerprint-plus": {
+  "set": "core",
+  "title": "Add fingerprint",
+  "depicts": "Fingerprint with a plus",
+  "use": "Enrol a fingerprint",
+  "tags": [
+   "add fingerprint",
+   "enrol fingerprint",
+   "biometrics setup",
+   "fingerprint"
+  ]
+ },
+ "keyboard-cog": {
+  "set": "core",
+  "title": "Keyboard settings",
+  "depicts": "Keyboard with a gear",
+  "use": "Keyboard settings",
+  "tags": [
+   "keyboard settings",
+   "input settings",
+   "shortcuts setup",
+   "keyboard"
+  ]
+ },
+ "parcel-locker-clock": {
+  "set": "logistics",
+  "title": "Pickup deadline",
+  "depicts": "Parcel locker with a clock",
+  "use": "Collect a parcel by a time",
+  "tags": [
+   "pickup deadline",
+   "collect by",
+   "locker expiry",
+   "parcel locker"
+  ]
+ },
+ "smartwatch-bell": {
+  "set": "core",
+  "title": "Watch notifications",
+  "depicts": "Smartwatch with a bell",
+  "use": "Notifications on a smartwatch",
+  "tags": [
+   "watch notifications",
+   "wearable alerts",
+   "wrist alerts",
+   "smartwatch"
+  ]
+ },
+ "fridge-alert": {
+  "set": "real-estate",
+  "title": "Fridge alert",
+  "depicts": "Fridge with an alert",
+  "use": "Door open or temperature warning",
+  "tags": [
+   "fridge alert",
+   "door open",
+   "temperature warning",
+   "fridge"
+  ]
+ },
+ "washing-machine-bell": {
+  "set": "core",
+  "title": "Laundry done",
+  "depicts": "Washing machine with a bell",
+  "use": "Wash cycle finished",
+  "tags": [
+   "laundry done",
+   "cycle finished",
+   "washer alert",
+   "washing machine"
+  ]
+ },
+ "washing-machine-clock": {
+  "set": "core",
+  "title": "Delay start",
+  "depicts": "Washing machine with a clock",
+  "use": "Delayed wash start",
+  "tags": [
+   "delay start",
+   "wash timer",
+   "schedule wash",
+   "washing machine"
+  ]
+ },
+ "user-question": {
+  "set": "core",
+  "title": "Unknown contact",
+  "depicts": "User with a question mark",
+  "use": "Unknown person or caller",
+  "tags": [
+   "unknown contact",
+   "unknown caller",
+   "unidentified",
+   "user"
+  ]
+ },
+ "wifi-star": {
+  "set": "core",
+  "title": "Preferred network",
+  "depicts": "Wi-Fi with a star",
+  "use": "Preferred or saved Wi-Fi network",
+  "tags": [
+   "preferred network",
+   "saved network",
+   "favourite wifi",
+   "wifi"
+  ]
+ },
+ "speaker-plus": {
+  "set": "core",
+  "title": "Add speaker",
+  "depicts": "Speaker with a plus",
+  "use": "Add a speaker to a group",
+  "tags": [
+   "add speaker",
+   "multi-room",
+   "speaker group",
+   "speaker"
+  ]
+ },
+ "hospital-clock": {
+  "set": "healthcare",
+  "title": "Visiting hours",
+  "depicts": "Hospital with a clock",
+  "use": "Hospital visiting or opening hours",
+  "tags": [
+   "visiting hours",
+   "hospital hours",
+   "opening times",
+   "hospital"
+  ]
+ },
+ "signature-clock": {
+  "set": "legal",
+  "title": "Awaiting signature",
+  "depicts": "Signature with a clock",
+  "use": "Signature pending",
+  "tags": [
+   "awaiting signature",
+   "pending signature",
+   "sign by",
+   "signature"
+  ]
+ },
+ "puzzle-cog": {
+  "set": "core",
+  "title": "Extension settings",
+  "depicts": "Puzzle with a gear",
+  "use": "Plugin or extension settings",
+  "tags": [
+   "extension settings",
+   "plugin settings",
+   "add-on settings",
+   "puzzle"
+  ]
+ },
+ "puzzle-refresh": {
+  "set": "core",
+  "title": "Update extension",
+  "depicts": "Puzzle with a refresh arrow",
+  "use": "Update a plugin or extension",
+  "tags": [
+   "update extension",
+   "update plugin",
+   "add-on update",
+   "puzzle"
+  ]
+ },
+ "qr-code-plus": {
+  "set": "core",
+  "title": "Create QR code",
+  "depicts": "QR code with a plus",
+  "use": "Make a QR code",
+  "tags": [
+   "create qr code",
+   "new qr",
+   "generate qr",
+   "qr code"
+  ]
+ },
+ "upload-cog": {
+  "set": "core",
+  "title": "Upload settings",
+  "depicts": "Upload with a gear",
+  "use": "Upload quality or destination settings",
+  "tags": [
+   "upload settings",
+   "upload quality",
+   "backup settings",
+   "upload"
+  ]
+ },
+ "smartwatch-plus": {
+  "set": "core",
+  "title": "Pair a watch",
+  "depicts": "Smartwatch with a plus",
+  "use": "Pair or add a smartwatch",
+  "tags": [
+   "pair watch",
+   "add watch",
+   "new wearable",
+   "smartwatch"
+  ]
  }
 }
