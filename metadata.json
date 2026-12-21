@@ -77500,5 +77500,707 @@
    "narrow down",
    "results"
   ]
+ },
+ "users-group-bell": {
+  "set": "core",
+  "title": "Group notifications",
+  "depicts": "Group with a bell",
+  "use": "Notifications for a group or team",
+  "tags": [
+   "group notifications",
+   "team alerts",
+   "channel alerts",
+   "notify",
+   "group"
+  ]
+ },
+ "image-cog": {
+  "set": "core",
+  "title": "Image settings",
+  "depicts": "Picture with a gear",
+  "use": "Image or photo settings",
+  "tags": [
+   "image settings",
+   "photo options",
+   "resize",
+   "preferences",
+   "image"
+  ]
+ },
+ "video-refresh": {
+  "set": "core",
+  "title": "Replay",
+  "depicts": "Video camera with a refresh arrow",
+  "use": "Replay or reload a video",
+  "tags": [
+   "replay",
+   "rewatch",
+   "reload video",
+   "again",
+   "video"
+  ]
+ },
+ "video-star": {
+  "set": "core",
+  "title": "Featured video",
+  "depicts": "Video camera with a star",
+  "use": "Featured or saved video",
+  "tags": [
+   "featured video",
+   "favorite video",
+   "highlight",
+   "starred",
+   "video"
+  ]
+ },
+ "phone-bell": {
+  "set": "core",
+  "title": "Ringtone",
+  "depicts": "Handset with a bell",
+  "use": "Ringtone or call alerts",
+  "tags": [
+   "ringtone",
+   "ring",
+   "call alert",
+   "incoming call",
+   "phone"
+  ]
+ },
+ "tv-cog": {
+  "set": "core",
+  "title": "TV settings",
+  "depicts": "TV with a gear",
+  "use": "TV or display settings",
+  "tags": [
+   "tv settings",
+   "display settings",
+   "picture settings",
+   "setup",
+   "tv"
+  ]
+ },
+ "wifi-cog": {
+  "set": "core",
+  "title": "Network settings",
+  "depicts": "Wi-Fi waves with a gear",
+  "use": "Wi-Fi or network settings",
+  "tags": [
+   "network settings",
+   "wifi settings",
+   "router setup",
+   "internet",
+   "wifi"
+  ]
+ },
+ "wifi-refresh": {
+  "set": "core",
+  "title": "Reconnect",
+  "depicts": "Wi-Fi waves with a refresh arrow",
+  "use": "Reconnect to a network",
+  "tags": [
+   "reconnect",
+   "retry connection",
+   "restart router",
+   "refresh",
+   "wifi"
+  ]
+ },
+ "home-star": {
+  "set": "real-estate",
+  "title": "Saved home",
+  "depicts": "House with a star",
+  "use": "Saved or favorite property",
+  "tags": [
+   "saved home",
+   "favorite listing",
+   "shortlist",
+   "starred",
+   "property"
+  ]
+ },
+ "bus-alert": {
+  "set": "transportation",
+  "title": "Bus disruption",
+  "depicts": "Bus with an alert",
+  "use": "Bus service disruption",
+  "tags": [
+   "service disruption",
+   "bus delay",
+   "cancelled",
+   "warning",
+   "bus"
+  ]
+ },
+ "airplane-refresh": {
+  "set": "tourism",
+  "title": "Rebook flight",
+  "depicts": "Plane with a refresh arrow",
+  "use": "Rebook or change a flight",
+  "tags": [
+   "rebook",
+   "change flight",
+   "reschedule",
+   "refresh",
+   "flight"
+  ]
+ },
+ "airplane-bell": {
+  "set": "tourism",
+  "title": "Flight alerts",
+  "depicts": "Plane with a bell",
+  "use": "Flight status notifications",
+  "tags": [
+   "flight alerts",
+   "gate change",
+   "status update",
+   "notify",
+   "flight"
+  ]
+ },
+ "bicycle-clock": {
+  "set": "transportation",
+  "title": "Bike rental time",
+  "depicts": "Bicycle with a clock",
+  "use": "Bike rental or ride time",
+  "tags": [
+   "bike rental",
+   "ride time",
+   "time left",
+   "bike share",
+   "bicycle"
+  ]
+ },
+ "bicycle-cog": {
+  "set": "transportation",
+  "title": "Bike service",
+  "depicts": "Bicycle with a gear",
+  "use": "Bike repair or service",
+  "tags": [
+   "bike repair",
+   "bike service",
+   "tune-up",
+   "maintenance",
+   "bicycle"
+  ]
+ },
+ "delivery-truck-bell": {
+  "set": "logistics",
+  "title": "Delivery alerts",
+  "depicts": "Truck with a bell",
+  "use": "Delivery status notifications",
+  "tags": [
+   "delivery alerts",
+   "out for delivery",
+   "tracking updates",
+   "notify",
+   "delivery"
+  ]
+ },
+ "storefront-shield": {
+  "set": "commerce",
+  "title": "Verified seller",
+  "depicts": "Shop front with a shield",
+  "use": "Verified or trusted seller",
+  "tags": [
+   "verified seller",
+   "trusted shop",
+   "official store",
+   "secure",
+   "store"
+  ]
+ },
+ "price-tag-cog": {
+  "set": "commerce",
+  "title": "Pricing settings",
+  "depicts": "Price tag with a gear",
+  "use": "Set up prices or pricing rules",
+  "tags": [
+   "pricing settings",
+   "price rules",
+   "manage prices",
+   "setup",
+   "price tag"
+  ]
+ },
+ "receipt-shield": {
+  "set": "finance",
+  "title": "Purchase protection",
+  "depicts": "Receipt with a shield",
+  "use": "Buyer or purchase protection",
+  "tags": [
+   "purchase protection",
+   "buyer protection",
+   "guarantee",
+   "secure purchase",
+   "receipt"
+  ]
+ },
+ "pill-alert": {
+  "set": "healthcare",
+  "title": "Missed dose",
+  "depicts": "Pill with an alert",
+  "use": "Missed dose or drug warning",
+  "tags": [
+   "missed dose",
+   "drug warning",
+   "interaction",
+   "alert",
+   "pill"
+  ]
+ },
+ "thermometer-alert": {
+  "set": "healthcare",
+  "title": "Fever alert",
+  "depicts": "Thermometer with an alert",
+  "use": "High temperature or fever",
+  "tags": [
+   "fever",
+   "high temperature",
+   "temperature alert",
+   "warning",
+   "thermometer"
+  ]
+ },
+ "heart-rate-alert": {
+  "set": "healthcare",
+  "title": "Irregular heart rate",
+  "depicts": "Heart rate line with an alert",
+  "use": "Heart rate outside the normal range",
+  "tags": [
+   "irregular heart rate",
+   "high heart rate",
+   "pulse alert",
+   "warning",
+   "heart rate"
+  ]
+ },
+ "dumbbell-bell": {
+  "set": "sports",
+  "title": "Workout reminder",
+  "depicts": "Dumbbell with a bell",
+  "use": "Reminder to work out",
+  "tags": [
+   "workout reminder",
+   "training reminder",
+   "exercise",
+   "reminder",
+   "dumbbell"
+  ]
+ },
+ "cutlery-star": {
+  "set": "restaurants",
+  "title": "Favorite restaurant",
+  "depicts": "Fork and knife with a star",
+  "use": "Favorite or top-rated place to eat",
+  "tags": [
+   "favorite restaurant",
+   "top rated",
+   "saved place",
+   "starred",
+   "restaurant"
+  ]
+ },
+ "shield-bell": {
+  "set": "core",
+  "title": "Security alerts",
+  "depicts": "Shield with a bell",
+  "use": "Security notifications",
+  "tags": [
+   "security alerts",
+   "login alert",
+   "suspicious activity",
+   "notify",
+   "security"
+  ]
+ },
+ "shield-refresh": {
+  "set": "core",
+  "title": "Security update",
+  "depicts": "Shield with a refresh arrow",
+  "use": "Security update or rescan",
+  "tags": [
+   "security update",
+   "rescan",
+   "update protection",
+   "refresh",
+   "security"
+  ]
+ },
+ "link-refresh": {
+  "set": "core",
+  "title": "Regenerate link",
+  "depicts": "Link with a refresh arrow",
+  "use": "Make a new share link",
+  "tags": [
+   "regenerate link",
+   "new link",
+   "reset link",
+   "refresh",
+   "link"
+  ]
+ },
+ "print-refresh": {
+  "set": "core",
+  "title": "Reprint",
+  "depicts": "Printer with a refresh arrow",
+  "use": "Print again",
+  "tags": [
+   "reprint",
+   "print again",
+   "retry print",
+   "refresh",
+   "printer"
+  ]
+ },
+ "thermostat-cog": {
+  "set": "smart-home",
+  "title": "Climate settings",
+  "depicts": "Thermostat with a gear",
+  "use": "Heating and cooling settings",
+  "tags": [
+   "climate settings",
+   "thermostat settings",
+   "heating setup",
+   "preferences",
+   "thermostat"
+  ]
+ },
+ "thermostat-alert": {
+  "set": "smart-home",
+  "title": "Temperature alert",
+  "depicts": "Thermostat with an alert",
+  "use": "Room too hot or too cold",
+  "tags": [
+   "temperature alert",
+   "too cold",
+   "too hot",
+   "warning",
+   "thermostat"
+  ]
+ },
+ "lightbulb-clock": {
+  "set": "smart-home",
+  "title": "Light schedule",
+  "depicts": "Bulb with a clock",
+  "use": "Lights on a schedule",
+  "tags": [
+   "light schedule",
+   "lights timer",
+   "auto lights",
+   "routine",
+   "light"
+  ]
+ },
+ "lightbulb-cog": {
+  "set": "smart-home",
+  "title": "Light settings",
+  "depicts": "Bulb with a gear",
+  "use": "Light or lamp settings",
+  "tags": [
+   "light settings",
+   "lamp setup",
+   "brightness",
+   "preferences",
+   "light"
+  ]
+ },
+ "plug-clock": {
+  "set": "smart-home",
+  "title": "Plug timer",
+  "depicts": "Plug with a clock",
+  "use": "Smart plug on a timer",
+  "tags": [
+   "plug timer",
+   "socket schedule",
+   "auto off",
+   "timer",
+   "plug"
+  ]
+ },
+ "power-cog": {
+  "set": "core",
+  "title": "Power settings",
+  "depicts": "Power symbol with a gear",
+  "use": "Power or energy-saving settings",
+  "tags": [
+   "power settings",
+   "energy saver",
+   "sleep settings",
+   "preferences",
+   "power"
+  ]
+ },
+ "battery-full-cog": {
+  "set": "core",
+  "title": "Battery settings",
+  "depicts": "Battery with a gear",
+  "use": "Battery or battery saver settings",
+  "tags": [
+   "battery settings",
+   "battery saver",
+   "power mode",
+   "preferences",
+   "battery"
+  ]
+ },
+ "battery-full-clock": {
+  "set": "core",
+  "title": "Battery time left",
+  "depicts": "Battery with a clock",
+  "use": "Battery time remaining",
+  "tags": [
+   "time left",
+   "battery life",
+   "remaining",
+   "runtime",
+   "battery"
+  ]
+ },
+ "alarm-cog": {
+  "set": "core",
+  "title": "Alarm settings",
+  "depicts": "Alarm clock with a gear",
+  "use": "Alarm or wake-up settings",
+  "tags": [
+   "alarm settings",
+   "wake up",
+   "snooze settings",
+   "preferences",
+   "alarm"
+  ]
+ },
+ "alarm-refresh": {
+  "set": "core",
+  "title": "Repeating alarm",
+  "depicts": "Alarm clock with a refresh arrow",
+  "use": "Alarm that repeats",
+  "tags": [
+   "repeat alarm",
+   "daily alarm",
+   "recurring",
+   "every day",
+   "alarm"
+  ]
+ },
+ "timer-refresh": {
+  "set": "core",
+  "title": "Restart timer",
+  "depicts": "Stopwatch with a refresh arrow",
+  "use": "Restart or reset a timer",
+  "tags": [
+   "restart timer",
+   "reset timer",
+   "lap",
+   "again",
+   "timer"
+  ]
+ },
+ "gift-bell": {
+  "set": "commerce",
+  "title": "Birthday reminder",
+  "depicts": "Gift with a bell",
+  "use": "Reminder for a birthday or gift",
+  "tags": [
+   "birthday reminder",
+   "gift reminder",
+   "occasion",
+   "reminder",
+   "gift"
+  ]
+ },
+ "window-bell": {
+  "set": "core",
+  "title": "Site notifications",
+  "depicts": "Browser window with a bell",
+  "use": "Allow notifications from a website",
+  "tags": [
+   "site notifications",
+   "web push",
+   "browser alerts",
+   "allow notifications",
+   "browser"
+  ]
+ },
+ "briefcase-bell": {
+  "set": "people-hr",
+  "title": "Job alerts",
+  "depicts": "Briefcase with a bell",
+  "use": "Alerts for new jobs",
+  "tags": [
+   "job alerts",
+   "new jobs",
+   "job search",
+   "notify",
+   "work"
+  ]
+ },
+ "video-bell": {
+  "set": "core",
+  "title": "Live alert",
+  "depicts": "Video camera with a bell",
+  "use": "Alert when a stream goes live",
+  "tags": [
+   "live alert",
+   "going live",
+   "stream alert",
+   "notify",
+   "video"
+  ]
+ },
+ "bus-bell": {
+  "set": "transportation",
+  "title": "Stop requested",
+  "depicts": "Bus with a bell",
+  "use": "Request the next stop",
+  "tags": [
+   "stop request",
+   "next stop",
+   "ring bell",
+   "get off",
+   "bus"
+  ]
+ },
+ "wallet-bell": {
+  "set": "finance",
+  "title": "Payment notifications",
+  "depicts": "Wallet with a bell",
+  "use": "Alerts for payments and spending",
+  "tags": [
+   "payment alerts",
+   "spending alerts",
+   "transaction alert",
+   "notify",
+   "wallet"
+  ]
+ },
+ "banknote-cog": {
+  "set": "finance",
+  "title": "Payout settings",
+  "depicts": "Banknote with a gear",
+  "use": "Payout or cash settings",
+  "tags": [
+   "payout settings",
+   "bank details",
+   "cash settings",
+   "preferences",
+   "money"
+  ]
+ },
+ "clipboard-bell": {
+  "set": "people-hr",
+  "title": "Task reminder",
+  "depicts": "Clipboard with a bell",
+  "use": "Reminder for a task or checklist",
+  "tags": [
+   "task reminder",
+   "to-do reminder",
+   "checklist",
+   "reminder",
+   "task"
+  ]
+ },
+ "graduation-cap-star": {
+  "set": "education",
+  "title": "Honors",
+  "depicts": "Graduation cap with a star",
+  "use": "Honors or top student",
+  "tags": [
+   "honors",
+   "top student",
+   "dean\u2019s list",
+   "distinction",
+   "graduation"
+  ]
+ },
+ "delivery-truck-refresh": {
+  "set": "logistics",
+  "title": "Return pickup",
+  "depicts": "Truck with a refresh arrow",
+  "use": "Pickup for a return",
+  "tags": [
+   "return pickup",
+   "collect return",
+   "send back",
+   "returns",
+   "delivery"
+  ]
+ },
+ "shopping-bag-refresh": {
+  "set": "commerce",
+  "title": "Exchange item",
+  "depicts": "Shopping bag with a refresh arrow",
+  "use": "Exchange a purchase",
+  "tags": [
+   "exchange",
+   "swap item",
+   "return and replace",
+   "refresh",
+   "shopping bag"
+  ]
+ },
+ "cutlery-bell": {
+  "set": "restaurants",
+  "title": "Order ready",
+  "depicts": "Fork and knife with a bell",
+  "use": "Food order ready to collect",
+  "tags": [
+   "order ready",
+   "food ready",
+   "pickup ready",
+   "collect",
+   "restaurant"
+  ]
+ },
+ "map-cog": {
+  "set": "core",
+  "title": "Map settings",
+  "depicts": "Map with a gear",
+  "use": "Map or navigation settings",
+  "tags": [
+   "map settings",
+   "navigation settings",
+   "route options",
+   "preferences",
+   "map"
+  ]
+ },
+ "tv-star": {
+  "set": "core",
+  "title": "Favorite channel",
+  "depicts": "TV with a star",
+  "use": "Favorite channel or show",
+  "tags": [
+   "favorite channel",
+   "favorite show",
+   "watchlist",
+   "starred",
+   "tv"
+  ]
+ },
+ "wifi-clock": {
+  "set": "core",
+  "title": "Wi-Fi schedule",
+  "depicts": "Wi-Fi waves with a clock",
+  "use": "Wi-Fi on a schedule or time limit",
+  "tags": [
+   "wifi schedule",
+   "internet time limit",
+   "parental control",
+   "bedtime",
+   "wifi"
+  ]
+ },
+ "car-bell": {
+  "set": "automotive",
+  "title": "Car alarm",
+  "depicts": "Car with a bell",
+  "use": "Car alarm or vehicle alert",
+  "tags": [
+   "car alarm",
+   "vehicle alert",
+   "anti-theft",
+   "alarm",
+   "car"
+  ]
  }
 }
