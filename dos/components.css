@@ -1,4 +1,4 @@
-/* DOS components bundle, version 2.10.3+e6b34523e0, parts breadcrumbs,button,chips,empty,facts,field,icon,input,kbd,link,list,menu,pageheader,radio,search,segmented,select,sheet,tabs,toast. Made by generator/bundle.py from css/: load tokens.css first. Don't edit: run it again after an upgrade. */
+/* DOS components bundle, version 2.10.4+146a0449a9, parts breadcrumbs,button,chips,empty,facts,field,icon,input,kbd,link,list,menu,pageheader,radio,search,segmented,select,sheet,tabs,toast. Made by generator/bundle.py from css/: load tokens.css first. Don't edit: run it again after an upgrade. */
 /* Base: the page itself. Every value is a token; "dos-" becomes the system's prefix in the build. */
 *, *::before, *::after { box-sizing: border-box; }
 :where(html) {
@@ -781,10 +781,11 @@
 .dos-pageheader-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--dos-gap-tight) var(--dos-inset-1); }
 /* Tabs under the header sit on its foot, the full width. */
 .dos-pageheader > .dos-tabs { align-self: stretch; }
-.dos-pageheader.dos-is-narrow .dos-pageheader-main { flex-direction: column; align-items: stretch; }
+/* A column never wraps: a wrapping column would put the actions in a second column beside the text, past the edge. */
+.dos-pageheader.dos-is-narrow .dos-pageheader-main { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
 .dos-pageheader.dos-is-narrow .dos-pageheader-text { flex: none; }
 @media (max-width: 760px) {
-  .dos-pageheader .dos-pageheader-main { flex-direction: column; align-items: stretch; }
+  .dos-pageheader .dos-pageheader-main { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
   .dos-pageheader .dos-pageheader-text { flex: none; }
 }
 /* Type role: text-heading. */
