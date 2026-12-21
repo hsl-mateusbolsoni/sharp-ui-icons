@@ -1,3 +1,3 @@
-DOS design system 2.10.3+e6b34523e0, from ~/Projects/ds-generator (commit 49e7649e5), build/dos.
+DOS design system 2.10.4+146a0449a9, from ~/Projects/ds-generator (commit 86501781b), build/dos.
 components.css is a bundle from generator/bundle.py with the parts: pageheader, search, segmented, select, sheet, button, toast, chips, kbd, empty, field, input, facts, link.
 Don't edit these files: rebuild and copy again to upgrade.
