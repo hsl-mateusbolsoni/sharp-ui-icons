@@ -76785,5 +76785,720 @@
    "tiles",
    "layout"
   ]
+ },
+ "laptop-off": {
+  "set": "people-hr",
+  "title": "Device offline",
+  "depicts": "Laptop with a slash",
+  "use": "Device offline or disconnected",
+  "tags": [
+   "device offline",
+   "laptop off",
+   "disconnected",
+   "offline",
+   "laptop"
+  ]
+ },
+ "fan-off": {
+  "set": "smart-home",
+  "title": "Fan off",
+  "depicts": "Fan with a slash",
+  "use": "Fan switched off",
+  "tags": [
+   "fan off",
+   "ventilation off",
+   "cooling off",
+   "smart fan",
+   "fan"
+  ]
+ },
+ "thermostat-off": {
+  "set": "smart-home",
+  "title": "Heating off",
+  "depicts": "Thermostat with a slash",
+  "use": "Heating or cooling switched off",
+  "tags": [
+   "heating off",
+   "thermostat off",
+   "climate off",
+   "cooling off",
+   "thermostat"
+  ]
+ },
+ "window-off": {
+  "set": "core",
+  "title": "Site blocked",
+  "depicts": "Browser window with a slash",
+  "use": "Website blocked or unavailable",
+  "tags": [
+   "site blocked",
+   "blocked",
+   "unavailable",
+   "page off",
+   "browser"
+  ]
+ },
+ "globe-off": {
+  "set": "core",
+  "title": "No internet",
+  "depicts": "Globe with a slash",
+  "use": "No internet or region unavailable",
+  "tags": [
+   "no internet",
+   "offline",
+   "region blocked",
+   "not available",
+   "globe"
+  ]
+ },
+ "database-off": {
+  "set": "core",
+  "title": "Database offline",
+  "depicts": "Database with a slash",
+  "use": "Database offline or disconnected",
+  "tags": [
+   "database offline",
+   "db down",
+   "disconnected",
+   "offline",
+   "database"
+  ]
+ },
+ "calendar-bell": {
+  "set": "core",
+  "title": "Event reminder",
+  "depicts": "Calendar with a bell",
+  "use": "Remind before an event or appointment",
+  "tags": [
+   "event reminder",
+   "appointment reminder",
+   "reminder",
+   "alert",
+   "calendar"
+  ]
+ },
+ "mail-refresh": {
+  "set": "core",
+  "title": "Resend email",
+  "depicts": "Envelope with a refresh arrow",
+  "use": "Resend an email or code",
+  "tags": [
+   "resend",
+   "resend code",
+   "send again",
+   "retry",
+   "mail"
+  ]
+ },
+ "cloud-refresh": {
+  "set": "core",
+  "title": "Cloud sync",
+  "depicts": "Cloud with a refresh arrow",
+  "use": "Sync with the cloud",
+  "tags": [
+   "cloud sync",
+   "syncing",
+   "backup",
+   "refresh",
+   "cloud"
+  ]
+ },
+ "key-refresh": {
+  "set": "core",
+  "title": "Rotate key",
+  "depicts": "Key with a refresh arrow",
+  "use": "Rotate or regenerate a key",
+  "tags": [
+   "rotate key",
+   "regenerate",
+   "new api key",
+   "reset key",
+   "key"
+  ]
+ },
+ "key-alert": {
+  "set": "core",
+  "title": "Key expiring",
+  "depicts": "Key with an alert",
+  "use": "Key or access about to expire",
+  "tags": [
+   "key expiring",
+   "expired key",
+   "access warning",
+   "api key",
+   "key"
+  ]
+ },
+ "link-lock": {
+  "set": "core",
+  "title": "Private link",
+  "depicts": "Link with a shield",
+  "use": "Private or protected share link",
+  "tags": [
+   "private link",
+   "protected link",
+   "secure link",
+   "share link",
+   "link"
+  ]
+ },
+ "shield-cog": {
+  "set": "core",
+  "title": "Security settings",
+  "depicts": "Shield with a gear",
+  "use": "Security and privacy settings",
+  "tags": [
+   "security settings",
+   "privacy settings",
+   "protection",
+   "settings",
+   "shield"
+  ]
+ },
+ "window-star": {
+  "set": "core",
+  "title": "Bookmarked site",
+  "depicts": "Browser window with a star",
+  "use": "Saved or favorite website",
+  "tags": [
+   "bookmark site",
+   "favorite site",
+   "saved page",
+   "starred",
+   "browser"
+  ]
+ },
+ "window-question": {
+  "set": "core",
+  "title": "Help page",
+  "depicts": "Browser window with a question mark",
+  "use": "Help center or FAQ page",
+  "tags": [
+   "help page",
+   "faq",
+   "help center",
+   "support",
+   "browser"
+  ]
+ },
+ "microphone-lock": {
+  "set": "core",
+  "title": "Microphone permission",
+  "depicts": "Microphone with a shield",
+  "use": "Microphone access or permission",
+  "tags": [
+   "mic permission",
+   "microphone access",
+   "privacy",
+   "blocked mic",
+   "microphone"
+  ]
+ },
+ "microphone-alert": {
+  "set": "core",
+  "title": "Microphone problem",
+  "depicts": "Microphone with an alert",
+  "use": "Microphone not working",
+  "tags": [
+   "mic problem",
+   "no audio",
+   "mic error",
+   "check mic",
+   "microphone"
+  ]
+ },
+ "desktop-refresh": {
+  "set": "core",
+  "title": "Update computer",
+  "depicts": "Monitor with a refresh arrow",
+  "use": "Update or restart a computer",
+  "tags": [
+   "update",
+   "restart",
+   "system update",
+   "refresh",
+   "computer"
+  ]
+ },
+ "smartphone-refresh": {
+  "set": "core",
+  "title": "Phone update",
+  "depicts": "Phone with a refresh arrow",
+  "use": "Update or restart a phone",
+  "tags": [
+   "phone update",
+   "restart phone",
+   "app update",
+   "refresh",
+   "smartphone"
+  ]
+ },
+ "smartphone-bell": {
+  "set": "core",
+  "title": "Push notifications",
+  "depicts": "Phone with a bell",
+  "use": "Push notifications on a phone",
+  "tags": [
+   "push notifications",
+   "phone alerts",
+   "notify",
+   "mobile",
+   "smartphone"
+  ]
+ },
+ "phone-star": {
+  "set": "core",
+  "title": "Favorite contacts",
+  "depicts": "Phone handset with a star",
+  "use": "Favorite or speed-dial contacts",
+  "tags": [
+   "favorites",
+   "speed dial",
+   "starred contacts",
+   "call",
+   "phone"
+  ]
+ },
+ "phone-refresh": {
+  "set": "core",
+  "title": "Call back",
+  "depicts": "Phone handset with a refresh arrow",
+  "use": "Call back or redial",
+  "tags": [
+   "call back",
+   "redial",
+   "return call",
+   "callback",
+   "phone"
+  ]
+ },
+ "print-clock": {
+  "set": "core",
+  "title": "Print queue",
+  "depicts": "Printer with a clock",
+  "use": "Print job waiting",
+  "tags": [
+   "print queue",
+   "waiting",
+   "pending print",
+   "job",
+   "printer"
+  ]
+ },
+ "print-cog": {
+  "set": "core",
+  "title": "Printer settings",
+  "depicts": "Printer with a gear",
+  "use": "Printer setup or preferences",
+  "tags": [
+   "printer settings",
+   "print setup",
+   "preferences",
+   "configure",
+   "printer"
+  ]
+ },
+ "tv-clock": {
+  "set": "core",
+  "title": "Sleep timer",
+  "depicts": "TV with a clock",
+  "use": "TV sleep timer or schedule",
+  "tags": [
+   "sleep timer",
+   "tv schedule",
+   "watch later",
+   "timer",
+   "tv"
+  ]
+ },
+ "power-clock": {
+  "set": "core",
+  "title": "Scheduled shutdown",
+  "depicts": "Power symbol with a clock",
+  "use": "Turn off or on at a set time",
+  "tags": [
+   "scheduled shutdown",
+   "power schedule",
+   "auto off",
+   "timer",
+   "power"
+  ]
+ },
+ "map-alert": {
+  "set": "core",
+  "title": "Traffic incident",
+  "depicts": "Map with an alert",
+  "use": "Incident or warning on the route",
+  "tags": [
+   "traffic incident",
+   "road warning",
+   "delay",
+   "hazard",
+   "map"
+  ]
+ },
+ "book-refresh": {
+  "set": "education",
+  "title": "Renew loan",
+  "depicts": "Book with a refresh arrow",
+  "use": "Renew a library loan",
+  "tags": [
+   "renew",
+   "library loan",
+   "extend",
+   "borrow",
+   "book"
+  ]
+ },
+ "book-bell": {
+  "set": "education",
+  "title": "Return reminder",
+  "depicts": "Book with a bell",
+  "use": "Reminder to return a book",
+  "tags": [
+   "return reminder",
+   "due soon",
+   "library",
+   "reminder",
+   "book"
+  ]
+ },
+ "book-star": {
+  "set": "education",
+  "title": "Favorite book",
+  "depicts": "Book with a star",
+  "use": "Favorite or recommended book",
+  "tags": [
+   "favorite book",
+   "recommended",
+   "top pick",
+   "starred",
+   "book"
+  ]
+ },
+ "price-tag-refresh": {
+  "set": "commerce",
+  "title": "Price updated",
+  "depicts": "Price tag with a refresh arrow",
+  "use": "Price changed or updated",
+  "tags": [
+   "price update",
+   "new price",
+   "repriced",
+   "price change",
+   "price tag"
+  ]
+ },
+ "price-tag-bell": {
+  "set": "commerce",
+  "title": "Price alert",
+  "depicts": "Price tag with a bell",
+  "use": "Alert when the price drops",
+  "tags": [
+   "price alert",
+   "price drop",
+   "watch price",
+   "notify",
+   "price tag"
+  ]
+ },
+ "shopping-cart-refresh": {
+  "set": "commerce",
+  "title": "Reorder",
+  "depicts": "Cart with a refresh arrow",
+  "use": "Buy the same order again",
+  "tags": [
+   "reorder",
+   "buy again",
+   "repeat order",
+   "cart",
+   "shopping"
+  ]
+ },
+ "storefront-cog": {
+  "set": "commerce",
+  "title": "Store settings",
+  "depicts": "Shop front with a gear",
+  "use": "Manage a shop or store settings",
+  "tags": [
+   "store settings",
+   "manage shop",
+   "seller settings",
+   "admin",
+   "store"
+  ]
+ },
+ "storefront-star": {
+  "set": "commerce",
+  "title": "Favorite store",
+  "depicts": "Shop front with a star",
+  "use": "Favorite or top-rated store",
+  "tags": [
+   "favorite store",
+   "top seller",
+   "followed shop",
+   "starred",
+   "store"
+  ]
+ },
+ "receipt-alert": {
+  "set": "finance",
+  "title": "Overdue bill",
+  "depicts": "Receipt with an alert",
+  "use": "Bill overdue or payment problem",
+  "tags": [
+   "overdue bill",
+   "late payment",
+   "unpaid",
+   "bill problem",
+   "bill"
+  ]
+ },
+ "invoice-cog": {
+  "set": "finance",
+  "title": "Invoice settings",
+  "depicts": "Invoice with a gear",
+  "use": "Billing or invoice settings",
+  "tags": [
+   "invoice settings",
+   "billing settings",
+   "tax details",
+   "preferences",
+   "invoice"
+  ]
+ },
+ "wallet-alert": {
+  "set": "finance",
+  "title": "Low balance",
+  "depicts": "Wallet with an alert",
+  "use": "Low balance or wallet problem",
+  "tags": [
+   "low balance",
+   "insufficient funds",
+   "wallet issue",
+   "warning",
+   "wallet"
+  ]
+ },
+ "credit-card-bell": {
+  "set": "finance",
+  "title": "Card payment due",
+  "depicts": "Card with a bell",
+  "use": "Card bill reminder",
+  "tags": [
+   "card payment due",
+   "statement reminder",
+   "due soon",
+   "reminder",
+   "credit card"
+  ]
+ },
+ "piggy-bank-refresh": {
+  "set": "finance",
+  "title": "Auto-save",
+  "depicts": "Piggy bank with a refresh arrow",
+  "use": "Automatic or recurring savings",
+  "tags": [
+   "auto save",
+   "recurring savings",
+   "round up",
+   "savings",
+   "piggy bank"
+  ]
+ },
+ "piggy-bank-lock": {
+  "set": "finance",
+  "title": "Locked savings",
+  "depicts": "Piggy bank with a shield",
+  "use": "Savings locked until a date",
+  "tags": [
+   "locked savings",
+   "fixed deposit",
+   "vault",
+   "protected savings",
+   "piggy bank"
+  ]
+ },
+ "pill-bell": {
+  "set": "healthcare",
+  "title": "Medication reminder",
+  "depicts": "Pill with a bell",
+  "use": "Reminder to take medicine",
+  "tags": [
+   "medication reminder",
+   "take pill",
+   "dose reminder",
+   "medicine",
+   "pill"
+  ]
+ },
+ "syringe-clock": {
+  "set": "healthcare",
+  "title": "Vaccine due",
+  "depicts": "Syringe with a clock",
+  "use": "Vaccine or injection due",
+  "tags": [
+   "vaccine due",
+   "next dose",
+   "injection schedule",
+   "booster",
+   "syringe"
+  ]
+ },
+ "water-drop-bell": {
+  "set": "healthcare",
+  "title": "Drink reminder",
+  "depicts": "Drop with a bell",
+  "use": "Reminder to drink water",
+  "tags": [
+   "drink reminder",
+   "hydration",
+   "drink water",
+   "reminder",
+   "water"
+  ]
+ },
+ "fan-clock": {
+  "set": "smart-home",
+  "title": "Fan timer",
+  "depicts": "Fan with a clock",
+  "use": "Fan on a timer or schedule",
+  "tags": [
+   "fan timer",
+   "fan schedule",
+   "auto off",
+   "timer",
+   "fan"
+  ]
+ },
+ "image-star": {
+  "set": "core",
+  "title": "Featured image",
+  "depicts": "Picture with a star",
+  "use": "Featured or cover image",
+  "tags": [
+   "featured image",
+   "cover image",
+   "highlight",
+   "starred",
+   "image"
+  ]
+ },
+ "image-refresh": {
+  "set": "core",
+  "title": "Replace image",
+  "depicts": "Picture with a refresh arrow",
+  "use": "Replace or regenerate an image",
+  "tags": [
+   "replace image",
+   "swap photo",
+   "regenerate",
+   "refresh",
+   "image"
+  ]
+ },
+ "headphones-cog": {
+  "set": "core",
+  "title": "Audio settings",
+  "depicts": "Headphones with a gear",
+  "use": "Sound or audio device settings",
+  "tags": [
+   "audio settings",
+   "sound settings",
+   "output device",
+   "preferences",
+   "headphones"
+  ]
+ },
+ "train-clock": {
+  "set": "transportation",
+  "title": "Train times",
+  "depicts": "Train with a clock",
+  "use": "Train timetable or delay",
+  "tags": [
+   "train times",
+   "timetable",
+   "train delay",
+   "departures",
+   "train"
+  ]
+ },
+ "bus-clock": {
+  "set": "transportation",
+  "title": "Bus arrival",
+  "depicts": "Bus with a clock",
+  "use": "Next bus or bus timetable",
+  "tags": [
+   "bus arrival",
+   "next bus",
+   "timetable",
+   "bus delay",
+   "bus"
+  ]
+ },
+ "cutlery-clock": {
+  "set": "healthcare",
+  "title": "Meal time",
+  "depicts": "Fork and knife with a clock",
+  "use": "Meal reminder or opening hours",
+  "tags": [
+   "meal time",
+   "meal reminder",
+   "eating window",
+   "lunch time",
+   "cutlery"
+  ]
+ },
+ "weight-scale-bell": {
+  "set": "healthcare",
+  "title": "Weigh-in reminder",
+  "depicts": "Scale with a bell",
+  "use": "Reminder to log your weight",
+  "tags": [
+   "weigh-in",
+   "weight reminder",
+   "log weight",
+   "reminder",
+   "scale"
+  ]
+ },
+ "pill-plus": {
+  "set": "healthcare",
+  "title": "Add medication",
+  "depicts": "Pill with a plus",
+  "use": "Add a medicine to track",
+  "tags": [
+   "add medication",
+   "new medicine",
+   "track pill",
+   "add",
+   "pill"
+  ]
+ },
+ "water-drop-plus": {
+  "set": "healthcare",
+  "title": "Log water",
+  "depicts": "Drop with a plus",
+  "use": "Log a glass of water",
+  "tags": [
+   "log water",
+   "add water",
+   "hydration",
+   "drink",
+   "water"
+  ]
+ },
+ "list-filter": {
+  "set": "core",
+  "title": "Filter list",
+  "depicts": "List lines with a small funnel",
+  "use": "Filter a list",
+  "tags": [
+   "filter list",
+   "refine",
+   "list filter",
+   "narrow down",
+   "results"
+  ]
  }
 }
