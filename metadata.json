@@ -76109,5 +76109,681 @@
    "fertility",
    "womens health"
   ]
+ },
+ "calendar-off": {
+  "set": "core",
+  "title": "Calendar off",
+  "depicts": "Calendar with a slash",
+  "use": "Calendar sync off or no dates",
+  "tags": [
+   "calendar off",
+   "no dates",
+   "unavailable",
+   "sync off",
+   "calendar"
+  ]
+ },
+ "user-off": {
+  "set": "core",
+  "title": "Deactivated user",
+  "depicts": "Person with a slash",
+  "use": "Deactivated or blocked account",
+  "tags": [
+   "user off",
+   "deactivated",
+   "blocked",
+   "suspended",
+   "account"
+  ]
+ },
+ "key-off": {
+  "set": "core",
+  "title": "Key revoked",
+  "depicts": "Key with a slash",
+  "use": "Revoked key or access",
+  "tags": [
+   "key off",
+   "revoked",
+   "no access",
+   "api key",
+   "access"
+  ]
+ },
+ "search-off": {
+  "set": "core",
+  "title": "Search off",
+  "depicts": "Magnifier with a slash",
+  "use": "Search disabled or no results",
+  "tags": [
+   "search off",
+   "no results",
+   "not found",
+   "disabled",
+   "search"
+  ]
+ },
+ "filter-off": {
+  "set": "core",
+  "title": "Clear filters",
+  "depicts": "Funnel with a slash",
+  "use": "Remove all filters",
+  "tags": [
+   "clear filters",
+   "filter off",
+   "reset",
+   "remove filter",
+   "filter"
+  ]
+ },
+ "bluetooth-off": {
+  "set": "core",
+  "title": "Bluetooth off",
+  "depicts": "Bluetooth rune with a slash",
+  "use": "Bluetooth turned off",
+  "tags": [
+   "bluetooth off",
+   "disconnected",
+   "wireless off",
+   "pairing",
+   "bluetooth"
+  ]
+ },
+ "home-off": {
+  "set": "core",
+  "title": "Away mode",
+  "depicts": "House with a slash",
+  "use": "Away or home mode off",
+  "tags": [
+   "away",
+   "home off",
+   "away mode",
+   "vacation",
+   "home"
+  ]
+ },
+ "mail-off": {
+  "set": "core",
+  "title": "Email off",
+  "depicts": "Envelope with a slash",
+  "use": "Email notifications off",
+  "tags": [
+   "email off",
+   "unsubscribe",
+   "mail off",
+   "no email",
+   "mail"
+  ]
+ },
+ "folder-off": {
+  "set": "core",
+  "title": "Folder unavailable",
+  "depicts": "Folder with a slash",
+  "use": "Folder unavailable or not synced",
+  "tags": [
+   "folder off",
+   "unavailable",
+   "not synced",
+   "hidden folder",
+   "folder"
+  ]
+ },
+ "credit-card-off": {
+  "set": "finance",
+  "title": "Card disabled",
+  "depicts": "Card with a slash",
+  "use": "Card disabled or removed",
+  "tags": [
+   "card disabled",
+   "card off",
+   "blocked card",
+   "payment off",
+   "credit card"
+  ]
+ },
+ "wallet-off": {
+  "set": "finance",
+  "title": "Wallet disconnected",
+  "depicts": "Wallet with a slash",
+  "use": "Wallet or payment method disconnected",
+  "tags": [
+   "wallet off",
+   "disconnected",
+   "no wallet",
+   "payment",
+   "wallet"
+  ]
+ },
+ "server-off": {
+  "set": "core",
+  "title": "Server down",
+  "depicts": "Server with a slash",
+  "use": "Server down or offline",
+  "tags": [
+   "server down",
+   "offline",
+   "outage",
+   "server off",
+   "backend"
+  ]
+ },
+ "share-off": {
+  "set": "core",
+  "title": "Sharing off",
+  "depicts": "Share symbol with a slash",
+  "use": "Sharing turned off",
+  "tags": [
+   "sharing off",
+   "private",
+   "stop sharing",
+   "share off",
+   "privacy"
+  ]
+ },
+ "download-off": {
+  "set": "core",
+  "title": "Downloads off",
+  "depicts": "Download arrow with a slash",
+  "use": "Downloads disabled",
+  "tags": [
+   "download off",
+   "no download",
+   "disabled",
+   "offline",
+   "download"
+  ]
+ },
+ "edit-off": {
+  "set": "core",
+  "title": "Editing off",
+  "depicts": "Pencil with a slash",
+  "use": "Read only or editing locked",
+  "tags": [
+   "read only",
+   "editing off",
+   "view only",
+   "locked",
+   "edit"
+  ]
+ },
+ "wallet-clock": {
+  "set": "finance",
+  "title": "Pending payment",
+  "depicts": "Wallet with a clock",
+  "use": "Payment pending",
+  "tags": [
+   "pending payment",
+   "pending",
+   "wallet",
+   "processing",
+   "payment"
+  ]
+ },
+ "wallet-refresh": {
+  "set": "finance",
+  "title": "Auto top-up",
+  "depicts": "Wallet with a refresh arrow",
+  "use": "Automatic top-up",
+  "tags": [
+   "auto top-up",
+   "top up",
+   "reload",
+   "wallet",
+   "recurring"
+  ]
+ },
+ "wallet-cog": {
+  "set": "finance",
+  "title": "Wallet settings",
+  "depicts": "Wallet with a gear",
+  "use": "Wallet or payment settings",
+  "tags": [
+   "wallet settings",
+   "payment settings",
+   "preferences",
+   "wallet",
+   "manage"
+  ]
+ },
+ "credit-card-refresh": {
+  "set": "finance",
+  "title": "Recurring charge",
+  "depicts": "Card with a refresh arrow",
+  "use": "Card charged on repeat",
+  "tags": [
+   "recurring charge",
+   "subscription",
+   "auto pay",
+   "card",
+   "renewal"
+  ]
+ },
+ "credit-card-cog": {
+  "set": "finance",
+  "title": "Card settings",
+  "depicts": "Card with a gear",
+  "use": "Manage a card",
+  "tags": [
+   "card settings",
+   "manage card",
+   "limits",
+   "card",
+   "preferences"
+  ]
+ },
+ "credit-card-alert": {
+  "set": "finance",
+  "title": "Card declined",
+  "depicts": "Card with an alert",
+  "use": "Payment failed or card problem",
+  "tags": [
+   "card declined",
+   "payment failed",
+   "card issue",
+   "declined",
+   "card"
+  ]
+ },
+ "credit-card-star": {
+  "set": "finance",
+  "title": "Default card",
+  "depicts": "Card with a star",
+  "use": "Default or rewards card",
+  "tags": [
+   "default card",
+   "primary card",
+   "rewards card",
+   "favorite card",
+   "card"
+  ]
+ },
+ "receipt-bell": {
+  "set": "finance",
+  "title": "Bill reminder",
+  "depicts": "Receipt with a bell",
+  "use": "Remind to pay a bill",
+  "tags": [
+   "bill reminder",
+   "payment reminder",
+   "due soon",
+   "bill",
+   "reminder"
+  ]
+ },
+ "receipt-refresh": {
+  "set": "finance",
+  "title": "Recurring bill",
+  "depicts": "Receipt with a refresh arrow",
+  "use": "Bill that repeats",
+  "tags": [
+   "recurring bill",
+   "monthly bill",
+   "subscription",
+   "repeat",
+   "bill"
+  ]
+ },
+ "receipt-clock": {
+  "set": "finance",
+  "title": "Bill due",
+  "depicts": "Receipt with a clock",
+  "use": "Bill due or pending",
+  "tags": [
+   "bill due",
+   "pending bill",
+   "due date",
+   "unpaid",
+   "bill"
+  ]
+ },
+ "invoice-bell": {
+  "set": "finance",
+  "title": "Invoice reminder",
+  "depicts": "Invoice with a bell",
+  "use": "Send a payment reminder",
+  "tags": [
+   "invoice reminder",
+   "payment reminder",
+   "chase",
+   "follow up",
+   "invoice"
+  ]
+ },
+ "banknote-clock": {
+  "set": "finance",
+  "title": "Money owed",
+  "depicts": "Banknote with a clock",
+  "use": "Money owed or payment due",
+  "tags": [
+   "money owed",
+   "owe",
+   "iou",
+   "payment due",
+   "debt"
+  ]
+ },
+ "home-visit": {
+  "set": "healthcare",
+  "title": "Home visit",
+  "depicts": "House with a medical cross",
+  "use": "Care or doctor visit at home",
+  "tags": [
+   "home visit",
+   "home care",
+   "house call",
+   "care visit",
+   "nurse visit"
+  ]
+ },
+ "heating-schedule": {
+  "set": "smart-home",
+  "title": "Heating schedule",
+  "depicts": "Thermostat with a clock",
+  "use": "Timed heating or cooling",
+  "tags": [
+   "heating schedule",
+   "thermostat timer",
+   "climate schedule",
+   "heating",
+   "timer"
+  ]
+ },
+ "bill-request": {
+  "set": "restaurants",
+  "title": "Ask for the bill",
+  "depicts": "Bill tray with a bell",
+  "use": "Request the bill at the table",
+  "tags": [
+   "ask for bill",
+   "check please",
+   "request bill",
+   "pay",
+   "waiter"
+  ]
+ },
+ "timed-quiz": {
+  "set": "education",
+  "title": "Timed quiz",
+  "depicts": "Quiz card with a clock",
+  "use": "Quiz with a time limit",
+  "tags": [
+   "timed quiz",
+   "time limit",
+   "test timer",
+   "exam",
+   "quiz"
+  ]
+ },
+ "recurring-event": {
+  "set": "core",
+  "title": "Recurring event",
+  "depicts": "Calendar with a refresh arrow",
+  "use": "Event that repeats",
+  "tags": [
+   "recurring event",
+   "repeat",
+   "every week",
+   "series",
+   "calendar"
+  ]
+ },
+ "map-clock": {
+  "set": "core",
+  "title": "Travel time",
+  "depicts": "Map with a clock",
+  "use": "Journey time or route history",
+  "tags": [
+   "travel time",
+   "eta",
+   "journey time",
+   "route history",
+   "map"
+  ]
+ },
+ "user-cog": {
+  "set": "core",
+  "title": "Account settings",
+  "depicts": "Person with a gear",
+  "use": "Account or profile settings",
+  "tags": [
+   "account settings",
+   "profile settings",
+   "preferences",
+   "my account",
+   "user"
+  ]
+ },
+ "home-clock": {
+  "set": "smart-home",
+  "title": "Home schedule",
+  "depicts": "House with a clock",
+  "use": "Home routines or away timer",
+  "tags": [
+   "home schedule",
+   "routine",
+   "away timer",
+   "smart home",
+   "home"
+  ]
+ },
+ "file-refresh": {
+  "set": "core",
+  "title": "File syncing",
+  "depicts": "Document with a refresh arrow",
+  "use": "File syncing or updated",
+  "tags": [
+   "file sync",
+   "syncing",
+   "updated file",
+   "refresh",
+   "file"
+  ]
+ },
+ "folder-refresh": {
+  "set": "core",
+  "title": "Folder syncing",
+  "depicts": "Folder with a refresh arrow",
+  "use": "Folder syncing",
+  "tags": [
+   "folder sync",
+   "syncing",
+   "backup folder",
+   "refresh",
+   "folder"
+  ]
+ },
+ "server-refresh": {
+  "set": "core",
+  "title": "Server restart",
+  "depicts": "Server with a refresh arrow",
+  "use": "Restart or redeploy a server",
+  "tags": [
+   "restart server",
+   "reboot",
+   "redeploy",
+   "refresh",
+   "server"
+  ]
+ },
+ "car-clock": {
+  "set": "automotive",
+  "title": "Parking time",
+  "depicts": "Car with a clock",
+  "use": "Time left parked or rental time",
+  "tags": [
+   "parking time",
+   "rental time",
+   "time left",
+   "parked",
+   "car"
+  ]
+ },
+ "laptop-lock": {
+  "set": "cybersecurity",
+  "title": "Device secured",
+  "depicts": "Laptop with a shield",
+  "use": "Managed or secured work device",
+  "tags": [
+   "device security",
+   "managed device",
+   "laptop",
+   "it security",
+   "protected"
+  ]
+ },
+ "laptop-cog": {
+  "set": "people-hr",
+  "title": "Device setup",
+  "depicts": "Laptop with a gear",
+  "use": "IT setup for a new device",
+  "tags": [
+   "device setup",
+   "it setup",
+   "onboarding",
+   "configure",
+   "laptop"
+  ]
+ },
+ "database-refresh": {
+  "set": "core",
+  "title": "Restore database",
+  "depicts": "Database with a refresh arrow",
+  "use": "Restore or resync a database",
+  "tags": [
+   "restore database",
+   "resync",
+   "database sync",
+   "refresh",
+   "database"
+  ]
+ },
+ "car-cog": {
+  "set": "automotive",
+  "title": "Car service",
+  "depicts": "Car with a gear",
+  "use": "Service or maintenance due",
+  "tags": [
+   "car service",
+   "maintenance",
+   "servicing",
+   "garage",
+   "car"
+  ]
+ },
+ "laptop-alert": {
+  "set": "people-hr",
+  "title": "Device issue",
+  "depicts": "Laptop with an alert",
+  "use": "Device problem or IT ticket",
+  "tags": [
+   "device issue",
+   "it problem",
+   "laptop alert",
+   "support ticket",
+   "laptop"
+  ]
+ },
+ "laptop-refresh": {
+  "set": "people-hr",
+  "title": "Software update",
+  "depicts": "Laptop with a refresh arrow",
+  "use": "Update or restart a device",
+  "tags": [
+   "software update",
+   "restart",
+   "update device",
+   "refresh",
+   "laptop"
+  ]
+ },
+ "window-refresh": {
+  "set": "core",
+  "title": "Reload page",
+  "depicts": "Browser window with a refresh arrow",
+  "use": "Reload or refresh a page",
+  "tags": [
+   "reload",
+   "refresh page",
+   "browser",
+   "retry",
+   "page"
+  ]
+ },
+ "window-lock": {
+  "set": "core",
+  "title": "Secure site",
+  "depicts": "Browser window with a shield",
+  "use": "Secure or trusted website",
+  "tags": [
+   "secure site",
+   "https",
+   "trusted site",
+   "browser security",
+   "page"
+  ]
+ },
+ "window-cog": {
+  "set": "core",
+  "title": "Site settings",
+  "depicts": "Browser window with a gear",
+  "use": "Website or page settings",
+  "tags": [
+   "site settings",
+   "page settings",
+   "browser settings",
+   "preferences",
+   "page"
+  ]
+ },
+ "window-alert": {
+  "set": "core",
+  "title": "Page error",
+  "depicts": "Browser window with an alert",
+  "use": "Page error or broken site",
+  "tags": [
+   "page error",
+   "site down",
+   "404",
+   "error",
+   "page"
+  ]
+ },
+ "window-clock": {
+  "set": "core",
+  "title": "Session timeout",
+  "depicts": "Browser window with a clock",
+  "use": "Session expiring or page loading",
+  "tags": [
+   "session timeout",
+   "expiring",
+   "loading",
+   "time out",
+   "page"
+  ]
+ },
+ "file-presentation": {
+  "set": "core",
+  "title": "Slides file",
+  "depicts": "Document with a small screen on a stand",
+  "use": "Slides or presentation files",
+  "tags": [
+   "presentation",
+   "slides",
+   "deck",
+   "keynote",
+   "powerpoint"
+  ]
+ },
+ "layout-masonry": {
+  "set": "core",
+  "title": "Masonry layout",
+  "depicts": "Tiles of different heights",
+  "use": "Gallery or Pinterest-style grid",
+  "tags": [
+   "masonry",
+   "gallery",
+   "pinterest",
+   "tiles",
+   "layout"
+  ]
  }
 }
