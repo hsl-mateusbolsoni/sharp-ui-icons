@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharp UI Icons: search</title>
+<meta name="description" content="Search 6,000+ free MIT icons in outline, filled and duotone, with sharp, soft and round corners. Copy the SVG or download it.">
+<style>
+:root {
+  --bg: #fff; --fg: #111; --muted: #5c5c5c; --line: #e4e4e4; --hover: #f4f4f4; --grid: #ececec; --key: #d0d0d0;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111; --fg: #f2f2f2; --muted: #a3a3a3; --line: #2c2c2c; --hover: #1d1d1d; --grid: #242424; --key: #3a3a3a; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--fg); }
+body { font-size: 15px; line-height: 1.45; }
+a { color: inherit; }
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+
+header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar { max-width: 1280px; margin: 0 auto; padding: var(--s4) var(--s5); display: grid; gap: var(--s3); }
+.top { display: flex; align-items: baseline; gap: var(--s4); flex-wrap: wrap; }
+h1 { font-size: 20px; margin: 0; font-weight: 650; letter-spacing: -0.01em; }
+.top .meta { color: var(--muted); font-size: 13px; }
+.top nav { margin-left: auto; display: flex; gap: var(--s4); font-size: 13px; }
+.search { display: flex; align-items: center; gap: var(--s2); border: 1.5px solid var(--fg); padding: 0 var(--s3); height: 44px; }
+.search svg { flex: none; }
+.search input { flex: 1; border: 0; background: none; height: 100%; font-size: 16px; outline: none; min-width: 0; }
+.search kbd { font-size: 13px; color: var(--muted); border: 1px solid var(--line); padding: 0 6px; }
+.controls { display: flex; gap: var(--s3); flex-wrap: wrap; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--line); }
+.seg button { border: 0; background: none; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+select { font-size: 13px; padding: 6px 8px; border: 1px solid var(--line); background: var(--bg); max-width: 220px; }
+.count { font-size: 13px; color: var(--muted); margin-left: auto; }
+
+main { max-width: 1280px; margin: 0 auto; padding: var(--s4) var(--s5) var(--s6); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.cell { border: 0; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: none; padding: var(--s4) var(--s1) var(--s2); display: grid; justify-items: center; gap: var(--s2); cursor: pointer; min-width: 0; }
+.cell:hover, .cell[aria-current="true"] { background: var(--hover); }
+.ico { width: 24px; height: 24px; background: currentColor; -webkit-mask: var(--u) center / contain no-repeat; mask: var(--u) center / contain no-repeat; }
+.cell .ico { width: 28px; height: 28px; }
+.cell span { font-size: 13px; color: var(--muted); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.empty { padding: var(--s6) 0; color: var(--muted); }
+.empty b { color: var(--fg); }
+#more { height: 1px; }
+
+dialog { border: 0; padding: 0; background: var(--bg); color: var(--fg); max-width: none; max-height: none; }
+dialog::backdrop { background: rgb(0 0 0 / 0.35); }
+.panel { width: min(420px, 100vw); height: 100dvh; position: fixed; top: 0; right: 0; left: auto; margin: 0; border-left: 1px solid var(--line); overflow: auto; }
+.panel .in { padding: var(--s5); display: grid; gap: var(--s4); }
+.panel .head { display: flex; align-items: start; gap: var(--s3); }
+.panel h2 { font-size: 20px; margin: 0; font-weight: 650; word-break: break-word; }
+.panel .set { font-size: 13px; color: var(--muted); }
+.close { margin-left: auto; border: 0; background: none; cursor: pointer; padding: var(--s1); }
+/* The big view: the icon on its own 24 x 24 drawing grid */
+.stage { position: relative; aspect-ratio: 1; width: 100%; max-width: 288px; justify-self: center;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: calc(100% / 24) calc(100% / 24); border: 1px solid var(--grid); }
+.stage::after { content: ""; position: absolute; inset: calc(100% / 24); border: 1px dashed var(--key); pointer-events: none; }
+.stage .ico { position: absolute; inset: 0; width: 100%; height: 100%; }
+.variants { display: grid; grid-template-columns: auto repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); font-size: 13px; }
+.variants > * { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.variants .lab { padding: var(--s2); color: var(--muted); display: flex; align-items: center; justify-content: center; }
+.variants button { background: none; border-top: 0; border-left: 0; padding: var(--s3) 0; display: grid; place-items: center; cursor: pointer; }
+.variants button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
+.actions button, .actions a { border: 1px solid var(--fg); background: none; padding: 10px; font-size: 13px; cursor: pointer; text-align: center; text-decoration: none; }
+.actions .primary { background: var(--fg); color: var(--bg); grid-column: 1 / -1; font-size: 15px; }
+.desc { font-size: 15px; margin: 0; }
+.tags { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.tags button { border: 1px solid var(--line); background: none; padding: 2px 8px; font-size: 13px; cursor: pointer; }
+.path { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); word-break: break-all; }
+.toast { position: fixed; left: 50%; bottom: var(--s5); transform: translateX(-50%); background: var(--fg); color: var(--bg); padding: var(--s2) var(--s4); font-size: 13px; z-index: 20; }
+footer { max-width: 1280px; margin: 0 auto; padding: 0 var(--s5) var(--s6); font-size: 13px; color: var(--muted); }
+
+@media (max-width: 640px) {
+  .bar, main, footer { padding-left: var(--s4); padding-right: var(--s4); }
+  header { position: static; }
+  .seg button { padding: 6px 10px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); }
+  .search kbd, .top .meta { display: none; }
+  .count { margin-left: 0; }
+  select { max-width: 100%; flex: 1; }
+  .panel { width: 100vw; height: auto; max-height: 88dvh; top: auto; bottom: 0; border-left: 0; border-top: 1px solid var(--line); }
+  .stage { max-width: 200px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="top">
+      <h1>Sharp UI Icons</h1>
+      <span class="meta" id="meta">Free under MIT</span>
+      <nav><a href="https://github.com/hsl-mateusbolsoni/sharp-ui-icons">GitHub</a><a href="https://github.com/hsl-mateusbolsoni/sharp-ui-icons/blob/main/LICENSE">License</a></nav>
+    </div>
+    <label class="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3.75a6.25 6.25 0 1 0 0 12.5 6.25 6.25 0 0 0 0-12.5Zm0-1.5a7.75 7.75 0 0 1 6.03 12.62l5.5 5.5-1.06 1.06-5.5-5.5A7.75 7.75 0 1 1 10 2.25Z" fill="currentColor"/></svg>
+      <input id="q" type="search" placeholder="Search by name or what it's for: wallet, refund, delivery…" autocomplete="off" spellcheck="false" aria-label="Search icons">
+      <kbd>/</kbd>
+    </label>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Style" id="style"></div>
+      <div class="seg" role="group" aria-label="Corners" id="corner"></div>
+      <select id="set" aria-label="Set"><option value="">All sets</option></select>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="grid" id="grid"></div>
+  <div id="more"></div>
+  <noscript><p>This page needs JavaScript to search. Every icon is also in the <a href="https://github.com/hsl-mateusbolsoni/sharp-ui-icons">GitHub repository</a>.</p></noscript>
+</main>
+<footer>Each icon comes in 3 styles and 3 corners, drawn on a 24 × 24 grid. Free under the MIT license.</footer>
+
+<dialog class="panel" id="panel" aria-labelledby="pname"><div class="in" id="pin"></div></dialog>
+
+<script>
+const SETS = {"core":"Core","primitives":"Primitives","healthcare":"Healthcare","logistics":"Logistics","finance":"Finance","commerce":"Commerce","education":"Education","people-hr":"People & HR","transportation":"Transportation","groceries":"Groceries","tourism":"Tourism","real-estate":"Real Estate","energy":"Energy & Utilities","legal":"Legal","construction":"Construction & Trades","cybersecurity":"Cybersecurity & IT","restaurants":"Restaurants","automotive":"Automotive & Car Care","sports":"Sports & Fitness","smart-home":"Smart Home & IoT","insurance":"Insurance","manufacturing":"Manufacturing & Industry","agriculture":"Agriculture & Farming","media":"Media & Entertainment","gaming":"Gaming & Esports","marketing":"Marketing & Social Media","cloud":"Cloud & DevOps","ai":"AI & Machine Learning","science":"Science & Research","government":"Government & Civic","telecom":"Telecom & Connectivity","aviation":"Aviation & Airports","maritime":"Maritime & Ports","beauty":"Beauty & Wellness","pets":"Pets & Veterinary","environment":"Environment & Sustainability","family":"Family & Childcare","events":"Events & Ticketing","music":"Music & Audio Production","photo":"Photo & Video Production","nonprofit":"Nonprofit & Charity"};
+const STYLES = ["outline", "filled", "duotone"], CORNERS = ["sharp", "soft", "round"];
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const setName = s => SETS[s] || s.split("-").map(cap).join(" ");
+const $ = id => document.getElementById(id);
+const P = new URLSearchParams(location.search);
+const st = { q: P.get("q") || "", style: STYLES.includes(P.get("style")) ? P.get("style") : "outline",
+  corner: CORNERS.includes(P.get("corner")) ? P.get("corner") : "sharp", set: P.get("set") || "", icon: P.get("icon") || "" };
+let ALL = [], hits = [], shown = 0;
+const PAGE = 240;
+const url = (n, s = st.style, c = st.corner) => `icons/${c}/${ALL.byName[n].set}/${s}/${n}.svg`;
+
+function seg(el, opts, key) {
+  el.innerHTML = opts.map(o => `<button type="button" data-v="${o}" aria-pressed="${st[key] === o}">${cap(o)}</button>`).join("");
+  el.onclick = e => { const b = e.target.closest("button"); if (!b) return; st[key] = b.dataset.v;
+    el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); redrawIcons(); sync(); if ($("panel").open) openIcon(st.icon, true); };
+}
+
+// Search: every word must match the name, title, tags or description. Name matches rank first.
+const norm = s => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+function search() {
+  const words = norm(st.q).split(/[\s,]+/).filter(Boolean);
+  const out = [];
+  for (const it of ALL) {
+    if (st.set && it.set !== st.set) continue;
+    if (!words.length) { out.push([0, it]); continue; }
+    let score = 0, ok = true;
+    for (const w of words) {
+      let s = 0;
+      if (it.name === w) s = 100; else if (it.name.startsWith(w)) s = 60; else if (it.parts.includes(w)) s = 50;
+      else if (it.name.includes(w)) s = 30; else if (it.tagset.has(w)) s = 25; else if (it.tags.some(t => t.startsWith(w))) s = 15;
+      else if (it.text.includes(w)) s = 5;
+      if (!s) { ok = false; break; }
+      score += s;
+    }
+    if (ok) out.push([score - it.name.length * 0.01, it]);
+  }
+  if (words.length) out.sort((a, b) => b[0] - a[0]);
+  return out.map(x => x[1]);
+}
+
+function render() {
+  hits = search(); shown = 0; $("grid").innerHTML = "";
+  const n = hits.length;
+  $("count").textContent = `${n.toLocaleString("en-US")} icon${n === 1 ? "" : "s"}`;
+  if (!n) {
+    $("grid").innerHTML = `<p class="empty" style="grid-column:1/-1;padding-left:16px">No icons match <b>${esc(st.q)}</b>${st.set ? " in " + esc(setName(st.set)) : ""}. Try fewer words or another word for the same thing${st.set ? ", or search all sets" : ""}.</p>`;
+    return;
+  }
+  more();
+}
+function more() {
+  const frag = document.createDocumentFragment();
+  for (const it of hits.slice(shown, shown + PAGE)) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "cell"; b.dataset.n = it.name; b.title = it.title;
+    b.innerHTML = `<i class="ico" style="--u:url(${url(it.name)})"></i><span>${it.name}</span>`;
+    frag.appendChild(b);
+  }
+  shown += PAGE; $("grid").appendChild(frag);
+}
+function redrawIcons() { document.querySelectorAll(".cell").forEach(c => c.querySelector(".ico").style.setProperty("--u", `url(${url(c.dataset.n)})`)); }
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function sync() {
+  const p = new URLSearchParams();
+  if (st.q) p.set("q", st.q); if (st.set) p.set("set", st.set);
+  if (st.style !== "outline") p.set("style", st.style); if (st.corner !== "sharp") p.set("corner", st.corner);
+  if (st.icon && $("panel").open) p.set("icon", st.icon);
+  history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
+}
+
+let lastCell = null;
+function openIcon(n, keep) {
+  const it = ALL.byName[n]; if (!it) return;
+  st.icon = n;
+  document.querySelectorAll('.cell[aria-current="true"]').forEach(c => c.removeAttribute("aria-current"));
+  const cell = document.querySelector(`.cell[data-n="${n}"]`); if (cell) cell.setAttribute("aria-current", "true");
+  const rows = STYLES.map(s => `<span class="lab">${cap(s)}</span>` + CORNERS.map(c =>
+    `<button type="button" data-s="${s}" data-c="${c}" aria-pressed="${s === st.style && c === st.corner}" aria-label="${cap(s)}, ${c} corners"><i class="ico" style="--u:url(${url(n, s, c)})"></i></button>`).join("")).join("");
+  $("pin").innerHTML = `
+    <div class="head"><div><h2 id="pname">${it.name}</h2><div class="set">${esc(setName(it.set))}</div></div>
+      <button class="close" type="button" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.47 4.41 12 10.94l6.53-6.53 1.06 1.06L13.06 12l6.53 6.53-1.06 1.06L12 13.06l-6.53 6.53-1.06-1.06L10.94 12 4.41 5.47Z" fill="currentColor"/></svg></button></div>
+    <div class="stage" role="img" aria-label="${esc(it.depicts || it.title)}"><i class="ico" style="--u:url(${url(n)})"></i></div>
+    <div class="variants" role="group" aria-label="Style and corners"><span></span>${CORNERS.map(c => `<span class="lab">${cap(c)}</span>`).join("")}${rows}</div>
+    <div class="actions">
+      <button class="primary" type="button" data-a="svg">Copy SVG</button>
+      <a href="${url(n)}" download="${n}.svg">Download</a>
+      <button type="button" data-a="url">Copy link to file</button>
+    </div>
+    ${it.use ? `<p class="desc">${esc(it.use)}</p>` : ""}
+    <div class="tags">${it.tags.map(t => `<button type="button" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+    <div class="path">${url(n)}</div>`;
+  if (!$("panel").open) { lastCell = cell; $("panel").showModal(); }
+  if (!keep) $("pin").querySelector(".primary").focus();
+  sync();
+}
+$("pin").onclick = async e => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.classList.contains("close")) return $("panel").close();
+  if (t.dataset.s) { st.style = t.dataset.s; st.corner = t.dataset.c; seg($("style"), STYLES, "style"); seg($("corner"), CORNERS, "corner"); redrawIcons(); openIcon(st.icon, true); return; }
+  if (t.dataset.t) { $("panel").close(); st.q = t.dataset.t; st.set = ""; $("set").value = ""; $("q").value = st.q; render(); sync(); window.scrollTo(0, 0); return; }
+  if (t.dataset.a === "svg") { const svg = await (await fetch(url(st.icon))).text(); copy(svg.trim(), "SVG copied"); }
+  if (t.dataset.a === "url") copy(new URL(url(st.icon), location.href).href, "Link copied");
+};
+$("panel").addEventListener("close", () => { st.icon = ""; sync(); document.querySelectorAll('.cell[aria-current="true"]').forEach(c => c.removeAttribute("aria-current")); if (lastCell && lastCell.isConnected) lastCell.focus(); });
+$("panel").addEventListener("click", e => { if (e.target === $("panel")) $("panel").close(); });
+
+let toastT;
+async function copy(text, msg) {
+  try { await navigator.clipboard.writeText(text); } catch { const a = document.createElement("textarea"); a.value = text; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); }
+  let t = document.querySelector(".toast"); if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+  t.textContent = msg; clearTimeout(toastT); toastT = setTimeout(() => t.remove(), 1600);
+}
+
+$("grid").onclick = e => { const c = e.target.closest(".cell"); if (c) openIcon(c.dataset.n); };
+let qT; $("q").oninput = e => { clearTimeout(qT); qT = setTimeout(() => { st.q = e.target.value.trim(); render(); sync(); }, 120); };
+$("set").onchange = e => { st.set = e.target.value; render(); sync(); };
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement !== $("q") && !$("panel").open) { e.preventDefault(); $("q").focus(); $("q").select(); }
+});
+new IntersectionObserver(es => { if (es[0].isIntersecting && shown < hits.length) more(); }, { rootMargin: "800px" }).observe($("more"));
+
+fetch("metadata.json").then(r => r.json()).then(M => {
+  ALL = Object.entries(M).map(([name, m]) => ({ name, set: m.set, title: m.title || name, depicts: m.depicts || "", use: m.use || "",
+    tags: (m.tags || []).map(norm), parts: name.split("-"),
+    text: norm([m.title, m.depicts, m.use].join(" ")) }));
+  ALL.forEach(it => it.tagset = new Set(it.tags.flatMap(t => [t, ...t.split(/[\s-]+/)])));
+  ALL.sort((a, b) => a.name < b.name ? -1 : 1);
+  ALL.byName = Object.fromEntries(ALL.map(it => [it.name, it]));
+  const counts = {}; ALL.forEach(it => counts[it.set] = (counts[it.set] || 0) + 1);
+  const order = ["core", "primitives", ...Object.keys(counts).filter(s => s !== "core" && s !== "primitives").sort((a, b) => setName(a).localeCompare(setName(b)))];
+  $("set").innerHTML = `<option value="">All ${order.length} sets</option>` + order.map(s => `<option value="${s}">${esc(setName(s))} (${counts[s]})</option>`).join("");
+  if (!counts[st.set]) st.set = "";
+  $("set").value = st.set; $("q").value = st.q;
+  $("meta").textContent = `${ALL.length.toLocaleString("en-US")} icons · free under MIT`;
+  seg($("style"), STYLES, "style"); seg($("corner"), CORNERS, "corner");
+  render();
+  if (st.icon) openIcon(st.icon);
+}).catch(() => { $("grid").innerHTML = `<p class="empty" style="grid-column:1/-1;padding-left:16px">The icon list didn't load. Reload the page, or browse the files on <a href="https://github.com/hsl-mateusbolsoni/sharp-ui-icons">GitHub</a>.</p>`; });
+</script>
+</body>
+</html>

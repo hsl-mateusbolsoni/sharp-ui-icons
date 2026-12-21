@@ -52,6 +52,8 @@ These URLs always serve the latest drawings. Icons are occasionally redrawn; nam
 
 ## Finding icons
 
+**[Search all icons](https://hsl-mateusbolsoni.github.io/sharp-ui-icons/)** by name or by what they're for ("money" finds `wallet`), switch style and corners, then copy the SVG or download it.
+
 On GitHub, press `t` (or open **Go to file**) and type part of a name, such as `shipment`: it lists every style and corner of that icon.
 
 `metadata.json` lists every icon with its set, a title, what it depicts, its typical UI use and search tags:
