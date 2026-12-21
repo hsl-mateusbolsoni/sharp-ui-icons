@@ -1,0 +1,1262 @@
+/* DOS components bundle, version 2.10.3+e6b34523e0, parts breadcrumbs,button,chips,empty,facts,field,icon,input,kbd,link,list,menu,pageheader,radio,search,segmented,select,sheet,tabs,toast. Made by generator/bundle.py from css/: load tokens.css first. Don't edit: run it again after an upgrade. */
+/* Base: the page itself. Every value is a token; "dos-" becomes the system's prefix in the build. */
+*, *::before, *::after { box-sizing: border-box; }
+:where(html) {
+  background: var(--dos-page);
+  color: var(--dos-text);
+  font: var(--dos-font-size) / var(--dos-line-height) var(--dos-font);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-synthesis: none;
+}
+:where(body, h1, h2, h3, p, dl, dd, table) { margin: 0; }
+/* A word wider than its box (a long name, an address, a word in another language) breaks onto the next line rather
+   than spilling out. Spaces still come first. A table cell keeps whole words, so columns don't squeeze letter by letter
+   (the table's wrap scrolls instead); a cell that must narrow past a word says overflow-wrap: anywhere itself. */
+:where(html) { overflow-wrap: anywhere; }
+:where(th, td) { overflow-wrap: break-word; }
+:where(h1, h2, h3, th, button, input) { font: inherit; color: inherit; }
+:where(b, strong) { font-weight: 700; }
+:focus-visible { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-muted { color: var(--dos-muted); }
+/* hidden means hidden, even on components that set their own display (buttons, tabs). */
+[hidden] { display: none !important; }
+/* Read by screen readers, not shown: words a sighted reader gets from an icon or the layout. */
+/* A chart's note: the value under the pointer, or the one the arrow keys picked, beside its mark. A chart's script adds it. */
+.dos-chart-read { position: relative; }
+.dos-chart-note {
+  position: absolute;
+  z-index: var(--dos-layer-tooltip);
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(100%, var(--dos-width-menu));
+  padding: var(--dos-space-050) var(--dos-inset-1);
+  border-radius: var(--dos-radius);
+  background: var(--dos-selected);
+  color: var(--dos-on-selected);
+  border: var(--dos-line-width) solid var(--dos-selected);
+  pointer-events: none;
+}
+.dos-chart-note-above { inset-inline: 0; inset-block-end: 100%; display: flex; flex-wrap: wrap; gap: 0 var(--dos-inset-2); width: auto; max-width: none; padding: 0; border: 0; border-radius: 0; color: var(--dos-text); } /* under a finger: a line above the chart, so the finger doesn't hide it */
+.dos-chart-note-above strong { margin-inline-end: var(--dos-space-050); }
+@media (pointer: coarse) {
+  .dos-chart-read.dos-chart-read:not(.dos-linechart-small) { margin-top: var(--dos-line-height); } /* room for that line, so the title above stays in view */
+}
+.dos-chart-touch { touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+.dos-chart-note[hidden] { display: none; }
+.dos-chart-note strong { font-weight: 700; }
+.dos-chart-note span { display: block; }
+/* Many days on a phone: wrap the days and the labels under them in <div class="dos-chart-slide"><div>…</div></div>. Days keep
+   a size to see, the newest show first, and sliding brings the older ones; an edge with more past it fades. Wider, it does nothing. */
+.dos-chart-slide { min-width: 0; }
+@media (max-width: 599px) {
+  .dos-chart-slide { display: flex; flex-direction: row-reverse; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: calc(var(--dos-focus-width) + var(--dos-focus-offset)); margin: calc((var(--dos-focus-width) + var(--dos-focus-offset)) * -1); }
+  .dos-chart-slide::-webkit-scrollbar { display: none; }
+  .dos-chart-slide > * { flex: none; box-sizing: border-box; min-width: 100%; }
+  .dos-chart-slide .dos-chart-touch { touch-action: pan-x pan-y; }
+  @supports (animation-timeline: scroll()) and (mask-image: none) {
+    .dos-chart-slide { animation: dos-chart-more linear both; animation-timeline: scroll(self inline); }
+    .dos-chart-slide:dir(rtl) { animation-name: dos-chart-more-rtl; }
+  }
+}
+@keyframes dos-chart-more {
+  from, 1% { mask-image: linear-gradient(to right, transparent, var(--dos-text) var(--dos-target)); } /* physical: a mask has no logical direction; right to left has its own below */
+  2%, 98% { mask-image: linear-gradient(to right, transparent, var(--dos-text) var(--dos-target) calc(100% - var(--dos-target)), transparent); } /* physical: as above */
+  99%, to { mask-image: linear-gradient(to left, transparent, var(--dos-text) var(--dos-target)); } /* physical: as above */
+}
+@keyframes dos-chart-more-rtl {
+  from, 1% { mask-image: linear-gradient(to left, transparent, var(--dos-text) var(--dos-target)); } /* physical: as above, for right to left */
+  2%, 98% { mask-image: linear-gradient(to right, transparent, var(--dos-text) var(--dos-target) calc(100% - var(--dos-target)), transparent); } /* physical: as above */
+  99%, to { mask-image: linear-gradient(to right, transparent, var(--dos-text) var(--dos-target)); } /* physical: as above */
+}
+.dos-hidden { position: absolute; width: var(--dos-line-width); height: var(--dos-line-width); margin: calc(var(--dos-line-width) * -1); padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* the negative margin keeps its one line inside the page, so a live region at the end of the body adds no scroll */
+/* Print. Paper takes the first light theme (tokens.css). Browsers leave background colours out by default, and much of
+   the system is drawn with them: a tick on its filled box, the main button, the cursor row, chart fills. Left out, a
+   ticked box prints empty and the main button's words vanish, so every colour prints as shown. On a light theme the
+   page itself is white, so this costs no ink. A link can't be followed on paper, so an outside link prints its address. */
+@media print {
+  *, *::before, *::after { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  a[href^="http"]:not([class*="button"])::after { content: " (" attr(href) ")"; color: var(--dos-muted); overflow-wrap: anywhere; }
+}
+/* Motion: what a pointer changes (fill, border, colour, underline) eases in over the fast duration. A system with no
+   [motion] has durations of 0, so it changes at once; so does a device set to reduce motion. */
+:is(.dos-button, .dos-link, .dos-link-go, .dos-chip, .dos-menu-item, .dos-tabs label, .dos-tabs [role="tab"], .dos-segmented label, .dos-sidenav a, .dos-topnav a, .dos-pagination a, .dos-breadcrumbs a, .dos-input, .dos-select, .dos-textarea) {
+  transition-property: background-color, border-color, color, box-shadow, text-decoration-color, opacity;
+  transition-duration: var(--dos-duration-fast);
+  transition-timing-function: var(--dos-ease-standard);
+}
+/* An iPhone zooms the page in when a field with text under 16 px takes focus, so on a touch screen none is. */
+@media (pointer: coarse) {
+  :is(input, select, textarea):not([type="checkbox"], [type="radio"], [type="range"]) { font-size: var(--dos-font-size-field); }
+}
+/* Breadcrumbs: where this page sits, as a path. Parts are split by "\" like a DOS path; the current page is bold ("here"), not inverse: inverse is kept for the one chosen thing on a screen. */
+.dos-breadcrumbs > ol { display: flex; flex-wrap: wrap; align-items: center; list-style: none; margin: 0; padding: 0; }
+.dos-breadcrumbs > ol > li { display: flex; align-items: center; }
+.dos-breadcrumbs > ol > li + li::before { content: var(--dos-mark-crumb) / ""; color: var(--dos-muted); }
+.dos-breadcrumbs > ol > li > a, .dos-breadcrumbs [aria-current="page"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--dos-target);
+  padding: 0 var(--dos-inset-1);
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+}
+.dos-breadcrumbs > ol > li > a:hover, .dos-breadcrumbs > ol > li > a.dos-is-hover { text-decoration: underline; }
+.dos-breadcrumbs > ol > li > a:focus-visible, .dos-breadcrumbs > ol > li > a.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-breadcrumbs [aria-current="page"] { font-weight: 700; }
+/* The first part starts where the page text starts. */
+.dos-breadcrumbs > ol > li:first-child > * { padding-inline-start: 0; }
+/* On touch, a short crumb (C:, Home) is still a whole target wide; the first keeps its words at the page's edge. */
+@media (pointer: coarse) {
+  .dos-breadcrumbs > ol > li > a { min-width: var(--dos-target); justify-content: center; }
+  .dos-breadcrumbs > ol > li:first-child > a { justify-content: flex-start; }
+}
+/* A long path keeps its first level and its last two; the levels between go in a menu behind "…". */
+.dos-breadcrumbs-more { font-weight: 400; }
+/* On a phone: one link back, to the level above. The page's own name is its title, right under it. */
+@media (max-width: 599px) {
+  .dos-breadcrumbs > ol:has(> :nth-child(2)) > li:not(:nth-last-child(2)), .dos-breadcrumbs > ol > li:nth-child(n):nth-last-child(2)::before { display: none; }
+  .dos-breadcrumbs > ol > li:nth-last-child(2) > a { justify-content: flex-start; padding-inline-start: 0; overflow-wrap: anywhere; }
+  .dos-breadcrumbs > ol > li:nth-last-child(2) > a::before {
+    content: "";
+    flex: none;
+    box-sizing: border-box;
+    width: calc(var(--dos-font-size) * 0.5);
+    height: calc(var(--dos-font-size) * 0.5);
+    margin-inline: var(--dos-space-025) var(--dos-gap-icon);
+    border: solid currentColor;
+    border-width: 0 0 calc(var(--dos-line-width) * 1.5) calc(var(--dos-line-width) * 1.5); /* physical: the corner it draws is turned by rotate, and :dir(rtl) turns it the other way */
+    rotate: 45deg;
+  }
+  .dos-breadcrumbs > ol > li:nth-last-child(2) > a:dir(rtl)::before { rotate: 225deg; }
+}
+/* Button: one action. Primary is inverse: the one main action on a screen. Tertiary is words alone. A pressed toggle is "here": bold with the here mark, like a chosen tab. Forced-state classes (.dos-is-*) are for the docs' States grid. */
+.dos-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--dos-gap-icon);
+  min-height: var(--dos-target);
+  padding: 0 var(--dos-pad-control);
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: var(--dos-line-width) solid var(--dos-line);
+  border-radius: var(--dos-radius);
+  font: inherit;
+  text-decoration: none;
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+  cursor: pointer;
+}
+.dos-button:hover, .dos-button.dos-is-hover { text-decoration: underline; border-color: var(--dos-hover); }
+.dos-button:focus-visible, .dos-button.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-button-primary { background: var(--dos-accent, var(--dos-selected)); color: var(--dos-on-accent, var(--dos-on-selected)); border-color: var(--dos-accent, var(--dos-selected)); }
+/* The main action under the pointer: its own hover step (the accent itself where the system has no hue, so it stays inverse). */
+.dos-button-primary:hover, .dos-button-primary.dos-is-hover { background: var(--dos-accent-hover, var(--dos-accent, var(--dos-selected))); color: var(--dos-on-accent-hover, var(--dos-on-accent, var(--dos-on-selected))); border-color: var(--dos-accent-hover, var(--dos-accent, var(--dos-selected))); }
+.dos-button[aria-pressed] { padding: 0 var(--dos-inset-1); gap: 0; }
+.dos-button[aria-pressed]::before { content: var(--dos-mark-here-before) / ""; color: transparent; display: inline-block; }
+.dos-button[aria-pressed]::after { content: var(--dos-mark-here-after) / ""; color: transparent; display: inline-block; }
+.dos-button[aria-pressed="true"] { font-weight: 700; }
+.dos-button[aria-pressed="true"]::before, .dos-button[aria-pressed="true"]::after { color: inherit; }
+.dos-button:disabled, .dos-button.dos-is-disabled {
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-disabled);
+  border: var(--dos-line-width) dashed var(--dos-disabled-line);
+  text-decoration: none;
+  cursor: not-allowed;
+}
+.dos-button-icon { width: var(--dos-target); padding: 0; }
+/* Tertiary: the least weight. Words alone, no box, for the actions people rarely need: Cancel beside a primary, Show more, Edit.
+   It keeps the full target height, so it's as easy to press as any button. Line tabs share this text style. */
+.dos-button-tertiary { border-color: transparent; padding: 0 var(--dos-inset-1); }
+.dos-button-tertiary:hover, .dos-button-tertiary.dos-is-hover { border-color: transparent; }
+.dos-button-tertiary:disabled, .dos-button-tertiary.dos-is-disabled { border-color: transparent; }
+/* Pressed: a key going down. The fill takes the press colour for as long as the pointer or key is down; primary keeps its colour and gains an inner ring. */
+.dos-button:active:not(:disabled), .dos-button.dos-is-press { background: var(--dos-press-fill); color: var(--dos-on-press); text-decoration: none; }
+.dos-button-primary:active:not(:disabled), .dos-button-primary.dos-is-press { background: var(--dos-accent-press, var(--dos-accent, var(--dos-selected))); color: var(--dos-on-accent-press, var(--dos-on-accent, var(--dos-on-selected))); border-color: var(--dos-accent-press, var(--dos-accent, var(--dos-selected))); box-shadow: inset 0 0 0 var(--dos-focus-width) var(--dos-on-accent-press, var(--dos-on-accent, var(--dos-on-selected))); }
+/* Danger: the button that does the risky thing, inside a confirm step or a dialog's answers, never at rest on a page.
+   Where status is told in words, it is the primary button and its verb ("Remove", "Delete") says the risk. */
+.dos-button-danger { background: var(--dos-accent, var(--dos-selected)); color: var(--dos-on-accent, var(--dos-on-selected)); border-color: var(--dos-accent, var(--dos-selected)); }
+.dos-button-danger:active:not(:disabled), .dos-button-danger.dos-is-press { background: var(--dos-accent, var(--dos-selected)); color: var(--dos-on-accent, var(--dos-on-selected)); box-shadow: inset 0 0 0 var(--dos-focus-width) var(--dos-on-accent, var(--dos-on-selected)); }
+/* Where the system has a danger mark ([marks] danger), it sits before the words, so the risky button differs from the
+   main one by a shape as well as its verb. It is drawn, not read: the verb says it. Systems without one draw nothing. */
+.dos-button-danger::before { content: var(--dos-mark-danger) / ""; flex: none; }
+/* Inactive: looks off but can still be focused and pressed, so pressing it can say why it won't run (open a short
+   message, or move to the field that's missing). aria-disabled="true" instead of disabled; the page's own handler
+   does nothing else, and the button script stops it sending a form. */
+.dos-button[aria-disabled="true"]:not([aria-busy="true"]), .dos-button.dos-is-inactive {
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-disabled);
+  border: var(--dos-line-width) dashed var(--dos-disabled-line);
+  box-shadow: none;
+  text-decoration: none;
+  cursor: default;
+}
+.dos-button-tertiary:is([aria-disabled="true"]:not([aria-busy="true"]), .dos-is-inactive) { border-color: transparent; }
+/* Loading: the action is running. The button keeps its place, its width and its focus, and stands still to presses
+   (aria-disabled), with aria-busy. Its words give way to the spinner, in the middle of the same box, so nothing moves;
+   they stay its name for screen readers, and a line beside it with role="status" says what's happening. Under
+   reduced motion the spinner shows one still frame. */
+.dos-button[aria-busy="true"], .dos-button.dos-is-loading { --dos-button-turn: 0.8s; /* one full turn, as in loading */ position: relative; cursor: progress; text-decoration: none; color: transparent; }
+.dos-button-spin { display: none; }
+.dos-button:is([aria-busy="true"], .dos-is-loading) .dos-button-spin {
+  display: block;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--dos-text);
+  font-weight: 700;
+}
+.dos-button:is(.dos-button-primary, .dos-button-danger):is([aria-busy="true"], .dos-is-loading) .dos-button-spin { color: var(--dos-on-accent, var(--dos-on-selected)); }
+.dos-button-spin::before { content: var(--dos-mark-spin-1); animation: dos-button-spin var(--dos-button-turn) linear infinite; }
+@keyframes dos-button-spin {
+  0% { content: var(--dos-mark-spin-1); }
+  25% { content: var(--dos-mark-spin-2); }
+  50% { content: var(--dos-mark-spin-3); }
+  75% { content: var(--dos-mark-spin-4); }
+}
+@media (prefers-reduced-motion: reduce) { .dos-button-spin::before { animation: none; } }
+.dos-button.dos-is-still .dos-button-spin::before { animation: none; }
+/* Held down while loading: nothing changes, as it takes no press. */
+.dos-button:is([aria-busy="true"], .dos-is-loading):is(:hover, .dos-is-hover, :active, .dos-is-press) { color: transparent; box-shadow: none; }
+/* No icon to draw: when the page can't reach icons.svg (or the drawing isn't in it), the button script marks an
+   icon-only button .dos-is-bare and it shows its name in words instead of an empty box. */
+.dos-button-icon.dos-is-bare { width: auto; padding: 0 var(--dos-pad-control); }
+.dos-button-icon.dos-is-bare > .dos-icon { display: none; }
+.dos-button-icon.dos-is-bare::after { content: attr(aria-label); }
+/* button: tabs-tint, from [shape] in the rules. */
+/* With tinted tabs, a pressed toggle sits on the same tint as a chosen tab, with no bracket marks,
+   so a pressed Bold in a toolbar reads like a chosen tab or segment. */
+.dos-button[aria-pressed] { padding: 0 var(--dos-pad-control); gap: var(--dos-gap-icon); }
+.dos-button[aria-pressed]::before, .dos-button[aria-pressed]::after { content: none; }
+.dos-button[aria-pressed="true"] { background: var(--dos-tint); }
+/* Filter chips: a row of toggle buttons that narrow a list, each one on or off, any number at once, with a tertiary
+   Clear all at the end. A chip is "on", like a checkbox, not "here" or chosen: a small square before its word fills
+   in when it's pressed (aria-pressed="true"), and every chip keeps room for its square, so nothing moves. A count after
+   the word, muted, says how many items the chip would show. Unlike a tag, a chip is pressable; unlike segmented, it
+   sets no single value. The optional script flips aria-pressed; without it, render each chip as a link or a submit
+   button that reloads the list with the filter on. Forced-state classes (.dos-is-*) are for the docs' States grid. */
+.dos-chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--dos-space-1) var(--dos-inset-1); margin: 0; padding: 0; }
+/* The list a row of chips narrows starts a small step below it. */
+.dos-chips + * { margin-top: var(--dos-space-1); }
+.dos-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--dos-inset-1);
+  min-height: var(--dos-target);
+  max-width: 100%;
+  padding-block: calc((var(--dos-target) - var(--dos-line-height)) / 2 - var(--dos-line-width)); padding-inline: var(--dos-inset-1) var(--dos-inset-2); /* a word on two lines keeps the same air as one */
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: var(--dos-line-width) solid var(--dos-line);
+  border-radius: var(--dos-radius);
+  font: inherit;
+  text-align: start;
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+  cursor: pointer;
+}
+.dos-chip::before {
+  content: "";
+  flex: none;
+  width: calc(var(--dos-line-height) / 2);
+  height: calc(var(--dos-line-height) / 2);
+  border: var(--dos-line-width) solid var(--dos-text);
+  border-radius: calc(var(--dos-radius) / 2);
+}
+.dos-chip[aria-pressed="true"]::before { background: var(--dos-text); }
+.dos-chip-count { color: var(--dos-muted); }
+.dos-chip:hover, .dos-chip.dos-is-hover { text-decoration: underline; border-color: var(--dos-hover); }
+.dos-chip:focus-visible, .dos-chip.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-chip:disabled, .dos-chip.dos-is-disabled {
+  color: var(--dos-disabled);
+  border: var(--dos-line-width) dashed var(--dos-disabled-line);
+  text-decoration: none;
+  cursor: not-allowed;
+}
+.dos-chip:disabled::before, .dos-chip.dos-is-disabled::before { border-style: dashed; border-color: var(--dos-disabled); }
+.dos-chip:disabled[aria-pressed="true"]::before, .dos-chip.dos-is-disabled[aria-pressed="true"]::before { background: var(--dos-disabled); }
+.dos-chip:active:not(:disabled), .dos-chip.dos-is-press { background: var(--dos-press-fill); color: var(--dos-on-press); text-decoration: none; }
+/* On a phone the chips are one row that slides sideways, so the list starts higher; the last one in view fades. */
+@media (max-width: 599px) {
+  .dos-chips { --dos-ring: calc(var(--dos-focus-width) + var(--dos-focus-offset)); flex-wrap: nowrap; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; scroll-padding-inline: var(--dos-target); padding: var(--dos-ring); margin: calc(var(--dos-ring) * -1); }
+  .dos-chips.dos-chips.dos-chips { margin-inline: calc(var(--dos-ring) * -1); }  /* past an app frame's own margins, so the first chip starts where the title does */
+  .dos-chips::-webkit-scrollbar { display: none; }
+  .dos-chips > * { flex: none; }
+  @supports (animation-timeline: scroll()) and (mask-image: none) {
+    .dos-chips { animation: dos-chips-more linear both; animation-timeline: scroll(self inline); }
+    .dos-chips:dir(rtl) { animation-name: dos-chips-more-rtl; }
+  }
+}
+@keyframes dos-chips-more {
+  from, 98% { mask-image: linear-gradient(to left, transparent, var(--dos-text) var(--dos-target)); } /* physical: a mask has no logical direction; right to left has its own below */
+  99%, to { mask-image: none; }
+}
+@keyframes dos-chips-more-rtl {
+  from, 98% { mask-image: linear-gradient(to right, transparent, var(--dos-text) var(--dos-target)); } /* physical: as above, for right to left */
+  99%, to { mask-image: none; }
+}
+/* Empty: what shows where there's nothing yet: a picture, a title, a line and one action, centred in the space the content
+   will take. The picture is faint cards like the rows to come (.dos-empty-art with .dos-empty-card, -line and -badge), or
+   a small drawing of the subject (-ink, -fill and -gone). Both are aria-hidden: the words carry the meaning. */
+.dos-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--dos-space-1);
+  padding: var(--dos-space-3) var(--dos-inset-2);
+  text-align: center;
+}
+.dos-empty > p { max-width: calc(var(--dos-inset-2) * 20); margin: 0; text-wrap: balance; }
+.dos-empty > .dos-empty-title { font-size: var(--dos-text-title); line-height: var(--dos-text-title-line); font-weight: 700; }
+/* A title and its line sit right together; the button stands a little apart. */
+.dos-empty > .dos-empty-title + p { margin-block-start: calc(var(--dos-space-1) * -1 + var(--dos-space-025)); color: var(--dos-muted); }
+.dos-empty > .dos-empty-title ~ :is(.dos-button, a) { margin-block-start: var(--dos-space-050); }
+.dos-empty-icon { color: var(--dos-muted); }
+.dos-empty-art { display: block; width: calc(var(--dos-inset-2) * 12); max-width: 100%; height: auto; overflow: visible; fill: none; }
+.dos-empty-card { fill: var(--dos-surface, var(--dos-page)); stroke: var(--dos-line); rx: var(--dos-radius-outer); }
+.dos-empty-line { fill: var(--dos-tint); }
+.dos-empty-line:is(rect) { rx: var(--dos-radius); }
+.dos-empty-badge { fill: var(--dos-accent, var(--dos-selected)); stroke: var(--dos-surface, var(--dos-page)); stroke-width: 4; }
+.dos-empty-badge + use { color: var(--dos-on-accent, var(--dos-on-selected)); fill: currentcolor; }
+/* A drawing: solid lines for what's there, the accent for the one thing in it, dashes for what's missing. */
+.dos-empty-ink { stroke: var(--dos-text); stroke-width: 2; }
+.dos-empty-fill { fill: var(--dos-accent, var(--dos-selected)); }
+.dos-empty-gone { stroke: var(--dos-edge); stroke-width: 1.5; stroke-dasharray: 4 5; }
+/* On a phone the action fills the width. */
+@media (max-width: 599px) { .dos-empty > .dos-button:not(.dos-button-icon) { align-self: stretch; justify-content: center; text-align: center; } }
+/* Facts: labelled values in two columns, joined by a dotted leader so the eye can follow the row. */
+.dos-facts { margin: 0; min-width: 0; } /* safe in a grid: its long leader never widens the page */
+.dos-facts > div { display: flex; gap: var(--dos-inset-1); }
+/* The label wraps when it can't fit, so nothing is cut off; the leader fills whatever room is left on its line. A long
+   value wraps rather than squeeze the label below eight characters (or 40% of the row), so it never reads a letter a line. */
+.dos-facts dt { flex: 1 1 0; min-width: min(calc(var(--dos-measure) * 8), 40%); display: flex; color: var(--dos-muted); }
+.dos-facts dt::after { content: var(--dos-mark-leader) / ""; flex: 1 1 0; min-width: 0; overflow: hidden; white-space: nowrap; }
+.dos-facts dd { margin: 0; text-align: end; white-space: nowrap; }
+/* On a narrow screen a long value may wrap too, rather than push the page sideways. */
+@media (max-width: 760px) { .dos-facts dd { white-space: normal; } }
+/* Progress as a value (the bar, then its figure): on a narrow screen the bar takes ten cells, half its width, so the
+   label keeps room to be read. */
+@media (max-width: 760px) { .dos-facts dd > .dos-progress { --dos-cells: 10; } }
+/* Figures take one width each, so numbers line up down a column and don't shift as they change. */
+.dos-facts { font-variant-numeric: tabular-nums; }
+/* Change links (a summary list, to check answers or a bill before going on): a last <dd class="dos-facts-action"> in a
+   row holds a link back to where that value is set, with hidden words that name the row ("Change<span class="dos-hidden">
+   payee</span>"), so each link makes sense on its own in a list of links. The facts then lay out in three columns, so
+   values and links line up down the list, and a row with no link leaves its last column empty. A value not given yet is
+   a link to its question, in the value's place. A link in a value, or a Change link, has a target a full row high, over the row's padding. */
+.dos-facts:has(.dos-facts-action) { display: grid; grid-template-columns: minmax(min(calc(var(--dos-measure) * 8), 40%), 1fr) minmax(0, auto) auto; column-gap: 0; }
+.dos-facts:has(.dos-facts-action) > div { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: 0; align-items: baseline; }
+.dos-facts .dos-facts-action { grid-column: 3; min-width: 0; padding-inline-start: var(--dos-inset-1); }
+/* The value keeps to its column's end, so figures still line up; where the system joins label and value with a leader,
+   the leader runs on up to the value, across the column's edge. */
+.dos-facts:has(.dos-facts-action) > div > dd:not(.dos-facts-action) { display: flex; justify-content: flex-end; padding-inline-start: var(--dos-inset-1); }
+.dos-facts:has(.dos-facts-action) > div > dd:not(.dos-facts-action)::before { content: var(--dos-mark-leader) / ""; flex: 1 1 0; min-width: 0; contain: inline-size; /* adds no width to the column */ margin-inline: calc(var(--dos-inset-1) * -1) var(--dos-inset-1); overflow: hidden; white-space: nowrap; color: var(--dos-muted); }
+.dos-facts dd > a { position: relative; display: inline-block; }
+/* The way back to a value is a pencil; its hidden words name the row. */
+.dos-facts .dos-facts-edit { color: var(--dos-muted); text-decoration: none; }
+.dos-facts .dos-facts-edit:hover, .dos-facts .dos-facts-edit.dos-is-hover { color: var(--dos-text); }
+.dos-facts .dos-facts-edit:focus-visible, .dos-facts .dos-facts-edit.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-facts .dos-facts-edit::before { min-width: var(--dos-target); inset-inline: auto calc(var(--dos-gap-tight) / -2); } /* reaches inwards, so the page never scrolls for it */
+.dos-facts dd > a::before { content: ""; position: absolute; inset-block: calc((var(--dos-line-height) - var(--dos-target)) / 2); inset-inline: calc(var(--dos-gap-tight) / -2); }
+/* Field: a label, one control, help text and an error message, stacked one row apart.
+   The label wraps the control, so it is linked without ids. Help and error are linked with aria-describedby.
+   A group of checkboxes or radios is a fieldset with the label as its legend. */
+.dos-field { display: grid; justify-items: start; margin: 0; padding: 0; border: 0; min-width: 0; }
+.dos-field + .dos-field { margin-top: var(--dos-space-2); }
+.dos-field > label:not(.dos-checkbox, .dos-radio, .dos-switch) { display: grid; gap: var(--dos-gap-tight); justify-self: stretch; cursor: pointer; }
+/* A label on its own line, with its control after it (a password box, a search box, a stepper, a drop area), keeps the
+   same gap as one that wraps its control. */
+.dos-field > label:not(:has(input, select, textarea)):not(:last-child), .dos-field > :is(p, span).dos-field-label:not(:last-child) { margin-block-end: var(--dos-gap-tight); }
+/* A group's question keeps the same gap over its choices. The ones left out bring the gap themselves. */
+.dos-field > legend:not(:has(+ :is(.dos-listbox, .dos-choicecards, .dos-multiselect-options[hidden]))) { margin-block-end: var(--dos-gap-tight); }
+.dos-field-label { padding: 0; text-underline-offset: calc(var(--dos-line-width) * 3); }
+.dos-field > label:hover .dos-field-label, .dos-field > label.dos-is-hover .dos-field-label { text-decoration: underline; }
+.dos-field > label:has(:disabled) { color: var(--dos-disabled); cursor: not-allowed; }
+.dos-field > label:has(:disabled) .dos-field-label { text-decoration: none; }
+.dos-field-help { margin: var(--dos-gap-tight) 0 0; color: var(--dos-muted); }
+.dos-field-error { margin: var(--dos-gap-tight) 0 0; color: var(--dos-text); }
+/* The icon hangs before the words, so a second line starts under them. */
+:is(.dos-field-error, .dos-field-warning):has(> .dos-icon) { padding-inline-start: calc(var(--dos-icon-16) + var(--dos-gap-icon)); }
+:is(.dos-field-error, .dos-field-warning) > .dos-icon { margin-inline: calc((var(--dos-icon-16) + var(--dos-gap-icon)) * -1) var(--dos-gap-icon); }
+/* Warning: something worth a second look that doesn't stop the form, such as an unusual value. Same place and shape as an
+   error, with its own icon and hidden leading word; the control is not marked invalid, so it can still be sent. */
+.dos-field-warning { margin: var(--dos-gap-tight) 0 0; color: var(--dos-text); }
+/* Count: how many characters are left, under an input or textarea with a limit. Plain words without scripts ("Up to 80
+   characters"); the field script counts as people type, and tells screen readers once they pause. Past the limit it
+   says how many too many, in bold, and the form's own check decides what happens. */
+.dos-field-count { margin: var(--dos-gap-tight) 0 0; color: var(--dos-muted); font-variant-numeric: tabular-nums; }
+.dos-field-count.dos-is-over { color: var(--dos-text); font-weight: 700; }
+/* Type role: text-small. */
+.dos-field-help, .dos-field-count { font-size: var(--dos-text-small); line-height: var(--dos-text-small-line); }
+/* On a phone the button that sends the form fills the width. */
+@media (max-width: 599px) { .dos-field > .dos-button-primary { justify-self: stretch; justify-content: center; text-align: center; } }
+/* field: rows-tight, from [shape] in the rules. */
+/* [shape] rows = "tight" (DOS): a read-only value in a field reads as a fact, as in facts: the label, a dotted leader
+   ([marks] leader) and the value on one row, so a form shown back for checking reads like a listing. */
+.dos-field:has(> label:has(> .dos-input[readonly], > :is(.dos-input-affix, .dos-stepper, .dos-password) > input[readonly])) { width: 100%; min-width: 0; } /* the long leader never widens what holds it */
+.dos-field > label:has(> .dos-input[readonly], > :is(.dos-input-affix, .dos-stepper, .dos-password) > input[readonly]) { min-width: 0; display: flex; align-items: baseline; gap: var(--dos-inset-1); }
+.dos-field > label:has(> .dos-input[readonly], > :is(.dos-input-affix, .dos-stepper, .dos-password) > input[readonly]) > .dos-field-label { flex: 1 1 0; min-width: 0; display: flex; }
+.dos-field > label:has(> .dos-input[readonly], > :is(.dos-input-affix, .dos-stepper, .dos-password) > input[readonly]) > .dos-field-label::after { content: var(--dos-mark-leader) / ""; flex: 1 1 0; min-width: 0; overflow: hidden; white-space: nowrap; }
+.dos-field > label:has(> .dos-input[readonly], > :is(.dos-input-affix, .dos-stepper, .dos-password) > input[readonly]) > :not(.dos-field-label) { flex: 0 1 auto; width: auto; max-width: 60%; border-bottom-color: transparent; }
+.dos-field > label:has(> .dos-input[readonly], > :is(.dos-input-affix, .dos-stepper, .dos-password) > input[readonly]) input[readonly] { field-sizing: content; width: auto; min-width: var(--dos-inset-1); text-align: end; border-bottom-color: transparent; }
+.dos-field > label:has(> .dos-input[readonly], > :is(.dos-input-affix, .dos-stepper, .dos-password) > input[readonly]) > .dos-input-affix > :first-child { padding-inline-start: 0; }
+/* Icon: a drawing from the system's icons.svg, in the text colour. Size it with .dos-icon-<px>; the default is one row.
+   Small sizes get an outline (stroke) so no line draws thinner than the rules' min-line. */
+.dos-icon {
+  --dos-icon-size: var(--dos-icon-text);
+  --dos-icon-thicken: 0;
+  display: inline-block;
+  flex: none;
+  width: var(--dos-icon-size);
+  height: var(--dos-icon-size);
+  vertical-align: middle;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: var(--dos-icon-thicken);
+  stroke-linejoin: miter;
+  overflow: visible;
+}
+
+/* Icon sizes, from [icons] sizes in the rules. */
+.dos-icon-12{--dos-icon-size:var(--dos-icon-12);--dos-icon-thicken:var(--dos-icon-12-thicken)}
+.dos-icon-16{--dos-icon-size:var(--dos-icon-16);--dos-icon-thicken:var(--dos-icon-16-thicken)}
+.dos-icon-24{--dos-icon-size:var(--dos-icon-24);--dos-icon-thicken:var(--dos-icon-24-thicken)}
+.dos-icon-32{--dos-icon-size:var(--dos-icon-32);--dos-icon-thicken:var(--dos-icon-32-thicken)}
+.dos-icon-48{--dos-icon-size:var(--dos-icon-48);--dos-icon-thicken:var(--dos-icon-48-thicken)}
+/* Input: one line of text. Invalid adds a solid bar down the left edge, never a colour of its own;
+   the field's error message says what is wrong. Forced-state classes (.dos-is-*) are for the docs' States grid. */
+.dos-input {
+  width: 100%;
+  min-width: 0;
+  height: var(--dos-target);
+  padding: 0 var(--dos-pad-field);
+  margin: 0;
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: var(--dos-line-width) solid var(--dos-edge);
+  border-radius: var(--dos-radius);
+  font: inherit;
+}
+.dos-input::placeholder { color: var(--dos-muted); opacity: 1; }
+.dos-input:focus-visible, .dos-input.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-input:hover, .dos-input.dos-is-hover { border-color: var(--dos-hover); }
+/* Invalid: a solid bar down the left edge, so it never looks like focus (an outline) or hover (a darker border). */
+.dos-input[aria-invalid="true"], .dos-input.dos-is-invalid { box-shadow: inset calc(var(--dos-line-width) * 4) 0 0 var(--dos-text); }
+.dos-input:disabled, .dos-input.dos-is-disabled { color: var(--dos-disabled); border-style: dashed; border-color: var(--dos-disabled-line); cursor: not-allowed; }
+/* Read-only: the value is shown, can be selected and copied, and still takes focus, but can't be changed. The box goes,
+   leaving the value on a rule like a filled-in form, so it reads as an answer rather than a field. Text keeps full contrast;
+   a disabled field is the one that fades. */
+.dos-input[readonly], .dos-input.dos-is-readonly { background: transparent; border-color: transparent; border-bottom-color: var(--dos-line); border-radius: 0; padding-inline: 0; cursor: default; }
+.dos-input[readonly]:hover, .dos-input.dos-is-readonly:hover { border-color: transparent; border-bottom-color: var(--dos-line); }
+/* Affix: a fixed unit or currency inside the same one-line box as its input, before or after the value, such as
+   "€" or "MB". The wrapper draws the box, so there is one box, not a box in a box; the input inside has no border of
+   its own. The affix is plain text outside the input: it isn't part of the value, can't be selected or typed over,
+   and a press on it still lands in the input (the field's label wraps both). It is hidden from screen readers, so
+   say the unit in the label (in words, with .dos-hidden if the box already shows it). Any one-line input can take one.
+   The box takes the input's states: hover darkens the border, focus is the outline, invalid the left bar,
+   disabled the dashed line. Forced-state classes (.dos-is-*) are for the docs' States grid. */
+.dos-input-affix {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--dos-target);
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: var(--dos-line-width) solid var(--dos-edge);
+  border-radius: var(--dos-radius);
+  cursor: text;
+}
+/* input.dos-input outranks the input's own focus and invalid rules. */
+.dos-input-affix > input, .dos-input-affix > input.dos-input {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  height: auto;
+  min-height: var(--dos-target);
+  margin-block: calc(var(--dos-line-width) * -1); /* over the border, so a touch has the whole height */
+  align-self: stretch;
+  padding: 0 var(--dos-inset-1);
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  outline: none;
+}
+.dos-input-affix-text { flex: none; color: var(--dos-muted); white-space: nowrap; user-select: none; -webkit-user-select: none; }
+.dos-input-affix-text:first-child { padding-inline-start: var(--dos-inset-1); }
+.dos-input-affix-text:last-child { padding-inline-end: var(--dos-inset-1); }
+.dos-input-affix:hover, .dos-input-affix.dos-is-hover { border-color: var(--dos-hover); }
+.dos-input-affix:has(input:focus-visible), .dos-input-affix:has(.dos-is-focus) {
+  outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text));
+  outline-offset: var(--dos-focus-offset);
+}
+.dos-input-affix:has([aria-invalid="true"]), .dos-input-affix:has(.dos-is-invalid) { box-shadow: inset calc(var(--dos-line-width) * 4) 0 0 var(--dos-text); }
+.dos-input-affix:has(:disabled) { border-style: dashed; border-color: var(--dos-disabled-line); cursor: not-allowed; }
+.dos-input-affix:has(:disabled) > input { color: var(--dos-disabled); cursor: not-allowed; }
+/* Read-only: as a read-only input, the box goes and the value with its unit sits on a rule; it can still be focused,
+   selected and copied. */
+.dos-input-affix:has(> input[readonly]), .dos-input-affix.dos-is-readonly { background: transparent; border-color: transparent; border-bottom-color: var(--dos-line); border-radius: 0; cursor: default; }
+.dos-input-affix:has(> input[readonly]) > :first-child { padding-inline-start: 0; }
+.dos-input-affix:has(> input[readonly]) > :last-child { padding-inline-end: 0; }
+/* Fixed words on the tint, such as the start of a web address: they read as already filled in. */
+.dos-input-affix-fixed { align-self: stretch; display: flex; align-items: center; max-width: 60%; padding-inline: var(--dos-inset-1); background: var(--dos-tint); color: var(--dos-text); overflow-wrap: anywhere; }
+.dos-input-affix-fixed:first-child { border-start-start-radius: calc(var(--dos-radius) - var(--dos-line-width)); border-end-start-radius: calc(var(--dos-radius) - var(--dos-line-width)); }
+/* An icon before the value says what kind it is, such as an envelope for an email address. */
+.dos-input-affix > .dos-icon { flex: none; margin-inline-start: var(--dos-inset-1); color: var(--dos-muted); pointer-events: none; }
+/* Clear, inside the box at its end. It starts hidden; input.js shows it while there is something to clear. */
+.dos-input-clear { flex: none; display: inline-flex; align-items: center; justify-content: center; align-self: stretch; width: var(--dos-target); margin: 0; padding: 0; background: none; color: var(--dos-text); border: 0; border-radius: var(--dos-radius); cursor: pointer; }
+.dos-input-clear[hidden] { display: none; }
+.dos-input-clear:hover, .dos-input-clear.dos-is-hover { background: var(--dos-tint); }
+/* A button joined to the end, for one short value sent on its own, such as a voucher. One box, split by a rule. */
+.dos-input-affix > .dos-button { flex: 0 1 auto; align-self: stretch; min-width: 0; max-width: 60%; overflow-wrap: anywhere; min-height: 0; height: auto; margin: 0; border: 0; border-inline-start: var(--dos-line-width) solid var(--dos-edge); border-radius: 0; border-start-end-radius: calc(var(--dos-radius) - var(--dos-line-width)); border-end-end-radius: calc(var(--dos-radius) - var(--dos-line-width)); }
+:is(.dos-input-clear, .dos-input-affix > .dos-button):is(:focus-visible, .dos-is-focus) { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: calc((var(--dos-line-width) + var(--dos-focus-width) * 2) * -1); }
+/* The two fill the box inside its border; the border counts as part of the press, so each is still a whole target. */
+:is(.dos-input-clear, .dos-input-affix > .dos-button) { position: relative; }
+:is(.dos-input-clear, .dos-input-affix > .dos-button)::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--dos-line-width) * -1); }
+/* Key: the keys of a shortcut, in a <kbd>. One box per shortcut ("Ctrl+O", not three boxes), one row high, so it sits
+   in a line of text without pushing the lines apart, and in a menu or command row beside the label. Keys are set
+   in the system's own text, a step smaller where it has smaller sizes, as most systems do: a key is a label, not code.
+   The box is a single line in the line colour, at least as wide as it is tall; on an inverse row it takes the row's
+   text colour, so it still shows. */
+.dos-kbd {
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: var(--dos-line-height);
+  height: var(--dos-line-height);
+  padding: 0 var(--dos-space-075);
+  border: var(--dos-line-width) solid var(--dos-line);
+  border-radius: var(--dos-radius);
+  color: inherit;
+  font: inherit;
+  font-size: var(--dos-text-xs);
+  text-align: center;
+  line-height: calc(var(--dos-line-height) - var(--dos-line-width) * 2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: top;
+}
+/* Beside a label in a row (menu, command) it never wraps and sits at the end. It keeps its width; only when the row runs out of room does it narrow, to its ellipsis. */
+.dos-kbd-end { flex: 0 1 auto; min-width: 0; margin-inline-start: auto; }
+/* On an inverse (chosen) row the line colour would vanish into it: use the row's own text colour. */
+:is(.dos-is-chosen, [aria-current="true"]) .dos-kbd { border-color: currentColor; }
+/* Link: goes somewhere. Inline links sit in running text with a dotted underline, so they show without colour;
+   hover makes the line solid. A standalone link (.dos-link-go) ends in an arrow and is big enough to touch. */
+.dos-link, .dos-link-go {
+  color: inherit;
+  text-decoration-thickness: var(--dos-line-width);
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+}
+.dos-link { text-decoration-line: underline; text-decoration-style: dotted; }
+.dos-link-go {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--dos-gap-icon);
+  min-height: var(--dos-target);
+  text-decoration-line: none;
+}
+.dos-link:hover, .dos-link.dos-is-hover, .dos-link-go:hover, .dos-link-go.dos-is-hover { text-decoration-line: underline; text-decoration-style: solid; }
+.dos-link:focus-visible, .dos-link.dos-is-focus, .dos-link-go:focus-visible, .dos-link-go.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-link:not([href]), .dos-link.dos-is-disabled, .dos-link-go:not([href]), .dos-link-go.dos-is-disabled {
+  color: var(--dos-disabled);
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  cursor: not-allowed;
+}
+/* List: rows read down, split by single rules and no outer box, so it can sit in a panel.
+   A row has a main line, an optional muted second line and at most one action. The selected row is inverse. */
+.dos-list { margin: 0; padding: 0; list-style: none; }
+.dos-list > li {
+  display: flex;
+  align-items: center;
+  gap: var(--dos-inset-2);
+  padding: var(--dos-space-1) var(--dos-inset-1);
+}
+/* In a panel, a dialog or a sheet the rows reach out by their own inset, into the box's padding, so the row text
+   lines up with the title and the text above and below it, while the cursor row keeps its room around the words. */
+:is(.dos-panel, .dos-panel > .dos-stack, .dos-dialog, .dos-sheet-body) > .dos-list { margin-inline: calc(var(--dos-inset-1) * -1); }
+.dos-list > li + li { border-top: var(--dos-line-width) solid var(--dos-line); }
+.dos-list-text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.dos-list-main, .dos-list-sub { overflow-wrap: anywhere; }
+/* A long name wraps, so the end that tells two rows apart (a number, an extension, who gets paid) is never cut.
+   .dos-list-clip keeps each line to one row, cut with an ellipsis, for dense lists where every name is short. */
+.dos-list-clip :is(.dos-list-main, .dos-list-sub) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; overflow-wrap: normal; }
+.dos-list-sub { color: var(--dos-muted); }
+.dos-list > li[aria-current="true"] { background: var(--dos-selected); color: var(--dos-on-selected); border-radius: var(--dos-radius); }
+.dos-list > li[aria-current="true"] .dos-list-sub { color: var(--dos-on-selected); }
+/* The action fills the target height but takes no extra room: the row's own padding is its overflow. */
+.dos-list-action {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--dos-inset-1);
+  flex: none;
+  max-width: 50%;
+  min-height: var(--dos-target);
+  margin: calc(var(--dos-space-1) * -1) 0;
+  padding: 0 var(--dos-inset-1);
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+  cursor: pointer;
+}
+.dos-list-action:hover, .dos-list-action.dos-is-hover { text-decoration: underline; }
+.dos-list-action:focus-visible, .dos-list-action.dos-is-focus { outline: var(--dos-line-width) solid currentColor; outline-offset: calc(var(--dos-line-width) * -1); }
+.dos-list-action:disabled, .dos-list-action.dos-is-disabled {
+  color: var(--dos-disabled);
+  text-decoration: underline dashed;
+  cursor: not-allowed;
+}
+.dos-list-action:active:not(:disabled), .dos-list-action.dos-is-press { background: var(--dos-press-fill); color: var(--dos-on-press); text-decoration: none; }
+/* Figures take one width each, so numbers line up down a column and don't shift as they change. */
+.dos-list { font-variant-numeric: tabular-nums; }
+/* Compact: data-density="compact" on the list or round it. Rows lose their padding down to what is left of the compact
+   target round one line, and the action comes down to the compact target. On touch the action is the touch size
+   again, so a row with an action grows to it; a row without one stays tight. */
+.dos-list > li:is([data-density="compact"] *) { padding-block: var(--dos-pad-compact); }
+.dos-list-action:is([data-density="compact"] *) { min-height: var(--dos-target-compact); margin-block: calc(var(--dos-pad-compact) * -1); }
+/* On touch, an action that is only an icon is still a whole target wide. */
+@media (pointer: coarse) {
+  .dos-list-action { min-width: var(--dos-target); justify-content: center; }
+}
+/* The word someone searched for, marked in the rows it found. */
+.dos-list mark { border-radius: var(--dos-radius); background: var(--dos-tint); color: inherit; font-weight: 700; }
+/* A small picture before the words (.dos-list-image), and one short value at the row's end (.dos-list-value), such as a price. */
+.dos-list-image { display: block; flex: none; box-sizing: border-box; width: calc(var(--dos-target) * 1.25); height: calc(var(--dos-target) * 1.25); border-radius: var(--dos-radius); background: var(--dos-tint); color: var(--dos-text); object-fit: contain; }
+.dos-list > li:has(.dos-list-image), .dos-split-row:has(.dos-list-image) { gap: var(--dos-inset-1); }
+.dos-list-value { flex: none; text-align: end; }
+/* Menu: a button that opens a short list of actions. Built on <details>, so it opens and closes without scripts.
+   The open button is inverse; the list is one single-line box on the page colour, no shadow.
+   .dos-is-open lays the open list in the flow, for the docs' States grid. */
+.dos-menu { --dos-menu-layer: var(--dos-layer-dropdown); position: relative; display: inline-block; max-width: 100%; }
+.dos-menu > summary { list-style: none; }
+.dos-menu > summary::-webkit-details-marker { display: none; }
+.dos-menu[open] > summary { background: var(--dos-selected); color: var(--dos-on-selected); border-color: var(--dos-selected); }
+.dos-menu-list {
+  position: absolute;
+  z-index: var(--dos-menu-layer);
+  top: 100%;
+  inset-inline-start: 0;
+  width: max-content;
+  max-width: var(--dos-width-menu);
+  margin: calc(var(--dos-line-width) * -1) 0 0;
+  padding: 0;
+  list-style: none;
+  --dos-surface: var(--dos-overlay, var(--dos-raised, var(--dos-page))); /* an overlay: what's inside takes the overlay grey (raised, unless the system lifts overlays a step) */
+  box-shadow: var(--dos-shadow-mid);
+  background: var(--dos-surface, var(--dos-page));
+  border: var(--dos-line-width) solid var(--dos-line);
+}
+/* Under its button the list is at least as wide as the button. A list a page places itself (on <body>, by script, at a
+   block or the pointer) has no button to match, so it keeps to its items' width. */
+.dos-menu > .dos-menu-list { min-width: 100%; }
+/* On a phone the list keeps clear of the screen's far edge, since its button may not sit at the near one. */
+@media (max-width: 599px) {
+  .dos-menu { --dos-menu-up: 1; } /* menu.js reads this: a pressed menu rises from the bottom instead */
+  .dos-menu-list { max-width: calc(var(--dos-inset-2) * 14); }
+}
+.dos-menu-end .dos-menu-list { inset-inline-start: auto; inset-inline-end: 0; }
+/* A closed menu's list takes no room at all, so a long one can't widen the page while it is shut. */
+.dos-menu:not([open]) .dos-menu-list { display: none; }
+.dos-menu.dos-is-open .dos-menu-list { position: static; width: auto; }
+.dos-menu-item {
+  display: flex;
+  align-items: center;
+  gap: var(--dos-gap-icon);
+  width: 100%;
+  min-height: var(--dos-target);
+  padding: 0 var(--dos-pad-control);
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: 0;
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+  cursor: pointer;
+}
+.dos-menu-item > span { min-width: 0; overflow-wrap: anywhere; }
+.dos-menu-item:hover, .dos-menu-item.dos-is-hover { text-decoration: underline; }
+.dos-menu-item:focus-visible, .dos-menu-item.dos-is-focus { outline: var(--dos-line-width) solid var(--dos-text); outline-offset: calc(var(--dos-line-width) * -3); }
+.dos-menu-item:disabled, .dos-menu-item.dos-is-disabled { color: var(--dos-disabled); text-decoration: none; cursor: not-allowed; }
+.dos-menu-list > li[role="separator"] { border-top: var(--dos-line-width) dashed var(--dos-line); }
+.dos-menu-item:active:not(:disabled), .dos-menu-item.dos-is-press { background: var(--dos-press-fill); color: var(--dos-on-press); text-decoration: none; }
+/* Groups: a short heading in the muted colour names a few items that belong together, such as "Sort by". The items
+   sit in their own list (role="group", named by the heading), so a screen reader says the name on the way in. */
+.dos-menu-group { margin: 0; padding: 0; list-style: none; }
+.dos-menu-heading { display: block; padding: var(--dos-space-050) var(--dos-pad-control) 0; color: var(--dos-muted); }
+/* A tick: role="menuitemcheckbox" turns one thing on or off, role="menuitemradio" picks one of a group; aria-checked
+   says which. The system's own marks draw it, in a column every item in the list keeps, so the words line up. */
+.dos-menu-item:is([role="menuitemcheckbox"], [role="menuitemradio"])::before { content: var(--dos-mark-tick) / ""; flex: none; width: var(--dos-icon-text); color: transparent; text-align: center; }
+.dos-menu-item[role="menuitemradio"]::before { content: var(--dos-mark-dot) / ""; }
+.dos-menu-item[aria-checked="true"]::before { color: inherit; }
+.dos-menu-list:has([aria-checked]) .dos-menu-item:not([aria-checked])::before { content: ""; flex: none; width: var(--dos-icon-text); }
+/* A risky action, such as Delete. Where status is in words, it is set in bold and its words say what is lost. */
+.dos-menu-item-danger { font-weight: 700; }
+/* The danger mark, where the system has one, leads the row (in the tick column when the list has one), so a risky
+   item differs by a shape as well as its words. */
+.dos-menu-item-danger::before, .dos-menu-list .dos-menu-item.dos-menu-item-danger:not([aria-checked])::before { content: var(--dos-mark-danger) / ""; flex: none; }
+/* A shortcut at the end of an item, in the key's look (<kbd class="dos-kbd dos-kbd-end">); on a pressed row it takes the row's text colour. */
+.dos-menu-item:has(> .dos-kbd-end) { gap: var(--dos-space-2); }
+.dos-menu-item:active:not(:disabled) .dos-kbd, .dos-menu-item.dos-is-press .dos-kbd { border-color: currentColor; }
+/* An access letter: one letter of an item's word, underlined (<span><u class="dos-menu-key">O</u>pen</span>: the span keeps the word whole). With components.js, pressing it picks the item. */
+.dos-menu-key { text-decoration: underline; text-decoration-thickness: var(--dos-line-width); text-underline-offset: calc(var(--dos-line-width) * 3); }
+/* Compact: data-density="compact" on the menu or round it brings each item down to the compact target (in DOS one
+   line); the button that opens it keeps its size. On touch the items are the touch size again. */
+.dos-menu-item:is([data-density="compact"] *) { min-height: var(--dos-target-compact); }
+/* From the bottom: on a phone menu.js opens the list as a sheet at the foot of the screen (.dos-menu-up), over a veil,
+   full width and near the thumb. Its head says what the actions are for and can be pulled down; a press on the veil,
+   Escape or running an item closes it too. It is drawn over everything, so no box it sits in can cut it off. Without
+   the script the list opens under its button, as on a wide screen. With .dos-is-open it lies in the flow, for the docs. */
+.dos-menu-up.dos-menu-up.dos-menu-up > .dos-menu-list.dos-menu-list {
+  position: fixed;
+  inset: auto 0 0;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  max-height: 80dvh;
+  margin: 0;
+  padding: 0 0 calc(var(--dos-space-1) + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  color: var(--dos-text);
+  border: 0;
+  border-top: var(--dos-line-width) solid var(--dos-line);
+  border-radius: 0;
+  border-start-start-radius: var(--dos-radius-outer); border-start-end-radius: var(--dos-radius-outer);
+  box-shadow: var(--dos-shadow-high);
+  transition: translate var(--dos-duration-fast) var(--dos-ease-exit);
+}
+.dos-menu-up > .dos-menu-list:popover-open { animation: dos-menu-rise var(--dos-duration-moderate) var(--dos-ease-enter); }
+@keyframes dos-menu-rise { from { transform: translateY(100%); } }
+@media (prefers-reduced-motion: reduce) { .dos-menu-up > .dos-menu-list:popover-open { animation: none; } }
+.dos-menu-up > .dos-menu-list::backdrop {
+  background: repeating-conic-gradient(var(--dos-page) 0 25%, transparent 0 50%) 0 0 / calc(var(--dos-line-width) * 2) calc(var(--dos-line-width) * 2);
+}
+.dos-menu-head {
+  position: sticky;
+  top: 0;
+  padding: calc(var(--dos-space-1) / 2 + var(--dos-line-width) * 4 + var(--dos-icon-16)) var(--dos-pad-control) var(--dos-space-050); /* 16 px under the handle, in every system */
+  background: var(--dos-overlay, var(--dos-raised, var(--dos-page)));
+  color: var(--dos-muted);
+  overflow-wrap: anywhere;
+  touch-action: none;
+  user-select: none;
+}
+.dos-menu-head::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--dos-space-1) / 2);
+  inset-inline: 0;
+  width: var(--dos-space-3);
+  margin-inline: auto;
+  border-top: calc(var(--dos-line-width) * 4) solid var(--dos-edge);
+  border-radius: var(--dos-radius);
+}
+.dos-menu-up.dos-menu-up.dos-menu-up.dos-is-open > .dos-menu-list.dos-menu-list { position: relative; inset: auto; box-shadow: none; }
+.dos-menu-up.dos-is-open > summary { display: none; }
+/* Keys are for people with a keyboard: on a touch screen the rows leave them out. */
+@media (pointer: coarse) { .dos-menu-item > .dos-kbd { display: none; } }
+/* Page header: the top of a page. Breadcrumbs, then the title and a one-line description on the left with the page's
+   actions on the right, then optional tabs. The actions are plain or tertiary buttons and at most one primary;
+   extra ones go in a menu at the end. On a narrow screen the actions drop under the title.
+   .dos-is-narrow shows the narrow look anywhere, for the docs. */
+.dos-pageheader { display: flex; flex-direction: column; gap: var(--dos-space-1); }
+.dos-pageheader-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--dos-space-1) var(--dos-inset-2);
+}
+.dos-pageheader-text { flex: 1 1 calc(var(--dos-inset-2) * 12); min-width: 0; }
+.dos-pageheader-title { font-weight: 700; text-transform: var(--dos-title-case); overflow-wrap: anywhere; }
+.dos-pageheader-about { color: var(--dos-muted); }
+.dos-pageheader-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--dos-gap-tight) var(--dos-inset-1); }
+/* Tabs under the header sit on its foot, the full width. */
+.dos-pageheader > .dos-tabs { align-self: stretch; }
+.dos-pageheader.dos-is-narrow .dos-pageheader-main { flex-direction: column; align-items: stretch; }
+.dos-pageheader.dos-is-narrow .dos-pageheader-text { flex: none; }
+@media (max-width: 760px) {
+  .dos-pageheader .dos-pageheader-main { flex-direction: column; align-items: stretch; }
+  .dos-pageheader .dos-pageheader-text { flex: none; }
+}
+/* Type role: text-heading. */
+.dos-pageheader-title { font-size: var(--dos-text-heading); line-height: var(--dos-text-heading-line); }
+/* On a phone the actions fill the row under the title, so the main one is easy to hit. */
+@media (max-width: 599px) {
+  .dos-pageheader-actions:has(> .dos-button:not(.dos-button-icon)) { flex: 1 1 100%; }
+  .dos-pageheader-actions > .dos-button:not(.dos-button-icon) { flex: 1 1 40%; justify-content: center; text-align: center; }
+}
+/* A More menu stays on the actions' row, at the end, rather than dropping under it. */
+@media (max-width: 599px) {
+  .dos-pageheader-actions:has(> .dos-menu) { flex-wrap: nowrap; align-items: stretch; }
+  .dos-pageheader-actions:has(> .dos-menu) > .dos-button:not(.dos-button-icon) { flex: 1 1 0; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+}
+/* Radio: one choice from a short list, all shown. Native radios inside their labels, grouped in a fieldset.
+   Square like everything else; the chosen one has a solid square in the middle ("on"), so it never reads as a tick.
+   Forced-state classes (.dos-is-*) on the label are for the docs' States grid. */
+.dos-radio {
+  display: flex;
+  align-items: flex-start; /* the mark stays on the first line */
+  gap: var(--dos-inset-1);
+  min-height: var(--dos-target);
+  padding-block: calc((var(--dos-target) - var(--dos-line-height)) / 2); /* a label on two lines keeps the same air as one */
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+  cursor: pointer;
+}
+.dos-radio input {
+  appearance: none;
+  flex: none;
+  width: var(--dos-line-height);
+  height: var(--dos-line-height);
+  margin: 0;
+  background: var(--dos-surface, var(--dos-page));
+  border: var(--dos-line-width) solid var(--dos-text);
+  border-radius: var(--dos-radius);
+  cursor: inherit;
+}
+.dos-radio input:checked { box-shadow: inset 0 0 0 calc(var(--dos-line-height) / 4) var(--dos-surface, var(--dos-page)); background: var(--dos-text); }
+.dos-radio:hover, .dos-radio.dos-is-hover { text-decoration: underline; }
+.dos-radio input:focus-visible, .dos-radio.dos-is-focus input { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-radio:has(:disabled), .dos-radio.dos-is-disabled { color: var(--dos-disabled); text-decoration: none; cursor: not-allowed; }
+.dos-radio input:disabled, .dos-radio.dos-is-disabled input { background: var(--dos-surface, var(--dos-page)); border: var(--dos-line-width) dashed var(--dos-disabled-line); box-shadow: none; }
+.dos-radio input:disabled:checked, .dos-radio.dos-is-disabled input:checked { background: var(--dos-disabled); box-shadow: inset 0 0 0 calc(var(--dos-line-height) / 4) var(--dos-surface, var(--dos-page)); }
+/* Search field: a search box inside a form with role="search"; Enter sends the form. The search icon sits at the start
+   of the box and ignores the pointer. Clear is a reset button joined to the end of the box, one box split by a rule,
+   shown only once there is text (it reads that from the placeholder, so give the input one).
+   Forced-state classes (.dos-is-*) are for the docs' States grid. */
+/* isolation keeps the icon's and the parts' layers inside the field, so a sticky footer or table header still covers it. */
+.dos-search { isolation: isolate; position: relative; display: flex; width: 100%; min-width: 0; }
+.dos-search > .dos-icon {
+  position: absolute;
+  top: 50%;
+  inset-inline-start: var(--dos-pad-field);
+  z-index: var(--dos-layer-inset);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.dos-search:has(input:disabled) > .dos-icon { color: var(--dos-disabled); }
+.dos-search input { appearance: none; flex: 1; padding-inline-start: calc(var(--dos-pad-field) + var(--dos-icon-16) + var(--dos-gap-icon)); }
+.dos-search input::-webkit-search-cancel-button, .dos-search input::-webkit-search-decoration { appearance: none; }
+.dos-search input:focus-visible, .dos-search input.dos-is-focus { z-index: var(--dos-layer-focus); }
+.dos-search .dos-button { flex: none; margin-inline-start: calc(var(--dos-line-width) * -1); border-color: var(--dos-edge); border-start-start-radius: 0; border-start-end-radius: var(--dos-radius); border-end-end-radius: var(--dos-radius); border-end-start-radius: 0; }
+.dos-search .dos-button:hover, .dos-search .dos-button.dos-is-hover { z-index: var(--dos-layer-raise); border-color: var(--dos-hover); }
+.dos-search .dos-button:focus-visible, .dos-search .dos-button.dos-is-focus { z-index: var(--dos-layer-focus); }
+.dos-search .dos-button:disabled { border-color: var(--dos-disabled-line); }
+.dos-search:not(:has(input:placeholder-shown)) input { border-start-end-radius: 0; border-end-end-radius: 0; }
+.dos-search:has(input:placeholder-shown) .dos-button { display: none; }
+/* Segmented control: sets one value from two to four, in one box split by rules. Radio inputs inside labels,
+   so it works without scripts. It sets a value, so the chosen part is "on", like a radio: a solid square before
+   its word. Tabs change the view instead, and show "here". Every part keeps room for its square, so nothing moves.
+   Forced-state classes (.dos-is-*) on a label are for the docs' States grid. */
+.dos-segmented { display: inline-flex; flex-wrap: wrap; max-width: 100%; margin: 0; padding: 0; border: 0; } /* wraps only when the options can't fit */
+.dos-segmented label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--dos-inset-1);
+  min-height: var(--dos-target);
+  padding-block: 0; padding-inline: var(--dos-inset-1) var(--dos-inset-2);
+  border: var(--dos-line-width) solid var(--dos-edge);
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+  cursor: pointer;
+}
+.dos-segmented label + label { margin-inline-start: calc(var(--dos-line-width) * -1); }
+.dos-segmented label:first-child { border-start-start-radius: var(--dos-radius); border-start-end-radius: 0; border-end-end-radius: 0; border-end-start-radius: var(--dos-radius); }
+.dos-segmented label:last-child { border-start-start-radius: 0; border-start-end-radius: var(--dos-radius); border-end-end-radius: var(--dos-radius); border-end-start-radius: 0; }
+.dos-segmented input {
+  appearance: none;
+  flex: none;
+  width: calc(var(--dos-line-height) / 2);
+  height: calc(var(--dos-line-height) / 2);
+  margin: 0;
+  background: var(--dos-surface, var(--dos-page));
+  border: var(--dos-line-width) solid var(--dos-text);
+  border-radius: var(--dos-radius);
+  cursor: inherit;
+}
+.dos-segmented input:checked { background: var(--dos-text); }
+.dos-segmented label:hover, .dos-segmented label.dos-is-hover { text-decoration: underline; border-color: var(--dos-hover); z-index: var(--dos-layer-raise); }
+.dos-segmented input:focus-visible { outline: 0; }
+.dos-segmented label:has(:focus-visible), .dos-segmented label.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); z-index: var(--dos-layer-focus); }
+.dos-segmented label:has(:disabled) { color: var(--dos-disabled); border-style: dashed; border-color: var(--dos-disabled-line); text-decoration: none; cursor: not-allowed; }
+.dos-segmented input:disabled { border: var(--dos-line-width) dashed var(--dos-disabled); }
+.dos-segmented input:disabled:checked { background: var(--dos-disabled); }
+.dos-segmented label:active:not(:has(:checked, :disabled)), .dos-segmented label.dos-is-press { background: var(--dos-press-fill); color: var(--dos-on-press); text-decoration: none; }
+/* Bar: for a tool's panel of settings, beside bar sliders. The whole row is one tinted bar as tall as a target, with
+   the setting's name at the start and the choices at the end. The chosen one sits on the raised layer inside the bar,
+   as in a soft track, and keeps the system's own sign of "on", since the fill alone is under 3:1 against the bar. The
+   name is the fieldset's legend, floated so it sits in the row. */
+.dos-segmented-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 var(--dos-inset-2);
+  min-width: 0;
+  width: 100%;
+  min-height: var(--dos-target);
+  margin: 0;
+  padding-block: 0;
+  padding-inline: var(--dos-inset-2) 0;
+  border: 0;
+  border-radius: var(--dos-radius);
+  background: var(--dos-hover-fill);
+}
+.dos-segmented-bar > legend { float: inline-start; min-width: 0; padding: 0; overflow-wrap: anywhere; }
+.dos-segmented-bar > .dos-segmented { flex-wrap: nowrap; gap: var(--dos-space-025); padding: var(--dos-space-025); background: none; }
+.dos-segmented-bar > .dos-segmented label, .dos-segmented-bar > .dos-segmented label:first-child, .dos-segmented-bar > .dos-segmented label:last-child { border-color: transparent; }
+.dos-segmented-bar > .dos-segmented label, .dos-segmented-bar > .dos-segmented label:first-child, .dos-segmented-bar > .dos-segmented label:last-child { min-height: calc(var(--dos-target) - var(--dos-space-025) * 2); border-radius: calc(var(--dos-radius) - var(--dos-space-025)); }
+.dos-segmented-bar > .dos-segmented label + label { margin-inline-start: 0; }
+.dos-segmented-bar > .dos-segmented label:has(:checked) { background: var(--dos-raised, var(--dos-page)); box-shadow: 0 0 0 var(--dos-line-width) var(--dos-line); }
+/* On touch, the options drop the inset above and below and take the bar's full height, so each is a whole target. */
+@media (pointer: coarse) {
+  .dos-segmented-bar > .dos-segmented { padding-block: 0; }
+  .dos-segmented-bar > .dos-segmented label, .dos-segmented-bar > .dos-segmented label:first-child, .dos-segmented-bar > .dos-segmented label:last-child { min-height: var(--dos-target); }
+}
+/* On a phone one in a field fills the width, like the fields around it, and its choices share it. */
+@media (max-width: 599px) {
+  .dos-field > .dos-segmented { display: flex; justify-self: stretch; }
+  .dos-field > .dos-segmented label { flex: 1 1 auto; justify-content: center; }
+}
+/* segmented: tabs-tint, from [shape] in the rules. */
+/* With tinted tabs, the chosen part of a segmented control sits on the same tint, so both read alike. */
+.dos-segmented label:has(:checked) { background: var(--dos-tint); }
+/* Select: one choice from a list, a native <select> so the phone's own picker opens.
+   The wrapper draws the arrow with the caret-down icon; it ignores the pointer so a press still opens the list.
+   Forced-state classes (.dos-is-*) on the wrapper are for the docs' States grid. */
+.dos-select { position: relative; display: block; width: 100%; min-width: 0; }
+.dos-select select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: var(--dos-target);
+  padding-block: 0; padding-inline: var(--dos-pad-field) calc(var(--dos-inset-2) + var(--dos-icon-16));
+  margin: 0;
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: var(--dos-line-width) solid var(--dos-edge);
+  border-radius: var(--dos-radius);
+  font: inherit;
+  cursor: pointer;
+}
+.dos-select .dos-icon {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: var(--dos-inset-1);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.dos-select select:focus-visible, .dos-select.dos-is-focus select { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+.dos-select select:hover, .dos-select.dos-is-hover select { border-color: var(--dos-hover); }
+.dos-select select[aria-invalid="true"], .dos-select.dos-is-invalid select { box-shadow: inset calc(var(--dos-line-width) * 4) 0 0 var(--dos-text); }
+.dos-select:has(:disabled), .dos-select.dos-is-disabled { color: var(--dos-disabled); }
+.dos-select select:disabled, .dos-select.dos-is-disabled select { color: var(--dos-disabled); border-style: dashed; border-color: var(--dos-disabled-line); cursor: not-allowed; }
+/* Sheet: a panel that slides over the right edge of the page, full height, for the details of one row or a short form
+   beside a list. A native <dialog> opened by <button command="show-modal" commandfor="...">, like a dialog, so no script.
+   Inside, one <form method="dialog">: a head with the title and a close button, a body that scrolls, and the actions at
+   the bottom. One line down its left edge and rules between its three parts; nothing boxed inside. On a phone it
+   rises from the bottom instead, only as tall as what it holds. Behind it the page is dithered, like behind a dialog.
+   .dos-is-open (with the open attribute) lays it in the flow at a fixed height instead of over the page, for the docs. */
+.dos-sheet {
+  inset-block: 0; inset-inline: auto 0;
+  width: min(var(--dos-width-sheet), 75%); /* some of the page always stays in sight */
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  --dos-surface: var(--dos-overlay, var(--dos-raised, var(--dos-page))); /* an overlay: what's inside takes the overlay grey (raised, unless the system lifts overlays a step) */
+  box-shadow: var(--dos-shadow-high);
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: 0;
+  border-inline-start: var(--dos-line-width) solid var(--dos-line);
+  border-radius: 0;
+  border-start-start-radius: var(--dos-radius-outer); border-end-start-radius: var(--dos-radius-outer);
+  overflow: auto; /* the body scrolls; the whole sheet scrolls only when its head and actions alone don't fit */
+}
+.dos-sheet::backdrop {
+  background: repeating-conic-gradient(var(--dos-page) 0 25%, transparent 0 50%) 0 0 / calc(var(--dos-line-width) * 2) calc(var(--dos-line-width) * 2);
+}
+.dos-sheet.dos-is-open {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  width: min(var(--dos-width-sheet), 100%);
+  height: calc(var(--dos-line-height) * 12);
+  margin-block: 0; margin-inline: auto 0;
+  border: var(--dos-line-width) solid var(--dos-line);
+  border-radius: var(--dos-radius-outer);
+}
+.dos-sheet-form { display: flex; flex-direction: column; height: 100%; margin: 0; }
+.dos-sheet-head {
+  display: flex;
+  align-items: center;
+  gap: var(--dos-inset-2);
+  flex: none;
+  padding-block: var(--dos-space-1); padding-inline: var(--dos-inset-2) var(--dos-inset-1);
+  border-bottom: var(--dos-line-width) solid var(--dos-line);
+}
+.dos-sheet-title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-transform: var(--dos-title-case);
+  font-weight: 700;
+}
+.dos-sheet-head .dos-button-icon { flex: none; }
+.dos-sheet-body {
+  flex: 1;
+  min-height: 0;
+  padding: var(--dos-space-2) var(--dos-inset-2);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.dos-sheet-body > * + * { margin-top: var(--dos-space-2); }
+.dos-sheet-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--dos-space-1) var(--dos-inset-1);
+  flex: none;
+  padding: var(--dos-space-1) var(--dos-inset-2);
+  border-top: var(--dos-line-width) solid var(--dos-line);
+}
+/* Type role: text-title. */
+.dos-sheet-title { font-size: var(--dos-text-title); line-height: var(--dos-text-title-line); }
+/* From the bottom: below the small width the sheet rises from the bottom edge, the full width and only as tall as what
+   it holds, up to nine tenths of the screen; then its body scrolls. Its top corners take the box radius and it keeps
+   clear of the phone's home indicator. The bar on its head says it can be pulled down, which sheet.js does; Close, the
+   actions and Escape close it too. .dos-is-small (with .dos-is-open) shows this look anywhere, for the docs. */
+@media (max-width: 599px) {
+  .dos-sheet {
+    inset-block: auto 0; inset-inline: 0;
+    width: 100%;
+    height: auto;
+    border: 0;
+    border-top: var(--dos-line-width) solid var(--dos-line);
+    border-end-start-radius: 0; border-start-end-radius: var(--dos-radius-outer);
+    padding-block-end: env(safe-area-inset-bottom);
+    transition: translate var(--dos-duration-fast) var(--dos-ease-exit);
+  }
+  .dos-sheet .dos-sheet-form { height: auto; max-height: calc(90dvh - env(safe-area-inset-bottom)); }
+  .dos-sheet[open] { animation: dos-sheet-rise var(--dos-duration-moderate) var(--dos-ease-enter); }
+  .dos-sheet .dos-sheet-head { position: relative; padding-top: calc(var(--dos-space-1) / 2 + var(--dos-line-width) * 4 + var(--dos-icon-16)); touch-action: none; } /* 16 px under the handle, in every system */
+  .dos-sheet .dos-sheet-head .dos-button-icon:not(:hover, .dos-is-hover) { border-color: transparent; }
+  .dos-sheet .dos-sheet-head::before { content: ""; }
+}
+.dos-sheet-head::before {
+  position: absolute;
+  top: calc(var(--dos-space-1) / 2);
+  inset-inline: 0;
+  width: var(--dos-space-3);
+  margin-inline: auto;
+  border-top: calc(var(--dos-line-width) * 4) solid var(--dos-edge);
+  border-radius: var(--dos-radius);
+}
+@keyframes dos-sheet-rise { from { transform: translateY(100%); } }
+@media (prefers-reduced-motion: reduce) { .dos-sheet[open] { animation: none; } }
+.dos-sheet.dos-is-open.dos-is-small {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-top: var(--dos-line-width) solid var(--dos-line);
+  border-radius: 0;
+  border-start-start-radius: var(--dos-radius-outer); border-start-end-radius: var(--dos-radius-outer);
+}
+.dos-sheet.dos-is-small .dos-sheet-form { height: auto; }
+.dos-sheet.dos-is-small .dos-sheet-head { position: relative; padding-top: calc(var(--dos-space-1) / 2 + var(--dos-line-width) * 4 + var(--dos-icon-16)); }
+.dos-sheet.dos-is-small .dos-sheet-head::before { content: ""; }
+/* On a phone the answers fill the row, as in a dialog. */
+@media (max-width: 599px) { .dos-sheet-foot > .dos-button:not(.dos-button-icon) { flex: 1 1 40%; justify-content: center; text-align: center; } }
+/* Tabs: one choice from a few, side by side. Radio inputs inside labels, so it works without scripts.
+   The chosen tab is "here": bold with the here mark from the rules. Every tab keeps room for the mark, so nothing moves when the choice changes.
+   The second form is a real tab list (role="tablist" of buttons with role="tab", each with its role="tabpanel"): it looks
+   the same, and components.js gives it the arrow keys and shows one panel at a time. */
+.dos-tabs { display: inline-flex; flex-wrap: wrap; border: 0; padding: 0; margin: 0; }
+.dos-tabs label, .dos-tabs [role="tab"] {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--dos-target);
+  padding: 0 var(--dos-inset-1);
+  border: var(--dos-line-width) solid var(--dos-line);
+  border-radius: var(--dos-radius);
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+  cursor: pointer;
+}
+/* A tab that is a button starts from the label's plain look. */
+.dos-tabs [role="tab"] { margin: 0; background: transparent; color: inherit; font: inherit; text-align: inherit; }
+.dos-tabs label + label, .dos-tabs [role="tab"] + [role="tab"] { margin-inline-start: calc(var(--dos-line-width) * -1); }
+.dos-tabs input { position: absolute; opacity: 0; width: 100%; height: 100%; inset: 0; margin: 0; cursor: inherit; }
+.dos-tabs label:hover, .dos-tabs label.dos-is-hover, .dos-tabs [role="tab"]:hover, .dos-tabs [role="tab"].dos-is-hover { text-decoration: underline; border-color: var(--dos-hover); z-index: var(--dos-layer-raise); }
+.dos-tabs label::before, .dos-tabs [role="tab"]::before { content: var(--dos-mark-here-before) / ""; color: transparent; display: inline-block; }
+.dos-tabs label::after, .dos-tabs [role="tab"]::after { content: var(--dos-mark-here-after) / ""; color: transparent; display: inline-block; }
+.dos-tabs label:has(:checked), .dos-tabs [aria-selected="true"] { font-weight: 700; }
+.dos-tabs label:has(:checked)::before, .dos-tabs label:has(:checked)::after, .dos-tabs [aria-selected="true"]::before, .dos-tabs [aria-selected="true"]::after { color: inherit; }
+.dos-tabs label:has(:focus-visible), .dos-tabs label.dos-is-focus, .dos-tabs [role="tab"]:focus-visible, .dos-tabs [role="tab"].dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); z-index: var(--dos-layer-focus); }
+.dos-tabs label:has(:disabled), .dos-tabs [role="tab"]:disabled { color: var(--dos-disabled); border-style: dashed; text-decoration: none; cursor: not-allowed; }
+/* The panel a tab shows starts a step below the row. Without the script every panel shows, one after another. */
+.dos-tabs-panel, .dos-tabs + p, .dos-panel > .dos-tabs + * { margin-top: var(--dos-space-2); }
+.dos-tabs-panel:focus-visible, .dos-tabs-panel.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+/* On touch, a tab with a short word is still a whole target wide. */
+@media (pointer: coarse) {
+  .dos-tabs label, .dos-tabs [role="tab"] { min-width: var(--dos-target); justify-content: center; }
+}
+/* Box: the chosen tab is a filled box and the row has no rule, for a choice over a list or inside a card. */
+.dos-tabs.dos-tabs-box { display: inline-flex; gap: var(--dos-space-050); box-shadow: none; }
+.dos-tabs.dos-tabs-box > label, .dos-tabs.dos-tabs-box > [role="tab"] { margin-inline-start: 0; border: 0; border-radius: var(--dos-radius); }
+.dos-tabs.dos-tabs-box > label:has(:checked), .dos-tabs.dos-tabs-box > [aria-selected="true"] { background: var(--dos-tint); box-shadow: none; }
+/* On a phone tabs that don't fit are one row that slides sideways; the last one in view fades. */
+@media (max-width: 599px) {
+  .dos-tabs { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; scroll-padding-inline: var(--dos-target); }
+  .dos-tabs::-webkit-scrollbar { display: none; }
+  .dos-tabs > * { flex: none; max-width: 100%; }
+  .dos-tabs label:has(:focus-visible), .dos-tabs label.dos-is-focus, .dos-tabs [role="tab"]:focus-visible, .dos-tabs [role="tab"].dos-is-focus { outline-offset: calc(var(--dos-focus-width) * -1); }
+  @supports (animation-timeline: scroll()) and (mask-image: none) {
+    .dos-tabs { animation: dos-tabs-more linear both; animation-timeline: scroll(self inline); }
+    .dos-tabs:dir(rtl) { animation-name: dos-tabs-more-rtl; }
+  }
+}
+@keyframes dos-tabs-more {
+  from, 98% { mask-image: linear-gradient(to left, transparent, var(--dos-text) var(--dos-target)); } /* physical: a mask has no logical direction; right to left has its own below */
+  99%, to { mask-image: none; }
+}
+@keyframes dos-tabs-more-rtl {
+  from, 98% { mask-image: linear-gradient(to right, transparent, var(--dos-text) var(--dos-target)); } /* physical: as above, for right to left */
+  99%, to { mask-image: none; }
+}
+/* tabs: tabs-tint, from [shape] in the rules. */
+/* Tinted line tabs: line tabs (words alone on one rule), and the chosen tab also sits on a quiet tint
+   with a solid bar along the rule, so "here" reads at a glance, not only by its marks. */
+.dos-tabs { display: flex; box-shadow: inset 0 calc(var(--dos-line-width) * -1) 0 var(--dos-line); }
+.dos-tabs label, .dos-tabs label + label, .dos-tabs [role="tab"], .dos-tabs [role="tab"] + [role="tab"] { margin-inline-start: 0; border: 0; border-radius: var(--dos-radius) var(--dos-radius) 0 0; }
+.dos-tabs label:has(:checked), .dos-tabs [aria-selected="true"] { background: var(--dos-tint); box-shadow: inset 0 calc(var(--dos-line-width) * -2) 0 var(--dos-text); }
+/* The tint and the bar already say "here", so the bracket marks go. */
+.dos-tabs label::before, .dos-tabs label::after, .dos-tabs [role="tab"]::before, .dos-tabs [role="tab"]::after { content: none; }
+/* Toast: a short message about something that just happened, at an edge of the screen.
+   Put toasts in .dos-toast-region to pin them to the bottom edge; on their own they sit in the flow. role="status" on each.
+   .dos-toast-action is one button after the words (the undo icon, or Try again); .dos-toast-danger says it failed; .dos-toast-ring is
+   the toast's own border, filling as a job goes on. */
+.dos-toast {
+  --dos-toast-row: var(--dos-target); /* one line's height: the icon, the words and the buttons all centre on it */
+  display: flex;
+  align-items: flex-start;
+  gap: var(--dos-gap-icon);
+  width: fit-content;
+  max-width: min(100%, var(--dos-width-toast));
+  padding-inline-start: var(--dos-inset-2);
+  --dos-surface: var(--dos-overlay, var(--dos-raised, var(--dos-page))); /* an overlay: what's inside takes the overlay grey (raised, unless the system lifts overlays a step) */
+  box-shadow: var(--dos-shadow-mid);
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: var(--dos-line-width) solid var(--dos-line);
+  border-radius: var(--dos-radius-outer);
+}
+.dos-toast > .dos-icon { flex: none; margin-top: calc((var(--dos-toast-row) - var(--dos-icon-text)) / 2); } /* centred on the first line */
+.dos-toast > p { flex: 1; min-width: 0; margin: 0; padding-block: calc((var(--dos-toast-row) - var(--dos-line-height)) / 2); padding-inline: 0 var(--dos-inset-1); }
+/* One action after the words, level with them. Words alone, in bold, so the toast stays quiet. */
+.dos-toast > p:has(+ .dos-toast-action, + .dos-toast-count) { padding-inline-end: 0; }
+/* Long words wrap in the button, which takes half the toast at most. */
+.dos-toast-action { flex: 0 1 auto; min-width: 0; max-width: 50%; align-self: center; overflow-wrap: anywhere; }
+.dos-toast-action.dos-button { margin-inline: auto calc(var(--dos-gap-icon) * -1); background: transparent; font-weight: 700; }
+.dos-toast-count { flex: none; margin-inline-start: var(--dos-space-050); padding-block: calc((var(--dos-toast-row) - var(--dos-line-height)) / 2); padding-inline-end: var(--dos-inset-1); color: var(--dos-muted); font-variant-numeric: tabular-nums; }
+/* A job's progress runs round the toast's own border, clockwise from the top. An SVG rect, so it is exact at any size
+   and still shows in forced colours. Set --dos-value from 0 to 1 on the svg. */
+.dos-toast:has(> .dos-toast-ring) { position: relative; }
+.dos-toast-ring {
+  --dos-value: 0;
+  --dos-ring: calc(var(--dos-line-width) * 3);
+  position: absolute;
+  inset: calc(var(--dos-line-width) * -1);
+  width: calc(100% + var(--dos-line-width) * 2);
+  height: calc(100% + var(--dos-line-width) * 2);
+  pointer-events: none;
+}
+.dos-toast-ring rect {
+  x: calc(var(--dos-ring) / 2);
+  y: calc(var(--dos-ring) / 2);
+  width: calc(100% - var(--dos-ring));
+  height: calc(100% - var(--dos-ring));
+  rx: calc(var(--dos-radius-outer) - var(--dos-ring) / 2);
+  fill: none;
+  stroke: var(--dos-text);
+  stroke-width: var(--dos-ring);
+  stroke-dasharray: var(--dos-value) 1; /* the rect's pathLength is 1 */
+  transition: stroke-dasharray var(--dos-duration-moderate) var(--dos-ease-enter);
+}
+@media (prefers-reduced-motion: reduce) { .dos-toast-ring rect { transition: none; } }
+.dos-toast-close {
+  flex: none;
+  align-self: stretch;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--dos-target);
+  min-height: var(--dos-target);
+  padding: 0;
+  background: var(--dos-surface, var(--dos-page));
+  color: var(--dos-text);
+  border: 0;
+  border-inline-start: var(--dos-line-width) solid var(--dos-line);
+  text-underline-offset: calc(var(--dos-line-width) * 3);
+  cursor: pointer;
+}
+.dos-toast-close:hover, .dos-toast-close.dos-is-hover { box-shadow: inset 0 0 0 var(--dos-line-width) var(--dos-hover); }
+.dos-toast-close:focus-visible, .dos-toast-close.dos-is-focus { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+/* Several toasts stack, the newest first: first to be read and nearest the edge, so the column runs upward. */
+.dos-toast-region {
+  position: fixed;
+  inset: auto var(--dos-inset-2) var(--dos-space-2);
+  z-index: var(--dos-layer-toast);
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: var(--dos-space-1);
+  pointer-events: none;
+}
+.dos-toast-region > * { pointer-events: auto; }
+/* A toast that arrives rises a little into place over the moderate duration. Durations are 0 where the system draws
+   instantly or the device asks for less motion, so it simply appears there. */
+.dos-toast-region > .dos-toast { animation: dos-toast-in var(--dos-duration-moderate) var(--dos-ease-enter); }
+@keyframes dos-toast-in { from { opacity: 0; transform: translateY(var(--dos-space-1)); } }
+@media (prefers-reduced-motion: reduce) { .dos-toast-region > .dos-toast { animation: none; } }
+/* .dos-is-open lays a region in the flow, for the docs' examples and States grid. */
+.dos-toast-region.dos-is-open { position: static; align-items: flex-start; }
+/* On a phone, an app's pages or a screen's actions sit at the foot of the screen; toasts arrive above them. */
+@media (max-width: 760px) {
+  body:has(.dos-appframe > .dos-appframe-tabs) .dos-toast-region { inset-block-end: calc(var(--dos-target) * 2); }
+}
+/* Opens the stack with the keyboard or a screen reader; toast.js adds it and it lies behind the toasts. */
+.dos-toast-all { display: none; }
+/* On a phone every toast is as wide as the screen less its margins, so its buttons are always in the same place. */
+@media (max-width: 599px) {
+  .dos-toast { width: 100%; max-width: none; }
+  body:has(.dos-bottomnav, .dos-footbar) .dos-toast-region { inset-block-end: calc(var(--dos-target) * 2 + env(safe-area-inset-bottom)); }
+  body:has(.dos-buybar, .dos-footbar > .dos-footbar-status + .dos-footbar-actions) .dos-toast-region { inset-block-end: calc(var(--dos-target) * 3 + env(safe-area-inset-bottom)); }
+  body:has(.dos-footbar-actions > :nth-child(3)) .dos-toast-region { inset-block-end: calc(var(--dos-target) * 5 + env(safe-area-inset-bottom)); }
+  /* Several: only the newest shows, with the edges of up to two more behind it. toast.js marks the stack and a tap
+     opens it into a column; without the script they stay in a column. */
+  .dos-toast-region.dos-toast-stack { --dos-toast-peek: var(--dos-space-1); display: grid; padding-block-start: calc(var(--dos-toast-peek) * 2); }
+  .dos-toast-region.dos-toast-stack.dos-is-open { position: relative; inset: 0; }
+  .dos-toast-stack > .dos-toast { grid-area: 1 / 1; z-index: 3; transition: translate var(--dos-duration-moderate) var(--dos-ease-enter), scale var(--dos-duration-moderate) var(--dos-ease-enter); }
+  /* The ones behind take the newest one's height, however long their own words are. */
+  .dos-toast-stack > .dos-toast ~ .dos-toast { contain: size; align-self: stretch; z-index: 2; translate: 0 calc(var(--dos-toast-peek) * -1); scale: 0.94 1; }
+  .dos-toast-stack > .dos-toast ~ .dos-toast ~ .dos-toast { z-index: 1; translate: 0 calc(var(--dos-toast-peek) * -2); scale: 0.88 1; }
+  .dos-toast-stack > .dos-toast ~ .dos-toast ~ .dos-toast ~ .dos-toast, .dos-toast-stack > .dos-toast ~ .dos-toast > * { visibility: hidden; }
+  .dos-toast-stack > .dos-toast-all { display: block; position: absolute; inset: 0; z-index: 0; padding: 0; background: transparent; border: 0; border-radius: var(--dos-radius-outer); cursor: pointer; }
+  .dos-toast-stack > .dos-toast-all:focus-visible { outline: var(--dos-focus-width) solid var(--dos-focus, var(--dos-text)); outline-offset: var(--dos-focus-offset); }
+}
+@media (prefers-reduced-motion: reduce) { .dos-toast-stack > .dos-toast { transition: none; } }

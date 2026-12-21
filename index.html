@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharp UI Icons: search</title>
+<meta name="description" content="Search 6,000+ free MIT icons in outline, filled and duotone, with sharp, soft and round corners. Copy the SVG or download it.">
+<!-- DOS design system, a copy: see dos/SOURCE. Don't edit the files in dos/. -->
+<link rel="stylesheet" href="dos/tokens.css">
+<link rel="stylesheet" href="dos/components.css">
+<script src="dos/js/search.js" defer></script>
+<script src="dos/js/sheet.js" defer></script>
+<style>
+/* Page layout and the icon grid: this page's own parts, drawn with DOS tokens only. */
+.page { width: 100%; max-width: 160ch; margin-inline: auto; padding: var(--dos-space-1) var(--dos-inset-2) var(--dos-space-3); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--dos-space-1); }
+.finder { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--dos-space-1); }
+.filters { display: flex; flex-wrap: wrap; gap: var(--dos-space-1) var(--dos-space-2); align-items: end; }
+.filters .dos-field { margin: 0; }
+.count { margin: 0; }
+.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(14ch, 1fr)); border-top: var(--dos-line-width) solid var(--dos-line); border-left: var(--dos-line-width) solid var(--dos-line); }
+.cell { all: unset; box-sizing: border-box; border-right: var(--dos-line-width) solid var(--dos-line); border-bottom: var(--dos-line-width) solid var(--dos-line); padding: var(--dos-space-1) var(--dos-inset-1) var(--dos-space-050); display: grid; justify-items: center; gap: var(--dos-space-050); cursor: pointer; min-width: 0; color: var(--dos-text); }
+.cell:hover { background: var(--dos-hover-fill); }
+.cell[aria-current="true"] { background: var(--dos-selected); color: var(--dos-on-selected); }
+.cell:focus-visible { outline: var(--dos-focus-width) solid var(--dos-focus); outline-offset: calc(var(--dos-focus-offset) * -3); }
+.cell span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ico { display: block; width: var(--dos-icon-24); height: var(--dos-icon-24); background: currentColor; -webkit-mask: var(--u) center / contain no-repeat; mask: var(--u) center / contain no-repeat; }
+.cell .ico { width: var(--dos-icon-32); height: var(--dos-icon-32); }
+.icons .dos-empty { grid-column: 1 / -1; border-right: var(--dos-line-width) solid var(--dos-line); border-bottom: var(--dos-line-width) solid var(--dos-line); }
+#more { height: 1px; }
+/* The big view: the icon on its own 24 x 24 drawing grid. */
+.stage { position: relative; aspect-ratio: 1; width: 100%; max-width: 36ch; justify-self: center; color: var(--dos-text);
+  background-image: linear-gradient(var(--dos-tint) var(--dos-line-width), transparent var(--dos-line-width)), linear-gradient(90deg, var(--dos-tint) var(--dos-line-width), transparent var(--dos-line-width));
+  background-size: calc(100% / 24) calc(100% / 24); border: var(--dos-line-width) solid var(--dos-line); }
+.stage .ico { position: absolute; inset: 0; width: 100%; height: 100%; }
+.versions { display: grid; grid-template-columns: auto repeat(3, minmax(0, 1fr)); border-top: var(--dos-line-width) solid var(--dos-line); border-left: var(--dos-line-width) solid var(--dos-line); }
+.versions > * { border-right: var(--dos-line-width) solid var(--dos-line); border-bottom: var(--dos-line-width) solid var(--dos-line); padding: var(--dos-space-050) var(--dos-inset-1); }
+.versions .lab { color: var(--dos-muted); display: flex; align-items: center; }
+.versions button { all: unset; box-sizing: border-box; display: grid; place-items: center; cursor: pointer; min-height: var(--dos-target); border-right: var(--dos-line-width) solid var(--dos-line); border-bottom: var(--dos-line-width) solid var(--dos-line); color: var(--dos-text); }
+.versions button:hover { background: var(--dos-hover-fill); }
+.versions button[aria-pressed="true"] { background: var(--dos-selected); color: var(--dos-on-selected); }
+.versions button:focus-visible { outline: var(--dos-focus-width) solid var(--dos-focus); outline-offset: calc(var(--dos-focus-offset) * -3); }
+.sheet-body { display: grid; gap: var(--dos-space-1); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--dos-inset-1); }
+.path { word-break: break-all; }
+.toasts { position: fixed; inset-inline: 0; bottom: var(--dos-space-2); display: grid; justify-items: center; z-index: var(--dos-layer-toast); pointer-events: none; }
+.toasts .dos-toast { pointer-events: auto; }
+@media (max-width: 599px) {
+  .page { padding-inline: var(--dos-inset-1); }
+  .dos-pageheader .dos-pageheader-main { flex-wrap: nowrap; } /* DOS 2.10.3 wraps the actions into an off-screen column here */
+  .icons { grid-template-columns: repeat(auto-fill, minmax(11ch, 1fr)); }
+  .filters .dos-field { flex: 1 1 100%; }
+  .finder .dos-kbd { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="dos-pageheader">
+    <div class="dos-pageheader-main">
+      <div class="dos-pageheader-text">
+        <h1 class="dos-pageheader-title">Sharp UI Icons</h1>
+        <p class="dos-pageheader-about" id="about">Free under the MIT license.</p>
+      </div>
+      <div class="dos-pageheader-actions">
+        <a class="dos-button" href="https://github.com/hsl-mateusbolsoni/sharp-ui-icons">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="finder">
+    <form class="dos-field" role="search" id="find" onsubmit="return false">
+      <label for="q"><span class="dos-field-label">Name, or what it's for</span></label>
+      <div class="dos-search">
+        <svg class="dos-icon dos-icon-16" aria-hidden="true"><use href="dos/icons.svg#search"/></svg>
+        <input class="dos-input" type="search" id="q" name="q" placeholder="e.g. wallet, refund, delivery" autocomplete="off" spellcheck="false" aria-describedby="q-help">
+        <button type="reset" class="dos-button dos-button-icon" aria-label="Clear search"><svg class="dos-icon dos-icon-16" aria-hidden="true"><use href="dos/icons.svg#x"/></svg></button>
+      </div>
+      <p class="dos-field-help" id="q-help">Searches names, tags and uses: "money" finds the wallet. Press <kbd class="dos-kbd">/</kbd> to come back here.</p>
+    </form>
+
+    <div class="filters">
+      <fieldset class="dos-field">
+        <legend class="dos-field-label">Style</legend>
+        <div class="dos-segmented" id="style"></div>
+      </fieldset>
+      <fieldset class="dos-field">
+        <legend class="dos-field-label">Corners</legend>
+        <div class="dos-segmented" id="corner"></div>
+      </fieldset>
+      <div class="dos-field">
+        <label><span class="dos-field-label">Set</span><span class="dos-select"><select id="set"><option value="">All sets</option></select><svg class="dos-icon dos-icon-16" aria-hidden="true"><use href="dos/icons.svg#caret-down"/></svg></span></label>
+      </div>
+    </div>
+
+    <p class="dos-muted count" id="count" aria-live="polite"></p>
+    <div class="icons" id="grid"></div>
+    <div id="more"></div>
+    <noscript><p>This page needs JavaScript to search. Every icon is also in the <a class="dos-link" href="https://github.com/hsl-mateusbolsoni/sharp-ui-icons">GitHub repository</a>.</p></noscript>
+  </main>
+
+  <footer><p class="dos-muted">Each icon comes in 3 styles and 3 corners, drawn on a 24 × 24 grid. Free under the MIT license. Page set in the DOS design system.</p></footer>
+</div>
+
+<dialog class="dos-sheet" id="sheet" aria-labelledby="sheet-title">
+  <form method="dialog" class="dos-sheet-form">
+    <div class="dos-sheet-head">
+      <h2 class="dos-sheet-title" id="sheet-title"></h2>
+      <button class="dos-button dos-button-icon" value="close" formnovalidate aria-label="Close"><svg class="dos-icon dos-icon-16" aria-hidden="true"><use href="dos/icons.svg#x"/></svg></button>
+    </div>
+    <div class="dos-sheet-body sheet-body" id="sheet-body"></div>
+  </form>
+</dialog>
+<div class="toasts" id="toasts"></div>
+
+<script>
+const SETS = {"core":"Core","primitives":"Primitives","healthcare":"Healthcare","logistics":"Logistics","finance":"Finance","commerce":"Commerce","education":"Education","people-hr":"People & HR","transportation":"Transportation","groceries":"Groceries","tourism":"Tourism","real-estate":"Real Estate","energy":"Energy & Utilities","legal":"Legal","construction":"Construction & Trades","cybersecurity":"Cybersecurity & IT","restaurants":"Restaurants","automotive":"Automotive & Car Care","sports":"Sports & Fitness","smart-home":"Smart Home & IoT","insurance":"Insurance","manufacturing":"Manufacturing & Industry","agriculture":"Agriculture & Farming","media":"Media & Entertainment","gaming":"Gaming & Esports","marketing":"Marketing & Social Media","cloud":"Cloud & DevOps","ai":"AI & Machine Learning","science":"Science & Research","government":"Government & Civic","telecom":"Telecom & Connectivity","aviation":"Aviation & Airports","maritime":"Maritime & Ports","beauty":"Beauty & Wellness","pets":"Pets & Veterinary","environment":"Environment & Sustainability","family":"Family & Childcare","events":"Events & Ticketing","music":"Music & Audio Production","photo":"Photo & Video Production","nonprofit":"Nonprofit & Charity"};
+const STYLES = ["outline", "filled", "duotone"], CORNERS = ["sharp", "soft", "round"];
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const setName = s => SETS[s] || s.split("-").map(cap).join(" ");
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const P = new URLSearchParams(location.search);
+const st = { q: P.get("q") || "", style: STYLES.includes(P.get("style")) ? P.get("style") : "outline",
+  corner: CORNERS.includes(P.get("corner")) ? P.get("corner") : "sharp", set: P.get("set") || "", icon: "" };
+let ALL = [], hits = [], shown = 0;
+const PAGE = 240;
+const url = (n, s = st.style, c = st.corner) => `icons/${c}/${ALL.byName[n].set}/${s}/${n}.svg`;
+
+// Style and corners: DOS segmented controls (radios inside labels).
+function seg(el, opts, key) {
+  el.innerHTML = opts.map(o => `<label><input type="radio" name="${key}" value="${o}"${st[key] === o ? " checked" : ""}>${cap(o)}</label>`).join("");
+  el.onchange = e => { st[key] = e.target.value; redrawIcons(); sync(); if ($("sheet").open) openIcon(st.icon, true); };
+}
+
+// Search: every word must match the name, title, tags or use. Name matches rank first.
+const norm = s => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+function search() {
+  const words = norm(st.q).split(/[\s,]+/).filter(Boolean), out = [];
+  for (const it of ALL) {
+    if (st.set && it.set !== st.set) continue;
+    if (!words.length) { out.push([0, it]); continue; }
+    let score = 0, ok = true;
+    for (const w of words) {
+      let s = 0;
+      if (it.name === w) s = 100; else if (it.name.startsWith(w)) s = 60; else if (it.parts.includes(w)) s = 50;
+      else if (it.name.includes(w)) s = 30; else if (it.tagset.has(w)) s = 25; else if (it.tags.some(t => t.startsWith(w))) s = 15;
+      else if (it.text.includes(w)) s = 5;
+      if (!s) { ok = false; break; }
+      score += s;
+    }
+    if (ok) out.push([score - it.name.length * 0.01, it]);
+  }
+  if (words.length) out.sort((a, b) => b[0] - a[0]);
+  return out.map(x => x[1]);
+}
+
+function render() {
+  hits = search(); shown = 0; $("grid").innerHTML = "";
+  const n = hits.length;
+  $("count").textContent = `${n.toLocaleString("en-US")} icon${n === 1 ? "" : "s"}${st.set ? " in " + setName(st.set) : ""}`;
+  if (!n) {
+    $("grid").innerHTML = `<div class="dos-empty"><p class="dos-empty-title">No icons match "${esc(st.q)}"</p><p>Try fewer words, or another word for the same thing${st.set ? ", or search all sets" : ""}.</p>${st.set ? '<button type="button" class="dos-button" id="allsets">Search all sets</button>' : ""}</div>`;
+    const b = $("allsets"); if (b) b.onclick = () => { st.set = ""; $("set").value = ""; render(); sync(); };
+    return;
+  }
+  more();
+}
+function more() {
+  const frag = document.createDocumentFragment();
+  for (const it of hits.slice(shown, shown + PAGE)) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "cell"; b.dataset.n = it.name; b.title = it.title;
+    if (it.name === st.icon) b.setAttribute("aria-current", "true");
+    b.innerHTML = `<i class="ico" style="--u:url(${url(it.name)})"></i><span>${it.name}</span>`;
+    frag.appendChild(b);
+  }
+  shown += PAGE; $("grid").appendChild(frag);
+}
+function redrawIcons() { document.querySelectorAll(".cell").forEach(c => c.firstChild.style.setProperty("--u", `url(${url(c.dataset.n)})`)); }
+
+function sync() {
+  const p = new URLSearchParams();
+  if (st.q) p.set("q", st.q); if (st.set) p.set("set", st.set);
+  if (st.style !== "outline") p.set("style", st.style); if (st.corner !== "sharp") p.set("corner", st.corner);
+  if (st.icon) p.set("icon", st.icon);
+  history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
+}
+
+// One icon: a DOS sheet with the big view, its nine versions and the actions.
+let lastCell = null;
+function openIcon(n, keep) {
+  const it = ALL.byName[n]; if (!it) return;
+  st.icon = n;
+  document.querySelectorAll('.cell[aria-current]').forEach(c => c.removeAttribute("aria-current"));
+  const cell = document.querySelector(`.cell[data-n="${n}"]`); if (cell) cell.setAttribute("aria-current", "true");
+  $("sheet-title").textContent = n;
+  const rows = STYLES.map(s => `<span class="lab">${cap(s)}</span>` + CORNERS.map(c =>
+    `<button type="button" data-s="${s}" data-c="${c}" aria-pressed="${s === st.style && c === st.corner}" aria-label="${cap(s)}, ${c} corners"><i class="ico" style="--u:url(${url(n, s, c)})"></i></button>`).join("")).join("");
+  $("sheet-body").innerHTML = `
+    <div class="stage" role="img" aria-label="${esc(it.depicts || it.title)}"><i class="ico" style="--u:url(${url(n)})"></i></div>
+    <div class="versions" role="group" aria-label="Style and corners"><span></span>${CORNERS.map(c => `<span class="lab">${cap(c)}</span>`).join("")}${rows}</div>
+    <div class="actions">
+      <button type="button" class="dos-button dos-button-primary" data-a="svg">Copy SVG</button>
+      <a class="dos-button" href="${url(n)}" download="${n}.svg">Download</a>
+      <button type="button" class="dos-button" data-a="url">Copy link</button>
+    </div>
+    <dl class="dos-facts">
+      <div><dt>Set</dt><dd>${esc(setName(it.set))}</dd></div>
+      ${it.use ? `<div><dt>For</dt><dd>${esc(it.use)}</dd></div>` : ""}
+      ${it.depicts ? `<div><dt>Shows</dt><dd>${esc(it.depicts)}</dd></div>` : ""}
+      <div><dt>File</dt><dd class="path">${url(n)}</dd></div>
+    </dl>
+    <div class="dos-chips" role="group" aria-label="Search a tag">${it.tags.map(t => `<button type="button" class="dos-chip" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>`;
+  if (!$("sheet").open) { lastCell = cell; $("sheet").showModal(); }
+  if (!keep) $("sheet-body").querySelector(".dos-button-primary").focus();
+  sync();
+}
+$("sheet-body").onclick = async e => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.s) {
+    st.style = t.dataset.s; st.corner = t.dataset.c;
+    for (const k of ["style", "corner"]) $(k).querySelectorAll("input").forEach(i => i.checked = i.value === st[k]);
+    redrawIcons(); openIcon(st.icon, true); return;
+  }
+  if (t.dataset.t) { $("sheet").close(); st.q = t.dataset.t; st.set = ""; $("set").value = ""; $("q").value = st.q; render(); sync(); window.scrollTo(0, 0); return; }
+  if (t.dataset.a === "svg") copy((await (await fetch(url(st.icon))).text()).trim(), `Copied ${st.icon}.svg (${st.style}, ${st.corner} corners).`);
+  if (t.dataset.a === "url") copy(new URL(url(st.icon), location.href).href, "Copied the link to the file.");
+};
+$("sheet").addEventListener("close", () => {
+  st.icon = ""; sync();
+  document.querySelectorAll('.cell[aria-current]').forEach(c => c.removeAttribute("aria-current"));
+  if (lastCell && lastCell.isConnected) lastCell.focus();
+});
+$("sheet").addEventListener("click", e => { if (e.target === $("sheet")) $("sheet").close(); });
+
+let toastT;
+async function copy(text, msg) {
+  try { await navigator.clipboard.writeText(text); }
+  catch { const a = document.createElement("textarea"); a.value = text; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); }
+  $("toasts").innerHTML = `<div class="dos-toast" role="status"><svg class="dos-icon" aria-hidden="true"><use href="dos/icons.svg#check"/></svg><p>${esc(msg)}</p></div>`;
+  clearTimeout(toastT); toastT = setTimeout(() => $("toasts").innerHTML = "", 2400);
+}
+
+$("grid").onclick = e => { const c = e.target.closest(".cell"); if (c) openIcon(c.dataset.n); };
+let qT; $("q").oninput = e => { clearTimeout(qT); qT = setTimeout(() => { st.q = e.target.value.trim(); render(); sync(); }, 120); };
+$("set").onchange = e => { st.set = e.target.value; render(); sync(); };
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement !== $("q") && !$("sheet").open) { e.preventDefault(); $("q").focus(); $("q").select(); }
+});
+new IntersectionObserver(es => { if (es[0].isIntersecting && shown < hits.length) more(); }, { rootMargin: "800px" }).observe($("more"));
+
+fetch("metadata.json").then(r => r.json()).then(M => {
+  ALL = Object.entries(M).map(([name, m]) => ({ name, set: m.set, title: m.title || name, depicts: m.depicts || "", use: m.use || "",
+    tags: (m.tags || []).map(norm), parts: name.split("-"), text: norm([m.title, m.depicts, m.use].join(" ")) }));
+  ALL.forEach(it => it.tagset = new Set(it.tags.flatMap(t => [t, ...t.split(/[\s-]+/)])));
+  ALL.sort((a, b) => a.name < b.name ? -1 : 1);
+  ALL.byName = Object.fromEntries(ALL.map(it => [it.name, it]));
+  const counts = {}; ALL.forEach(it => counts[it.set] = (counts[it.set] || 0) + 1);
+  const order = ["core", "primitives", ...Object.keys(counts).filter(s => s !== "core" && s !== "primitives").sort((a, b) => setName(a).localeCompare(setName(b)))];
+  $("set").innerHTML = `<option value="">All ${order.length} sets</option>` + order.map(s => `<option value="${s}">${esc(setName(s))} (${counts[s]})</option>`).join("");
+  if (!counts[st.set]) st.set = "";
+  $("set").value = st.set; $("q").value = st.q;
+  $("about").textContent = `${ALL.length.toLocaleString("en-US")} icons in ${order.length} sets. Free under the MIT license.`;
+  seg($("style"), STYLES, "style"); seg($("corner"), CORNERS, "corner");
+  render();
+  if (P.get("icon")) openIcon(P.get("icon"));
+}).catch(() => { $("grid").innerHTML = `<div class="dos-empty"><p class="dos-empty-title">The icon list didn't load</p><p>Reload the page, or browse the files on <a class="dos-link" href="https://github.com/hsl-mateusbolsoni/sharp-ui-icons">GitHub</a>.</p></div>`; });
+</script>
+</body>
+</html>
