@@ -78202,5 +78202,655 @@
    "alarm",
    "car"
   ]
+ },
+ "bluetooth-alert": {
+  "set": "core",
+  "title": "Pairing problem",
+  "depicts": "Bluetooth rune with an alert",
+  "use": "Bluetooth connection problem",
+  "tags": [
+   "pairing failed",
+   "connection lost",
+   "bluetooth error",
+   "warning",
+   "bluetooth"
+  ]
+ },
+ "bluetooth-cog": {
+  "set": "core",
+  "title": "Bluetooth settings",
+  "depicts": "Bluetooth rune with a gear",
+  "use": "Bluetooth or pairing settings",
+  "tags": [
+   "bluetooth settings",
+   "pairing settings",
+   "devices",
+   "setup",
+   "bluetooth"
+  ]
+ },
+ "bluetooth-refresh": {
+  "set": "core",
+  "title": "Pair again",
+  "depicts": "Bluetooth rune with a refresh arrow",
+  "use": "Re-pair or reconnect a device",
+  "tags": [
+   "re-pair",
+   "reconnect",
+   "pair again",
+   "refresh",
+   "bluetooth"
+  ]
+ },
+ "calendar-question": {
+  "set": "core",
+  "title": "Tentative",
+  "depicts": "Calendar with a question mark",
+  "use": "Maybe or tentative RSVP",
+  "tags": [
+   "tentative",
+   "maybe",
+   "rsvp",
+   "unconfirmed",
+   "calendar"
+  ]
+ },
+ "chart-bar-clock": {
+  "set": "core",
+  "title": "Scheduled report",
+  "depicts": "Bar chart with a clock",
+  "use": "Report sent on a schedule",
+  "tags": [
+   "scheduled report",
+   "weekly report",
+   "report schedule",
+   "timer",
+   "chart"
+  ]
+ },
+ "chart-bar-cog": {
+  "set": "core",
+  "title": "Report settings",
+  "depicts": "Bar chart with a gear",
+  "use": "Report or chart settings",
+  "tags": [
+   "report settings",
+   "chart settings",
+   "configure",
+   "analytics",
+   "chart"
+  ]
+ },
+ "chart-bar-refresh": {
+  "set": "core",
+  "title": "Refresh data",
+  "depicts": "Bar chart with a refresh arrow",
+  "use": "Refresh or reload report data",
+  "tags": [
+   "refresh data",
+   "reload report",
+   "update chart",
+   "sync",
+   "chart"
+  ]
+ },
+ "comment-question": {
+  "set": "core",
+  "title": "Ask a question",
+  "depicts": "Speech bubble with a question mark",
+  "use": "Ask a question or Q&A",
+  "tags": [
+   "ask",
+   "question",
+   "q&a",
+   "faq",
+   "comment"
+  ]
+ },
+ "file-question": {
+  "set": "core",
+  "title": "Unknown file",
+  "depicts": "Document with a question mark",
+  "use": "Unknown file type or help document",
+  "tags": [
+   "unknown file",
+   "unsupported",
+   "help doc",
+   "file type",
+   "file"
+  ]
+ },
+ "piggy-bank-bell": {
+  "set": "finance",
+  "title": "Savings reminder",
+  "depicts": "Piggy bank with a bell",
+  "use": "Reminder to save",
+  "tags": [
+   "savings reminder",
+   "save money",
+   "reminder",
+   "goal",
+   "piggy bank"
+  ]
+ },
+ "speaker-cog": {
+  "set": "core",
+  "title": "Speaker settings",
+  "depicts": "Speaker with a gear",
+  "use": "Speaker or sound settings",
+  "tags": [
+   "speaker settings",
+   "sound settings",
+   "audio output",
+   "setup",
+   "speaker"
+  ]
+ },
+ "chart-line-bell": {
+  "set": "core",
+  "title": "Metric alert",
+  "depicts": "Line chart with a bell",
+  "use": "Alert when a metric changes",
+  "tags": [
+   "metric alert",
+   "threshold alert",
+   "kpi alert",
+   "anomaly",
+   "chart"
+  ]
+ },
+ "clipboard-refresh": {
+  "set": "people-hr",
+  "title": "Recurring task",
+  "depicts": "Clipboard with a refresh arrow",
+  "use": "Task that repeats",
+  "tags": [
+   "recurring task",
+   "repeat task",
+   "routine",
+   "every week",
+   "task"
+  ]
+ },
+ "clipboard-star": {
+  "set": "people-hr",
+  "title": "Priority task",
+  "depicts": "Clipboard with a star",
+  "use": "Important or starred task",
+  "tags": [
+   "priority task",
+   "important",
+   "starred task",
+   "flagged",
+   "task"
+  ]
+ },
+ "headphones-alert": {
+  "set": "core",
+  "title": "Audio problem",
+  "depicts": "Headphones with an alert",
+  "use": "Audio device problem",
+  "tags": [
+   "audio problem",
+   "no sound",
+   "headset issue",
+   "warning",
+   "headphones"
+  ]
+ },
+ "comment-bell": {
+  "set": "core",
+  "title": "Mention alerts",
+  "depicts": "Speech bubble with a bell",
+  "use": "Alerts for replies and mentions",
+  "tags": [
+   "mention alerts",
+   "reply alerts",
+   "comment notifications",
+   "notify",
+   "comment"
+  ]
+ },
+ "desktop-bell": {
+  "set": "core",
+  "title": "Desktop notifications",
+  "depicts": "Monitor with a bell",
+  "use": "Notifications on a computer",
+  "tags": [
+   "desktop notifications",
+   "computer alerts",
+   "notify",
+   "popup",
+   "desktop"
+  ]
+ },
+ "train-bell": {
+  "set": "transportation",
+  "title": "Train alerts",
+  "depicts": "Train with a bell",
+  "use": "Train status notifications",
+  "tags": [
+   "train alerts",
+   "platform change",
+   "status update",
+   "notify",
+   "train"
+  ]
+ },
+ "train-refresh": {
+  "set": "transportation",
+  "title": "Rebook train",
+  "depicts": "Train with a refresh arrow",
+  "use": "Change or rebook a train ticket",
+  "tags": [
+   "rebook",
+   "change ticket",
+   "exchange ticket",
+   "refresh",
+   "train"
+  ]
+ },
+ "delivery-truck-cog": {
+  "set": "logistics",
+  "title": "Delivery settings",
+  "depicts": "Truck with a gear",
+  "use": "Delivery or shipping settings",
+  "tags": [
+   "delivery settings",
+   "shipping options",
+   "delivery preferences",
+   "setup",
+   "delivery"
+  ]
+ },
+ "shopping-bag-bell": {
+  "set": "commerce",
+  "title": "Order updates",
+  "depicts": "Shopping bag with a bell",
+  "use": "Order status notifications",
+  "tags": [
+   "order updates",
+   "order status",
+   "shipping updates",
+   "notify",
+   "order"
+  ]
+ },
+ "shopping-bag-alert": {
+  "set": "commerce",
+  "title": "Order problem",
+  "depicts": "Shopping bag with an alert",
+  "use": "Problem with an order",
+  "tags": [
+   "order problem",
+   "order issue",
+   "failed order",
+   "warning",
+   "order"
+  ]
+ },
+ "shopping-cart-bell": {
+  "set": "commerce",
+  "title": "Cart reminder",
+  "depicts": "Cart with a bell",
+  "use": "Reminder about items left in the cart",
+  "tags": [
+   "cart reminder",
+   "left in cart",
+   "checkout reminder",
+   "notify",
+   "cart"
+  ]
+ },
+ "shopping-cart-shield": {
+  "set": "commerce",
+  "title": "Secure checkout",
+  "depicts": "Cart with a shield",
+  "use": "Safe and secure checkout",
+  "tags": [
+   "secure checkout",
+   "safe payment",
+   "protected",
+   "trusted",
+   "cart"
+  ]
+ },
+ "price-tag-shield": {
+  "set": "commerce",
+  "title": "Price guarantee",
+  "depicts": "Price tag with a shield",
+  "use": "Price protection or guarantee",
+  "tags": [
+   "price guarantee",
+   "price protection",
+   "best price",
+   "protected",
+   "price tag"
+  ]
+ },
+ "receipt-question": {
+  "set": "finance",
+  "title": "Billing question",
+  "depicts": "Receipt with a question mark",
+  "use": "Question about a bill or charge",
+  "tags": [
+   "billing question",
+   "unknown charge",
+   "dispute",
+   "help",
+   "bill"
+  ]
+ },
+ "pill-question": {
+  "set": "healthcare",
+  "title": "Medicine info",
+  "depicts": "Pill with a question mark",
+  "use": "Information about a medicine",
+  "tags": [
+   "medicine info",
+   "drug info",
+   "dosage help",
+   "question",
+   "pill"
+  ]
+ },
+ "shield-clock": {
+  "set": "core",
+  "title": "Protection expiring",
+  "depicts": "Shield with a clock",
+  "use": "Protection or plan about to expire",
+  "tags": [
+   "protection expiring",
+   "plan expiring",
+   "renew protection",
+   "subscription",
+   "security"
+  ]
+ },
+ "timer-bell": {
+  "set": "core",
+  "title": "Timer done",
+  "depicts": "Stopwatch with a bell",
+  "use": "Timer finished alert",
+  "tags": [
+   "timer done",
+   "time up",
+   "countdown alert",
+   "notify",
+   "timer"
+  ]
+ },
+ "gift-clock": {
+  "set": "commerce",
+  "title": "Gift card expiring",
+  "depicts": "Gift with a clock",
+  "use": "Gift card or voucher about to expire",
+  "tags": [
+   "gift card expiring",
+   "voucher expiry",
+   "use by",
+   "expiring",
+   "gift"
+  ]
+ },
+ "microphone-clock": {
+  "set": "core",
+  "title": "Recording time",
+  "depicts": "Microphone with a clock",
+  "use": "Recording length or timer",
+  "tags": [
+   "recording time",
+   "record timer",
+   "duration",
+   "voice memo",
+   "microphone"
+  ]
+ },
+ "coffee-star": {
+  "set": "restaurants",
+  "title": "Favorite caf\u00e9",
+  "depicts": "Coffee cup with a star",
+  "use": "Favorite caf\u00e9 or drink",
+  "tags": [
+   "favorite cafe",
+   "favorite coffee",
+   "usual order",
+   "starred",
+   "coffee"
+  ]
+ },
+ "plug-alert": {
+  "set": "smart-home",
+  "title": "Plug overload",
+  "depicts": "Plug with an alert",
+  "use": "Smart plug fault or overload",
+  "tags": [
+   "overload",
+   "plug fault",
+   "power warning",
+   "warning",
+   "plug"
+  ]
+ },
+ "lightbulb-alert": {
+  "set": "smart-home",
+  "title": "Light fault",
+  "depicts": "Bulb with an alert",
+  "use": "Smart light offline or faulty",
+  "tags": [
+   "light fault",
+   "bulb offline",
+   "light problem",
+   "warning",
+   "light"
+  ]
+ },
+ "mail-question": {
+  "set": "core",
+  "title": "Contact support",
+  "depicts": "Envelope with a question mark",
+  "use": "Email support or ask by email",
+  "tags": [
+   "contact support",
+   "email help",
+   "ask",
+   "support",
+   "mail"
+  ]
+ },
+ "graduation-cap-clock": {
+  "set": "education",
+  "title": "Enrollment deadline",
+  "depicts": "Graduation cap with a clock",
+  "use": "Deadline to enroll or apply",
+  "tags": [
+   "enrollment deadline",
+   "apply by",
+   "application deadline",
+   "due",
+   "school"
+  ]
+ },
+ "map-shield": {
+  "set": "core",
+  "title": "Safe route",
+  "depicts": "Map with a shield",
+  "use": "Safer or well-lit route",
+  "tags": [
+   "safe route",
+   "safety",
+   "secure route",
+   "protected",
+   "map"
+  ]
+ },
+ "video-question": {
+  "set": "core",
+  "title": "Video tutorial",
+  "depicts": "Video camera with a question mark",
+  "use": "Help video or tutorial",
+  "tags": [
+   "video tutorial",
+   "how-to video",
+   "help video",
+   "guide",
+   "video"
+  ]
+ },
+ "cutlery-off": {
+  "set": "healthcare",
+  "title": "Fasting",
+  "depicts": "Fork and knife with a slash",
+  "use": "Fasting or no meals",
+  "tags": [
+   "fasting",
+   "no food",
+   "fast",
+   "meal off",
+   "cutlery"
+  ]
+ },
+ "receipt-off": {
+  "set": "finance",
+  "title": "Paperless",
+  "depicts": "Receipt with a slash",
+  "use": "No paper receipt",
+  "tags": [
+   "paperless",
+   "no receipt",
+   "e-receipt",
+   "digital only",
+   "receipt"
+  ]
+ },
+ "pill-off": {
+  "set": "healthcare",
+  "title": "Medication paused",
+  "depicts": "Pill with a slash",
+  "use": "Medicine stopped or paused",
+  "tags": [
+   "medication paused",
+   "stop medicine",
+   "discontinued",
+   "no pills",
+   "pill"
+  ]
+ },
+ "briefcase-off": {
+  "set": "people-hr",
+  "title": "Off work",
+  "depicts": "Briefcase with a slash",
+  "use": "Out of office or off duty",
+  "tags": [
+   "out of office",
+   "off work",
+   "day off",
+   "off duty",
+   "work"
+  ]
+ },
+ "water-drop-clock": {
+  "set": "smart-home",
+  "title": "Watering schedule",
+  "depicts": "Drop with a clock",
+  "use": "Garden or plant watering schedule",
+  "tags": [
+   "watering schedule",
+   "irrigation timer",
+   "sprinkler",
+   "garden",
+   "water"
+  ]
+ },
+ "fan-cog": {
+  "set": "smart-home",
+  "title": "Fan settings",
+  "depicts": "Fan with a gear",
+  "use": "Fan speed or settings",
+  "tags": [
+   "fan settings",
+   "fan speed",
+   "ventilation",
+   "preferences",
+   "fan"
+  ]
+ },
+ "clipboard-cog": {
+  "set": "people-hr",
+  "title": "Form settings",
+  "depicts": "Clipboard with a gear",
+  "use": "Form or checklist settings",
+  "tags": [
+   "form settings",
+   "checklist settings",
+   "survey setup",
+   "configure",
+   "form"
+  ]
+ },
+ "coin-clock": {
+  "set": "finance",
+  "title": "Pending earnings",
+  "depicts": "Coin with a clock",
+  "use": "Money earned but not yet paid out",
+  "tags": [
+   "pending earnings",
+   "pending balance",
+   "on hold",
+   "processing",
+   "coin"
+  ]
+ },
+ "train-off": {
+  "set": "transportation",
+  "title": "No train service",
+  "depicts": "Train with a slash",
+  "use": "Train service suspended",
+  "tags": [
+   "no service",
+   "suspended",
+   "strike",
+   "not running",
+   "train"
+  ]
+ },
+ "piggy-bank-off": {
+  "set": "finance",
+  "title": "Savings paused",
+  "depicts": "Piggy bank with a slash",
+  "use": "Automatic savings paused",
+  "tags": [
+   "savings paused",
+   "pause saving",
+   "stop savings",
+   "paused",
+   "piggy bank"
+  ]
+ },
+ "shopping-cart-off": {
+  "set": "commerce",
+  "title": "Checkout closed",
+  "depicts": "Cart with a slash",
+  "use": "Checkout or ordering unavailable",
+  "tags": [
+   "checkout closed",
+   "ordering paused",
+   "no orders",
+   "unavailable",
+   "cart"
+  ]
+ },
+ "skeleton-loader": {
+  "set": "core",
+  "title": "Loading placeholder",
+  "depicts": "Round avatar and grey bars",
+  "use": "Skeleton screen while content loads",
+  "tags": [
+   "skeleton",
+   "loading",
+   "placeholder",
+   "shimmer",
+   "loader"
+  ]
  }
 }
