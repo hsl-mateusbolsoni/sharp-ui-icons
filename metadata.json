@@ -638,7 +638,9 @@
    "search",
    "pairing",
    "scan",
-   "wireless"
+   "wireless",
+   "pair new device",
+   "add bluetooth device"
   ]
  },
  "bluetooth-x": {
@@ -19892,7 +19894,10 @@
    "phone",
    "find",
    "search",
-   "device"
+   "device",
+   "find my phone",
+   "locate device",
+   "lost phone"
   ]
  },
  "smartphone-clock": {
