@@ -520,7 +520,8 @@
    "snooze",
    "sleep",
    "notification",
-   "mute"
+   "mute",
+   "pause notifications"
   ]
  },
  "binary": {
@@ -2384,7 +2385,9 @@
    "king",
    "vip",
    "owner",
-   "pro"
+   "pro",
+   "upgrade",
+   "plan"
   ]
  },
  "cube": {
@@ -5092,7 +5095,8 @@
    "sign out",
    "exit",
    "door",
-   "arrow"
+   "arrow",
+   "log out"
   ]
  },
  "lollipop": {
@@ -6259,7 +6263,8 @@
    "power",
    "connect",
    "integration",
-   "electricity"
+   "electricity",
+   "integrations"
   ]
  },
  "pointer": {
@@ -6374,7 +6379,8 @@
    "piece",
    "extension",
    "plugin",
-   "add-on"
+   "add-on",
+   "integrations"
   ]
  },
  "pyramid": {
@@ -14784,7 +14790,8 @@
    "team",
    "invite",
    "plus",
-   "people"
+   "people",
+   "create team"
   ]
  },
  "team-directory": {
@@ -18468,7 +18475,8 @@
    "cmd",
    "mac",
    "shortcut",
-   "keyboard"
+   "keyboard",
+   "keyboard shortcut"
   ]
  },
  "divide": {
@@ -35046,7 +35054,9 @@
    "update",
    "changelog",
    "release notes",
-   "patch"
+   "patch",
+   "new version",
+   "app update"
   ]
  },
  "early-access": {
@@ -71264,7 +71274,8 @@
    "automatic",
    "screen",
    "theme",
-   "light"
+   "light",
+   "system theme"
   ]
  },
  "street-view": {
